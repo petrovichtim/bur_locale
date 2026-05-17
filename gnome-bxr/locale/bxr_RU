@@ -23,18 +23,18 @@ language   "Buryat"
 territory  "Russia"
 revision   "1.0"
 date       "2026-05-17"
-category   "bxr_RU:2026";LC_IDENTIFICATION
-category   "bxr_RU:2026";LC_CTYPE
-category   "bxr_RU:2026";LC_COLLATE
-category   "bxr_RU:2026";LC_TIME
-category   "bxr_RU:2026";LC_NUMERIC
-category   "bxr_RU:2026";LC_MONETARY
-category   "bxr_RU:2026";LC_MESSAGES
-category   "bxr_RU:2026";LC_PAPER
-category   "bxr_RU:2026";LC_MEASUREMENT
-category   "bxr_RU:2026";LC_ADDRESS
-category   "bxr_RU:2026";LC_TELEPHONE
-category   "bxr_RU:2026";LC_NAME
+category   "bxr_RU:2000";LC_IDENTIFICATION
+category   "bxr_RU:2000";LC_CTYPE
+category   "bxr_RU:2000";LC_COLLATE
+category   "bxr_RU:2000";LC_TIME
+category   "bxr_RU:2000";LC_NUMERIC
+category   "bxr_RU:2000";LC_MONETARY
+category   "bxr_RU:2000";LC_MESSAGES
+category   "bxr_RU:2000";LC_PAPER
+category   "bxr_RU:2000";LC_MEASUREMENT
+category   "bxr_RU:2000";LC_ADDRESS
+category   "bxr_RU:2000";LC_TELEPHONE
+category   "bxr_RU:2000";LC_NAME
 END LC_IDENTIFICATION
 
 LC_CTYPE
@@ -135,8 +135,8 @@ country_num   643
 country_car   "RUS"
 lang_name     "Буряад хэлэн"
 lang_ab       ""
-lang_term     "bxr"
-lang_lib      "bua"
+lang_term     ""
+lang_lib      ""
 END LC_ADDRESS
 
 LC_TELEPHONE

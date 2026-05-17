@@ -1,0 +1,51 @@
+# Buryat translation for muffin
+# Copyright (C) 2026
+# This file is distributed under the same license as the muffin package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: muffin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-18 00:32\n"
+"PO-Revision-Date: 2026-05-18 00:32\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buryat\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Window"
+msgstr "Сонхо"
+
+msgid "Windows"
+msgstr "Сонхонууд"
+
+msgid "Workspace"
+msgstr "Ажалай талмай"
+
+msgid "Workspaces"
+msgstr "Ажалай талмайнууд"
+
+msgid "Close"
+msgstr "Хааха"
+
+msgid "Minimize"
+msgstr "Багадхуулха"
+
+msgid "Maximize"
+msgstr "Ехэдхүүлхэ"
+
+msgid "Move"
+msgstr "Шэлжүүлхэ"
+
+msgid "Resize"
+msgstr "Хэмжээ хубилгаха"
+
+msgid "Always on Top"
+msgstr "Үргэлжэ дээрэ"
+
+msgid "Always on Visible Workspace"
+msgstr "Бүгэдэ талмайнуудта"
+

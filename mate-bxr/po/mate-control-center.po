@@ -1,0 +1,96 @@
+# Buryat translation for mate-control-center
+# Copyright (C) 2026
+# This file is distributed under the same license as the mate-control-center package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mate-control-center\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-18 00:32\n"
+"PO-Revision-Date: 2026-05-18 00:32\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buryat\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Settings"
+msgstr "Тааралдуулга"
+
+msgid "Preferences"
+msgstr "Тааралдуулганууд"
+
+msgid "System"
+msgstr "Систем"
+
+msgid "Display"
+msgstr "Үзүүлгэ"
+
+msgid "Screen"
+msgstr "Дэлгэсэ"
+
+msgid "Brightness"
+msgstr "Гэрэлтэлгэ"
+
+msgid "Sound"
+msgstr "Абяан"
+
+msgid "Audio"
+msgstr "Аудио"
+
+msgid "Volume"
+msgstr "Шангадал"
+
+msgid "Keyboard"
+msgstr "Тобшолуур"
+
+msgid "Mouse"
+msgstr "Хулгана"
+
+msgid "Touchpad"
+msgstr "Хүрэлсэхэ хабтагай"
+
+msgid "Date & Time"
+msgstr "Үдэр ба саг"
+
+msgid "Region"
+msgstr "Можо нютаг"
+
+msgid "Language"
+msgstr "Хэлэн"
+
+msgid "Users"
+msgstr "Хэрэглэгшэд"
+
+msgid "Accounts"
+msgstr "Дансанууд"
+
+msgid "Theme"
+msgstr "Темэ"
+
+msgid "Wallpaper"
+msgstr "Хана"
+
+msgid "Background"
+msgstr "Дэбисхэр"
+
+msgid "Font"
+msgstr "Үсэг"
+
+msgid "Color"
+msgstr "Үнгэ"
+
+msgid "Notifications"
+msgstr "Соносхолнууд"
+
+msgid "Network"
+msgstr "Һүлжээн"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+

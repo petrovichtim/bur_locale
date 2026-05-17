@@ -6,7 +6,7 @@
 
 Полноценный комплект локализации рабочих окружений Linux на бурятский язык (`bxr`).
 
-Покрывает **KDE Plasma**, **GNOME** и **XFCE**: системный locale `bxr_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.), инструкции по установке.
+Покрывает **7 окружений**: KDE Plasma, GNOME, XFCE, Cinnamon, MATE, LXQt и Budgie. Включает системный locale `bxr_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.) и инструкции по установке.
 
 Базируется на словаре [Бурдик](https://android-tools.ru/app/) (16 357 слов + 2 990 фраз), IT-глоссарии Microsoft (2 626 одобренных терминов) и официальном Microsoft Buryat Style Guide.
 
@@ -53,6 +53,26 @@ cd bur_locale
 │   ├── install.sh
 │   └── README.md
 │
+├── cinnamon-bxr/                  ← локализация для Cinnamon (Linux Mint)
+│   ├── locale/bxr_RU
+│   ├── po/                        ← 9 файлов
+│   ├── compile.sh, install.sh, README.md
+│
+├── mate-bxr/                      ← локализация для MATE
+│   ├── locale/bxr_RU
+│   ├── po/                        ← 11 файлов
+│   ├── compile.sh, install.sh, README.md
+│
+├── lxqt-bxr/                      ← локализация для LXQt (Lubuntu)
+│   ├── locale/bxr_RU
+│   ├── po/                        ← 11 файлов
+│   ├── compile.sh, install.sh, README.md
+│
+├── budgie-bxr/                    ← локализация для Budgie (Solus, Ubuntu Budgie)
+│   ├── locale/bxr_RU
+│   ├── po/                        ← 7 файлов
+│   ├── compile.sh, install.sh, README.md
+│
 ├── scripts/                       ← скрипты воспроизведения
 │   ├── merge_glossary.py          ← объединить glossary в vocabulary.json
 │   ├── generate_po.py             ← сгенерировать .po для всех DE
@@ -95,6 +115,34 @@ cd xfce-bxr
 sudo ./install.sh
 ```
 
+### Cinnamon (Linux Mint)
+
+```bash
+cd cinnamon-bxr
+sudo ./install.sh
+```
+
+### MATE
+
+```bash
+cd mate-bxr
+sudo ./install.sh
+```
+
+### LXQt (Lubuntu)
+
+```bash
+cd lxqt-bxr
+sudo ./install.sh
+```
+
+### Budgie (Solus, Ubuntu Budgie)
+
+```bash
+cd budgie-bxr
+sudo ./install.sh
+```
+
 Каждый `install.sh` делает три вещи:
 
 1. Регистрирует системный locale `bxr_RU.UTF-8` (`/usr/share/i18n/locales/bxr_RU` → `locale-gen`).
@@ -115,6 +163,18 @@ sudo ./install.sh
 
 ### XFCE (11 компонентов)
 `xfce4-panel`, `xfwm4`, `thunar`, `xfce4-settings`, `xfce4-terminal`, `xfce4-session`, `xfce4-appfinder`, `xfce4-power-manager`, `mousepad`, `xfdesktop` + мастер-словарь.
+
+### Cinnamon (9 компонентов)
+`cinnamon`, `nemo`, `cinnamon-control-center`, `cinnamon-settings-daemon`, `cinnamon-session`, `cinnamon-screensaver`, `muffin`, `xed` + мастер-словарь. Используется в Linux Mint.
+
+### MATE (11 компонентов)
+`mate-panel`, `marco`, `caja`, `mate-control-center`, `mate-terminal`, `mate-session-manager`, `mate-screensaver`, `mate-power-manager`, `pluma`, `mate-desktop` + мастер-словарь. Классический GNOME 2.
+
+### LXQt (11 компонентов)
+`lxqt-panel`, `lxqt-config`, `pcmanfm-qt`, `qterminal`, `lxqt-session`, `lxqt-runner`, `lxqt-powermanagement`, `lxqt-notificationd`, `lxqt-openssh-askpass`, `lxqt-policykit` + мастер-словарь. Lubuntu.
+
+### Budgie (7 компонентов)
+`budgie-desktop`, `budgie-control-center`, `budgie-screensaver`, `raven`, `budgie-mutter`, `gnome-terminal` + мастер-словарь. Solus, Ubuntu Budgie.
 
 ### Системный locale
 - `LC_TIME` — бурятские названия дней недели (`гарагай үдэр`, `дабаа үдэр`, …)

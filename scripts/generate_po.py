@@ -251,6 +251,223 @@ GNOME_COMPONENTS = {
     "glib20": ["Error", "Warning", "Information", "Yes", "No", "OK", "Cancel"],
 }
 
+CINNAMON_COMPONENTS = {
+    "cinnamon": [
+        "Activities", "Workspace", "Workspaces",
+        "Show Desktop", "Lock Screen", "Log Out", "Switch User",
+        "Shutdown", "Restart", "Suspend", "Hibernate",
+        "Settings", "Notifications", "Notification",
+        "Search", "Applications", "Windows", "Window",
+        "Volume", "Brightness", "Battery", "Power",
+        "Network", "Internet", "Bluetooth", "Wi-Fi",
+        "Date & Time", "Date", "Time", "Menu", "Panel",
+        "Theme", "Wallpaper", "Background",
+    ],
+    "nemo": [
+        "File", "Edit", "View", "Go", "Tools", "Help",
+        "New", "New Window", "New Tab", "Open", "Close",
+        "Save", "Save as", "Delete", "Move to Trash", "Trash",
+        "Copy", "Cut", "Paste", "Properties",
+        "Folder", "Folders", "File name", "Files",
+        "Documents", "Pictures", "Music", "Videos", "Downloads",
+        "Desktop", "Home", "Recent", "Bookmarks",
+        "Search", "Find", "Refresh", "Connect",
+    ],
+    "cinnamon-settings-daemon": [
+        "Settings", "Preferences", "Display", "Brightness",
+        "Volume", "Battery", "Power", "Keyboard", "Mouse",
+        "Notifications", "Wallpaper",
+    ],
+    "cinnamon-control-center": [
+        "Settings", "Preferences", "System",
+        "Network", "Wi-Fi", "Bluetooth",
+        "Display", "Screen", "Brightness",
+        "Sound", "Audio", "Volume",
+        "Keyboard", "Mouse", "Touchpad",
+        "Date & Time", "Region", "Language",
+        "Users", "Accounts", "Privacy",
+        "Battery", "Power", "Notifications",
+        "Theme", "Wallpaper", "Background",
+    ],
+    "muffin": [
+        "Window", "Windows", "Workspace", "Workspaces",
+        "Close", "Minimize", "Maximize", "Move", "Resize",
+        "Always on Top", "Always on Visible Workspace",
+    ],
+    "cinnamon-screensaver": [
+        "Lock", "Unlock", "Password", "Username", "Login",
+    ],
+    "cinnamon-session": [
+        "Log Out", "Shutdown", "Restart", "Suspend",
+        "Hibernate", "Cancel", "OK", "Lock",
+    ],
+    "xed": [
+        "File", "Edit", "View", "Search", "Tools", "Help",
+        "New", "Open", "Save", "Save as", "Print", "Close", "Quit",
+        "Undo", "Redo", "Cut", "Copy", "Paste", "Delete", "Select All",
+        "Find", "Replace", "Settings", "Preferences",
+    ],
+}
+
+MATE_COMPONENTS = {
+    "mate-panel": [
+        "Panel", "Menu", "Applications", "Settings",
+        "Show Desktop", "Workspaces", "Workspace",
+        "Add", "Remove", "Properties", "Close",
+        "Volume", "Battery", "Notifications",
+    ],
+    "marco": [
+        "Window", "Windows", "Workspace", "Workspaces",
+        "Close", "Minimize", "Maximize", "Move", "Resize",
+        "Always on Top", "Always on Visible Workspace",
+    ],
+    "caja": [
+        "File", "Edit", "View", "Go", "Tools", "Help",
+        "New", "New Window", "New Tab", "Open", "Close",
+        "Save", "Delete", "Move to Trash", "Trash",
+        "Copy", "Cut", "Paste", "Properties",
+        "Folder", "Folders", "File name", "Files",
+        "Documents", "Pictures", "Music", "Videos", "Downloads",
+        "Desktop", "Home", "Bookmarks",
+        "Search", "Refresh",
+    ],
+    "mate-control-center": [
+        "Settings", "Preferences", "System",
+        "Display", "Screen", "Brightness",
+        "Sound", "Audio", "Volume",
+        "Keyboard", "Mouse", "Touchpad",
+        "Date & Time", "Region", "Language",
+        "Users", "Accounts",
+        "Theme", "Wallpaper", "Background",
+        "Font", "Color", "Notifications",
+        "Network", "Wi-Fi", "Bluetooth",
+    ],
+    "mate-terminal": [
+        "File", "Edit", "View", "Search", "Terminal", "Tabs", "Help",
+        "New", "New Window", "New Tab", "Close", "Quit",
+        "Copy", "Paste", "Find", "Tab",
+        "Settings", "Preferences",
+    ],
+    "mate-session-manager": [
+        "Log Out", "Shutdown", "Restart", "Suspend",
+        "Hibernate", "Cancel", "OK", "Lock", "Lock Screen",
+        "Switch User",
+    ],
+    "mate-screensaver": [
+        "Lock", "Unlock", "Password", "Username", "Login",
+    ],
+    "mate-power-manager": [
+        "Battery", "Power", "Brightness",
+        "Shutdown", "Restart", "Suspend", "Hibernate",
+        "Settings", "Lock Screen",
+    ],
+    "pluma": [
+        "File", "Edit", "View", "Search", "Tools", "Documents", "Help",
+        "New", "Open", "Save", "Save as", "Print", "Close", "Quit",
+        "Undo", "Redo", "Cut", "Copy", "Paste", "Delete", "Select All",
+        "Find", "Replace", "Settings", "Preferences",
+    ],
+    "mate-desktop": [
+        "Desktop", "Wallpaper", "Background",
+        "Settings", "Properties",
+    ],
+}
+
+LXQT_COMPONENTS = {
+    "lxqt-panel": [
+        "Panel", "Menu", "Applications", "Settings",
+        "Show Desktop", "Workspaces", "Workspace",
+        "Add", "Remove", "Properties", "Close",
+        "Volume", "Battery", "Notifications",
+    ],
+    "lxqt-config": [
+        "Settings", "Preferences", "System",
+        "Display", "Screen", "Brightness",
+        "Sound", "Volume",
+        "Keyboard", "Mouse", "Touchpad",
+        "Date", "Time", "Region", "Language",
+        "Theme", "Wallpaper", "Background",
+        "Font", "Color",
+    ],
+    "pcmanfm-qt": [
+        "File", "Edit", "View", "Go", "Tools", "Help",
+        "New", "Open", "Close",
+        "Delete", "Move to Trash", "Trash",
+        "Copy", "Cut", "Paste", "Properties",
+        "Folder", "Folders", "File name", "Files",
+        "Documents", "Pictures", "Music", "Videos", "Downloads",
+        "Desktop", "Home", "Bookmarks",
+        "Search", "Refresh",
+    ],
+    "qterminal": [
+        "File", "Edit", "View", "Tabs", "Help",
+        "New", "New Window", "New Tab", "Close", "Quit",
+        "Copy", "Paste", "Find",
+        "Settings", "Preferences",
+    ],
+    "lxqt-session": [
+        "Log Out", "Shutdown", "Restart", "Suspend",
+        "Hibernate", "Cancel", "OK", "Lock", "Lock Screen",
+        "Switch User",
+    ],
+    "lxqt-runner": [
+        "Search", "Find", "Applications", "Run", "Close",
+    ],
+    "lxqt-powermanagement": [
+        "Battery", "Power", "Brightness",
+        "Shutdown", "Restart", "Suspend", "Hibernate",
+        "Settings",
+    ],
+    "lxqt-notificationd": [
+        "Notifications", "Notification",
+        "Information", "Warning", "Error",
+    ],
+    "lxqt-openssh-askpass": ["Password", "OK", "Cancel"],
+    "lxqt-policykit": ["Password", "OK", "Cancel", "Apply"],
+}
+
+BUDGIE_COMPONENTS = {
+    "budgie-desktop": [
+        "Desktop", "Wallpaper", "Background",
+        "Panel", "Menu", "Applications",
+        "Settings", "Notifications", "Notification",
+        "Workspaces", "Workspace", "Window", "Windows",
+        "Volume", "Brightness", "Battery", "Power",
+        "Date & Time",
+    ],
+    "budgie-control-center": [
+        "Settings", "Preferences", "System",
+        "Network", "Wi-Fi", "Bluetooth",
+        "Display", "Screen", "Brightness",
+        "Sound", "Audio", "Volume",
+        "Keyboard", "Mouse", "Touchpad",
+        "Date & Time", "Region", "Language",
+        "Users", "Accounts", "Privacy",
+        "Battery", "Power", "Notifications",
+        "Theme", "Wallpaper", "Background",
+    ],
+    "budgie-screensaver": [
+        "Lock", "Unlock", "Password", "Login", "Username",
+    ],
+    "raven": [
+        "Notifications", "Settings", "Calendar", "Date", "Time",
+    ],
+    # Budgie использует mutter (от GNOME) или собственный muffin-based
+    "budgie-mutter": [
+        "Window", "Windows", "Workspace", "Workspaces",
+        "Close", "Minimize", "Maximize", "Move", "Resize",
+        "Always on Top", "Always on Visible Workspace",
+    ],
+    # Budgie использует Nautilus как файловый менеджер (если установлен) или Files
+    # Для базовых строк дублируем минимум:
+    "gnome-terminal": [
+        "File", "Edit", "View", "Search", "Tabs", "Help",
+        "New", "New Window", "New Tab", "Close", "Quit",
+        "Copy", "Paste", "Find", "Tab",
+        "Settings", "Preferences",
+    ],
+}
+
 XFCE_COMPONENTS = {
     "xfce4-panel": [
         "Panel", "Settings", "Preferences", "Properties",
@@ -402,6 +619,10 @@ def main():
         ("kde-bxr", KDE_COMPONENTS),
         ("gnome-bxr", GNOME_COMPONENTS),
         ("xfce-bxr", XFCE_COMPONENTS),
+        ("cinnamon-bxr", CINNAMON_COMPONENTS),
+        ("mate-bxr", MATE_COMPONENTS),
+        ("lxqt-bxr", LXQT_COMPONENTS),
+        ("budgie-bxr", BUDGIE_COMPONENTS),
     ]
 
     for de_name, components in de_components:
