@@ -1,13 +1,9 @@
-# Buryat translation for glib20
-# Copyright (C) 2026
-# This file is distributed under the same license as the glib20 package.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: glib20\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 00:32\n"
-"PO-Revision-Date: 2026-05-18 00:32\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,24 +12,309 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Error"
-msgstr "Алдуу"
+msgid " (invalid encoding)"
+msgstr "буруу код эмхидхэлгэ"
 
-msgid "Warning"
-msgstr "Анхааралга"
+msgid "%s type"
+msgstr "Янза"
 
-msgid "Information"
-msgstr "Мэдээсэл"
+msgid "%s: overwrite “%s”? "
+msgstr "дахин бэшэжэ абаха"
 
-msgid "Yes"
-msgstr "Тиимэ"
+msgid "ACTION"
+msgstr "Үйлэдэлгэ"
 
-msgid "No"
-msgstr "Үгы"
+msgid "ADDRESS"
+msgstr "Хаяг"
 
-msgid "OK"
-msgstr "ОК"
+msgid "ATTRIBUTE"
+msgstr "Атрибут"
 
-msgid "Cancel"
-msgstr "Болилго"
+msgid "Activate an action"
+msgstr "Эдэбхижүүлхэ үйлэ"
 
+msgid "Allow interactive authorization"
+msgstr "Зүбшөөрхэ интерактивна авторизаци"
+
+msgid "Application Options:"
+msgstr "Хабсаргалта параметрнууд"
+
+msgid "COMMAND"
+msgstr "Команда"
+
+msgid "Cannot retrieve attribute %s"
+msgstr "Болохогүй абаха атрибут"
+
+msgid "Can’t copy special file"
+msgstr "Болохогүй буулгаха тусхай файл"
+
+msgid "Can’t rename root directory"
+msgstr "Болохогүй ондоо нэрэ үгэхэ үндэһэнэй каталог"
+
+msgid "DESTINATION"
+msgstr "Томилолто"
+
+msgid "DEVICE"
+msgstr "Түхеэрэмжэ"
+
+msgid "DIRECTORY"
+msgstr "Каталог"
+
+msgid "Eject"
+msgstr "Гаргаха"
+
+msgid "Emit a signal."
+msgstr "Эльгээхэ сигнал"
+
+msgid "Error setting owner: %s"
+msgstr "Алдуу параметр эзэн"
+
+msgid "Error: %s\n"
+msgstr "Алдуу\n"
+
+msgid "FILE"
+msgstr "Файл"
+
+msgid "FILE PATH"
+msgstr "Файл зам"
+
+msgid "FILE [PATH]"
+msgstr "Файл зам"
+
+msgid "GB"
+msgstr "ГБ"
+
+msgid "Help Options:"
+msgstr "Туһаламжа параметрнууд"
+
+msgid "ID"
+msgstr "ИД"
+
+msgid "IDENTIFIER"
+msgstr "Танигша"
+
+msgid "Invalid domain"
+msgstr "Буруу домен"
+
+msgid "Invalid group name: %s"
+msgstr "Буруу баг Нэрэ"
+
+msgid "LOCATION"
+msgstr "Байрлал"
+
+msgid "Launch an application"
+msgstr "Табиха хабсаргалта"
+
+msgid "MB"
+msgstr "МБ"
+
+msgid "NAME"
+msgstr "Нэрэ"
+
+msgid "NAMESPACE"
+msgstr "Нэрэнүүдэй дайда"
+
+msgid "No target directory"
+msgstr "Үгы зорилго каталог"
+
+msgid "Options:"
+msgstr "Параметрнууд"
+
+msgid "PARAMETER"
+msgstr "Параметр"
+
+msgid "PATH"
+msgstr "Зам"
+
+msgid "Print XML"
+msgstr "Хэблэхэ XML"
+
+msgid "Print address"
+msgstr "Хэблэхэ хаяг"
+
+msgid "Print help"
+msgstr "Хэблэхэ Туһаламжа"
+
+msgid "Print version"
+msgstr "Хэблэхэ верси"
+
+msgid "Rename a file"
+msgstr "Ондоо нэрэ үгэхэ файл"
+
+msgid "Rename a file."
+msgstr "Ондоо нэрэ үгэхэ файл"
+
+msgid "Replace the running instance"
+msgstr "Hэлгэхэ орхигдошоһон, хаягдашаһан экземпляр"
+
+msgid "SCHEME"
+msgstr "Схема"
+
+msgid "SECTION"
+msgstr "Хэһэг"
+
+msgid "SOURCE"
+msgstr "Эшэ үндэһэн"
+
+msgid "Show help options"
+msgstr "Харуулха Туһаламжа параметрнууд"
+
+msgid "TB"
+msgstr "ТБ"
+
+msgid "TYPE"
+msgstr "Янза"
+
+msgid "Unable to retrieve property %s.%s"
+msgstr "Болохогүй абаха шанар шэнжэ"
+
+msgid "Unable to set property %s.%s"
+msgstr "Болохогүй байгуулха шанар шэнжэ"
+
+msgid "Unknown option %s"
+msgstr "Мэдэгдээгүй, танигдаагүй параметр"
+
+msgid "Unknown type"
+msgstr "Мэдэгдээгүй, танигдаагүй түхэл"
+
+msgid "Usage:"
+msgstr "Ашаглалга"
+
+msgid "Usage:\n"
+msgstr "Ашаглалга\n"
+
+msgid "VALUE"
+msgstr "Удха"
+
+msgid "VERSION"
+msgstr "Верси"
+
+msgid "[COMMAND]"
+msgstr "команда"
+
+msgid "[OPTION…]"
+msgstr "параметр"
+
+msgid "[PATH]"
+msgstr "зам"
+
+msgctxt "abbreviated month name"
+msgid "May"
+msgstr "Май"
+
+msgctxt "abbreviated month name"
+msgid "Oct"
+msgstr "Офис дэлгэлгын түб"
+
+msgctxt "abbreviated month name with day"
+msgid "Oct"
+msgstr "Офис дэлгэлгын түб"
+
+msgid "could not listen: %s"
+msgstr "болохогүй шагнаха"
+
+msgid "deprecated"
+msgstr "дурадхагдаагүй"
+
+msgid "display name: %s\n"
+msgstr "харагдаха нэрэ\n"
+
+msgid "edit name: %s\n"
+msgstr "Заһабари Нэрэ\n"
+
+msgctxt "full month name"
+msgid "April"
+msgstr "Апрель"
+
+msgctxt "full month name"
+msgid "August"
+msgstr "Август"
+
+msgctxt "full month name"
+msgid "December"
+msgstr "Декабрь"
+
+msgctxt "full month name"
+msgid "February"
+msgstr "Февраль"
+
+msgctxt "full month name"
+msgid "January"
+msgstr "Январь"
+
+msgctxt "full month name"
+msgid "July"
+msgstr "Июль"
+
+msgctxt "full month name"
+msgid "June"
+msgstr "Июнь"
+
+msgctxt "full month name"
+msgid "March"
+msgstr "Март"
+
+msgctxt "full month name"
+msgid "May"
+msgstr "Май"
+
+msgctxt "full month name"
+msgid "November"
+msgstr "Ноябрь"
+
+msgctxt "full month name"
+msgid "October"
+msgstr "Октябрь"
+
+msgctxt "full month name"
+msgid "September"
+msgstr "Сентябрь"
+
+msgctxt "full weekday name"
+msgid "Friday"
+msgstr "Пятница"
+
+msgctxt "full weekday name"
+msgid "Monday"
+msgstr "Понедельник"
+
+msgctxt "full weekday name"
+msgid "Saturday"
+msgstr "Суббото"
+
+msgctxt "full weekday name"
+msgid "Sunday"
+msgstr "Воскресени"
+
+msgctxt "full weekday name"
+msgid "Thursday"
+msgstr "Четверг"
+
+msgctxt "full weekday name"
+msgid "Tuesday"
+msgstr "Вторник"
+
+msgctxt "full weekday name"
+msgid "Wednesday"
+msgstr "Среда"
+
+msgid "hidden\n"
+msgstr "харагдадаггүй\n"
+
+msgid "kB"
+msgstr "КБ"
+
+msgid "local path: %s\n"
+msgstr "локальна зам\n"
+
+msgid "name: %s\n"
+msgstr "Нэрэ\n"
+
+msgid "nothing to repeat"
+msgstr "юумэн үгы, юушьегүй дахиха"
+
+msgid "size: "
+msgstr "Хэмжээ"
+
+msgid "type: %s\n"
+msgstr "Янза\n"

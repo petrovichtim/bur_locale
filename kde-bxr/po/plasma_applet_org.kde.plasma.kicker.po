@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
-"POT-Creation-Date: 2026-05-18 04:43\n"
-"PO-Revision-Date: 2026-05-18 04:43\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,14 +16,30 @@ msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
 msgstr "Шэлэхэ"
 
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Clear Icon"
+msgstr "Арилгаха тэмдэгхэн"
+
+msgid "Add to Favorites"
+msgstr "Нэмэхэ соо шэлэмэл"
+
 msgid "Behavior:"
 msgstr "Аяг зан"
+
+msgid "Description (Name)"
+msgstr "Найруулан бэшэлгэ нэрэ"
+
+msgid "Edit Applications…"
+msgstr "Редактировалха меню"
 
 msgid "Favorites"
 msgstr "Шэлэмэл"
 
 msgid "Icon:"
-msgstr "Значок"
+msgstr "Тэмдэгхэн"
+
+msgid "Name (Description)"
+msgstr "Нэрэ найруулан бэшэлгэ"
 
 msgid "Search:"
 msgstr "Бэдэрэлгэ"

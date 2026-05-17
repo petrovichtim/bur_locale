@@ -1,0 +1,19 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kscreenlocker\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buryat\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Lock Session"
+msgstr "Хүдэлхыень болюулха сеанс"
+
+msgid "Screen locked"
+msgstr "Экран хүшэгдэһэн"

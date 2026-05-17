@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kio6\n"
-"POT-Creation-Date: 2026-05-18 04:43\n"
-"PO-Revision-Date: 2026-05-18 04:43\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -13,16 +13,19 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%1 (Error %2)"
-msgstr "алдуу"
+msgstr "Алдуу"
 
 msgid "%1 (hidden)"
-msgstr "нюуса"
+msgstr "харагдадаггүй"
 
 msgid "&Application"
 msgstr "Хабсаргалта"
 
 msgid "&Browse..."
-msgstr "Харалга"
+msgstr "Үзэхэ"
+
+msgid "&Copy Here"
+msgstr "Буулгаха нааша"
 
 msgid "&File type:"
 msgstr "Файлын түхэл"
@@ -31,25 +34,62 @@ msgid "&Forever"
 msgstr "Хододоо"
 
 msgid "&Location:"
-msgstr "Байра дулаанаар хандалга"
+msgstr "Байрлал"
+
+msgid "&Move Here"
+msgstr "Һэлгүүлэн табиха нааша"
 
 msgid "&Name:"
-msgstr "Нэрэ, нэрэмжэ"
+msgstr "Нэрэ"
 
 msgid "&Open"
 msgstr "Нээхэ"
 
 msgid "&Redo"
-msgstr "Дабтаха"
+msgstr "Дахин хэхэ"
+
+msgid "&Redo: Copy"
+msgstr "Дахин хэхэ Хуулаха"
+
+msgid "&Redo: Create File"
+msgstr "Дахин хэхэ Бүтээхэ Файл"
+
+msgid "&Redo: Create Folder"
+msgstr "Дахин хэхэ Бүтээхэ Хабтаһан"
+
+msgid "&Redo: Link"
+msgstr "Дахин хэхэ ссылкэ"
+
+msgid "&Redo: Move"
+msgstr "Дахин хэхэ Шэлжүүлхэ"
+
+msgid "&Redo: Rename"
+msgstr "Дахин хэхэ Нэрэ һэлгэхэ"
+
+msgid "&Redo: Trash"
+msgstr "Дахин хэхэ Хогой саба"
 
 msgid "&Rename"
-msgstr "Ондоо нэрэ үгэхэ"
+msgstr "Нэрэ һэлгэхэ"
 
 msgid "&Resume"
 msgstr "Γргэлжэлγγлхэ"
 
+msgid "&Show All Entries"
+msgstr "Харуулха ходо"
+
 msgid "&Skip"
-msgstr "Нэбтэ гаргаха"
+msgstr "Алад гараха"
+
+msgid "&View Mode"
+msgstr "Үзүүлгэ гурим"
+
+msgid "&Work path:"
+msgstr "Хγдэлмэришэн зам"
+
+msgctxt "@action"
+msgid "New Folder…"
+msgstr "Шэнэ Хабтаһан"
 
 msgctxt "@action:button"
 msgid "&Open"
@@ -57,7 +97,7 @@ msgstr "Нээхэ"
 
 msgctxt "@action:button"
 msgid "&Rename"
-msgstr "Ондоо нэрэ үгэхэ"
+msgstr "Нэрэ һэлгэхэ"
 
 msgctxt "@action:button"
 msgid "Add…"
@@ -68,28 +108,40 @@ msgid "Change…"
 msgstr "Хубилгаха"
 
 msgctxt "@action:button"
+msgid "Choose Other Icon…"
+msgstr "Шэлэхэ ондоо значок"
+
+msgctxt "@action:button"
 msgid "Delete"
-msgstr "Холодуулха"
+msgstr "Усадхаха"
 
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr "Хубилгаха"
+msgstr "Заһабари"
+
+msgctxt "@action:button"
+msgid "Explore in %1"
+msgstr "Хараад абаха соо"
 
 msgctxt "@action:button Create new file type"
 msgid "Create…"
-msgstr "Байгуулха"
+msgstr "Бүтээхэ"
 
 msgctxt "@action:button Launch script"
 msgid "&Launch"
-msgstr "Табиха"
+msgstr "Ябуулга"
 
 msgctxt "@action:button filter-continue"
 msgid "Retry"
 msgstr "Дабтаха"
 
+msgctxt "@action:button opening a list of locations"
+msgid "Go to Location on Path"
+msgstr "Гаталха соо байра дулаанаар хандалга"
+
 msgctxt "@action:inmenu"
 msgid "&Edit…"
-msgstr "Хубилгаха"
+msgstr "Заһабари"
 
 msgctxt "@action:inmenu"
 msgid "&Eject"
@@ -101,7 +153,7 @@ msgstr "Нюуха"
 
 msgctxt "@action:inmenu"
 msgid "&Release"
-msgstr "Болигохо"
+msgstr "Гаргалга"
 
 msgctxt "@action:inmenu"
 msgid "Add Entry…"
@@ -109,7 +161,7 @@ msgstr "Нэмэхэ"
 
 msgctxt "@action:inmenu"
 msgid "Configure…"
-msgstr "Олоор бариха"
+msgstr "Тааралдуулха"
 
 msgctxt "@action:inmenu"
 msgid "More"
@@ -121,11 +173,23 @@ msgstr "Холболдуулха"
 
 msgctxt "@action:inmenu"
 msgid "Paste"
-msgstr "Табиха"
+msgstr "Оруулха"
+
+msgctxt "@action:inmenu"
+msgid "Paste Clipboard Contents…"
+msgstr "Оруулха һэлгүүлгын буфер дотоодо удхын гаршаг"
+
+msgctxt "@action:inmenu"
+msgid "Paste One File"
+msgstr "Табиха файл"
+
+msgctxt "@action:inmenu Download contents of URL here"
+msgid "&Download Here"
+msgstr "Татажа абаха нааша"
 
 msgctxt "@action:inmenu in Copy To or Move To submenu"
 msgid "Browse…"
-msgstr "Обзор"
+msgstr "Үзэхэ"
 
 msgctxt "@info"
 msgid "Go back"
@@ -139,6 +203,10 @@ msgctxt "@info As in filename renaming preview"
 msgid "Preview:"
 msgstr "Хэблэлтые уридшалан харалга"
 
+msgctxt "@info placeholder text"
+msgid "Pattern"
+msgstr "Хэб"
+
 msgctxt "@info replace as in replacing [value] with [value]"
 msgid "Replacing:"
 msgstr "Hэлгэхэ"
@@ -147,9 +215,29 @@ msgctxt "@info url"
 msgid "(unknown)"
 msgstr "үгэгдэл үгы"
 
+msgctxt "@info with as in replacing [value] with [value]"
+msgid "With:"
+msgstr "Дээрэ текст"
+
+msgctxt "@info:placeholder"
+msgid "Enter file name"
+msgstr "Оруулха Файл Нэрэ"
+
+msgctxt "@info:placeholder"
+msgid "Enter folder name"
+msgstr "Оруулха Хабтаһан Нэрэ"
+
+msgctxt "@info:placeholder"
+msgid "Enter target location"
+msgstr "Оруулха зорилго байрлал"
+
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "Тоололго"
+
+msgctxt "@info:status"
+msgid "Unknown size"
+msgstr "Мэдэгдээгүй, танигдаагүй хэмжээ"
 
 msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
@@ -157,15 +245,31 @@ msgstr "сооһоо"
 
 msgctxt "@item"
 msgid "Remote"
-msgstr "Онлайн"
+msgstr "Холодуулһан"
 
 msgctxt "@item"
 msgid "Search For"
 msgstr "Бэдэрэлгэ"
 
+msgctxt "@item"
+msgid "Tags"
+msgstr "Ярлагууд"
+
+msgctxt "@item:inmenu"
+msgid "Hide Section"
+msgstr "Нюуха хэһэг"
+
+msgctxt "@item:inmenu"
+msgid "Icon Size"
+msgstr "Тэмдэгхэн Хэмжээ"
+
 msgctxt "@label"
 msgid "Data format:"
 msgstr "Үгэгдэлнүүдэй формат"
+
+msgctxt "@label:textbox add text to a filename"
+msgid "Add Text:"
+msgstr "Нэмэхэ текст"
 
 msgctxt "@title job"
 msgid "Examining"
@@ -177,15 +281,15 @@ msgstr "Үгэлгэ, дамжуулга"
 
 msgctxt "@title:column"
 msgid "Date"
-msgstr "Һapa үдэр"
+msgstr "Үдэр"
 
 msgctxt "@title:column"
 msgid "Group"
-msgstr "Бүлэг"
+msgstr "Баг"
 
 msgctxt "@title:column"
 msgid "Name"
-msgstr "Нэрэ, нэрэмжэ"
+msgstr "Нэрэ"
 
 msgctxt "@title:column"
 msgid "Owner"
@@ -201,7 +305,11 @@ msgstr "Хэмжээ"
 
 msgctxt "@title:column"
 msgid "Type"
-msgstr "Түхэл"
+msgstr "Янза"
+
+msgctxt "@title:dialog"
+msgid "Paste Clipboard Content"
+msgstr "Оруулха һэлгүүлгын буфер дотоодо удха"
 
 msgctxt ""
 "@title:group Title of a group that lets the user choose options regarding "
@@ -209,19 +317,66 @@ msgctxt ""
 msgid "Startup"
 msgstr "Табиса"
 
+msgctxt ""
+"@title:group Title of a group that lets the user choose which user to use "
+"when launching a program"
+msgid "User"
+msgstr "Хэрэглэгшэ"
+
+msgctxt "@title:menu"
+msgid "Copy Here"
+msgstr "Буулгаха нааша"
+
+msgctxt "@title:menu"
+msgid "Copy To"
+msgstr "Буулгаха соо"
+
+msgctxt "@title:menu"
+msgid "Home Folder"
+msgstr "Гэр Хабтаһан"
+
+msgctxt "@title:menu"
+msgid "Move Here"
+msgstr "Һэлгүүлэн табиха нааша"
+
+msgctxt "@title:menu"
+msgid "Move To"
+msgstr "Һэлгүүлэн табиха соо"
+
 msgctxt "@title:menu"
 msgid "Root Folder"
 msgstr "Үндэһэн папка"
 
 msgctxt "@title:tab"
 msgid "Share"
-msgstr "Холодуулһан ресурстай холбоо хиналта"
+msgstr "Хубаалдаха"
+
+msgctxt "@title:window"
+msgid "Create New File"
+msgstr "Бүтээхэ Шэнэ Файл"
+
+msgctxt "@title:window"
+msgid "Create New Folder"
+msgstr "Бүтээхэ Шэнэ Хабтаһан"
+
+msgctxt "@title:window"
+msgid "Rename Item"
+msgstr "Нэрэ һэлгэхэ зүйл"
 
 msgid "Access Permissions"
 msgstr "Хандаха эрхэнүүүд"
 
+msgid "Accessed:"
+msgstr "Һүүлшын хандалта"
+
 msgid "Add..."
 msgstr "Нэмэхэ"
+
+msgid "Bookmarks"
+msgstr "Тэмдэгнүүд"
+
+msgid "C&ancel"
+msgstr "Болилго"
 
 msgid "C&ontinue"
 msgstr "Γргэлжэлγγлхэ"
@@ -237,29 +392,71 @@ msgid ""
 "%3, %4"
 msgstr "Тоололго"
 
+msgid "Can Only View"
+msgstr "Имагта харалга"
+
+msgid "Can View & Modify"
+msgstr "Харалга болон хубилалга"
+
+msgid "Cannot Initiate the %1 Protocol"
+msgstr "Болохогүй ажалда бэлдэхэ протокол"
+
+msgid "Cannot Write to Resource"
+msgstr "Болохогүй бэшэжэ абаха соо ресурс"
+
+msgid "Cannot open file"
+msgstr "Болохогүй нээхэ файл"
+
 msgid "Change..."
 msgstr "Хубилгаха"
 
+msgid "Choose Application"
+msgstr "Шэлэхэ хабсаргалта"
+
 msgid "Choose an &icon:"
 msgstr "Значок"
+
+msgid "Choose custom icon or color"
+msgstr "Шэлэхэ ондоо значок гү... али γнгэ, зγhэн"
 
 msgid "City:"
 msgstr "Хото"
 
 msgid "Class"
-msgstr "Анги"
+msgstr "Класс"
+
+msgid "Click to Edit Location"
+msgstr "Редактировалха зам"
 
 msgid "Co&ntinue"
 msgstr "Γргэлжэлγγлхэ"
 
 msgid "Comm&ent:"
-msgstr "Тайлбарилга"
+msgstr "Тайлбари"
 
 msgid "Content:"
-msgstr "Удха"
+msgstr "Дотоодо удха"
 
 msgid "Copy"
-msgstr "Буулгаха"
+msgstr "Хуулаха"
+
+msgid "Could Not Login: %1"
+msgstr "Болохогүй орохо дээрэ"
+
+msgid "Could Not Unmount Device"
+msgstr "Болохогүй болигохо байгуулга"
+
+msgid "Could not login to %1."
+msgstr "Болохогүй орохо дээрэ"
+
+msgid "Could not read %1."
+msgstr "Болохогүй уншаха"
+
+msgid "Could not start process %1."
+msgstr "Болохогүй табиха ябаса"
+
+msgid "Could not write to %1."
+msgstr "Болохогүй бэшэжэ абаха соо"
 
 msgid "Country:"
 msgstr "Орон"
@@ -267,20 +464,33 @@ msgstr "Орон"
 msgid "Create New"
 msgstr "Байгуулха"
 
+msgid "Create link to URL"
+msgstr "Байгуулха ярлаг дээрэ хаяг"
+
+msgid "Current Directory: %1"
+msgstr "Урдадаг каталог"
+
 msgid "Date: %1"
-msgstr "Һapa үдэр"
+msgstr "Үдэр"
 
 msgid "Default"
-msgstr "Үгэгдэһэн байдалаар"
+msgstr "Үгэгдэһэн удха"
+
+msgctxt "Default name for a new folder"
+msgid "New Folder"
+msgstr "Шэнэ Хабтаһан"
 
 msgid "Delete"
-msgstr "Холодуулха"
+msgstr "Усадхаха"
+
+msgid "Delete or rename:"
+msgstr "Холодуулха гү... али ондоо нэрэ үгэхэ"
 
 msgid "Description"
 msgstr "Найруулан бэшэлгэ"
 
 msgid "Destination"
-msgstr "Томилолго"
+msgstr "Томилолто"
 
 msgid "Detailed View"
 msgstr "Хүсэнэг"
@@ -289,29 +499,47 @@ msgid "Details View"
 msgstr "Хүсэнэг"
 
 msgid "Device"
-msgstr "Байгуулга"
+msgstr "Түхеэрэмжэ"
 
 msgid "Directory"
-msgstr "Хабтаһан"
+msgstr "Каталог"
 
 msgid "Edit"
-msgstr "Хубилгаха"
+msgstr "Заһабари"
+
+msgid "Edit mode"
+msgstr "Заһабариин гурим"
+
+msgid "Effective"
+msgstr "Үрэ ашагтай"
+
+msgid "Enable launch feedback"
+msgstr "Ябуулжа болгохо ябуулга һанамжа"
 
 msgid "Encoding:"
-msgstr "Һүлдэ тэмдэгүүдэй бүлэглэл"
+msgstr "Код эмхидхэлгэ"
 
 msgid "Encryption:"
 msgstr "Шифрлэлтэ"
 
+msgid "Enter file name"
+msgstr "Оруулха Файл Нэрэ"
+
 msgctxt "Enter folder"
 msgid "Enter"
-msgstr "Ангалзаха"
+msgstr "Оруулха"
+
+msgid "Entry Type"
+msgstr "Оруулалта Янза"
 
 msgid "Exec"
 msgstr "Дγγргэлгэ"
 
 msgid "Execute:"
-msgstr "Табиха"
+msgstr "Гүйсэдхэхэ"
+
+msgid "Failed to open the file."
+msgstr "Болохогүй нээхэ файл"
 
 msgid "File"
 msgstr "Файл"
@@ -319,24 +547,40 @@ msgstr "Файл"
 msgid "File System:"
 msgstr "Файлын системэ"
 
+msgid "Free Space:"
+msgstr "Сүлөөтэй байдаг газар"
+
 msgid "Gro&up:"
-msgstr "Бүлэг"
+msgstr "Баг"
 
 msgid "Group"
-msgstr "Бүлэг"
+msgstr "Баг"
 
 msgid "Group:"
-msgstr "Бүлэг"
+msgstr "Баг"
 
 msgid "Group: "
-msgstr "Бүлэг"
+msgstr "Баг"
+
+msgid "Home Folder"
+msgstr "Гэр Хабтаһан"
 
 msgid "IP address:"
 msgstr "IP-хаяг"
 
+msgid "Information"
+msgstr "Мэдээсэл"
+
+msgid "Invalid URL: %1"
+msgstr "Буруу URL"
+
 msgctxt "KFile System Bookmarks"
 msgid "Desktop"
 msgstr "Ажалай шэрээ"
+
+msgctxt "KFile System Bookmarks"
+msgid "Home"
+msgstr "Гэр"
 
 msgctxt "KFile System Bookmarks"
 msgid "Music"
@@ -344,20 +588,26 @@ msgstr "Хүгжэм"
 
 msgctxt "KFile System Bookmarks"
 msgid "Network"
-msgstr "Гүльмэ"
+msgstr "Һүлжээ"
 
 msgctxt "KFile System Bookmarks"
 msgid "Trash"
-msgstr "Түрсүүг"
+msgstr "Хогой саба"
 
 msgid "L&abel:"
-msgstr "Нэрэ"
+msgstr "DNS-нэрэ"
 
 msgid "Link"
-msgstr "Сүлэлгэ"
+msgstr "Ссылкэ"
 
 msgid "Location:"
-msgstr "Байра дулаанаар хандалга"
+msgstr "Байрлал"
+
+msgid "Login OK"
+msgstr "Амжалтатай оролго дээрэ сайт"
+
+msgid "MD5 digest:"
+msgstr "Дайджест MD5"
 
 msgid "MD5:"
 msgstr "MD5"
@@ -369,13 +619,25 @@ msgid "Menu"
 msgstr "Меню"
 
 msgid "Name"
-msgstr "Нэрэ, нэрэмжэ"
+msgstr "Нэрэ"
 
 msgid "Navigate"
-msgstr "Гаталха"
+msgstr "Шэглэн ошохо"
 
 msgid "Network"
-msgstr "Гүльмэ"
+msgstr "Һүлжээ"
+
+msgid "No Access"
+msgstr "Үгы хандалта"
+
+msgid "No Content"
+msgstr "Үгы дотоодо удха"
+
+msgid "Nothing to Delete"
+msgstr "Юумэн үгы, юушьегүй арилгаха"
+
+msgid "Nothing to Trash"
+msgstr "Юумэн үгы, юушьегүй арилгаха"
 
 msgid "O&wner:"
 msgstr "Эзэн"
@@ -387,16 +649,28 @@ msgid "Options"
 msgstr "Параметрнууд"
 
 msgid "Organization:"
-msgstr "Эмхидхэлгэ"
+msgstr "Эмхи зургаан"
+
+msgid "Overwrite File?"
+msgstr "Дахин бэшэжэ абаха Файл"
 
 msgid "Owner"
 msgstr "Эзэн"
 
+msgid "Owner (Default)"
+msgstr "Эзэн үгэгдэһэн удха"
+
+msgid "Ownership"
+msgstr "Эзэн болон бүлэг"
+
 msgid "Paste"
-msgstr "Табиха"
+msgstr "Оруулха"
 
 msgid "Program:"
 msgstr "Программа"
+
+msgid "Properties"
+msgstr "Шанарнууд"
 
 msgid "Read"
 msgstr "Уншалга"
@@ -405,25 +679,46 @@ msgid "Refresh"
 msgstr "Шэнэлхэ"
 
 msgid "Reload"
-msgstr "Шэнэлхэ"
+msgstr "Дахин татажа абхуулха"
 
 msgid "Remove"
-msgstr "Холодуулха"
+msgstr "Арилгаха"
 
 msgid "Rename:"
-msgstr "Ондоо нэрэ үгэхэ"
+msgstr "Нэрэ һэлгэхэ"
 
 msgid "Replace"
-msgstr "Hэлгэхэ"
+msgstr "Һэлгэхэ"
+
+msgid "Replace All"
+msgstr "Hэлгэхэ ходо"
+
+msgid "Save As"
+msgstr "Хадагалха абаашаха"
+
+msgid "Saving to cache"
+msgstr "Хадагалалга соо тусхай дид хадууса"
 
 msgid "Serial number:"
 msgstr "Серийнэ дугаар"
 
+msgid "Server Authentication"
+msgstr "Сервер үнэниие шалгалта"
+
 msgid "Short View"
 msgstr "Список"
 
+msgid "Show Full Path"
+msgstr "Харуулдаха дүүрэн зам"
+
+msgid "Show Quick Filter"
+msgstr "Харуулха тγргэн фильтр"
+
+msgid "Show target"
+msgstr "Харуулха зорилго"
+
 msgid "Site:"
-msgstr "Сайт"
+msgstr "Веб-сайт"
 
 msgid "Size:"
 msgstr "Хэмжээ"
@@ -432,7 +727,10 @@ msgid "Size: %1"
 msgstr "Хэмжээ"
 
 msgid "Skip"
-msgstr "Нэбтэ гаргаха"
+msgstr "Алад гараха"
+
+msgid "Skip All"
+msgstr "Нэбтэ гаргаха ходо"
 
 msgid "Sorry"
 msgstr "Алдуу"
@@ -441,10 +739,13 @@ msgid "Sorting"
 msgstr "Илгалга"
 
 msgid "Source"
-msgstr "Булаг, аршаан"
+msgstr "Эшэ үндэһэн"
+
+msgid "State:"
+msgstr "Байдал"
 
 msgid "Stop"
-msgstr "Байлгаха"
+msgstr "Зогсоохо"
 
 msgctxt "The certificate is trusted"
 msgid "Yes"
@@ -452,43 +753,91 @@ msgstr "Тиимэ"
 
 msgctxt "The destination of a file operation"
 msgid "Destination"
-msgstr "Томилолго"
+msgstr "Томилолто"
 
 msgctxt "The source of a file operation"
 msgid "Source"
-msgstr "Булаг, аршаан"
+msgstr "Эшэ үндэһэн"
 
 msgid "Trash"
-msgstr "Түрсүүг"
+msgstr "Хогой саба"
+
+msgid "Tree View"
+msgstr "Модоной дүрсөөр иерархи үзүүлэлгэ"
 
 msgid "Trusted:"
 msgstr "Этигэмжын шата"
 
 msgid "Type"
-msgstr "Түхэл"
+msgstr "Янза"
 
 msgid "Type:"
-msgstr "Түхэл"
+msgstr "Янза"
+
+msgid "U&RL"
+msgstr "URL"
 
 msgctxt "UNIX permissions"
 msgid "Mask"
 msgstr "Маска"
 
+msgid "URL Resource Invalid"
+msgstr "URL ресурс буруу"
+
+msgid "URL:"
+msgstr "URL"
+
+msgid "Unable to Launch Process"
+msgstr "Болохогүй табиха ябаса"
+
 msgid "Und&o"
 msgstr "Болюулха"
+
+msgid "Und&o: Copy"
+msgstr "Болюулха Хуулаха"
+
+msgid "Und&o: Create File"
+msgstr "Болюулха Бүтээхэ Файл"
+
+msgid "Und&o: Create Folder"
+msgstr "Болюулха Бүтээхэ Хабтаһан"
+
+msgid "Und&o: Link"
+msgstr "Болюулха ссылкэ"
+
+msgid "Und&o: Move"
+msgstr "Болюулха Шэлжүүлхэ"
+
+msgid "Und&o: Rename"
+msgstr "Болюулха Нэрэ һэлгэхэ"
+
+msgid "Und&o: Trash"
+msgstr "Болюулха Хогой саба"
 
 msgctxt "Unix permissions"
 msgid "Owner"
 msgstr "Эзэн"
 
+msgid "Unknown Host"
+msgstr "Мэдэгдээгүй, танигдаагүй зангилаа"
+
+msgid "Unknown Proxy Host"
+msgstr "Мэдэгдээгүй, танигдаагүй прокси-сервер"
+
+msgid "Unknown host %1"
+msgstr "Мэдэгдээгүй, танигдаагүй зангилаа"
+
+msgid "Unknown size"
+msgstr "Мэдэгдээгүй, танигдаагүй хэмжээ"
+
 msgid "Upload"
-msgstr "Татажа абаха"
+msgstr "Дамжуулха"
 
 msgid "User"
-msgstr "Эзэн"
+msgstr "Хэрэглэгшэ"
 
 msgid "User:"
-msgstr "Эзэн"
+msgstr "Хэрэглэгшэ"
 
 msgid "User: "
 msgstr "Хэрэглэгшэ"
@@ -498,15 +847,21 @@ msgstr "Хэрэглэгшын нэрэ"
 
 msgctxt "Warning about executing unknown program"
 msgid "Warning"
-msgstr "Мэдээсэл, һануулга"
+msgstr "Анхааралга"
 
 msgctxt "Web page address"
 msgid "Address:"
 msgstr "Хаяг"
 
+msgid "Would you like to launch this file?"
+msgstr "Табиха энэ файл"
+
 msgid "Write"
-msgstr "Бэшэлгэ"
+msgstr "Бэшэжэ абаха"
+
+msgid "You can only select one file"
+msgstr "Болохо шэлэхэ имагта нэгэн файл"
 
 msgctxt "request type"
 msgid "upload %1"
-msgstr "ябалга, эльгээлгэ"
+msgstr "дамжуулха"

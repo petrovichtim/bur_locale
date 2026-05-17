@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: konsole\n"
-"POT-Creation-Date: 2026-05-18 04:43\n"
-"PO-Revision-Date: 2026-05-18 04:43\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -15,17 +15,58 @@ msgstr ""
 msgid " MB"
 msgstr "МБ"
 
+msgid "&Close Session"
+msgstr "Хааха сеанс"
+
+msgid "&Default character encoding:"
+msgstr "Үгэгдэһэн удха тэмдэг код эмхидхэлгэ"
+
 msgid "&Edit..."
-msgstr "Хубилгаха"
+msgstr "Заһабари"
+
+msgid "&Interrupt Task"
+msgstr "Таһалдалга даалгабари"
 
 msgid "&Never"
 msgstr "Хэзээшье"
 
 msgid "&New..."
-msgstr "Байгуулха"
+msgstr "Шэнэ"
+
+msgid "&Paste Location"
+msgstr "Оруулха байрлал"
+
+msgid "&Print Screen..."
+msgstr "Хэблэхэ экран"
 
 msgid "&Remove"
-msgstr "Холодуулха"
+msgstr "Арилгаха"
+
+msgid "&Scale output"
+msgstr "Масштаблаха тобшолол"
+
+msgid "&Select All"
+msgstr "Гаргажа γгэхэ баран"
+
+msgctxt "@action Shortcut entry"
+msgid "Next Tab"
+msgstr "Саашань хабшуулга"
+
+msgctxt "@action Shortcut entry"
+msgid "Previous Tab"
+msgstr "Урдахи хабшуулга"
+
+msgctxt "@action:button"
+msgid "&Cancel"
+msgstr "Болилго"
+
+msgctxt "@action:button"
+msgid "Close &Window"
+msgstr "Хааха Сонхо"
+
+msgctxt "@action:button"
+msgid "Kill Program"
+msgstr "Дγγргэхэ дγγргэлгэ"
 
 msgctxt "@action:button"
 msgid "Run"
@@ -33,23 +74,95 @@ msgstr "Табиха"
 
 msgctxt "@action:button Create an alternate color scheme"
 msgid "New..."
-msgstr "Байгуулха"
+msgstr "Шэнэ"
 
 msgctxt "@action:button Create an alternate key binding"
 msgid "New..."
-msgstr "Байгуулха"
+msgstr "Шэнэ"
+
+msgctxt "@action:button Go to the next phrase"
+msgid "Next"
+msgstr "Саашань"
+
+msgctxt "@action:button Go to the previous phrase"
+msgid "Previous"
+msgstr "Урдахи"
+
+msgctxt "@action:button open a dialog with list of fonts"
+msgid "Choose..."
+msgstr "Шэлэхэ"
+
+msgctxt "@action:inmenu"
+msgid "&Detach Tab"
+msgstr "Һалгаха хабшуулга"
+
+msgctxt "@action:inmenu"
+msgid "&New Tab"
+msgstr "Шэнэ хабшуулга"
+
+msgctxt "@action:inmenu"
+msgid "Close Tab"
+msgstr "Хааха хабшуулга"
+
+msgctxt "@action:inmenu"
+msgid "Close Window"
+msgstr "Хааха Сонхо"
 
 msgctxt "@action:inmenu"
 msgid "Delete"
-msgstr "Холодуулха"
+msgstr "Усадхаха"
+
+msgctxt "@action:inmenu"
+msgid "Detach Current &View"
+msgstr "Илгаха урдадаг түхэл"
+
+msgctxt "@action:inmenu"
+msgid "Expand View"
+msgstr "Дэлгээхэ Үзүүлгэ"
+
+msgctxt "@action:inmenu"
+msgid "New &Window"
+msgstr "Шэнэ Сонхо"
+
+msgctxt "@action:inmenu"
+msgid "Save Tab Layout..."
+msgstr "Хадагалха хабшуулга макет"
+
+msgctxt "@action:inmenu"
+msgid "Shrink View"
+msgstr "Хооһон дайда һалгаха Үзүүлгэ"
+
+msgctxt "@action:inmenu"
+msgid "Split View"
+msgstr "Хубааха сонхо"
+
+msgctxt "@info:credit"
+msgid "Original author"
+msgstr "Анха автор"
 
 msgctxt "@info:shell Alert the user with red color text"
 msgid "Warning: "
-msgstr "Мэдээсэл, һануулга"
+msgstr "Анхааралга"
+
+msgctxt "@item"
+msgid "Activate Menu"
+msgstr "Эдэбхижүүлхэ Меню"
 
 msgctxt "@item:inlistbox The default list of ssh hosts"
 msgid "Default"
-msgstr "Үгэгдэһэн байдалаар"
+msgstr "Үгэгдэһэн удха"
+
+msgctxt "@item:inmenu"
+msgid "Search backwards"
+msgstr "Бэдэрхэ hθθргθθ"
+
+msgctxt "@item:inmenu A read only (locked) session"
+msgid "Read-Only"
+msgstr "Заһабаришагүй"
+
+msgctxt "@item:inmenu Allows terminal applications to request mouse tracking"
+msgid "Allow Mouse Tracking"
+msgstr "Зүбшөөрхэ хулгана ябасые мүрдэлгэ"
 
 msgctxt "@item:inmenu The user's name and host they are connected to via ssh"
 msgid "%1 on %2"
@@ -69,7 +182,7 @@ msgstr "Фон"
 
 msgctxt "@item:intable palette"
 msgid "Foreground"
-msgstr "Текст"
+msgstr "Урда тала"
 
 msgctxt "@item:intext Search options"
 msgid "Search:"
@@ -83,21 +196,43 @@ msgctxt "@label:listbox Column header text for the actual colors"
 msgid "Color"
 msgstr "Γнгэ, зγhэн"
 
+msgctxt "@label:listbox Column header text for the actual faint colors"
+msgid "Faint color"
+msgstr "Хүхэ сагаан γнгэ, зγhэн"
+
+msgctxt "@label:listbox Column header text for the actual intense colors"
+msgid "Intense color"
+msgstr "Тунааһан γнгэ, зγhэн"
+
 msgctxt "@label:textbox"
 msgid "Find..."
-msgstr "Олохо"
+msgstr "Бэдэрхэ"
 
 msgctxt "@label:textbox"
 msgid "Search..."
 msgstr "Бэдэрэлгэ"
 
+msgctxt ""
+"@label:textbox added to the name of the built-in profile, to point out it's "
+"read-only"
+msgid " [Read-only]"
+msgstr "имагта уншалга"
+
 msgctxt "@label:textbox added to the name of the current default profile"
 msgid " [Default]"
-msgstr "үгэгдэһэн байдалаар"
+msgstr "үгэгдэһэн удха"
 
 msgctxt "@option:radio Always show the split header"
 msgid "Always"
 msgstr "Ходо"
+
+msgctxt "@option:radio Hide the scroll bar"
+msgid "Hidden"
+msgstr "Харагдадаггүй"
+
+msgctxt "@option:radio Medium height/width of splitter widget"
+msgid "Medium"
+msgstr "Дамжуулгын хэрэгсэл"
 
 msgctxt "@option:radio Never show the split header"
 msgid "Never"
@@ -111,13 +246,33 @@ msgctxt "@option:radio Show scrollbar on the right side"
 msgid "Ri&ght side"
 msgstr "Баруун тээһээ"
 
+msgctxt "@title"
+msgid "Confirm Close"
+msgstr "Гэршэлхэ Хааха"
+
+msgctxt "@title"
+msgid "Confirm Paste"
+msgstr "Гэршэлхэ Оруулха"
+
 msgctxt "@title Preferences page name"
 msgid "Memory"
-msgstr "Сээжэ"
+msgstr "Хадууса"
+
+msgctxt "@title:column Profile keyboard shortcut"
+msgid "Shortcut"
+msgstr "Файлтай холбогшо"
 
 msgctxt "@title:column Profile name"
 msgid "Name"
 msgstr "Нэрэ"
+
+msgctxt "@title:menu"
+msgid "&Bookmarks"
+msgstr "Тэмдэгнүүд"
+
+msgctxt "@title:tab Tab bar settings"
+msgid "Appearance"
+msgstr "Газаада түхэл"
 
 msgctxt "@title:tab Tab bar settings"
 msgid "Behavior"
@@ -125,7 +280,27 @@ msgstr "Аяг зан"
 
 msgctxt "@title:window"
 msgid "Configure"
-msgstr "Хүг"
+msgstr "Тааралдуулха"
+
+msgctxt "@title:window"
+msgid "Save Tab Layout"
+msgstr "Хадагалха хабшуулга макет"
+
+msgctxt "@title:window"
+msgid "Select font"
+msgstr "Шэлэхэ шрифт"
+
+msgctxt "@title:window"
+msgid "Select wallpaper image file"
+msgstr "Шэлэхэ фон зураг тоото зураг Файл"
+
+msgctxt "A hortizonal line on the bottom edge"
+msgid "Underline"
+msgstr "Доогуурынь зураха"
+
+msgctxt "A solid rectangular"
+msgid "Block"
+msgstr "Сараха"
 
 msgctxt "A vertical line on the left edge"
 msgid "I-Beam"
@@ -136,6 +311,9 @@ msgstr "Эдэбхижүүлгэ"
 
 msgid "Add"
 msgstr "Нэмэхэ"
+
+msgid "Add a new SSH Entry"
+msgstr "Байгуулха бэшэлгэ"
 
 msgid "Alwa&ys"
 msgstr "Ходо"
@@ -151,15 +329,33 @@ msgctxt "Always"
 msgid "Always"
 msgstr "Ходо"
 
+msgid "Appearance"
+msgstr "Газаада түхэл"
+
+msgid "Background image:"
+msgstr "Фон тоото зураг"
+
 msgid "Blinking:"
 msgstr "Аниганалга"
 
+msgid "Blur background"
+msgstr "Бүрүүлтүүлгэ фон"
+
 msgid "Border"
-msgstr "Хүреэ"
+msgstr "Объектын хүрелэл"
 
 msgctxt "Border color options"
 msgid "Color:"
 msgstr "Γнгэ, зγhэн"
+
+msgid "Cancel"
+msgstr "Болилго"
+
+msgid "Change &Directory To"
+msgstr "Һэлгэхэ хγдэлмэришэн каталог дээрэ"
+
+msgid "Clear Scrollback and Reset"
+msgstr "Сэбэрлэхэ, арилгаха журнал болон экран"
 
 msgid "Command"
 msgstr "Команда"
@@ -167,8 +363,44 @@ msgstr "Команда"
 msgid "Command:"
 msgstr "Команда"
 
+msgid "Confirm Close"
+msgstr "Гэршэлхэ Хааха"
+
+msgid "Confirm Paste"
+msgstr "Гэршэлхэ Оруулха"
+
 msgid "Copy"
-msgstr "Буулгаха"
+msgstr "Хуулаха"
+
+msgid "Copy Email Address"
+msgstr "Хуулаха email-ээр эльгээхэ хаяг"
+
+msgid "Copy Input"
+msgstr "Буулгаха оруулалта"
+
+msgid "Copy Input To"
+msgstr "Хандуулха оруулалта баһа"
+
+msgid "Copy Link Address"
+msgstr "Хуулаха ссылкэ хаяг"
+
+msgid "Copy Location"
+msgstr "Хуулаха байрлал"
+
+msgid "Copy options:"
+msgstr "Хуулаха параметрнууд"
+
+msgid "Create New Profile"
+msgstr "Байгуулха шэнэ хажуу дүрсэ"
+
+msgid "Create New Profile..."
+msgstr "Байгуулха шэнэ хажуу дүрсэ"
+
+msgid "Crop"
+msgstr "Отолхо"
+
+msgid "Current Directory (Short): %d"
+msgstr "Урдадаг каталог тэдыгээр"
 
 msgid "Cursor"
 msgstr "Курсор"
@@ -181,22 +413,37 @@ msgid "Cursor:"
 msgstr "Курсор"
 
 msgid "Default"
-msgstr "Үгэгдэһэн байдалаар"
+msgstr "Үгэгдэһэн удха"
 
 msgid "Delete"
-msgstr "Холодуулха"
+msgstr "Усадхаха"
 
 msgid "Description:"
 msgstr "Найруулан бэшэлгэ"
 
+msgid "Deselect All"
+msgstr "Болюулха шэлэлгэ"
+
+msgid "Drag Handle Size:"
+msgstr "Шэрэхэ дескриптор Хэмжээ"
+
 msgid "Edit"
 msgstr "Заһабари"
 
+msgid "Edit Current Profile..."
+msgstr "Олоор бариха хажуу дүрсэ"
+
+msgid "Edit Profile"
+msgstr "Хубилгаха хажуу дүрсэ"
+
 msgid "Edit..."
-msgstr "Хубилгаха"
+msgstr "Заһабари"
 
 msgid "File"
 msgstr "Файл"
+
+msgid "Filter..."
+msgstr "Фильтр"
 
 msgid "Filter:"
 msgstr "Фильтр"
@@ -208,16 +455,22 @@ msgid "Font:"
 msgstr "Шрифт"
 
 msgid "Form"
-msgstr "Түхэл"
+msgstr "Маяг"
 
 msgid "Get New..."
 msgstr "Татажа абаха"
 
 msgid "Group"
-msgstr "Бүлэг"
+msgstr "Баг"
 
 msgid "Help"
-msgstr "Справка"
+msgstr "Туһаламжа"
+
+msgid "Host: %1"
+msgstr "Мэдээсэлэй эшэ үндэһэн компьютер"
+
+msgid "I&nitial directory:"
+msgstr "Эхин каталог"
 
 msgid "Identifier"
 msgstr "Танигша"
@@ -228,8 +481,17 @@ msgstr "Оруулалта"
 msgid "Insert"
 msgstr "Табиха"
 
+msgid "Invert"
+msgstr "Гэдэргэнь эрьелдүулхэ"
+
+msgid "Key Combination"
+msgstr "Клавишануудые тохёолдуулга"
+
 msgid "Keyboard"
 msgstr "Клавиатура"
+
+msgid "Line spacing:"
+msgstr "Мүр хоорондын интервал"
 
 msgid "Mouse"
 msgstr "Хулгана"
@@ -249,26 +511,50 @@ msgctxt "New profile name, %1 is a number"
 msgid "Profile %1"
 msgstr "Хажуу дүрсэ"
 
+msgid "Next Profile"
+msgstr "Удаадахи хажуу дүрсэ"
+
+msgid "Normal tab title format"
+msgstr "Локальна сеанс"
+
+msgid "Open Link"
+msgstr "Нээхэ ссылкэ"
+
 msgid "Output"
 msgstr "Тобшолол"
 
 msgid "Output:"
 msgstr "Тобшолол"
 
+msgid "Paste Selection"
+msgstr "Оруулха илгаһан хэһэг"
+
 msgid "Port"
-msgstr "Порт"
+msgstr "Зөөжэ абаашаха"
 
 msgid "Position:"
 msgstr "Байдал"
+
+msgid "Previous Profile"
+msgstr "Урдахи хажуу дүрсэ"
+
+msgid "Print Shell"
+msgstr "Хэблэхэ бүреэһэн"
+
+msgid "Process and window:"
+msgstr "Ябаса болон сонхо"
 
 msgid "Profile"
 msgstr "Хажуу дүрсэ"
 
 msgid "Remove"
-msgstr "Холодуулха"
+msgstr "Арилгаха"
 
 msgid "Rename"
-msgstr "Ондоо нэрэ үгэхэ"
+msgstr "Нэрэ һэлгэхэ"
+
+msgid "Reset Font Size"
+msgstr "Абажа хаяха шрифт Хэмжээ"
 
 msgid "Run"
 msgstr "Табиха"
@@ -279,20 +565,72 @@ msgstr "Журнал"
 msgid "Save"
 msgstr "Хадагалха"
 
+msgctxt "Save all lines to the scrollback history"
+msgid "&Unlimited"
+msgstr "Хадагалха бүгэдэ тобшолол"
+
 msgid "Scrollback:"
 msgstr "Журнал"
 
 msgid "Scrolling"
 msgstr "Журнал"
 
+msgid "Search backwards"
+msgstr "Бэдэрхэ hθθргθθ"
+
+msgid "Select &Line"
+msgstr "Шэлэхэ шугам"
+
+msgid "Select &Mode"
+msgstr "Шэлэхэ гурим"
+
+msgid "Select All"
+msgstr "Шэлэхэ ходо"
+
+msgid "Send Email To..."
+msgstr "Эльгээхэ бэшэг"
+
+msgid "Send Signal"
+msgstr "Эльгээхэ сигнал"
+
+msgid "Session Toolbar"
+msgstr "Сеанс зэбсэгүүдэй панель"
+
+msgid "Set &Encoding"
+msgstr "Бүлэглэл код эмхидхэлгэ"
+
 msgid "Settings"
-msgstr "Хүг"
+msgstr "Тааралдуулга"
 
 msgid "Shape:"
-msgstr "Түхэл"
+msgstr "Фигура"
+
+msgid "Shortcut"
+msgstr "Файлтай холбогшо"
+
+msgid "Shortcut:"
+msgstr "Файлтай холбогшо"
+
+msgid "Show 'New Tab' button"
+msgstr "Харуулха Шэнэ хабшуулга тобшо"
+
+msgid "Show Close Tab button:"
+msgstr "Харуулха Хааха хабшуулга тобшо"
+
+msgid "Show Header:"
+msgstr "Харуулха дээдэ заха"
+
+msgid "Show Quick Access"
+msgstr "Тγргэн хандалта"
+
+msgid "Show session"
+msgstr "Харуулха сеанс"
 
 msgid "Show:"
-msgstr "Харуулдаха"
+msgstr "Харуулха"
+
+msgid "Shrink Font"
+msgstr "Хооһон дайда һалгаха шрифт"
 
 msgid "Size:"
 msgstr "Хэмжээ"
@@ -300,11 +638,26 @@ msgstr "Хэмжээ"
 msgid "Size: %1 x %2"
 msgstr "Хэмжээ"
 
+msgid "Split View"
+msgstr "Хубааха сонхо"
+
 msgid "Stretch"
-msgstr "Һунааха"
+msgstr "Һунаалга"
+
+msgid "Switch Profile"
+msgstr "Һэлгэхэ хажуу дүрсэ"
+
+msgid "Tab Properties"
+msgstr "Хабшуулга Шанарнууд"
 
 msgid "Text:"
 msgstr "Текст"
+
+msgid "The private key"
+msgstr "Хаалтатай түлхюур"
+
+msgid "Tile"
+msgstr "Хушаха"
 
 msgid "Title"
 msgstr "Нэрэ"
@@ -316,6 +669,9 @@ msgstr "Шалгалта"
 msgid "Tooltip"
 msgstr "Заабари"
 
+msgid "Underline links"
+msgstr "Онсодхохо ссылкэ"
+
 msgid "Update"
 msgstr "Шэнэлхэ"
 
@@ -326,13 +682,19 @@ msgid "Username"
 msgstr "Хэрэглэгшын нэрэ"
 
 msgid "View"
-msgstr "Түхэл"
+msgstr "Үзүүлгэ"
+
+msgid "Wallpaper flip:"
+msgstr "Фон зураг урбалдуулха"
 
 msgid "Web Search"
 msgstr "Интернет соо бэдэрэлгэ"
 
 msgid "Window:"
 msgstr "Сонхо"
+
+msgid "Word mode"
+msgstr "Амаараа хэлэһэн гурим"
 
 msgid "Your username"
 msgstr "Хэрэглэгшын нэрэ"

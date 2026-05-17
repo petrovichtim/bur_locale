@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: systemsettings\n"
-"POT-Creation-Date: 2026-05-18 04:43\n"
-"PO-Revision-Date: 2026-05-18 04:43\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -12,11 +12,26 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Apply Settings"
+msgstr "Хэрэглэхэ Тааралдуулга"
+
 msgid "Author"
-msgstr "Автор"
+msgstr "Зохёогшо"
 
 msgid "Dialog"
 msgstr "Диалог"
 
+msgid "Info Center"
+msgstr "Мэдээсэл дундуурынь тэгшэрүүлхэ"
+
+msgid "Show menu"
+msgstr "Харуулха Меню"
+
+msgid "Sidebar"
+msgstr "Хажуугай тайлбари"
+
 msgid "System Information"
 msgstr "Системэ тухай мэдээнүүд"
+
+msgid "System Settings"
+msgstr "Системэ Тааралдуулга"

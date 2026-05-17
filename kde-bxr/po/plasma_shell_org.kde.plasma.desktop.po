@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.desktop\n"
-"POT-Creation-Date: 2026-05-18 04:43\n"
-"PO-Revision-Date: 2026-05-18 04:43\n"
+"POT-Creation-Date: 2026-05-18 05:13\n"
+"PO-Revision-Date: 2026-05-18 05:13\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -15,9 +15,21 @@ msgstr ""
 msgid "%1 (primary)"
 msgstr "үндэһэн, гол"
 
+msgid "&Hibernate"
+msgstr "Гибернацида орохо"
+
 msgctxt "@action:button Close the panel configuration window"
 msgid "Close"
 msgstr "Хааха"
+
+msgctxt ""
+"@action:button Close the panel configuration window and exit edit mode"
+msgid "Exit Edit Mode"
+msgstr "Гараха Заһабари гурим"
+
+msgctxt "@action:button Delete the panel"
+msgid "Delete Panel"
+msgstr "Холодуулха панель"
 
 msgctxt ""
 "@action:button Revert an unsupported configuration back to the defaults"
@@ -38,6 +50,18 @@ msgctxt "@action:menu add a spacer"
 msgid "Spacer"
 msgstr "Тусгаарлаха тэмдэг"
 
+msgctxt "@info:tooltip %1 url"
+msgid "Open website %1"
+msgstr "Нээхэ сайт"
+
+msgctxt "@item:inlistbox Option to disable floating panels or applets"
+msgid "Disabled"
+msgstr "Болигогдоһон"
+
+msgctxt "@option:radio"
+msgid "Always show clock"
+msgstr "Ходо харуулдаха часы"
+
 msgctxt "@option:radio Clock always shown"
 msgid "Always"
 msgstr "Ходо"
@@ -45,6 +69,10 @@ msgstr "Ходо"
 msgctxt "@option:radio Clock never shown"
 msgid "Never"
 msgstr "Хэзээшье"
+
+msgctxt "@title: group"
+msgid "Show clock:"
+msgstr "Харуулдаха часы"
 
 msgctxt "@title:group"
 msgid "Website"
@@ -54,23 +82,66 @@ msgctxt "@title:group Degree of floatingness of panel and applets"
 msgid "Floating"
 msgstr "Тамаралга"
 
+msgid "About"
+msgstr "Тухай"
+
+msgid "Add Action"
+msgstr "Нэмэхэ үйлэдэлгэ"
+
 msgid "Alignment"
-msgstr "Тэгшэдхэлгэ"
+msgstr "Тэгшэрүүлгэ"
+
+msgid "Always visible"
+msgstr "Харуулдаха ходо"
 
 msgid "Apply"
-msgstr "Ажаллуулха"
+msgstr "Хэрэглэхэ"
+
+msgid "Apply Now"
+msgstr "Ажаллуулха мэнэ hаяхан"
+
+msgid "Apply Settings"
+msgstr "Хэрэглэхэ Тааралдуулга"
 
 msgid "Bottom"
 msgstr "Дороһоонь"
 
+msgctxt "Button to show/hide virtual keyboard"
+msgid "Virtual Keyboard"
+msgstr "Виртуальна клавиатура"
+
+msgid "Cancel"
+msgstr "Болилго"
+
+msgid "Center"
+msgstr "Дундуурынь тэгшэрүүлхэ"
+
 msgid "Close"
 msgstr "Хааха"
 
+msgid "Configure"
+msgstr "Тааралдуулха"
+
+msgid "Configure activity"
+msgstr "Тааралдуулха нэгэ зорилготой ажал"
+
+msgid "Copyright"
+msgstr "Зохёогшын эрхэ"
+
+msgid "Create activity…"
+msgstr "Бүтээхэ нэгэ зорилготой ажал"
+
 msgid "Delete"
-msgstr "Холодуулха"
+msgstr "Усадхаха"
+
+msgid "Exit Edit Mode"
+msgstr "Гараха Заһабари гурим"
 
 msgid "Height"
 msgstr "Үндэрынь"
+
+msgid "Layout:"
+msgstr "Макет"
 
 msgid "Left"
 msgstr "Зүүн тээһээ"
@@ -78,26 +149,63 @@ msgstr "Зүүн тээһээ"
 msgid "License:"
 msgstr "Гүрэнэй зүбшөөрэл"
 
+msgid "Move to Screen %1"
+msgstr "Һэлгүүлэн табиха дээрэ экран"
+
+msgid "Next track"
+msgstr "Саашань дуунай зам"
+
+msgid "OK"
+msgstr "ОК"
+
 msgid "Open %1"
 msgstr "Нээхэ"
 
+msgid "Open configuration page"
+msgstr "Нээхэ конфигураци хуудаһан"
+
 msgid "Password"
-msgstr "Пароль"
+msgstr "Нюуса үгэ"
+
+msgid "Play or Pause media"
+msgstr "Эхилхэ, захалха гү... али саг зуура зогсоохо дахин ябуулга"
 
 msgid "Position"
 msgstr "Байра дулаанаар хандалга"
 
+msgid "Previous track"
+msgstr "Урдахи дуунай зам"
+
+msgid "Remove Desktop"
+msgstr "Арилгаха Ажалай шэрээ"
+
+msgid "Remove Panel"
+msgstr "Холодуулха панель"
+
 msgid "Right"
 msgstr "Баруун тээһээ"
 
+msgid "Send an email to %1"
+msgstr "Эльгээхэ бэшэг"
+
 msgid "Set Position…"
 msgstr "Байра дулаанаар хандалга"
+
+msgid "Slee&p"
+msgstr "Амарха гурим"
+
+msgctxt "Text displayed on top of newly installed widgets"
+msgid "New!"
+msgstr "Шэнэ"
 
 msgid "Visibility"
 msgstr "Харагдаса"
 
 msgid "Wallpaper"
-msgstr "Обой"
+msgstr "Фон зураг"
+
+msgid "Wallpaper type:"
+msgstr "Фон зураг Янза"
 
 msgid "Width"
 msgstr "Үргэниинь"
