@@ -24,30 +24,54 @@ echo "=== 2. Компиляция .po → .mo ==="
 bash "$SCRIPT_DIR/compile.sh"
 
 echo ""
-echo "=== 3. Регистрация языка в KDE Frameworks ==="
+echo "=== 3. Регистрация языка в /usr/share/locale/bxr/ ==="
 mkdir -p /usr/share/locale/bxr
 
-# Метаданные языка для KCM Locale (нужны для отображения в Параметрах системы)
-if [ -f "$SCRIPT_DIR/locale/kf6_entry.desktop" ]; then
-    cp "$SCRIPT_DIR/locale/kf6_entry.desktop" /usr/share/locale/bxr/kf6_entry.desktop
-    cp "$SCRIPT_DIR/locale/kf5_entry.desktop" /usr/share/locale/bxr/kf5_entry.desktop 2>/dev/null || true
-    echo "  ✓ kf6_entry.desktop"
-fi
+# ВАЖНО: НЕ ставим kf6_entry.desktop!
+# Plasma 6 KCM Region&Language использует QLocale из Qt для определения имени
+# языка. Qt 6 НЕ знает код 'bxr' (отсутствует в QLocale::Language enum), и
+# возвращает C/POSIX → в списке появляется фантомный пункт «C».
+# Поэтому файл с метаданными не помогает, а вредит.
 
-# Старый формат entry.desktop для обратной совместимости
-cat > /usr/share/locale/bxr/entry.desktop <<EOF
-[KCM Locale]
-Name=Buryat
-Name[bxr]=Буряад хэлэн
-Name[ru]=Бурятский
-Language=bxr
-Country=RU
-EOF
-echo "  ✓ entry.desktop"
+# Удаляем если был от предыдущей установки
+rm -f /usr/share/locale/bxr/kf6_entry.desktop
+rm -f /usr/share/locale/bxr/kf5_entry.desktop
+rm -f /usr/share/locale/bxr/entry.desktop
 
 echo ""
-echo "=== 4. Пересборка кеша KDE (ksycoca) ==="
-# Запускаем от имени пользователя, не root
+echo "=== 4. Настройка plasma-localerc пользователя ==="
+if [ -n "$SUDO_USER" ]; then
+    USER_HOME=$(eval echo ~"$SUDO_USER")
+    LOCALE_RC="$USER_HOME/.config/plasma-localerc"
+
+    # Не перезаписываем существующий файл — добавляем только Translations
+    if [ -f "$LOCALE_RC" ]; then
+        if grep -q "^\[Translations\]" "$LOCALE_RC"; then
+            echo "  В $LOCALE_RC уже есть [Translations]. Проверьте вручную:"
+            grep -A1 "^\[Translations\]" "$LOCALE_RC"
+        else
+            sudo -u "$SUDO_USER" tee -a "$LOCALE_RC" > /dev/null <<EOF
+
+[Translations]
+LANGUAGE=bxr:ru:en
+EOF
+            echo "  ✓ В $LOCALE_RC добавлено [Translations] LANGUAGE=bxr:ru:en"
+        fi
+    else
+        sudo -u "$SUDO_USER" mkdir -p "$USER_HOME/.config"
+        sudo -u "$SUDO_USER" tee "$LOCALE_RC" > /dev/null <<EOF
+[Formats]
+LANG=ru_RU.UTF-8
+
+[Translations]
+LANGUAGE=bxr:ru:en
+EOF
+        echo "  ✓ Создан $LOCALE_RC с LANGUAGE=bxr:ru:en"
+    fi
+fi
+
+echo ""
+echo "=== 5. Пересборка кеша KDE (ksycoca6) ==="
 if [ -n "$SUDO_USER" ]; then
     sudo -u "$SUDO_USER" rm -rf "/home/$SUDO_USER/.cache/ksycoca6"* 2>/dev/null || true
     sudo -u "$SUDO_USER" kbuildsycoca6 2>/dev/null || true
@@ -57,17 +81,16 @@ fi
 echo ""
 echo "=== Готово ==="
 echo ""
-echo "Активация:"
+echo "⚠ Важно: Qt 6 не знает кода 'bxr', поэтому в Параметрах системы"
+echo "   → Регион и язык → Язык бурятский НЕ появится в списке."
+echo "   Это ограничение Qt — мы обходим его через plasma-localerc."
 echo ""
-echo "  1. GUI: Параметры системы → Региональные параметры → Язык"
-echo "     Кнопка «Добавить языки» → выбрать Buryat"
+echo "Для активации:"
+echo "  1. Выйдите из сессии Plasma (Выход → Завершить сеанс)"
+echo "  2. Войдите заново"
+echo "  3. Переводы должны примениться автоматически"
 echo ""
-echo "  2. Через файл (рекомендуется): ~/.config/plasma-localerc"
-echo "     [Translations]"
-echo "     LANGUAGE=bxr:ru:en"
+echo "Для быстрого теста БЕЗ перелогина:"
+echo "  pkill dolphin; sleep 1; LANGUAGE=bxr:ru:en dolphin &"
 echo ""
-echo "  3. Терминал (для теста одного приложения):"
-echo "     LANGUAGE=bxr:ru:en dolphin &"
-echo ""
-echo "После смены — выйти из сессии Plasma и зайти заново."
-echo "Покрытие переводов сейчас: ~12% (KDE откатывается на ru для остального)."
+echo "Покрытие переводов сейчас: ~12% (gettext откатывается на ru для остального)."

@@ -29,12 +29,41 @@
 
 **Сделано.** Покрытие: 542 строки (~12% от ~4 268 реальных msgid).
 
-### ✅ Метаданные языка для KCM Locale
-- `/usr/share/locale/bxr/kf6_entry.desktop` — для KDE Frameworks 6
-- `/usr/share/locale/bxr/kf5_entry.desktop` — для KF5
-- `/usr/share/locale/bxr/entry.desktop` — старый формат
+### ❌ Метаданные языка для KCM Locale — НЕ работает на Plasma 6
+- `/usr/share/locale/bxr/kf6_entry.desktop`
 
-**Сделано.** Без этих файлов язык **не появится в System Settings → Language**.
+**Не работает на Plasma 6 из-за ограничения Qt!**
+
+KCM Region & Language в Plasma 6 (модуль `kcm_regionandlang.so`) получает названия языков через **`QLocale::languageToString(loc.language())`**, а не из `.desktop` файлов.
+
+**Проверка:**
+```cpp
+QLocale("bxr").name()      // = "C"  ❌
+QLocale("bxr").language()  // = 1 = QLocale::C  ❌
+```
+
+В библиотеке `/usr/lib/libQt6Core.so.6` нет ни строки `Buryat`, ни кода `bxr`. Список языков **жёстко прописан в исходниках Qt** (`qlocale_data_p.h`), и `bxr` туда не включён.
+
+**Побочный эффект:** если положить `kf6_entry.desktop` для bxr, в списке Settings → Language появляется фантомный пункт «**C**» (потому что Qt возвращает C-locale для неизвестного `bxr`).
+
+### ✅ Обходной путь: ручная правка `plasma-localerc`
+
+Plasma 6 читает `~/.config/plasma-localerc` напрямую, минуя KCM GUI. Если положить туда:
+```ini
+[Translations]
+LANGUAGE=bxr:ru:en
+```
+…переводы применятся при следующем входе в сессию.
+
+**Это работает прямо сейчас** — не нужно ждать пока Qt добавит bxr.
+
+### ⏳ Долгосрочное решение: патч в Qt upstream
+Чтобы bxr появлялся в GUI Plasma, нужно:
+1. Открыть Issue в Qt: https://bugreports.qt.io/
+2. Запросить добавление `QLocale::Buryat` в `qlocale_data_p.h`
+3. Дождаться нового релиза Qt + Plasma
+
+Альтернатива — добавить в KDE собственный fallback на чтение `kf6_entry.desktop` если Qt вернул C-locale.
 
 ### ✅ Пересборка кеша
 ```bash
