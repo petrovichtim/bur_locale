@@ -1,0 +1,45 @@
+# Buryat translation for kwin
+# Copyright (C) 2026
+# This file is distributed under the same license as the kwin package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kwin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-05-17 19:20\n"
+"PO-Revision-Date: 2026-05-17 19:20\n"
+"Last-Translator: Buryat KDE Team\n"
+"Language-Team: Buryat <bxr-team@example.org>\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Window"
+msgstr "Сонхо"
+
+msgid "Windows"
+msgstr "Сонхонууд"
+
+msgid "Workspace"
+msgstr "Ажалай талмай"
+
+msgid "Close"
+msgstr "Хааха"
+
+msgid "Minimize"
+msgstr "эбхэхэ"
+
+msgid "Maximize"
+msgstr "сонхые томо болгохо"
+
+msgid "Activities"
+msgstr "Эдэбхинүүд"
+
+msgid "Activity"
+msgstr "Эдэбхи"
+
+msgid "Desktop"
+msgstr "Ажалай шэрээ"
+

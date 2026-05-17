@@ -1,0 +1,236 @@
+# Бурятская локализация Linux
+
+[![Language: bxr](https://img.shields.io/badge/language-bxr-blue)](https://iso639-3.sil.org/code/bxr)
+[![License: MIT + CC-BY-SA](https://img.shields.io/badge/license-MIT_%2B_CC--BY--SA-green)](LICENSE)
+[![Сайт: android-tools.ru](https://img.shields.io/badge/site-android--tools.ru-orange)](https://android-tools.ru)
+
+Полноценный комплект локализации рабочих окружений Linux на бурятский язык (`bxr`).
+
+Покрывает **KDE Plasma**, **GNOME** и **XFCE**: системный locale `bxr_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.), инструкции по установке.
+
+Базируется на словаре [Бурдик](https://android-tools.ru/app/) (16 357 слов + 2 990 фраз), IT-глоссарии Microsoft (2 626 одобренных терминов) и официальном Microsoft Buryat Style Guide.
+
+**Сайт проекта:** [android-tools.ru](https://android-tools.ru)
+**Репозиторий:** https://gitverse.ru/petrovichtim/bur_locale
+
+---
+
+## Клонирование
+
+```bash
+git clone https://gitverse.ru/petrovichtim/bur_locale.git
+cd bur_locale
+```
+
+---
+
+## Содержимое репозитория
+
+```
+.
+├── data/                          ← словари (исходные данные)
+│   ├── vocabulary.json            ← основной словарь Бурдик (16 357 слов)
+│   └── en_bxr_dict.json           ← English → Buryat словарь (2 467 IT-терминов)
+│
+├── kde-bxr/                       ← локализация для KDE Plasma
+│   ├── locale/bxr_RU              ← определение системного locale
+│   ├── po/                        ← 11 файлов перевода (.po)
+│   ├── compile.sh                 ← .po → .mo
+│   ├── install.sh                 ← полная установка
+│   └── README.md
+│
+├── gnome-bxr/                     ← локализация для GNOME
+│   ├── locale/bxr_RU
+│   ├── po/                        ← 11 файлов
+│   ├── compile.sh
+│   ├── install.sh
+│   └── README.md
+│
+├── xfce-bxr/                      ← локализация для XFCE
+│   ├── locale/bxr_RU
+│   ├── po/                        ← 11 файлов
+│   ├── compile.sh
+│   ├── install.sh
+│   └── README.md
+│
+├── scripts/                       ← скрипты воспроизведения
+│   ├── merge_glossary.py          ← объединить glossary в vocabulary.json
+│   ├── generate_po.py             ← сгенерировать .po для всех DE
+│   └── README.md
+│
+├── docs/
+│   └── article-linux-localization.md   ← статья «Локализация Linux на бурятский»
+│
+├── README.md                      ← этот файл
+├── CONTRIBUTING.md                ← как помочь проекту
+├── LICENSE                        ← лицензия
+└── .gitignore
+```
+
+---
+
+## Быстрый старт
+
+Выбрать своё окружение и запустить установщик:
+
+### KDE Plasma
+
+```bash
+cd kde-bxr
+sudo ./install.sh
+```
+
+### GNOME
+
+```bash
+cd gnome-bxr
+sudo ./install.sh
+```
+
+### XFCE
+
+```bash
+cd xfce-bxr
+sudo ./install.sh
+```
+
+Каждый `install.sh` делает три вещи:
+
+1. Регистрирует системный locale `bxr_RU.UTF-8` (`/usr/share/i18n/locales/bxr_RU` → `locale-gen`).
+2. Компилирует все `.po` в `.mo` и кладёт их в `/usr/share/locale/bxr/LC_MESSAGES/`.
+3. Создаёт `/usr/share/locale/bxr/entry.desktop` для отображения языка в настройках.
+
+Подробные инструкции по активации и откату — в `README.md` каждой папки.
+
+---
+
+## Что покрыто
+
+### KDE Plasma (11 компонентов)
+`plasma-desktop`, `kwin`, `kdelibs4`, `dolphin`, `konsole`, `systemsettings`, `kio`, `kscreenlocker`, `powerdevil`, `kglobalaccel` + мастер-словарь на 2 588 пар.
+
+### GNOME (11 компонентов)
+`gnome-shell`, `nautilus`, `gnome-control-center`, `gnome-terminal`, `mutter`, `gnome-session`, `gedit`, `gtk30`, `gtk40`, `glib20` + мастер-словарь.
+
+### XFCE (11 компонентов)
+`xfce4-panel`, `xfwm4`, `thunar`, `xfce4-settings`, `xfce4-terminal`, `xfce4-session`, `xfce4-appfinder`, `xfce4-power-manager`, `mousepad`, `xfdesktop` + мастер-словарь.
+
+### Системный locale
+- `LC_TIME` — бурятские названия дней недели (`гарагай үдэр`, `дабаа үдэр`, …)
+- `LC_MESSAGES` — `yesstr`/`nostr` на бурятском (`тиимэ` / `үгы`)
+- `LC_ADDRESS` — название языка `Буряад хэлэн`
+- Остальные категории — наследуются от `ru_RU`
+
+---
+
+## Принципы перевода
+
+Соблюдаются правила **Microsoft Buryat Style Guide**:
+
+| Тип элемента | Правило | Пример |
+|---|---|---|
+| Меню, вкладки | существительное в именительном падеже | `Файл`, `Заһалга`, `Үзүүлгэ` |
+| Кнопки-действия | глагол в инфинитиве | `Хадагалха`, `Хайшалха` |
+| Кнопка «OK» | кириллицей | `ОК`, не `OK` |
+| Дни недели, месяцы | со строчной буквы | `пүрэб үдэр` |
+| Аббревиатуры (рус.) | без изменений | `ООН`, `США` |
+| Технические (англ.) | без перевода + дескриптор | `DNS-нэрэ`, `IP-хаяг` |
+
+---
+
+## Воспроизведение
+
+Если у вас есть оригинальные файлы Microsoft (`IT-Glossary_En_Rus_Mn_Bur.xlsx` и `bur-bur-StyleGuide.docx`), вы можете перегенерировать всё с нуля:
+
+```bash
+# 1. Положить исходники Microsoft рядом со скриптами
+# 2. Запустить:
+cd scripts
+python3 merge_glossary.py        # обновит ../data/vocabulary.json
+python3 generate_po.py           # перегенерирует все .po файлы
+```
+
+Скрипты подробно прокомментированы. См. `scripts/README.md`.
+
+---
+
+## Активация языка после установки
+
+### KDE Plasma
+**Параметры системы → Региональные параметры → Язык** → добавить «Buryat / Буряад хэлэн».
+
+Или в `~/.config/plasma-localerc`:
+```ini
+[Translations]
+LANGUAGE=bxr:ru:en
+```
+
+### GNOME
+```bash
+sudo localectl set-locale LANG=bxr_RU.UTF-8
+```
+Или в `~/.profile`:
+```bash
+export LANGUAGE=bxr:ru:en
+```
+
+### XFCE
+В `~/.xprofile`:
+```bash
+export LANG=bxr_RU.UTF-8
+export LANGUAGE=bxr:ru:en
+```
+Затем выйти и зайти заново. Для применения без выхода: `xfce4-panel -r`.
+
+---
+
+## Источники
+
+- **Бурдик** — словарь бурятского языка для Android: https://android-tools.ru/app/
+- **Microsoft Buryat Style Guide** — правила перевода UI на бурятский
+- **Microsoft IT Glossary (Buryat)** — 2 626 одобренных IT-терминов
+- **iso-codes** — стандартная база языков (`bxr` уже зарегистрирован)
+
+Файлы Microsoft в репозитории **не распространяются** (вопрос лицензирования). Извлечённые из них пары переводов (`data/en_bxr_dict.json`) являются производным результатом обработки.
+
+---
+
+## Статья
+
+Подробный разбор того, как устроена локализация Linux и как сделана эта локализация — в `docs/article-linux-localization.md`.
+
+Опубликована на [android-tools.ru](https://android-tools.ru).
+
+---
+
+## Что осталось сделать
+
+- [ ] Полные `.pot` шаблоны от upstream-проектов KDE/GNOME (через `msgmerge`)
+- [ ] Раскладка клавиатуры с буквами `ү ө һ`
+- [ ] Регистрация команды переводчиков на l10n.kde.org и l10n.gnome.org
+- [ ] Расширение словаря современными IT-терминами (kubernetes, container, webhook…)
+- [ ] Бурятский язык для Android и iOS
+
+---
+
+## Как помочь
+
+См. [CONTRIBUTING.md](CONTRIBUTING.md). Любой вклад приветствуется: новые переводы, исправления, тестирование на разных дистрибутивах, упаковка в `.deb`/`.rpm`/`PKGBUILD`.
+
+---
+
+## Лицензия
+
+- **Код и скрипты** — [MIT](LICENSE)
+- **Переводы и словари** — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Подробности — в `LICENSE`.
+
+---
+
+## Контакты
+
+- **Сайт проекта:** [android-tools.ru](https://android-tools.ru)
+- **Бурдик (Android-словарь):** [android-tools.ru/app](https://android-tools.ru/app/)
+- **Репозиторий:** https://gitverse.ru/petrovichtim/bur_locale
+- **Email:** help.atools@gmail.com

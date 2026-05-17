@@ -1,0 +1,57 @@
+# Buryat translation for plasma-desktop
+# Copyright (C) 2026
+# This file is distributed under the same license as the plasma-desktop package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-desktop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-05-17 19:20\n"
+"PO-Revision-Date: 2026-05-17 19:20\n"
+"Last-Translator: Buryat KDE Team\n"
+"Language-Team: Buryat <bxr-team@example.org>\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Activities"
+msgstr "Эдэбхинүүд"
+
+msgid "Activity"
+msgstr "Эдэбхи"
+
+msgid "Workspace"
+msgstr "Ажалай талмай"
+
+msgid "Panel"
+msgstr "Хабтагай"
+
+msgid "Widget"
+msgstr "Виджет"
+
+msgid "Widgets"
+msgstr "Виджетнүүд"
+
+msgid "Theme"
+msgstr "Темэ"
+
+msgid "Wallpaper"
+msgstr "Хана"
+
+msgid "Screen"
+msgstr "Дэлгэсэ"
+
+msgid "Display"
+msgstr "Үзүүлгэ"
+
+msgid "Notifications"
+msgstr "Соносхолнууд"
+
+msgid "Notification"
+msgstr "Соносхол"
+
+msgid "Settings"
+msgstr "Тааралдуулга"
+

@@ -1,0 +1,72 @@
+Бурятская локализация Linux — Двойная лицензия
+================================================
+
+Этот репозиторий распространяется под двумя лицензиями:
+
+1. КОД И СКРИПТЫ (.sh, .py, конфигурационные файлы) — MIT License
+2. СЛОВАРИ И ПЕРЕВОДЫ (.json, .po) — Creative Commons Attribution-ShareAlike 4.0
+
+
+================================================
+1. MIT License (для кода и скриптов)
+================================================
+
+Copyright (c) 2026 android-tools.ru
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================
+2. CC BY-SA 4.0 (для словарей и переводов)
+================================================
+
+Файлы data/vocabulary.json, data/en_bxr_dict.json, и все .po/.mo файлы
+в директориях kde-bxr/, gnome-bxr/, xfce-bxr/ — распространяются под
+Creative Commons Attribution-ShareAlike 4.0 International License.
+
+Вы можете:
+  - Делиться: копировать и распространять материал на любом носителе;
+  - Адаптировать: ремиксы, преобразования, использование в своих работах,
+    включая коммерческое использование.
+
+При следующих условиях:
+  - АТРИБУЦИЯ: указать автора (android-tools.ru), дать ссылку на лицензию,
+    обозначить внесённые изменения.
+  - SHARE-ALIKE: производные работы должны распространяться под той же
+    или совместимой лицензией.
+
+Полный текст лицензии:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode.ru
+
+
+================================================
+3. ИСХОДНЫЕ ДАННЫЕ (атрибуция)
+================================================
+
+Часть переводов основана на следующих источниках:
+
+  - Бурдик (бурятский словарь для Android) — © android-tools.ru
+    https://android-tools.ru/app/
+
+  - Microsoft Buryat Style Guide и Microsoft IT Glossary (Buryat)
+    использованы как референс. Оригинальные файлы Microsoft
+    в этом репозитории не распространяются.
+
+  - Сообщество переводчиков Microsoft Language Portal (2013) —
+    одобренные переводы IT-терминов.

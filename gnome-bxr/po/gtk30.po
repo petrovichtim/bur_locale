@@ -1,0 +1,93 @@
+# Buryat translation for gtk30
+# Copyright (C) 2026
+# This file is distributed under the same license as the gtk30 package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gtk30\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-17 19:34\n"
+"PO-Revision-Date: 2026-05-17 19:34\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buryat\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "Cancel"
+msgstr "Болилго"
+
+msgid "Apply"
+msgstr "Хэрэглэхэ"
+
+msgid "Help"
+msgstr "Туһаламжа"
+
+msgid "Yes"
+msgstr "Тиимэ"
+
+msgid "No"
+msgstr "Үгы"
+
+msgid "Close"
+msgstr "Хааха"
+
+msgid "Save"
+msgstr "Хадагалха"
+
+msgid "Open"
+msgstr "Нээхэ"
+
+msgid "Print"
+msgstr "Хэблэхэ"
+
+msgid "Delete"
+msgstr "Усадхаха"
+
+msgid "Add"
+msgstr "Нэмэхэ"
+
+msgid "Remove"
+msgstr "Арилгаха"
+
+msgid "Font"
+msgstr "Үсэг"
+
+msgid "Color"
+msgstr "Үнгэ"
+
+msgid "Size"
+msgstr "Хэмжээ"
+
+msgid "Folder"
+msgstr "Хабтаһан"
+
+msgid "File name"
+msgstr "Файлай нэрэ"
+
+msgid "Documents"
+msgstr "Документнүүд"
+
+msgid "Pictures"
+msgstr "Зурагууд"
+
+msgid "Music"
+msgstr "Хүгжэм"
+
+msgid "Videos"
+msgstr "Видео"
+
+msgid "Downloads"
+msgstr "Татаагдаһан"
+
+msgid "Home"
+msgstr "Гэр"
+
+msgid "Desktop"
+msgstr "Ажалай шэрээ"
+

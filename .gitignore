@@ -1,0 +1,44 @@
+# Скомпилированные переводы (генерируются из .po)
+*.mo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Резервные копии
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы при разработке
+/tmp/
+*.tmp
+*.log
+
+# Исходные файлы Microsoft (не распространяются)
+*.xlsx
+*.docx
+
+# Локально установленные .mo (на случай если кто-то ошибётся каталогом)
+locale/*.utf8/
+
+# Pre-extracted templates
+*.pot.bak

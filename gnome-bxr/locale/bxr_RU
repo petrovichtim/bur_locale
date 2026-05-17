@@ -1,0 +1,156 @@
+escape_char /
+comment_char %
+
+% Buryat language locale for Russia
+% Source: KDE Buryat localization project
+% Address:
+% Language: Buryat
+% Territory: Russia
+% Revision: 1.0
+% Date: 2026-05-17
+% Application: general
+% Users: general
+
+LC_IDENTIFICATION
+title      "Buryat locale for Russia"
+source     "KDE Buryat localization project"
+address    ""
+contact    ""
+email      ""
+tel        ""
+fax        ""
+language   "Buryat"
+territory  "Russia"
+revision   "1.0"
+date       "2026-05-17"
+category   "bxr_RU:2026";LC_IDENTIFICATION
+category   "bxr_RU:2026";LC_CTYPE
+category   "bxr_RU:2026";LC_COLLATE
+category   "bxr_RU:2026";LC_TIME
+category   "bxr_RU:2026";LC_NUMERIC
+category   "bxr_RU:2026";LC_MONETARY
+category   "bxr_RU:2026";LC_MESSAGES
+category   "bxr_RU:2026";LC_PAPER
+category   "bxr_RU:2026";LC_MEASUREMENT
+category   "bxr_RU:2026";LC_ADDRESS
+category   "bxr_RU:2026";LC_TELEPHONE
+category   "bxr_RU:2026";LC_NAME
+END LC_IDENTIFICATION
+
+LC_CTYPE
+copy "ru_RU"
+END LC_CTYPE
+
+LC_COLLATE
+copy "ru_RU"
+END LC_COLLATE
+
+LC_MESSAGES
+yesexpr "^[+1yYтТ]"
+noexpr  "^[-0nNүҮ]"
+yesstr  "тиимэ"
+nostr   "үгы"
+END LC_MESSAGES
+
+LC_TIME
+mon  "январь";/
+     "февраль";/
+     "март";/
+     "апрель";/
+     "май";/
+     "июнь";/
+     "июль";/
+     "август";/
+     "сентябрь";/
+     "октябрь";/
+     "ноябрь";/
+     "декабрь"
+abmon "янв";/
+      "фев";/
+      "мар";/
+      "апр";/
+      "май";/
+      "июн";/
+      "июл";/
+      "авг";/
+      "сен";/
+      "окт";/
+      "ноя";/
+      "дек"
+day  "гарагай үдэр";/
+     "дабаа үдэр";/
+     "мягмар үдэр";/
+     "лхагва үдэр";/
+     "пүрэб үдэр";/
+     "баасан үдэр";/
+     "бямба үдэр"
+abday "Гар";"Даб";"Мяг";"Лха";"Пүр";"Баа";"Бям"
+d_fmt   "%d.%m.%Y"
+t_fmt   "%H:%M:%S"
+d_t_fmt "%a %d %b %Y %H:%M:%S"
+am_pm   "";""
+t_fmt_ampm ""
+week 7;19971130;1
+first_weekday 2
+END LC_TIME
+
+LC_NUMERIC
+decimal_point "."
+thousands_sep " "
+grouping      3;3
+END LC_NUMERIC
+
+LC_MONETARY
+int_curr_symbol  "RUB "
+currency_symbol  "₽"
+mon_decimal_point ","
+mon_thousands_sep " "
+mon_grouping     3;3
+positive_sign    ""
+negative_sign    "-"
+int_frac_digits  2
+frac_digits      2
+p_cs_precedes    0
+p_sep_by_space   1
+n_cs_precedes    0
+n_sep_by_space   1
+p_sign_posn      1
+n_sign_posn      1
+END LC_MONETARY
+
+LC_PAPER
+copy "ru_RU"
+END LC_PAPER
+
+LC_MEASUREMENT
+copy "ru_RU"
+END LC_MEASUREMENT
+
+LC_ADDRESS
+postal_fmt    "%f%N%a%N%d%N%b%N%s %h %e %r%N%z %T%N%c%N"
+country_name  "Росси"
+country_ab2   "RU"
+country_ab3   "RUS"
+country_num   643
+country_car   "RUS"
+lang_name     "Буряад хэлэн"
+lang_ab       ""
+lang_term     "bxr"
+lang_lib      "bua"
+END LC_ADDRESS
+
+LC_TELEPHONE
+tel_int_fmt    "+%c %a %l"
+tel_dom_fmt    "8 %a %l"
+int_select     "8~10"
+int_prefix     "7"
+END LC_TELEPHONE
+
+LC_NAME
+name_fmt    "%d%t%g%t%m%t%f"
+name_gen    ""
+name_mr     "ноён"
+name_mrs    "хатан"
+name_miss   "басаган"
+name_ms     "хатан"
+END LC_NAME
