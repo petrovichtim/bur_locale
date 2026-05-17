@@ -1,13 +1,9 @@
-# Buryat translation for dolphin
-# Copyright (C) 2026
-# This file is distributed under the same license as the dolphin package.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: dolphin\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 00:32\n"
-"PO-Revision-Date: 2026-05-18 00:32\n"
+"POT-Creation-Date: 2026-05-18 04:43\n"
+"PO-Revision-Date: 2026-05-18 04:43\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,99 +12,521 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "File"
-msgstr "Файл"
+msgid "&Edit"
+msgstr "Заһабари"
 
-msgid "Edit"
-msgstr "Заһалга"
+msgid "&Go"
+msgstr "Дабалга"
 
-msgid "View"
-msgstr "Үзүүлгэ"
+msgid "&View"
+msgstr "Түхэл"
 
-msgid "Go"
-msgstr "шэглэн ошолго"
+msgctxt "<filename> copy"
+msgid "%1 copy"
+msgstr "буулгабари"
 
-msgid "Tools"
-msgstr "Зэбсэгүүд"
+msgctxt "@action"
+msgid "Copy…"
+msgstr "Буулгаха"
 
-msgid "Settings"
-msgstr "Тааралдуулга"
+msgctxt "@action"
+msgid "Cut…"
+msgstr "Хайшалха, отолхо"
 
-msgid "Help"
-msgstr "Туһаламжа"
+msgctxt "@action:button"
+msgid "Rename"
+msgstr "Ондоо нэрэ үгэхэ"
 
-msgid "Open"
+msgctxt "@action:button %1 is software name"
+msgid "Configure %1…"
+msgstr "Олоор бариха"
+
+msgctxt "@action:button 1 is KFind app name"
+msgid "Open %1"
 msgstr "Нээхэ"
 
-msgid "New"
-msgstr "Бүтээхэ"
+msgctxt "@action:button Choose font"
+msgid "Choose…"
+msgstr "Шэлэхэ"
 
-msgid "Folder"
-msgstr "Хабтаһан"
+msgctxt "@action:button Finish/Stop/Done acting as an admin"
+msgid "Finish"
+msgstr "Дγγргэхэ"
 
-msgid "Directory"
-msgstr "Хабтаһан"
+msgctxt "@action:button for changing search options"
+msgid "Filter"
+msgstr "Фильтр"
 
-msgid "Documents"
-msgstr "Документнүүд"
+msgctxt "@action:inmenu"
+msgid "Configure…"
+msgstr "Олоор бариха"
 
-msgid "Pictures"
-msgstr "Зурагууд"
-
-msgid "Music"
-msgstr "Хүгжэм"
-
-msgid "Videos"
-msgstr "Видео"
-
-msgid "Downloads"
-msgstr "Татаагдаһан"
-
-msgid "Desktop"
-msgstr "Ажалай шэрээ"
-
-msgid "Home"
-msgstr "Гэр"
-
-msgid "Trash"
-msgstr "Хогой саба"
-
-msgid "Move to Trash"
-msgstr "Хогой саба руу шэлжүүлхэ"
-
-msgid "Recent"
-msgstr "Һүүлшын"
-
-msgid "Bookmarks"
-msgstr "Тэмдэгнүүд"
-
-msgid "File name"
-msgstr "Файлай нэрэ"
-
-msgid "Files"
-msgstr "Файлнууд"
-
-msgid "Folders"
-msgstr "Хабтаһанууд"
-
-msgid "Properties"
-msgstr "Шанарнууд"
-
-msgid "Delete"
-msgstr "Усадхаха"
-
+msgctxt "@action:inmenu"
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Буулгаха"
 
+msgctxt "@action:inmenu"
 msgid "Cut"
-msgstr "Хайшалха"
+msgstr "Хайшалха, отолхо"
 
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Холодуулха"
+
+msgctxt "@action:inmenu"
+msgid "Hide"
+msgstr "Нюуха"
+
+msgctxt "@action:inmenu"
+msgid "Rename…"
+msgstr "Ондоо нэрэ үгэхэ"
+
+msgctxt "@action:inmenu"
+msgid "Unhide"
+msgstr "Бусааха"
+
+msgctxt "@action:inmenu"
+msgid "Zoom"
+msgstr "Хуряангы хэмжээн"
+
+msgctxt "@action:inmenu Edit"
 msgid "Paste"
-msgstr "Оруулха"
+msgstr "Табиха"
 
-msgid "Refresh"
-msgstr "Шэнэлхэ"
+msgctxt "@action:inmenu File"
+msgid "Delete…"
+msgstr "Холодуулха"
 
+msgctxt "@action:inmenu Go"
+msgid "Autostart"
+msgstr "Авто-ябуулга"
+
+msgctxt "@action:inmenu Go"
+msgid "Trash"
+msgstr "Түрсүүг"
+
+msgctxt "@action:inmenu Tools"
+msgid "Filter…"
+msgstr "Фильтр"
+
+msgctxt "@action:inmenu Tools"
+msgid "Open %1"
+msgstr "Нээхэ"
+
+msgctxt "@action:inmenu View"
+msgid "Sort By"
+msgstr "Илгалга"
+
+msgctxt "@action:inmenu View"
+msgid "Stop"
+msgstr "Байлгаха"
+
+msgctxt "@action:inmenu View Mode"
+msgid "Details"
+msgstr "Хүсэнэг"
+
+msgctxt "@action:inmenu menu for configure actions"
+msgid "Configure"
+msgstr "Хүг"
+
+msgctxt "@action:intoolbar"
+msgid "Filter"
+msgstr "Фильтр"
+
+msgctxt "@action:intoolbar"
 msgid "Search"
 msgstr "Бэдэрэлгэ"
 
+msgctxt "@action:intoolbar"
+msgid "Select"
+msgstr "Шэлэлгэ"
+
+msgctxt "@action:intoolbar"
+msgid "Zoom"
+msgstr "Хуряангы хэмжээн"
+
+msgctxt "@info"
+msgid "Details view mode"
+msgstr "Хүсэнэг"
+
+msgctxt "@info"
+msgid "Go back"
+msgstr "Hθθргθθ"
+
+msgctxt "@info"
+msgid "Go forward"
+msgstr "Урагшаа"
+
+msgctxt ""
+"@info 1 states that the folder is empty and sometimes why, 2 is the full "
+"filesystem path"
+msgid "%1 at location %2"
+msgstr "соо"
+
+msgctxt "@info:credit"
+msgid "Documentation"
+msgstr "Хүтэлбэри"
+
+msgctxt "@info:placeholder for terminal command"
+msgid "Command…"
+msgstr "Команда"
+
+msgctxt "@info:progress"
+msgid "Sorting…"
+msgstr "Илгалга"
+
+msgctxt "@item:inlistbox"
+msgid "Details"
+msgstr "Хүсэнэг"
+
+msgctxt "@item:intext Access permission, concatenated"
+msgid "Execute, "
+msgstr "Дγγргэлгэ"
+
+msgctxt "@item:intext Access permission, concatenated"
+msgid "Read, "
+msgstr "Уншалга"
+
+msgctxt "@item:intext Access permission, concatenated"
+msgid "Write, "
+msgstr "Бэшэлгэ"
+
+msgctxt "@label"
+msgid "Album"
+msgstr "Альбом"
+
+msgctxt "@label"
+msgid "Artist"
+msgstr "Гүйсэдхэгшэ"
+
+msgctxt "@label"
+msgid "Author"
+msgstr "Автор"
+
+msgctxt "@label"
+msgid "Comment"
+msgstr "Тайлбарилга"
+
+msgctxt "@label"
+msgid "Document"
+msgstr "Документ"
+
+msgctxt "@label"
+msgid "Genre"
+msgstr "Жанр"
+
+msgctxt "@label"
+msgid "Grouped Sorting"
+msgstr "Нэгэдүүлгэ"
+
+msgctxt "@label"
+msgid "Height"
+msgstr "Үндэрынь"
+
+msgctxt "@label"
+msgid "Image"
+msgstr "Дүрсэ"
+
+msgctxt "@label"
+msgid "Name"
+msgstr "Нэрэ, нэрэмжэ"
+
+msgctxt "@label"
+msgid "Orientation"
+msgstr "Байра дулаанаар хандалга"
+
+msgctxt "@label"
+msgid "Owner"
+msgstr "Эзэн"
+
+msgctxt "@label"
+msgid "Path"
+msgstr "Хүсэд зам"
+
+msgctxt "@label"
+msgid "Permissions"
+msgstr "Хандаха эрхэнүүүд"
+
+msgctxt "@label"
+msgid "Publisher"
+msgstr "Хэблэгшэ"
+
+msgctxt "@label"
+msgid "Rating"
+msgstr "Сэгнэлтэ"
+
+msgctxt "@label"
+msgid "Size"
+msgstr "Хэмжээ"
+
+msgctxt "@label"
+msgid "Title"
+msgstr "Нэрэ"
+
+msgctxt "@label"
+msgid "Track"
+msgstr "Дорожко"
+
+msgctxt "@label"
+msgid "Type"
+msgstr "Түхэл"
+
+msgctxt "@label"
+msgid "Version"
+msgstr "Верси"
+
+msgctxt "@label"
+msgid "Width"
+msgstr "Үргэниинь"
+
+msgctxt "@label as in default folder color"
+msgid "Blue"
+msgstr "Хүхэ"
+
+msgctxt "@label as in default folder color"
+msgid "Bookmark"
+msgstr "Тэмдэглэлгэ"
+
+msgctxt "@label as in default folder color"
+msgid "Brown"
+msgstr "Хүрин"
+
+msgctxt "@label as in default folder color"
+msgid "Cloud"
+msgstr "Үүлэн"
+
+msgctxt "@label as in default folder color"
+msgid "Cyan"
+msgstr "Оюутай"
+
+msgctxt "@label as in default folder color"
+msgid "Development"
+msgstr "Элдэлгэ"
+
+msgctxt "@label as in default folder color"
+msgid "Green"
+msgstr "Ногоон"
+
+msgctxt "@label as in default folder color"
+msgid "Grey"
+msgstr "Боро"
+
+msgctxt "@label as in default folder color"
+msgid "Mail"
+msgstr "Почто"
+
+msgctxt "@label as in default folder color"
+msgid "Music"
+msgstr "Хүгжэм"
+
+msgctxt "@label as in default folder color"
+msgid "Orange"
+msgstr "Улаан шара"
+
+msgctxt "@label as in default folder color"
+msgid "Print"
+msgstr "Тамга"
+
+msgctxt "@label as in default folder color"
+msgid "Red"
+msgstr "Улаан"
+
+msgctxt "@label as in default folder color"
+msgid "Violet"
+msgstr "Ягаан хүхэ"
+
+msgctxt "@label as in default folder color"
+msgid "Yellow"
+msgstr "Шара"
+
+msgctxt "@label: as in default folder icon"
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
+
+msgctxt "@label:checkbox"
+msgid "Window:"
+msgstr "Сонхо"
+
+msgctxt "@label:listbox"
+msgid "Sorting:"
+msgstr "Илгалга"
+
+msgctxt "@label:textbox"
+msgid "Search…"
+msgstr "Бэдэрэлгэ"
+
+msgctxt "@option:check"
+msgid "Delete"
+msgstr "Холодуулха"
+
+msgctxt "@option:check"
+msgid "Disabled"
+msgstr "Болигохо"
+
+msgctxt ""
+"@title of a search results page with items matching pre-defined conditions"
+msgid "Search results"
+msgstr "Бэдэрэлгын үрэ дүн"
+
+msgctxt ""
+"@title of a search results page. %1 is the search term a user entered"
+msgid "Search results for “%1”"
+msgstr "Бэдэрэлгын үрэ дүн"
+
+msgctxt "@title:group"
+msgid "Browsing: "
+msgstr "Харалга"
+
+msgctxt "@title:group"
+msgid "Context Menu"
+msgstr "Тухайлһан меню"
+
+msgctxt "@title:group"
+msgid "Status Bar:"
+msgstr "Тогтоһон байдалай мүр"
+
+msgctxt "@title:group"
+msgid "Trash"
+msgstr "Түрсүүг"
+
+msgctxt "@title:group"
+msgid "View"
+msgstr "Түхэл"
+
+msgctxt "@title:group Date"
+msgid "Today"
+msgstr "Мγнθθдэр"
+
+msgctxt "@title:group Date"
+msgid "Yesterday"
+msgstr "Үсэгэлдэр"
+
+msgctxt "@title:group Interface settings"
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgctxt "@title:group for filtering files based on their type"
+msgid "File Type:"
+msgstr "Файлын түхэл"
+
+msgctxt "@title:group for selecting a minimum rating of search results"
+msgid "Rating:"
+msgstr "Сэгнэлтэ"
+
+msgctxt "@title:menu"
+msgid "Dolphin Toolbar"
+msgstr "Зэбсэгүүдэй панель"
+
+msgctxt "@title:menu"
+msgid "Selection"
+msgstr "Илгаһан хэһэг"
+
+msgctxt "@title:menu Create new folder, file, link, etc."
+msgid "Create New"
+msgstr "Байгуулха"
+
+msgctxt "@title:tab"
+msgid "Details"
+msgstr "Хүсэнэг"
+
+msgctxt "@title:tab Behavior settings"
+msgid "Behavior"
+msgstr "Аяг зан"
+
+msgctxt "@title:tab how file items columns are displayed"
+msgid "Content Display"
+msgstr "...соохи юумэн"
+
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Хүг"
+
+msgctxt "@title:window"
+msgid "Confirmation"
+msgstr "Гэршэ"
+
+msgctxt "@title:window"
+msgid "Select"
+msgstr "Шэлэлгэ"
+
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
+
+msgid "Filter…"
+msgstr "Фильтр"
+
+msgid "Loading…"
+msgstr "Нээлтэ"
+
+msgid "Location"
+msgstr "Байра дулаанаар хандалга"
+
+msgid "Reload"
+msgstr "Шэнэлхэ"
+
+msgid "SearchTool"
+msgstr "Бэдэрэлгэ"
+
+msgid "Search…"
+msgstr "Бэдэрэлгэ"
+
+msgid "Statusbar"
+msgstr "Тогтоһон байдалай мүр"
+
+msgid "Stop"
+msgstr "Байлгаха"
+
+msgctxt ""
+"Textual representation of five files. %1, %2, %3, %4 and %5 are names of "
+"files/folders."
+msgid "\"%1\", \"%2\", \"%3\", \"%4\" and \"%5\""
+msgstr "болон"
+
+msgctxt ""
+"Textual representation of four files. %1, %2, %3 and %4 are names of "
+"files/folders."
+msgid "\"%1\", \"%2\", \"%3\" and \"%4\""
+msgstr "болон"
+
+msgctxt ""
+"Textual representation of three files. %1, %2 and %3 are names of "
+"files/folders."
+msgid "\"%1\", \"%2\" and \"%3\""
+msgstr "болон"
+
+msgctxt ""
+"Textual representation of two files. %1 and %2 are names of files/folders."
+msgid "\"%1\" and \"%2\""
+msgstr "болон"
+
+msgctxt "Used as a noun, i.e. 'Here is the zoom level:'"
+msgid "Zoom:"
+msgstr "Хуряангы хэмжээн"
+
+msgid "Warning"
+msgstr "Мэдээсэл, һануулга"
+
+msgid "Zoom"
+msgstr "Хуряангы хэмжээн"
+
+msgctxt "action:button search everywhere"
+msgid "Everywhere"
+msgstr "Хаанашье"
+
+msgctxt "name of kuserfeedback data source provided by dolphin"
+msgid "Settings"
+msgstr "Параметрнууд"
+
+msgctxt "option:radio as in absolute date"
+msgid "Absolute (e.g. '%1')"
+msgstr "Абсолютна"
+
+msgctxt "option:radio as in relative date"
+msgid "Relative (e.g. '%1')"
+msgstr "Харисангы"
+
+msgid "pause"
+msgstr "саг зуура зогсоохо"
+
+msgid "play"
+msgstr "дахин ябуулха"

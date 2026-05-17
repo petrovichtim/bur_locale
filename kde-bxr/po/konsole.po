@@ -1,13 +1,9 @@
-# Buryat translation for konsole
-# Copyright (C) 2026
-# This file is distributed under the same license as the konsole package.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: konsole\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 00:32\n"
-"PO-Revision-Date: 2026-05-18 00:32\n"
+"POT-Creation-Date: 2026-05-18 04:43\n"
+"PO-Revision-Date: 2026-05-18 04:43\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,39 +12,327 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid " MB"
+msgstr "МБ"
+
+msgid "&Edit..."
+msgstr "Хубилгаха"
+
+msgid "&Never"
+msgstr "Хэзээшье"
+
+msgid "&New..."
+msgstr "Байгуулха"
+
+msgid "&Remove"
+msgstr "Холодуулха"
+
+msgctxt "@action:button"
+msgid "Run"
+msgstr "Табиха"
+
+msgctxt "@action:button Create an alternate color scheme"
+msgid "New..."
+msgstr "Байгуулха"
+
+msgctxt "@action:button Create an alternate key binding"
+msgid "New..."
+msgstr "Байгуулха"
+
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Холодуулха"
+
+msgctxt "@info:shell Alert the user with red color text"
+msgid "Warning: "
+msgstr "Мэдээсэл, һануулга"
+
+msgctxt "@item:inlistbox The default list of ssh hosts"
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
+
+msgctxt "@item:inmenu The user's name and host they are connected to via ssh"
+msgid "%1 on %2"
+msgstr "дээрэ"
+
+msgctxt "@item:intable The session index"
+msgid "Number"
+msgstr "Дугаар"
+
+msgctxt "@item:intable The session title"
+msgid "Title"
+msgstr "Нэрэ"
+
+msgctxt "@item:intable palette"
+msgid "Background"
+msgstr "Фон"
+
+msgctxt "@item:intable palette"
+msgid "Foreground"
+msgstr "Текст"
+
+msgctxt "@item:intext Search options"
+msgid "Search:"
+msgstr "Бэдэрэлгэ"
+
+msgctxt "@label:listbox Column header text for color names"
+msgid "Name"
+msgstr "Нэрэ"
+
+msgctxt "@label:listbox Column header text for the actual colors"
+msgid "Color"
+msgstr "Γнгэ, зγhэн"
+
+msgctxt "@label:textbox"
+msgid "Find..."
+msgstr "Олохо"
+
+msgctxt "@label:textbox"
+msgid "Search..."
+msgstr "Бэдэрэлгэ"
+
+msgctxt "@label:textbox added to the name of the current default profile"
+msgid " [Default]"
+msgstr "үгэгдэһэн байдалаар"
+
+msgctxt "@option:radio Always show the split header"
+msgid "Always"
+msgstr "Ходо"
+
+msgctxt "@option:radio Never show the split header"
+msgid "Never"
+msgstr "Хэзээшье"
+
+msgctxt "@option:radio Show scrollbar on the left side"
+msgid "&Left side"
+msgstr "Зүүн тээһээ"
+
+msgctxt "@option:radio Show scrollbar on the right side"
+msgid "Ri&ght side"
+msgstr "Баруун тээһээ"
+
+msgctxt "@title Preferences page name"
+msgid "Memory"
+msgstr "Сээжэ"
+
+msgctxt "@title:column Profile name"
+msgid "Name"
+msgstr "Нэрэ"
+
+msgctxt "@title:tab Tab bar settings"
+msgid "Behavior"
+msgstr "Аяг зан"
+
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Хүг"
+
+msgctxt "A vertical line on the left edge"
+msgid "I-Beam"
+msgstr "Вертикальна зурлаа"
+
+msgid "Activation:"
+msgstr "Эдэбхижүүлгэ"
+
+msgid "Add"
+msgstr "Нэмэхэ"
+
+msgid "Alwa&ys"
+msgstr "Ходо"
+
+msgid "Always"
+msgstr "Ходо"
+
+msgctxt "Always"
+msgid "A&lways"
+msgstr "Ходо"
+
+msgctxt "Always"
+msgid "Always"
+msgstr "Ходо"
+
+msgid "Blinking:"
+msgstr "Аниганалга"
+
+msgid "Border"
+msgstr "Хүреэ"
+
+msgctxt "Border color options"
+msgid "Color:"
+msgstr "Γнгэ, зγhэн"
+
+msgid "Command"
+msgstr "Команда"
+
+msgid "Command:"
+msgstr "Команда"
+
+msgid "Copy"
+msgstr "Буулгаха"
+
+msgid "Cursor"
+msgstr "Курсор"
+
+msgctxt "Cursor color options"
+msgid "Color:"
+msgstr "Γнгэ, зγhэн"
+
+msgid "Cursor:"
+msgstr "Курсор"
+
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
+
+msgid "Delete"
+msgstr "Холодуулха"
+
+msgid "Description:"
+msgstr "Найруулан бэшэлгэ"
+
+msgid "Edit"
+msgstr "Заһабари"
+
+msgid "Edit..."
+msgstr "Хубилгаха"
+
 msgid "File"
 msgstr "Файл"
 
-msgid "Edit"
-msgstr "Заһалга"
+msgid "Filter:"
+msgstr "Фильтр"
 
-msgid "View"
-msgstr "Үзүүлгэ"
+msgid "Folder"
+msgstr "Хабтаһан"
 
-msgid "Settings"
-msgstr "Тааралдуулга"
+msgid "Font:"
+msgstr "Шрифт"
+
+msgid "Form"
+msgstr "Түхэл"
+
+msgid "Get New..."
+msgstr "Татажа абаха"
+
+msgid "Group"
+msgstr "Бүлэг"
 
 msgid "Help"
-msgstr "Туһаламжа"
+msgstr "Справка"
 
-msgid "New"
-msgstr "Бүтээхэ"
+msgid "Identifier"
+msgstr "Танигша"
 
-msgid "Close"
-msgstr "Хааха"
+msgid "Input:"
+msgstr "Оруулалта"
 
-msgid "Copy"
-msgstr "Хуулаха"
+msgid "Insert"
+msgstr "Табиха"
 
-msgid "Paste"
-msgstr "Оруулха"
+msgid "Keyboard"
+msgstr "Клавиатура"
 
-msgid "Find"
-msgstr "Бэдэрхэ"
+msgid "Mouse"
+msgstr "Хулгана"
 
-msgid "Quit"
-msgstr "Гараха"
+msgid "Never"
+msgstr "Хэзээшье"
 
-msgid "Tools"
-msgstr "Зэбсэгүүд"
+msgctxt "Never"
+msgid "&Never"
+msgstr "Хэзээшье"
 
+msgctxt "Never"
+msgid "Never"
+msgstr "Хэзээшье"
+
+msgctxt "New profile name, %1 is a number"
+msgid "Profile %1"
+msgstr "Хажуу дүрсэ"
+
+msgid "Output"
+msgstr "Тобшолол"
+
+msgid "Output:"
+msgstr "Тобшолол"
+
+msgid "Port"
+msgstr "Порт"
+
+msgid "Position:"
+msgstr "Байдал"
+
+msgid "Profile"
+msgstr "Хажуу дүрсэ"
+
+msgid "Remove"
+msgstr "Холодуулха"
+
+msgid "Rename"
+msgstr "Ондоо нэрэ үгэхэ"
+
+msgid "Run"
+msgstr "Табиха"
+
+msgid "S&crollback"
+msgstr "Журнал"
+
+msgid "Save"
+msgstr "Хадагалха"
+
+msgid "Scrollback:"
+msgstr "Журнал"
+
+msgid "Scrolling"
+msgstr "Журнал"
+
+msgid "Settings"
+msgstr "Хүг"
+
+msgid "Shape:"
+msgstr "Түхэл"
+
+msgid "Show:"
+msgstr "Харуулдаха"
+
+msgid "Size:"
+msgstr "Хэмжээ"
+
+msgid "Size: %1 x %2"
+msgstr "Хэмжээ"
+
+msgid "Stretch"
+msgstr "Һунааха"
+
+msgid "Text:"
+msgstr "Текст"
+
+msgid "Title"
+msgstr "Нэрэ"
+
+msgctxt "Title of the area where you test your keys are properly configured"
+msgid "Test Area"
+msgstr "Шалгалта"
+
+msgid "Tooltip"
+msgstr "Заабари"
+
+msgid "Update"
+msgstr "Шэнэлхэ"
+
+msgid "User Name: %u"
+msgstr "Хэрэглэгшын нэрэ"
+
+msgid "Username"
+msgstr "Хэрэглэгшын нэрэ"
+
+msgid "View"
+msgstr "Түхэл"
+
+msgid "Web Search"
+msgstr "Интернет соо бэдэрэлгэ"
+
+msgid "Window:"
+msgstr "Сонхо"
+
+msgid "Your username"
+msgstr "Хэрэглэгшын нэрэ"

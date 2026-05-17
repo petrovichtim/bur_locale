@@ -1,13 +1,9 @@
-# Buryat translation for kwin
-# Copyright (C) 2026
-# This file is distributed under the same license as the kwin package.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kwin\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 00:32\n"
-"PO-Revision-Date: 2026-05-18 00:32\n"
+"POT-Creation-Date: 2026-05-18 04:43\n"
+"PO-Revision-Date: 2026-05-18 04:43\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,30 +12,289 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Window"
-msgstr "Сонхо"
+msgid "&Close"
+msgstr "Хааха"
 
-msgid "Windows"
-msgstr "Сонхонууд"
+msgid "&Color:"
+msgstr "Γнгэ, зγhэн"
 
-msgid "Workspace"
-msgstr "Ажалай талмай"
+msgid "&Move"
+msgstr "Һэлгүүлэн табиха"
+
+msgid "&Resize"
+msgstr "Хэмжээ хубилгаха"
+
+msgid "&Spacing:"
+msgstr "Дохолон мүр"
+
+msgid "&Stiffness:"
+msgstr "Эсэргүүсэлгэ"
+
+msgctxt "@action:button Terminate app"
+msgid "&Terminate %1"
+msgstr "Дγγргэхэ"
+
+msgctxt "@action:button load an effect"
+msgid "Load"
+msgstr "Татажа абаха"
+
+msgctxt "@action:button unload an effect"
+msgid "Unload"
+msgstr "Буулгаха"
+
+msgctxt ""
+"@item:inmenu List of all Screens to send a window to. First argument is a "
+"number, second the output identifier. E.g. Screen 1 (HDMI1)"
+msgid "Screen &%1 (%2)"
+msgstr "Экран"
+
+msgctxt "@item:inmenu never hide cursor on inactivity"
+msgid "Never"
+msgstr "Хэзээшье"
+
+msgctxt "A button in a mouse press/release event"
+msgid "Button"
+msgstr "Кнопко"
+
+msgctxt "A hardware switch"
+msgid "Switch"
+msgstr "Һэлгүүлдэг тобшо"
+
+msgctxt "A keyboard modifier"
+msgid "Keypad"
+msgstr "Нэмэри клавиатура"
+
+msgctxt "A mouse button"
+msgid "Back"
+msgstr "Hθθргθθ"
+
+msgctxt "A mouse button"
+msgid "Forward"
+msgstr "Урагшаа"
+
+msgctxt "A mouse button"
+msgid "Task"
+msgstr "Зорилго"
+
+msgctxt "A touch down event"
+msgid "Touch down"
+msgstr "Хабиралдалга"
+
+msgid "Activity"
+msgstr "Таһалга"
+
+msgid "All"
+msgstr "Ходо"
+
+msgid "Bottom"
+msgstr "Доро"
+
+msgid "Button"
+msgstr "Кнопко"
+
+msgid "Clipboard"
+msgstr "Һэлгүүлгын буфер"
 
 msgid "Close"
 msgstr "Хааха"
 
-msgid "Minimize"
-msgstr "Багадхуулха"
+msgctxt "Current scale in pinch gesture"
+msgid "Scale"
+msgstr "Хуряангы хэмжээн"
 
-msgid "Maximize"
-msgstr "Ехэдхүүлхэ"
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
 
-msgid "Activities"
-msgstr "Эдэбхинүүд"
+msgid "Delete"
+msgstr "Холодуулха"
 
-msgid "Activity"
-msgstr "Эдэбхи"
+msgid "Delta"
+msgstr "Разность, үлэгдэл"
 
 msgid "Desktop"
 msgstr "Ажалай шэрээ"
 
+msgid "Desktop %1"
+msgstr "Ажалай шэрээ"
+
+msgid "Down"
+msgstr "Доошоо"
+
+msgid "Dra&g:"
+msgstr "Шэрэлгэ"
+
+msgid "Driver:"
+msgstr "Драйвер"
+
+msgctxt "Duration of rotation"
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
+
+msgid "Font:"
+msgstr "Шрифт"
+
+msgid "Fullscreen"
+msgstr "Экранаар дүүрэн"
+
+msgid "Group"
+msgstr "Бүлэг"
+
+msgid "In"
+msgstr "Оролго"
+
+msgid "Input Device"
+msgstr "Оролтын түхеэрэмжэ"
+
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+msgid "Layer"
+msgstr "Дабхаса"
+
+msgid "Less"
+msgstr "Бага"
+
+msgid "Ma&ximize"
+msgstr "Дэлихэ"
+
+msgid "Menus:"
+msgstr "Меню"
+
+msgid "Mi&nimize"
+msgstr "Эбхэхэ"
+
+msgid "Minimized"
+msgstr "Эбхэхэ"
+
+msgid "Mode"
+msgstr "Гурим"
+
+msgid "More"
+msgstr "Үлүү ехэ"
+
+msgctxt "Mouse Button"
+msgid "back"
+msgstr "hθθргθθ"
+
+msgctxt "Mouse Button"
+msgid "forward"
+msgstr "урагшаа"
+
+msgctxt "Mouse Button"
+msgid "task"
+msgstr "зорилго"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "activate"
+msgstr "эдэбхижүүлхэ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "appname"
+msgstr "хабсаргалта"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "close"
+msgstr "хааха"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "desktop"
+msgstr "ажалай шэрээ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "fullscreen"
+msgstr "экранаар дүүрэн"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "max"
+msgstr "дэлихэ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "maximize"
+msgstr "дэлихэ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "min"
+msgstr "эбхэхэ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "minimize"
+msgstr "эбхэхэ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "name"
+msgstr "нэрэ, нэрэмжэ"
+
+msgctxt "Note this is a KRunner keyword"
+msgid "window"
+msgstr "сонхо"
+
+msgid "Number"
+msgstr "Тоо"
+
+msgid "Out"
+msgstr "Гаралга"
+
+msgid "Padding:"
+msgstr "Дохолон мүр"
+
+msgid "Position"
+msgstr "Байдал"
+
+msgid "Pressure"
+msgstr "Даралга,хашалга"
+
+msgid "Ring Count:"
+msgstr "Тоо"
+
+msgid "Ring Radius:"
+msgstr "Радиус"
+
+msgid "Rotation"
+msgstr "Эрьелгэ"
+
+msgctxt "State of a hardware switch (on/off)"
+msgid "State"
+msgstr "Байдал"
+
+msgid "Tablet"
+msgstr "Планшет"
+
+msgid "Text"
+msgstr "Текст"
+
+msgctxt "The orientation of a pointer axis event"
+msgid "Orientation"
+msgstr "Зүглэхэ"
+
+msgid "Tilt"
+msgstr "Ташалан"
+
+msgid "Tip"
+msgstr "Наконечник"
+
+msgid "Trigger effect with:"
+msgstr "Эдэбхижүүлгэ"
+
+msgid "Up"
+msgstr "Дээшэ, өөдэ"
+
+msgid "Version:"
+msgstr "Верси"
+
+msgid "Window title"
+msgstr "Сонхын гаршагай панель"
+
+msgid "caption"
+msgstr "гаршаг"
+
+msgid "isFinger"
+msgstr "хурган"
+
+msgid "name"
+msgstr "нэрэ, нэрэмжэ"
+
+msgid "time"
+msgstr "саг, саг γе"
+
+msgid "unknown"
+msgstr "мэдэгдээгүй, танигдаагүй"

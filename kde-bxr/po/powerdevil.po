@@ -1,13 +1,9 @@
-# Buryat translation for powerdevil
-# Copyright (C) 2026
-# This file is distributed under the same license as the powerdevil package.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 00:32\n"
-"PO-Revision-Date: 2026-05-18 00:32\n"
+"POT-Creation-Date: 2026-05-18 04:43\n"
+"PO-Revision-Date: 2026-05-18 04:43\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,24 +12,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Battery"
-msgstr "Батарей"
+msgctxt ""
+"@action:button Suspend to ram without waiting for the battery critical timer"
+msgid "Sleep Now"
+msgstr "Нойр"
 
-msgid "Power"
-msgstr "Хүсэн"
-
-msgid "Shutdown"
-msgstr "Унтараалга"
-
-msgid "Restart"
-msgstr "Дахин асаалга"
-
-msgid "Suspend"
-msgstr "Зогсоолго"
-
+msgctxt "@action:inmenu Global shortcut"
 msgid "Hibernate"
-msgstr "Унтахые"
+msgstr "Гибернацида орохо"
 
-msgid "Brightness"
-msgstr "Гэрэлтэлгэ"
-
+msgctxt ""
+"Cancel timeout that will automatically put system to sleep because of low "
+"battery"
+msgid "Cancel"
+msgstr "Болюулха"

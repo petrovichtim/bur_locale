@@ -1,13 +1,9 @@
-# Buryat translation for systemsettings
-# Copyright (C) 2026
-# This file is distributed under the same license as the systemsettings package.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: systemsettings\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 00:32\n"
-"PO-Revision-Date: 2026-05-18 00:32\n"
+"POT-Creation-Date: 2026-05-18 04:43\n"
+"PO-Revision-Date: 2026-05-18 04:43\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,48 +12,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Settings"
-msgstr "Тааралдуулга"
+msgid "Author"
+msgstr "Автор"
 
-msgid "Preferences"
-msgstr "Тааралдуулганууд"
+msgid "Dialog"
+msgstr "Диалог"
 
-msgid "System"
-msgstr "Систем"
-
-msgid "Network"
-msgstr "Һүлжээн"
-
-msgid "Hardware"
-msgstr "Тоног түхеэрэмжэ"
-
-msgid "Software"
-msgstr "Программа хангалта"
-
-msgid "Display"
-msgstr "Үзүүлгэ"
-
-msgid "Screen"
-msgstr "Дэлгэсэ"
-
-msgid "Theme"
-msgstr "Темэ"
-
-msgid "Wallpaper"
-msgstr "Хана"
-
-msgid "Brightness"
-msgstr "Гэрэлтэлгэ"
-
-msgid "Battery"
-msgstr "Батарей"
-
-msgid "Power"
-msgstr "Хүсэн"
-
-msgid "Volume"
-msgstr "Шангадал"
-
-msgid "Devices"
-msgstr "Түхеэрэмжэнүүд"
-
+msgid "System Information"
+msgstr "Системэ тухай мэдээнүүд"

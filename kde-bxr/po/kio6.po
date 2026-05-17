@@ -1,0 +1,512 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kio6\n"
+"POT-Creation-Date: 2026-05-18 04:43\n"
+"PO-Revision-Date: 2026-05-18 04:43\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buryat\n"
+"Language: bxr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1 (Error %2)"
+msgstr "алдуу"
+
+msgid "%1 (hidden)"
+msgstr "нюуса"
+
+msgid "&Application"
+msgstr "Хабсаргалта"
+
+msgid "&Browse..."
+msgstr "Харалга"
+
+msgid "&File type:"
+msgstr "Файлын түхэл"
+
+msgid "&Forever"
+msgstr "Хододоо"
+
+msgid "&Location:"
+msgstr "Байра дулаанаар хандалга"
+
+msgid "&Name:"
+msgstr "Нэрэ, нэрэмжэ"
+
+msgid "&Open"
+msgstr "Нээхэ"
+
+msgid "&Redo"
+msgstr "Дабтаха"
+
+msgid "&Rename"
+msgstr "Ондоо нэрэ үгэхэ"
+
+msgid "&Resume"
+msgstr "Γргэлжэлγγлхэ"
+
+msgid "&Skip"
+msgstr "Нэбтэ гаргаха"
+
+msgctxt "@action:button"
+msgid "&Open"
+msgstr "Нээхэ"
+
+msgctxt "@action:button"
+msgid "&Rename"
+msgstr "Ондоо нэрэ үгэхэ"
+
+msgctxt "@action:button"
+msgid "Add…"
+msgstr "Нэмэхэ"
+
+msgctxt "@action:button"
+msgid "Change…"
+msgstr "Хубилгаха"
+
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Холодуулха"
+
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "Хубилгаха"
+
+msgctxt "@action:button Create new file type"
+msgid "Create…"
+msgstr "Байгуулха"
+
+msgctxt "@action:button Launch script"
+msgid "&Launch"
+msgstr "Табиха"
+
+msgctxt "@action:button filter-continue"
+msgid "Retry"
+msgstr "Дабтаха"
+
+msgctxt "@action:inmenu"
+msgid "&Edit…"
+msgstr "Хубилгаха"
+
+msgctxt "@action:inmenu"
+msgid "&Eject"
+msgstr "Гаргаха"
+
+msgctxt "@action:inmenu"
+msgid "&Hide"
+msgstr "Нюуха"
+
+msgctxt "@action:inmenu"
+msgid "&Release"
+msgstr "Болигохо"
+
+msgctxt "@action:inmenu"
+msgid "Add Entry…"
+msgstr "Нэмэхэ"
+
+msgctxt "@action:inmenu"
+msgid "Configure…"
+msgstr "Олоор бариха"
+
+msgctxt "@action:inmenu"
+msgid "More"
+msgstr "Үлүү ехэ"
+
+msgctxt "@action:inmenu"
+msgid "Mount"
+msgstr "Холболдуулха"
+
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Табиха"
+
+msgctxt "@action:inmenu in Copy To or Move To submenu"
+msgid "Browse…"
+msgstr "Обзор"
+
+msgctxt "@info"
+msgid "Go back"
+msgstr "Hθθргθθ"
+
+msgctxt "@info"
+msgid "Go forward"
+msgstr "Урагшаа"
+
+msgctxt "@info As in filename renaming preview"
+msgid "Preview:"
+msgstr "Хэблэлтые уридшалан харалга"
+
+msgctxt "@info replace as in replacing [value] with [value]"
+msgid "Replacing:"
+msgstr "Hэлгэхэ"
+
+msgctxt "@info url"
+msgid "(unknown)"
+msgstr "үгэгдэл үгы"
+
+msgctxt "@info:progress"
+msgid "Calculating…"
+msgstr "Тоололго"
+
+msgctxt "@info:tooltip path (mounted from)"
+msgid "%1 (from %2)"
+msgstr "сооһоо"
+
+msgctxt "@item"
+msgid "Remote"
+msgstr "Онлайн"
+
+msgctxt "@item"
+msgid "Search For"
+msgstr "Бэдэрэлгэ"
+
+msgctxt "@label"
+msgid "Data format:"
+msgstr "Үгэгдэлнүүдэй формат"
+
+msgctxt "@title job"
+msgid "Examining"
+msgstr "Бэлэдхэл"
+
+msgctxt "@title job"
+msgid "Transferring"
+msgstr "Үгэлгэ, дамжуулга"
+
+msgctxt "@title:column"
+msgid "Date"
+msgstr "Һapa үдэр"
+
+msgctxt "@title:column"
+msgid "Group"
+msgstr "Бүлэг"
+
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Нэрэ, нэрэмжэ"
+
+msgctxt "@title:column"
+msgid "Owner"
+msgstr "Эзэн"
+
+msgctxt "@title:column"
+msgid "Permissions"
+msgstr "Хандаха эрхэнүүүд"
+
+msgctxt "@title:column"
+msgid "Size"
+msgstr "Хэмжээ"
+
+msgctxt "@title:column"
+msgid "Type"
+msgstr "Түхэл"
+
+msgctxt ""
+"@title:group Title of a group that lets the user choose options regarding "
+"program startup"
+msgid "Startup"
+msgstr "Табиса"
+
+msgctxt "@title:menu"
+msgid "Root Folder"
+msgstr "Үндэһэн папка"
+
+msgctxt "@title:tab"
+msgid "Share"
+msgstr "Холодуулһан ресурстай холбоо хиналта"
+
+msgid "Access Permissions"
+msgstr "Хандаха эрхэнүүүд"
+
+msgid "Add..."
+msgstr "Нэмэхэ"
+
+msgid "C&ontinue"
+msgstr "Γргэлжэлγγлхэ"
+
+msgid "Calculate"
+msgstr "Тоолохо"
+
+msgid "Calculating...\n"
+msgstr "Тоололго\n"
+
+msgid ""
+"Calculating... %1 (%2)\n"
+"%3, %4"
+msgstr "Тоололго"
+
+msgid "Change..."
+msgstr "Хубилгаха"
+
+msgid "Choose an &icon:"
+msgstr "Значок"
+
+msgid "City:"
+msgstr "Хото"
+
+msgid "Class"
+msgstr "Анги"
+
+msgid "Co&ntinue"
+msgstr "Γргэлжэлγγлхэ"
+
+msgid "Comm&ent:"
+msgstr "Тайлбарилга"
+
+msgid "Content:"
+msgstr "Удха"
+
+msgid "Copy"
+msgstr "Буулгаха"
+
+msgid "Country:"
+msgstr "Орон"
+
+msgid "Create New"
+msgstr "Байгуулха"
+
+msgid "Date: %1"
+msgstr "Һapa үдэр"
+
+msgid "Default"
+msgstr "Үгэгдэһэн байдалаар"
+
+msgid "Delete"
+msgstr "Холодуулха"
+
+msgid "Description"
+msgstr "Найруулан бэшэлгэ"
+
+msgid "Destination"
+msgstr "Томилолго"
+
+msgid "Detailed View"
+msgstr "Хүсэнэг"
+
+msgid "Details View"
+msgstr "Хүсэнэг"
+
+msgid "Device"
+msgstr "Байгуулга"
+
+msgid "Directory"
+msgstr "Хабтаһан"
+
+msgid "Edit"
+msgstr "Хубилгаха"
+
+msgid "Encoding:"
+msgstr "Һүлдэ тэмдэгүүдэй бүлэглэл"
+
+msgid "Encryption:"
+msgstr "Шифрлэлтэ"
+
+msgctxt "Enter folder"
+msgid "Enter"
+msgstr "Ангалзаха"
+
+msgid "Exec"
+msgstr "Дγγргэлгэ"
+
+msgid "Execute:"
+msgstr "Табиха"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "File System:"
+msgstr "Файлын системэ"
+
+msgid "Gro&up:"
+msgstr "Бүлэг"
+
+msgid "Group"
+msgstr "Бүлэг"
+
+msgid "Group:"
+msgstr "Бүлэг"
+
+msgid "Group: "
+msgstr "Бүлэг"
+
+msgid "IP address:"
+msgstr "IP-хаяг"
+
+msgctxt "KFile System Bookmarks"
+msgid "Desktop"
+msgstr "Ажалай шэрээ"
+
+msgctxt "KFile System Bookmarks"
+msgid "Music"
+msgstr "Хүгжэм"
+
+msgctxt "KFile System Bookmarks"
+msgid "Network"
+msgstr "Гүльмэ"
+
+msgctxt "KFile System Bookmarks"
+msgid "Trash"
+msgstr "Түрсүүг"
+
+msgid "L&abel:"
+msgstr "Нэрэ"
+
+msgid "Link"
+msgstr "Сүлэлгэ"
+
+msgid "Location:"
+msgstr "Байра дулаанаар хандалга"
+
+msgid "MD5:"
+msgstr "MD5"
+
+msgid "Mask"
+msgstr "Маска"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Name"
+msgstr "Нэрэ, нэрэмжэ"
+
+msgid "Navigate"
+msgstr "Гаталха"
+
+msgid "Network"
+msgstr "Гүльмэ"
+
+msgid "O&wner:"
+msgstr "Эзэн"
+
+msgid "Open"
+msgstr "Нээхэ"
+
+msgid "Options"
+msgstr "Параметрнууд"
+
+msgid "Organization:"
+msgstr "Эмхидхэлгэ"
+
+msgid "Owner"
+msgstr "Эзэн"
+
+msgid "Paste"
+msgstr "Табиха"
+
+msgid "Program:"
+msgstr "Программа"
+
+msgid "Read"
+msgstr "Уншалга"
+
+msgid "Refresh"
+msgstr "Шэнэлхэ"
+
+msgid "Reload"
+msgstr "Шэнэлхэ"
+
+msgid "Remove"
+msgstr "Холодуулха"
+
+msgid "Rename:"
+msgstr "Ондоо нэрэ үгэхэ"
+
+msgid "Replace"
+msgstr "Hэлгэхэ"
+
+msgid "Serial number:"
+msgstr "Серийнэ дугаар"
+
+msgid "Short View"
+msgstr "Список"
+
+msgid "Site:"
+msgstr "Сайт"
+
+msgid "Size:"
+msgstr "Хэмжээ"
+
+msgid "Size: %1"
+msgstr "Хэмжээ"
+
+msgid "Skip"
+msgstr "Нэбтэ гаргаха"
+
+msgid "Sorry"
+msgstr "Алдуу"
+
+msgid "Sorting"
+msgstr "Илгалга"
+
+msgid "Source"
+msgstr "Булаг, аршаан"
+
+msgid "Stop"
+msgstr "Байлгаха"
+
+msgctxt "The certificate is trusted"
+msgid "Yes"
+msgstr "Тиимэ"
+
+msgctxt "The destination of a file operation"
+msgid "Destination"
+msgstr "Томилолго"
+
+msgctxt "The source of a file operation"
+msgid "Source"
+msgstr "Булаг, аршаан"
+
+msgid "Trash"
+msgstr "Түрсүүг"
+
+msgid "Trusted:"
+msgstr "Этигэмжын шата"
+
+msgid "Type"
+msgstr "Түхэл"
+
+msgid "Type:"
+msgstr "Түхэл"
+
+msgctxt "UNIX permissions"
+msgid "Mask"
+msgstr "Маска"
+
+msgid "Und&o"
+msgstr "Болюулха"
+
+msgctxt "Unix permissions"
+msgid "Owner"
+msgstr "Эзэн"
+
+msgid "Upload"
+msgstr "Татажа абаха"
+
+msgid "User"
+msgstr "Эзэн"
+
+msgid "User:"
+msgstr "Эзэн"
+
+msgid "User: "
+msgstr "Хэрэглэгшэ"
+
+msgid "Username:"
+msgstr "Хэрэглэгшын нэрэ"
+
+msgctxt "Warning about executing unknown program"
+msgid "Warning"
+msgstr "Мэдээсэл, һануулга"
+
+msgctxt "Web page address"
+msgid "Address:"
+msgstr "Хаяг"
+
+msgid "Write"
+msgstr "Бэшэлгэ"
+
+msgctxt "request type"
+msgid "upload %1"
+msgstr "ябалга, эльгээлгэ"
