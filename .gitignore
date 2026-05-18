@@ -34,8 +34,15 @@ desktop.ini
 *.log
 
 # Исходные файлы Microsoft (не распространяются)
-*.xlsx
-*.docx
+# Игнорируем xlsx/docx в корне репозитория, но НЕ в translators/
+/*.xlsx
+/*.docx
+IT-Glossary_*.xlsx
+*StyleGuide*.docx
+
+# Файлы переводчиков, которые они присылают обратно (приватные данные)
+translators/входящие/*.xlsx
+translators/output/
 
 # Локально установленные .mo (на случай если кто-то ошибётся каталогом)
 locale/*.utf8/
