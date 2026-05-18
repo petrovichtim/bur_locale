@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gtk30\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%s job #%d"
-msgstr "даабари"
+msgstr "даабари %s %d"
 
 msgid "(None)"
 msgstr "үгы"
@@ -22,7 +22,7 @@ msgid "About"
 msgstr "Тухай"
 
 msgid "About %s"
-msgstr "Тухай"
+msgstr "Тухай %s"
 
 msgctxt "Accelerator"
 msgid "Disabled"
@@ -213,7 +213,7 @@ msgid "Yellow"
 msgstr "Шара"
 
 msgid "Color: %s"
-msgstr "Γнгэ, зγhэн"
+msgstr "Γнгэ, зγhэн %s"
 
 msgid "Column:"
 msgstr "Столбец"
@@ -252,13 +252,13 @@ msgid "Custom"
 msgstr "Ондоо"
 
 msgid "Custom %s×%s"
-msgstr "Тусгаар"
+msgstr "Тусгаар %s %s"
 
 msgid "Custom color"
 msgstr "Ондоо γнгэ, зγhэн"
 
 msgid "Custom color %d: %s"
-msgstr "Ондоо γнгэ, зγhэн"
+msgstr "Ондоо γнгэ, зγhэн %d %s"
 
 msgid "Cut"
 msgstr "Хайшалха"
@@ -341,7 +341,7 @@ msgid "None"
 msgstr "Үгы"
 
 msgid "Hide %s"
-msgstr "Нюуха"
+msgstr "Нюуха %s"
 
 msgid "High"
 msgstr "Үндэр"
@@ -377,7 +377,7 @@ msgid "Invalid file name"
 msgstr "Буруу Файл Нэрэ"
 
 msgid "Invalid size %s\n"
-msgstr "Буруу Хэмжээ\n"
+msgstr "Буруу Хэмжээ %s\n"
 
 msgid "Italic"
 msgstr "Курсив"
@@ -470,13 +470,13 @@ msgid "Object"
 msgstr "Объект"
 
 msgid "Object: %p (%s)"
-msgstr "Объект"
+msgstr "Объект %p %s"
 
 msgid "Open %s"
-msgstr "Нээхэ"
+msgstr "Нээхэ %s"
 
 msgid "Open '%s'"
-msgstr "Нээхэ"
+msgstr "Нээхэ %s"
 
 msgctxt "OpenType layout"
 msgid "Italics"
@@ -522,7 +522,7 @@ msgid "Other…"
 msgstr "Ондоо"
 
 msgid "Page %u"
-msgstr "Хуудаһан"
+msgstr "Хуудаһан %u"
 
 msgid "Page Setup"
 msgstr "Хуудаһанай параметрнууд"
@@ -555,7 +555,7 @@ msgid "Preparing"
 msgstr "Бэлэдхэл"
 
 msgid "Preparing %d"
-msgstr "Бэлэдхэл"
+msgstr "Бэлэдхэл %d"
 
 msgid "Presentation"
 msgstr "Презентаци"
@@ -579,7 +579,7 @@ msgid "Printer offline"
 msgstr "Принтер оффлайн"
 
 msgid "Printing %d"
-msgstr "Тамга"
+msgstr "Тамга %d"
 
 msgid "Program"
 msgstr "Программа"
@@ -594,7 +594,7 @@ msgid "Question"
 msgstr "Асуудал"
 
 msgid "Quit %s"
-msgstr "Гараха"
+msgstr "Гараха %s"
 
 msgid "Range"
 msgstr "Диапазон"
@@ -695,7 +695,7 @@ msgid "Searching"
 msgstr "Бэдэрэлгэ"
 
 msgid "Searching in %s"
-msgstr "Бэдэрэлгэ соо"
+msgstr "Бэдэрэлгэ соо %s"
 
 msgid "Select Application"
 msgstr "Шэлэхэ хабсаргалта"
@@ -897,7 +897,7 @@ msgstr "Системэ"
 
 msgctxt "input method menu"
 msgid "System (%s)"
-msgstr "Системэ"
+msgstr "Системэ %s"
 
 msgctxt "keyboard label"
 msgid "AudioLowerVolume"
@@ -1036,7 +1036,7 @@ msgstr "Зγγн контейнер"
 
 msgctxt "output-bin"
 msgid "Mailbox %d"
-msgstr "Почтын хайрсаг"
+msgstr "Почтын хайрсаг %d"
 
 msgctxt "output-bin"
 msgid "Middle Bin"

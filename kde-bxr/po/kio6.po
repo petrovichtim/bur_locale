@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kio6\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -13,10 +13,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%1 (Error %2)"
-msgstr "Алдуу"
+msgstr "Алдуу %1 %2"
 
 msgid "%1 (hidden)"
-msgstr "харагдадаггүй"
+msgstr "харагдадаггүй %1"
 
 msgid "&Application"
 msgstr "Хабсаргалта"
@@ -121,7 +121,7 @@ msgstr "Заһабари"
 
 msgctxt "@action:button"
 msgid "Explore in %1"
-msgstr "Хараад абаха соо"
+msgstr "Хараад абаха соо %1"
 
 msgctxt "@action:button Create new file type"
 msgid "Create…"
@@ -241,7 +241,7 @@ msgstr "Мэдэгдээгүй, танигдаагүй хэмжээ"
 
 msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
-msgstr "сооһоо"
+msgstr "сооһоо %1 %2"
 
 msgctxt "@item"
 msgid "Remote"
@@ -390,7 +390,7 @@ msgstr "Тоололго\n"
 msgid ""
 "Calculating... %1 (%2)\n"
 "%3, %4"
-msgstr "Тоололго"
+msgstr "Тоололго %1 %2 %3 %4"
 
 msgid "Can Only View"
 msgstr "Имагта харалга"
@@ -399,7 +399,7 @@ msgid "Can View & Modify"
 msgstr "Харалга болон хубилалга"
 
 msgid "Cannot Initiate the %1 Protocol"
-msgstr "Болохогүй ажалда бэлдэхэ протокол"
+msgstr "Болохогүй ажалда бэлдэхэ протокол %1"
 
 msgid "Cannot Write to Resource"
 msgstr "Болохогүй бэшэжэ абаха соо ресурс"
@@ -441,22 +441,22 @@ msgid "Copy"
 msgstr "Хуулаха"
 
 msgid "Could Not Login: %1"
-msgstr "Болохогүй орохо дээрэ"
+msgstr "Болохогүй орохо дээрэ %1"
 
 msgid "Could Not Unmount Device"
 msgstr "Болохогүй болигохо байгуулга"
 
 msgid "Could not login to %1."
-msgstr "Болохогүй орохо дээрэ"
+msgstr "Болохогүй орохо дээрэ %1"
 
 msgid "Could not read %1."
-msgstr "Болохогүй уншаха"
+msgstr "Болохогүй уншаха %1"
 
 msgid "Could not start process %1."
-msgstr "Болохогүй табиха ябаса"
+msgstr "Болохогүй табиха ябаса %1"
 
 msgid "Could not write to %1."
-msgstr "Болохогүй бэшэжэ абаха соо"
+msgstr "Болохогүй бэшэжэ абаха соо %1"
 
 msgid "Country:"
 msgstr "Орон"
@@ -468,10 +468,10 @@ msgid "Create link to URL"
 msgstr "Байгуулха ярлаг дээрэ хаяг"
 
 msgid "Current Directory: %1"
-msgstr "Урдадаг каталог"
+msgstr "Урдадаг каталог %1"
 
 msgid "Date: %1"
-msgstr "Үдэр"
+msgstr "Үдэр %1"
 
 msgid "Default"
 msgstr "Үгэгдэһэн удха"
@@ -572,7 +572,7 @@ msgid "Information"
 msgstr "Мэдээсэл"
 
 msgid "Invalid URL: %1"
-msgstr "Буруу URL"
+msgstr "Буруу URL %1"
 
 msgctxt "KFile System Bookmarks"
 msgid "Desktop"
@@ -724,7 +724,7 @@ msgid "Size:"
 msgstr "Хэмжээ"
 
 msgid "Size: %1"
-msgstr "Хэмжээ"
+msgstr "Хэмжээ %1"
 
 msgid "Skip"
 msgstr "Алад гараха"
@@ -825,7 +825,7 @@ msgid "Unknown Proxy Host"
 msgstr "Мэдэгдээгүй, танигдаагүй прокси-сервер"
 
 msgid "Unknown host %1"
-msgstr "Мэдэгдээгүй, танигдаагүй зангилаа"
+msgstr "Мэдэгдээгүй, танигдаагүй зангилаа %1"
 
 msgid "Unknown size"
 msgstr "Мэдэгдээгүй, танигдаагүй хэмжээ"
@@ -864,4 +864,4 @@ msgstr "Болохо шэлэхэ имагта нэгэн файл"
 
 msgctxt "request type"
 msgid "upload %1"
-msgstr "дамжуулха"
+msgstr "дамжуулха %1"

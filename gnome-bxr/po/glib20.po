@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: glib20\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -16,10 +16,10 @@ msgid " (invalid encoding)"
 msgstr "буруу код эмхидхэлгэ"
 
 msgid "%s type"
-msgstr "Янза"
+msgstr "Янза %s"
 
 msgid "%s: overwrite “%s”? "
-msgstr "дахин бэшэжэ абаха"
+msgstr "дахин бэшэжэ абаха %s %s"
 
 msgid "ACTION"
 msgstr "Үйлэдэлгэ"
@@ -43,7 +43,7 @@ msgid "COMMAND"
 msgstr "Команда"
 
 msgid "Cannot retrieve attribute %s"
-msgstr "Болохогүй абаха атрибут"
+msgstr "Болохогүй абаха атрибут %s"
 
 msgid "Can’t copy special file"
 msgstr "Болохогүй буулгаха тусхай файл"
@@ -67,10 +67,10 @@ msgid "Emit a signal."
 msgstr "Эльгээхэ сигнал"
 
 msgid "Error setting owner: %s"
-msgstr "Алдуу параметр эзэн"
+msgstr "Алдуу параметр эзэн %s"
 
 msgid "Error: %s\n"
-msgstr "Алдуу\n"
+msgstr "Алдуу %s\n"
 
 msgid "FILE"
 msgstr "Файл"
@@ -97,7 +97,7 @@ msgid "Invalid domain"
 msgstr "Буруу домен"
 
 msgid "Invalid group name: %s"
-msgstr "Буруу баг Нэрэ"
+msgstr "Буруу баг Нэрэ %s"
 
 msgid "LOCATION"
 msgstr "Байрлал"
@@ -166,13 +166,13 @@ msgid "TYPE"
 msgstr "Янза"
 
 msgid "Unable to retrieve property %s.%s"
-msgstr "Болохогүй абаха шанар шэнжэ"
+msgstr "Болохогүй абаха шанар шэнжэ %s %s"
 
 msgid "Unable to set property %s.%s"
-msgstr "Болохогүй байгуулха шанар шэнжэ"
+msgstr "Болохогүй байгуулха шанар шэнжэ %s %s"
 
 msgid "Unknown option %s"
-msgstr "Мэдэгдээгүй, танигдаагүй параметр"
+msgstr "Мэдэгдээгүй, танигдаагүй параметр %s"
 
 msgid "Unknown type"
 msgstr "Мэдэгдээгүй, танигдаагүй түхэл"
@@ -211,16 +211,16 @@ msgid "Oct"
 msgstr "Офис дэлгэлгын түб"
 
 msgid "could not listen: %s"
-msgstr "болохогүй шагнаха"
+msgstr "болохогүй шагнаха %s"
 
 msgid "deprecated"
 msgstr "дурадхагдаагүй"
 
 msgid "display name: %s\n"
-msgstr "харагдаха нэрэ\n"
+msgstr "харагдаха нэрэ %s\n"
 
 msgid "edit name: %s\n"
-msgstr "Заһабари Нэрэ\n"
+msgstr "Заһабари Нэрэ %s\n"
 
 msgctxt "full month name"
 msgid "April"
@@ -305,10 +305,10 @@ msgid "kB"
 msgstr "КБ"
 
 msgid "local path: %s\n"
-msgstr "локальна зам\n"
+msgstr "локальна зам %s\n"
 
 msgid "name: %s\n"
-msgstr "Нэрэ\n"
+msgstr "Нэрэ %s\n"
 
 msgid "nothing to repeat"
 msgstr "юумэн үгы, юушьегүй дахиха"
@@ -317,4 +317,4 @@ msgid "size: "
 msgstr "Хэмжээ"
 
 msgid "type: %s\n"
-msgstr "Янза\n"
+msgstr "Янза %s\n"

@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.desktop\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%1 (primary)"
-msgstr "үндэһэн, гол"
+msgstr "үндэһэн, гол %1"
 
 msgid "&Hibernate"
 msgstr "Гибернацида орохо"
@@ -38,7 +38,7 @@ msgstr "Заhаха"
 
 msgctxt "@action:button accessible only, %1 is widget name"
 msgid "Add %1"
-msgstr "Нэмэхэ"
+msgstr "Нэмэхэ %1"
 
 msgctxt ""
 "@action:button label of button to open a menu that lets you add widgets or "
@@ -52,7 +52,7 @@ msgstr "Тусгаарлаха тэмдэг"
 
 msgctxt "@info:tooltip %1 url"
 msgid "Open website %1"
-msgstr "Нээхэ сайт"
+msgstr "Нээхэ сайт %1"
 
 msgctxt "@item:inlistbox Option to disable floating panels or applets"
 msgid "Disabled"
@@ -150,7 +150,7 @@ msgid "License:"
 msgstr "Гүрэнэй зүбшөөрэл"
 
 msgid "Move to Screen %1"
-msgstr "Һэлгүүлэн табиха дээрэ экран"
+msgstr "Һэлгүүлэн табиха дээрэ экран %1"
 
 msgid "Next track"
 msgstr "Саашань дуунай зам"
@@ -159,7 +159,7 @@ msgid "OK"
 msgstr "ОК"
 
 msgid "Open %1"
-msgstr "Нээхэ"
+msgstr "Нээхэ %1"
 
 msgid "Open configuration page"
 msgstr "Нээхэ конфигураци хуудаһан"
@@ -186,7 +186,7 @@ msgid "Right"
 msgstr "Баруун тээһээ"
 
 msgid "Send an email to %1"
-msgstr "Эльгээхэ бэшэг"
+msgstr "Эльгээхэ бэшэг %1"
 
 msgid "Set Position…"
 msgstr "Байра дулаанаар хандалга"

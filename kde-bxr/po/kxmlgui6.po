@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kxmlgui6\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -46,7 +46,7 @@ msgid "--- separator ---"
 msgstr "тусгаарлаха тэмдэг"
 
 msgid "<Merge %1>"
-msgstr "нэгэдүүлхэ"
+msgstr "нэгэдүүлхэ %1"
 
 msgid "<Merge>"
 msgstr "нэгэдүүлхэ"
@@ -81,7 +81,7 @@ msgstr "Тааралдуулха файлтай холбогшо"
 
 msgctxt "@info:tooltip"
 msgid "Email contributor: %1"
-msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ"
+msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ %1"
 
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
@@ -109,7 +109,7 @@ msgstr "Тухай"
 
 msgctxt "@title:window"
 msgid "About %1"
-msgstr "Тухай"
+msgstr "Тухай %1"
 
 msgctxt "@title:window"
 msgid "Change Text"
@@ -154,7 +154,7 @@ msgid "Icon Size"
 msgstr "Тэмдэгхэн Хэмжээ"
 
 msgid "License: %1"
-msgstr "Гүрэнэй зүбшөөрэл"
+msgstr "Гүрэнэй зүбшөөрэл %1"
 
 msgctxt "Linux packaging format"
 msgid "Snap"
@@ -196,7 +196,7 @@ msgstr "Болюулха"
 
 msgctxt "Version version-number"
 msgid "Version %1"
-msgstr "Верси"
+msgstr "Верси %1"
 
 msgid "Version:"
 msgstr "Верси"

@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: konsole\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -166,7 +166,7 @@ msgstr "Зүбшөөрхэ хулгана ябасые мүрдэлгэ"
 
 msgctxt "@item:inmenu The user's name and host they are connected to via ssh"
 msgid "%1 on %2"
-msgstr "дээрэ"
+msgstr "дээрэ %1 %2"
 
 msgctxt "@item:intable The session index"
 msgid "Number"
@@ -399,8 +399,11 @@ msgstr "Байгуулха шэнэ хажуу дүрсэ"
 msgid "Crop"
 msgstr "Отолхо"
 
+msgid "Current Directory (Long): %D"
+msgstr "Урдадаг каталог дүүрэн зам %D"
+
 msgid "Current Directory (Short): %d"
-msgstr "Урдадаг каталог тэдыгээр"
+msgstr "Урдадаг каталог тэдыгээр %d"
 
 msgid "Cursor"
 msgstr "Курсор"
@@ -467,7 +470,7 @@ msgid "Help"
 msgstr "Туһаламжа"
 
 msgid "Host: %1"
-msgstr "Мэдээсэлэй эшэ үндэһэн компьютер"
+msgstr "Мэдээсэлэй эшэ үндэһэн компьютер %1"
 
 msgid "I&nitial directory:"
 msgstr "Эхин каталог"
@@ -509,7 +512,7 @@ msgstr "Хэзээшье"
 
 msgctxt "New profile name, %1 is a number"
 msgid "Profile %1"
-msgstr "Хажуу дүрсэ"
+msgstr "Хажуу дүрсэ %1"
 
 msgid "Next Profile"
 msgstr "Удаадахи хажуу дүрсэ"
@@ -636,7 +639,7 @@ msgid "Size:"
 msgstr "Хэмжээ"
 
 msgid "Size: %1 x %2"
-msgstr "Хэмжээ"
+msgstr "Хэмжээ %1 %2"
 
 msgid "Split View"
 msgstr "Хубааха сонхо"
@@ -676,7 +679,7 @@ msgid "Update"
 msgstr "Шэнэлхэ"
 
 msgid "User Name: %u"
-msgstr "Хэрэглэгшын нэрэ"
+msgstr "Хэрэглэгшын нэрэ %u"
 
 msgid "Username"
 msgstr "Хэрэглэгшын нэрэ"

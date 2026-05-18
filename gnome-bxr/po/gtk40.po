@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gtk40\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -13,10 +13,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%s for %s %p"
-msgstr "тула"
+msgstr "тула %s %s %p"
 
 msgid "%s job #%d"
-msgstr "даабари"
+msgstr "даабари %s %d"
 
 msgid "(None)"
 msgstr "үгы"
@@ -25,7 +25,7 @@ msgid "About"
 msgstr "Тухай"
 
 msgid "About %s"
-msgstr "Тухай"
+msgstr "Тухай %s"
 
 msgctxt "Accelerator"
 msgid "Disabled"
@@ -123,13 +123,13 @@ msgid "Calendar"
 msgstr "Литэ"
 
 msgid "Cannot provide contents as %s"
-msgstr "Болохогүй үгэхэ, барюулха ...соохи юумэн абаашаха"
+msgstr "Болохогүй үгэхэ, барюулха ...соохи юумэн абаашаха %s"
 
 msgid "Can’t load file: %s\n"
-msgstr "Болохогүй татажа абаха файл\n"
+msgstr "Болохогүй татажа абаха файл %s\n"
 
 msgid "Can’t save file %s: %s\n"
-msgstr "Болохогүй хадагалха файл\n"
+msgstr "Болохогүй хадагалха файл %s %s\n"
 
 msgid "Child object"
 msgstr "Дид объект"
@@ -186,7 +186,7 @@ msgid "Yellow"
 msgstr "Шара"
 
 msgid "Color: %s"
-msgstr "Γнгэ, зγhэн"
+msgstr "Γнгэ, зγhэн %s"
 
 msgid "Column:"
 msgstr "Столбец"
@@ -219,10 +219,10 @@ msgid "Cursor Theme"
 msgstr "Курсор темэ"
 
 msgid "Custom %s×%s"
-msgstr "Тусгаар"
+msgstr "Тусгаар %s %s"
 
 msgid "Custom color %d: %s"
-msgstr "Ондоо γнгэ, зγhэн"
+msgstr "Ондоо γнгэ, зγhэн %d %s"
 
 msgid "Customize"
 msgstr "Өөртөө тааралдуулха"
@@ -293,7 +293,7 @@ msgid "Environment"
 msgstr "Тойролго"
 
 msgid "Error at %s: %s\n"
-msgstr "Алдуу соо\n"
+msgstr "Алдуу соо %s %s\n"
 
 msgid "Expand"
 msgstr "Дэлгээхэ"
@@ -384,7 +384,7 @@ msgid "Theme"
 msgstr "Темэ"
 
 msgid "Hide %s"
-msgstr "Нюуха"
+msgstr "Нюуха %s"
 
 msgid "Hide Text"
 msgstr "Нюуха текст"
@@ -420,7 +420,7 @@ msgid "Invalid file name"
 msgstr "Буруу Файл Нэрэ"
 
 msgid "Invalid size %s\n"
-msgstr "Буруу Хэмжээ\n"
+msgstr "Буруу Хэмжээ %s\n"
 
 msgid "Job"
 msgstr "Даабари"
@@ -530,7 +530,7 @@ msgid "Object Path"
 msgstr "Объект зам"
 
 msgid "Open %s"
-msgstr "Нээхэ"
+msgstr "Нээхэ %s"
 
 msgctxt "OpenType layout"
 msgid "Italics"
@@ -581,7 +581,7 @@ msgid "PATH…"
 msgstr "Зам"
 
 msgid "Page %u"
-msgstr "Хуудаһан"
+msgstr "Хуудаһан %u"
 
 msgid "Page Setup"
 msgstr "Хуудаһанай параметрнууд"
@@ -632,7 +632,7 @@ msgid "Preparing"
 msgstr "Бэлэдхэл"
 
 msgid "Preparing %d"
-msgstr "Бэлэдхэл"
+msgstr "Бэлэдхэл %d"
 
 msgid "Presentation"
 msgstr "Презентаци"
@@ -681,7 +681,7 @@ msgid "Printer offline"
 msgstr "Принтер оффлайн"
 
 msgid "Printing %d"
-msgstr "Тамга"
+msgstr "Тамга %d"
 
 msgid "Program"
 msgstr "Программа"
@@ -693,7 +693,7 @@ msgid "Property"
 msgstr "Шэнжэ"
 
 msgid "Quit %s"
-msgstr "Гараха"
+msgstr "Гараха %s"
 
 msgid "Range"
 msgstr "Диапазон"
@@ -708,7 +708,7 @@ msgid "Refresh action state"
 msgstr "Шэнэлхэ үйлэдэлгэ байдал"
 
 msgid "Remove %s"
-msgstr "Арилгаха"
+msgstr "Арилгаха %s"
 
 msgid "Remove server"
 msgstr "Арилгаха сервер"
@@ -771,7 +771,7 @@ msgid "Searching"
 msgstr "Бэдэрэлгэ"
 
 msgid "Searching in %s"
-msgstr "Бэдэрэлгэ соо"
+msgstr "Бэдэрэлгэ соо %s"
 
 msgid "Search…"
 msgstr "Бэдэрэлгэ"
@@ -885,7 +885,7 @@ msgid "Type:"
 msgstr "Янза"
 
 msgid "Unable to create temporary file: %s\n"
-msgstr "Болохогүй байгуулха caг зуурын файл\n"
+msgstr "Болохогүй байгуулха caг зуурын файл %s\n"
 
 msgid "Undo"
 msgstr "Болюулха"
@@ -1386,7 +1386,7 @@ msgstr "Зγγн контейнер"
 
 msgctxt "output-bin"
 msgid "Mailbox %d"
-msgstr "Почтын хайрсаг"
+msgstr "Почтын хайрсаг %d"
 
 msgctxt "output-bin"
 msgid "My Mailbox"

@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kwin\n"
-"POT-Creation-Date: 2026-05-18 05:13\n"
-"PO-Revision-Date: 2026-05-18 05:13\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
 "Last-Translator: Buryat Translation Team\n"
 "Language-Team: Buryat\n"
 "Language: bxr\n"
@@ -46,7 +46,7 @@ msgstr "Нэмэхэ виртуальна Ажалай шэрээ"
 
 msgctxt "@action:button Terminate app"
 msgid "&Terminate %1"
-msgstr "Дγγргэхэ"
+msgstr "Дγγргэхэ %1"
 
 msgctxt "@action:button Wait for frozen app to maybe respond again"
 msgid "&Wait Longer"
@@ -62,7 +62,7 @@ msgstr "Буулгаха"
 
 msgctxt "@info"
 msgid "Host name: %1"
-msgstr "Мэдээсэлэй эшэ үндэһэн компьютер Нэрэ"
+msgstr "Мэдээсэлэй эшэ үндэһэн компьютер Нэрэ %1"
 
 msgctxt "@info:tooltip as in: 'close this window'"
 msgid "Close window"
@@ -72,7 +72,7 @@ msgctxt ""
 "@item:inmenu List of all Screens to send a window to. First argument is a "
 "number, second the output identifier. E.g. Screen 1 (HDMI1)"
 msgid "Screen &%1 (%2)"
-msgstr "Экран"
+msgstr "Экран %1 %2"
 
 msgctxt "@item:inmenu never hide cursor on inactivity"
 msgid "Never"
@@ -205,7 +205,7 @@ msgid "Desktop"
 msgstr "Ажалай шэрээ"
 
 msgid "Desktop %1"
-msgstr "Ажалай шэрээ"
+msgstr "Ажалай шэрээ %1"
 
 msgid "Desktop file name"
 msgstr "Ажалай шэрээ Файл Нэрэ"
@@ -332,13 +332,13 @@ msgid "Move Window to Previous Screen"
 msgstr "Һэлгүүлэн табиха сонхо дээрэ урдахи экран"
 
 msgid "Move Window to Screen %1"
-msgstr "Һэлгүүлэн табиха сонхо дээрэ экран"
+msgstr "Һэлгүүлэн табиха сонхо дээрэ экран %1"
 
 msgid "Move Window to the Center"
 msgstr "Һэлгүүлэн табиха сонхо соо центр"
 
 msgid "Move to %1"
-msgstr "Һэлгүүлэн табиха дээрэ"
+msgstr "Һэлгүүлэн табиха дээрэ %1"
 
 msgid "Move to &Screen"
 msgstr "Һэлгүүлэн табиха дээрэ экран"
@@ -537,7 +537,7 @@ msgid "Window title"
 msgstr "Сонхын гаршагай панель"
 
 msgid "Window to Desktop %1"
-msgstr "Һэлгүүлэн табиха сонхо дээрэ хγдэлмэришэн стол"
+msgstr "Һэлгүүлэн табиха сонхо дээрэ хγдэлмэришэн стол %1"
 
 msgid "caption"
 msgstr "статьягай гаршаг"
