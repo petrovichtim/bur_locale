@@ -10,11 +10,11 @@ burdic.lite@gmail.com.
 | Дата | Проект | Что сделано | Состояние |
 |---|---|---|---|
 | 2026-12-07 | glibc | баг [35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122) «New locale: bua_RU (Buriat, Russian Federation)», локаль во вложении 17352 | подан; патч отправлен в libc-alpha 2026-12-07: [письмо в архиве](https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html); ждём рецензии (ответы придут на burdic.lite@gmail.com) |
-| 2026-12-07 | Qt | баг [QTBUG-153057](https://bugreports.qt.io/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | подан |
+| 2026-12-07 | Qt | баг [QTBUG-153057](https://bugreports.qt.io/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | подан; 2026-12-07 разобран сотрудником Qt, приоритет P2: Important |
 | 2026-12-07 | CLDR | форма «Request a CLDR Survey Tool Account» отправлена координатором | ждём ответа на burdic.lite@gmail.com |
 | 2026-12-07 | GNOME | заявка [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) «New language/team request: Buriat (bua)» | подана; метку «Language teams» ставят координаторы. Нужен merge request с одним полностью переведённым модулем (`bua.po`) |
-| 2026-12-07 | Xfce | письмо «New language: Buriat (bua)» в рассылку xfce-i18n@xfce.org | отправлено; может ждать модерации. Правила требуют также представиться в Matrix `#xfce-translation:matrix.org` |
-| 2026-12-07 | LXQt | просьба добавить язык отправлена через форму translate.lxqt-project.org/contact/ | ждём ответа на burdic.lite@gmail.com |
+| 2026-12-07 | Xfce | письмо «New language: Buriat (bua)» в рассылку xfce-i18n@xfce.org | первое письмо отклонено (не подписчик); адрес подписан на рассылку, письмо отправлено повторно 2026-12-07 22:40. Правила требуют также представиться в Matrix `#xfce-translation:matrix.org` |
+| 2026-12-07 | LXQt | просьба добавить язык отправлена через форму translate.lxqt-project.org/contact/ | ответ 2026-12-07 (standreas): добавить язык в их Weblate сейчас некому (нужно обновлять сервер). Единственный путь — прямые PR в репозитории LXQt с файлами `*.ts` и `*.yaml`; Qt Linguist язык тоже пока не знает (зависит от QTBUG-153057) |
 
 ## Патч для glibc
 
