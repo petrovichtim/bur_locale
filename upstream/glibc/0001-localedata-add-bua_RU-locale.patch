@@ -1,0 +1,246 @@
+From ebdb70f1ed69b44b03ccfc4b34061978e9181fe6 Mon Sep 17 00:00:00 2001
+From: Vladimir Timofeev <burdic.lite@gmail.com>
+Date: Mon, 7 Dec 2026 19:56:28 +0800
+Subject: [PATCH] localedata: add bua_RU locale
+
+Add a locale for the Buriat language (ISO 639-2/639-3 "bua", Cyrillic
+script) as used in the Russian Federation.  "bua" is already present in
+locale/iso-639.def.
+
+Data sources:
+- Unicode CLDR 49, common/main/bua.xml: day and month names, date
+  patterns, names of the language and of the territory;
+- Microsoft Buryat Style Guide: first day of the week, number and
+  currency formats, abbreviated month names (CLDR has none yet),
+  alphabet.
+
+LC_CTYPE, LC_NUMERIC, LC_MONETARY, LC_PAPER, LC_TELEPHONE,
+LC_MEASUREMENT and LC_NAME are copied from ru_RU.  The Buriat alphabet
+order is already the default in iso14651_t1, so LC_COLLATE only copies
+it.
+
+Resolves: BZ # 35122
+
+Signed-off-by: Vladimir Timofeev <burdic.lite@gmail.com>
+---
+ localedata/SUPPORTED      |   1 +
+ localedata/locales/bua_RU | 195 ++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 196 insertions(+)
+ create mode 100644 localedata/locales/bua_RU
+
+diff --git a/localedata/SUPPORTED b/localedata/SUPPORTED
+index 739b767..6f815ca 100644
+--- a/localedata/SUPPORTED
++++ b/localedata/SUPPORTED
+@@ -78,6 +78,7 @@ brh_PK/UTF-8 \
+ brx_IN/UTF-8 \
+ bs_BA.UTF-8/UTF-8 \
+ bs_BA/ISO-8859-2 \
++bua_RU/UTF-8 \
+ byn_ER/UTF-8 \
+ C.UTF-8/UTF-8 \
+ ca_AD.UTF-8/UTF-8 \
+diff --git a/localedata/locales/bua_RU b/localedata/locales/bua_RU
+new file mode 100644
+index 0000000..a63926d
+--- /dev/null
++++ b/localedata/locales/bua_RU
+@@ -0,0 +1,195 @@
++comment_char %
++escape_char /
++
++% This file is part of the GNU C Library and contains locale data.
++% The Free Software Foundation does not claim any copyright interest
++% in the locale data contained in this file.  The foregoing does not
++% affect the license of the GNU C Library as a whole.  It does not
++% exempt you from the conditions of the license if your use would
++% otherwise be governed by that license.
++
++% Buriat locale for the Russian Federation
++% Source: Buriat localization project (bur_locale)
++% Address: https://gitverse.ru/petrovichtim/bur_locale
++% Contact: Vladimir Timofeev
++% Email: burdic.lite@gmail.com
++% Language: bua
++% Territory: RU
++% Revision: 1.0
++% Date: 2026-12-07
++% Users: general
++%
++% Sources of the data:
++% - Unicode CLDR 49, common/main/bua.xml (day and month names, date
++%   patterns, names of the language and of the territory);
++% - Microsoft Buryat Style Guide (first day of the week, number and
++%   currency formats, abbreviated month names, alphabet and sorting).
++
++LC_IDENTIFICATION
++title      "Buriat locale for Russian Federation"
++source     "Buriat localization project"
++address    "https:////gitverse.ru//petrovichtim//bur_locale"
++contact    "Vladimir Timofeev"
++email      "burdic.lite@gmail.com"
++tel        ""
++fax        ""
++language   "Buriat"
++territory  "Russian Federation"
++revision   "1.0"
++date       "2026-12-07"
++
++category "i18n:2012";LC_IDENTIFICATION
++category "i18n:2012";LC_CTYPE
++category "i18n:2012";LC_COLLATE
++category "i18n:2012";LC_TIME
++category "i18n:2012";LC_NUMERIC
++category "i18n:2012";LC_MONETARY
++category "i18n:2012";LC_MESSAGES
++category "i18n:2012";LC_PAPER
++category "i18n:2012";LC_MEASUREMENT
++category "i18n:2012";LC_NAME
++category "i18n:2012";LC_ADDRESS
++category "i18n:2012";LC_TELEPHONE
++END LC_IDENTIFICATION
++
++LC_CTYPE
++copy "ru_RU"
++END LC_CTYPE
++
++LC_COLLATE
++% There are no collation rules for Buriat in CLDR.
++%
++% The Buriat alphabet is the Russian alphabet with three additional
++% letters:
++%
++% А Б В Г Д Е Ё Ж З И Й К Л М Н О Ө П Р С Т У Ү Ф Х Һ Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
++%
++% Ө after О, Ү after У and Һ after Х is already the default order in
++% iso14651_t1_common, no reordering is needed.
++copy "iso14651_t1"
++END LC_COLLATE
++
++LC_MONETARY
++copy "ru_RU"
++END LC_MONETARY
++
++LC_NUMERIC
++copy "ru_RU"
++END LC_NUMERIC
++
++LC_TIME
++% abday - The abbreviations for the week days (CLDR, narrow form):
++% - Ни, Да, Ми, Һа, Пү, Ба, Би
++abday       "Ни";"Да";/
++            "Ми";"Һа";/
++            "Пү";"Ба";/
++            "Би"
++
++% day - The full names of the week days (CLDR):
++% - нима, дабаа, мигмар, һарба, пүрбэ, баасан, бимба
++day         "нима";/
++            "дабаа";/
++            "мигмар";/
++            "һарба";/
++            "пүрбэ";/
++            "баасан";/
++            "бимба"
++
++% abmon - The abbreviations for the months.
++% CLDR 49 has no abbreviated month names for Buriat; the abbreviations
++% recommended by the Microsoft Buryat Style Guide are used:
++% - янв, фев, мар, апр, май, июн, июл, авг, сен, окт, ноя, дек
++abmon       "янв";"фев";/
++            "мар";"апр";/
++            "май";"июн";/
++            "июл";"авг";/
++            "сен";"окт";/
++            "ноя";"дек"
++
++% mon - The full names of the months (CLDR):
++% - нэгэдүгээр һара, хоёрдугаар һара, гурбадугаар һара,
++%   дүрбэдүгээр һара, табадугаар һара, зургадугаар һара,
++%   долодугаар һара, наймадугаар һара, юһэдүгээр һара,
++%   арбадугаар һара, арбан нэгэдүгээр һара, арбан хоёрдугаар һара
++mon         "нэгэдүгээр һара";/
++            "хоёрдугаар һара";/
++            "гурбадугаар һара";/
++            "дүрбэдүгээр һара";/
++            "табадугаар һара";/
++            "зургадугаар һара";/
++            "долодугаар һара";/
++            "наймадугаар һара";/
++            "юһэдүгээр һара";/
++            "арбадугаар һара";/
++            "арбан нэгэдүгээр һара";/
++            "арбан хоёрдугаар һара"
++
++% Appropriate date and time representation (%c):
++% "2026 оной 12 һарын 7, Да 14:05:09"
++d_t_fmt     "%Y оной %m һарын %-d, %a %T"
++
++% Appropriate date representation (%x): "07.12.2026"
++d_fmt       "%d.%m.%Y"
++
++% Appropriate time representation (%X): "14:05:09"
++t_fmt       "%T"
++
++% The 12-hour clock is not used.
++am_pm       "";""
++t_fmt_ampm  ""
++
++% Appropriate date representation (date(1)):
++% "2026 оной 12 һарын 7, Да 14:05:09 +08"
++date_fmt    "%Y оной %m һарын %-d, %a %T %Z"
++
++week 7;19971130;1
++first_weekday 2
++first_workday 2
++END LC_TIME
++
++LC_MESSAGES
++% тиимэ - yes, үгы - no
++yesexpr "^[+1yYтТ]"
++noexpr  "^[-0nNүҮ]"
++yesstr  "тиимэ"
++nostr   "үгы"
++END LC_MESSAGES
++
++LC_PAPER
++copy "ru_RU"
++END LC_PAPER
++
++LC_TELEPHONE
++copy "ru_RU"
++END LC_TELEPHONE
++
++LC_MEASUREMENT
++copy "ru_RU"
++END LC_MEASUREMENT
++
++LC_NAME
++copy "ru_RU"
++END LC_NAME
++
++LC_ADDRESS
++postal_fmt    "%f%N%a%N%d%N%b%N%s %h %e %r%N%z %T%N%c%N"
++
++% Ород Улас (CLDR)
++country_name  "Ород Улас"
++
++% буряад (CLDR)
++lang_name     "буряад"
++
++% UN Geneve 1949:68 Distinguishing signs of vehicles in international traffic
++country_car   "RUS"
++
++% ISO 639 language abbreviations: 639-1 (none), 639-2/T, 639-2/B
++lang_ab       ""
++lang_term     "bua"
++lang_lib      "bua"
++
++% ISO 3166 country number and 2 and 3 letter abbreviations
++country_ab2   "RU"
++country_ab3   "RUS"
++country_num   643
++END LC_ADDRESS
+-- 
+2.56.1
+

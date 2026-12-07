@@ -9,12 +9,32 @@ burdic.lite@gmail.com.
 
 | Дата | Проект | Что сделано | Состояние |
 |---|---|---|---|
-| 2026-12-07 | glibc | аккаунт Sourceware Bugzilla создан (ответил Mark Wielaard) | нужно задать пароль через «Forgot Password», затем завести баг с локалью |
+| 2026-12-07 | glibc | баг [35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122) «New locale: bua_RU (Buriat, Russian Federation)», локаль во вложении 17352 | подан; следующий шаг — патч в libc-alpha@sourceware.org со ссылкой на баг |
 | 2026-12-07 | Qt | баг [QTBUG-153057](https://bugreports.qt.io/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | подан |
 | 2026-12-07 | CLDR | форма «Request a CLDR Survey Tool Account» отправлена координатором | ждём ответа на burdic.lite@gmail.com |
 | 2026-12-07 | GNOME | заявка [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) «New language/team request: Buriat (bua)» | подана; метку «Language teams» ставят координаторы. Нужен merge request с одним полностью переведённым модулем (`bua.po`) |
 | 2026-12-07 | Xfce | письмо «New language: Buriat (bua)» в рассылку xfce-i18n@xfce.org | отправлено; может ждать модерации. Правила требуют также представиться в Matrix `#xfce-translation:matrix.org` |
-| 2026-12-07 | LXQt | форма на translate.lxqt-project.org/contact/ заполнена | ждёт отправки координатором (проверка от ботов) |
+| 2026-12-07 | LXQt | просьба добавить язык отправлена через форму translate.lxqt-project.org/contact/ | ждём ответа на burdic.lite@gmail.com |
+
+## Патч для glibc
+
+Готовый патч: [`upstream/glibc/0001-localedata-add-bua_RU-locale.patch`](../upstream/glibc/0001-localedata-add-bua_RU-locale.patch)
+— новый файл `localedata/locales/bua_RU` и строка `bua_RU/UTF-8` в
+`localedata/SUPPORTED`, собран на `master` sourceware от 2026-12-07, подписан
+`Signed-off-by`, ссылается на баг 35122.
+
+Отправлять только через `git send-email` (веб-почта переносит длинные строки и
+портит патч):
+
+```bash
+git send-email --to=libc-alpha@sourceware.org --smtp-server=smtp.gmail.com --smtp-server-port=587 --smtp-encryption=tls --smtp-user=burdic.lite@gmail.com upstream/glibc/0001-localedata-add-bua_RU-locale.patch
+```
+
+Пароль — пароль приложения Google (https://myaccount.google.com/apppasswords),
+обычный пароль Gmail не подойдёт. После отправки патч появится на
+https://patchwork.sourceware.org/project/glibc/list/ .
+
+При изменении `locale/bua_RU` патч нужно пересобрать.
 
 ## Код языка: `bua`, а не `bxr`
 
