@@ -1,0 +1,80 @@
+From feb60149fe54a4a3f59ecc4cda8f5d4183645912 Mon Sep 17 00:00:00 2001
+From: Vladimir Timofeev <burdic.lite@gmail.com>
+Date: Mon, 7 Dec 2026 23:11:30 +0800
+Subject: [PATCH] symbols/ru: add Buriat layout
+
+Buriat (ISO 639 code bua) is written in Cyrillic and uses the Russian
+alphabet plus three letters: U+04AF/U+04AE, U+04E9/U+04E8 and
+U+04BB/U+04BA. There was no layout that provides them.
+
+Add the variant ru(bua): the Russian (winkeys) layout with the three
+additional letters on the third level of the visually closest keys
+(u, o, ha), the same positions the Yakut layout uses for them.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Signed-off-by: Vladimir Timofeev <burdic.lite@gmail.com>
+---
+ changes/layouts/+add-buriat.feature.md |  1 +
+ rules/base.xml                         |  9 +++++++++
+ symbols/ru                             | 17 +++++++++++++++++
+ 3 files changed, 27 insertions(+)
+ create mode 100644 changes/layouts/+add-buriat.feature.md
+
+diff --git a/changes/layouts/+add-buriat.feature.md b/changes/layouts/+add-buriat.feature.md
+new file mode 100644
+index 0000000..2888e2f
+--- /dev/null
++++ b/changes/layouts/+add-buriat.feature.md
+@@ -0,0 +1 @@
++Added the Buriat layout `ru(bua)`: Russian with the letters ү, ө and һ on the third level.
+diff --git a/rules/base.xml b/rules/base.xml
+index a97089a..0dba1aa 100644
+--- a/rules/base.xml
++++ b/rules/base.xml
+@@ -6111,6 +6111,15 @@
+             </languageList>
+           </configItem>
+         </variant>
++        <variant>
++          <configItem>
++            <name>bua</name>
++            <description>Buriat</description>
++            <languageList>
++              <iso639Id>bua</iso639Id>
++            </languageList>
++          </configItem>
++        </variant>
+       </variantList>
+     </layout>
+     <layout>
+diff --git a/symbols/ru b/symbols/ru
+index f45d162..8ece386 100644
+--- a/symbols/ru
++++ b/symbols/ru
+@@ -427,6 +427,23 @@ xkb_symbols "sah" {
+ };
+ 
+ 
++// Buriat language layout.
++// Russian (winkeys) plus the three additional Buriat letters on level 3:
++// AltGr+u -> U+04AF/U+04AE, AltGr+o -> U+04E9/U+04E8, AltGr+ha -> U+04BB/U+04BA.
++// 2026 Vladimir Timofeev <burdic.lite@gmail.com>
++partial alphanumeric_keys
++xkb_symbols "bua" {
++
++    include "ru(winkeys)"
++    name[Group1]= "Buriat";
++
++    key <AD03> { [  Cyrillic_u,   Cyrillic_U,   Cyrillic_u_straight,  Cyrillic_U_straight  ] };
++    key <AD11> { [  Cyrillic_ha,  Cyrillic_HA,  Cyrillic_shha,        Cyrillic_SHHA        ] };
++    key <AC07> { [  Cyrillic_o,   Cyrillic_O,   Cyrillic_o_bar,       Cyrillic_O_bar       ] };
++
++    include "level3(ralt_switch)"
++};
++
+ //Kalmyk language layout
+ //based on the Kalmyk language layout: http://soft.oyrat.org/
+ //Nikolay Korneev <halmg@oyrat.org>
+-- 
+2.56.1
+
