@@ -2,7 +2,19 @@
 
 Контакты проверены 7 декабря 2026 года по официальным страницам проектов.
 Всё пишется по-английски. Тексты заявок ниже — черновики: перед отправкой
-подставьте имя координатора и ссылки на созданные баги.
+подставьте ссылки на созданные баги. Координатор — Vladimir Timofeev,
+burdic.lite@gmail.com.
+
+## Статус заявок
+
+| Дата | Проект | Что сделано | Состояние |
+|---|---|---|---|
+| 2026-12-07 | glibc | аккаунт Sourceware Bugzilla создан (ответил Mark Wielaard) | нужно задать пароль через «Forgot Password», затем завести баг с локалью |
+| 2026-12-07 | Qt | баг [QTBUG-153057](https://bugreports.qt.io/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | подан |
+| 2026-12-07 | CLDR | форма «Request a CLDR Survey Tool Account» отправлена координатором | ждём ответа на burdic.lite@gmail.com |
+| 2026-12-07 | GNOME | заявка [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) «New language/team request: Buriat (bua)» | подана; метку «Language teams» ставят координаторы. Нужен merge request с одним полностью переведённым модулем (`bua.po`) |
+| 2026-12-07 | Xfce | письмо «New language: Buriat (bua)» в рассылку xfce-i18n@xfce.org | отправлено; может ждать модерации. Правила требуют также представиться в Matrix `#xfce-translation:matrix.org` |
+| 2026-12-07 | LXQt | форма на translate.lxqt-project.org/contact/ заполнена | ждёт отправки координатором (проверка от ботов) |
 
 ## Код языка: `bua`, а не `bxr`
 
@@ -61,7 +73,7 @@
 > abbreviated month and day names, plural rules, collation, more display names.
 >
 > Could you create a Survey Tool vetter account for the Buriat locale?
-> Name: <имя>, e-mail: <адрес>.
+> Name: Vladimir Timofeev, e-mail: burdic.lite@gmail.com.
 >
 > Project: https://gitverse.ru/petrovichtim/bur_locale
 >
@@ -164,7 +176,7 @@
 > Hello,
 >
 > We would like to start a KDE translation team for Buriat (bua, Cyrillic,
-> Russia). Coordinator: <имя> <адрес>.
+> Russia). Coordinator: Vladimir Timofeev <burdic.lite@gmail.com>.
 >
 > - glibc locale bua_RU: <ссылка на баг sourceware>
 > - CLDR: bua is present since CLDR 48
@@ -191,7 +203,7 @@
 > - Locale: bua_RU (glibc request: <ссылка>)
 > - Script: Cyrillic
 > - Plural forms: nplurals=1; plural=0; (CLDR: "other" only)
-> - Coordinator: <имя>, Damned Lies account: <логин>
+> - Coordinator: Vladimir Timofeev <burdic.lite@gmail.com>, Damned Lies account: <логин>
 >
 > We already have partial translations of gtk, glib and core modules.
 

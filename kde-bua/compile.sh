@@ -18,6 +18,8 @@ mkdir -p "$MO_DIR"
 for po in "$PO_DIR"/*.po; do
     name=$(basename "$po" .po)
     [ "$name" = "kde-bua-master" ] && continue
+    # Каталоги для upstream (desktop/json/xml и Qt .ts) в .mo не нужны
+    case "$name" in *._*_|*_qt|kde6_xml_mimetypes) continue ;; esac
     echo "  -> $name.mo"
     msgfmt "$po" -o "$MO_DIR/$name.mo"
 done

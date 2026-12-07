@@ -132,7 +132,8 @@ def process_po(path, check, report):
             e.msgstr = new
     meta = dict(po.metadata)
     po.metadata["Language"] = "bua"
-    po.metadata["Language-Team"] = "Buriat <help.atools@gmail.com>"
+    po.metadata["Language-Team"] = "Buriat <burdic.lite@gmail.com>"
+    po.metadata["Last-Translator"] = "Vladimir Timofeev <burdic.lite@gmail.com>"
     po.metadata["Plural-Forms"] = PLURAL_FORMS
     if dict(po.metadata) != meta:
         changed += 1

@@ -2,221 +2,1190 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kxmlgui6\n"
-"POT-Creation-Date: 2026-05-18 23:16\n"
-"PO-Revision-Date: 2026-05-18 23:16\n"
-"Last-Translator: Buryat Translation Team\n"
-"Language-Team: Buriat <help.atools@gmail.com>\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-03 00:58+0000\n"
+"PO-Revision-Date: 2026-12-07 18:39+0800\n"
+"Last-Translator: Vladimir Timofeev <burdic.lite@gmail.com>\n"
+"Language-Team: Buriat <burdic.lite@gmail.com>\n"
 "Language: bua\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgid "&Bookmarks"
-msgstr "&Тэмдэгнүүд"
-
-msgid "&Edit"
-msgstr "&Заһабари"
-
-msgid "&File"
-msgstr "&Файл"
-
-msgid "&Game"
-msgstr "&Наадан"
-
-msgid "&Go"
-msgstr "&Шэглэн ошолго"
-
-msgid "&Help"
-msgstr "&Туһаламжа"
-
-msgid "&Settings"
-msgstr "&Тааралдуулга"
-
-msgid "&Toolbar:"
-msgstr "&Зэбсэгүүдэй панель:"
-
-msgid "&Tools"
-msgstr "&Зэбсэгүүд"
-
-msgid "&View"
-msgstr "&Үзүүлгэ"
-
-msgid "--- separator ---"
-msgstr "тусгаарлаха тэмдэг"
-
-msgid "<Merge %1>"
-msgstr "<Нэгэдүүлхэ %1>"
-
-msgid "<Merge>"
-msgstr "<Нэгэдүүлхэ>"
-
-msgctxt "@action:button"
-msgid "Change &Icon…"
-msgstr "&Хубилгаха тэмдэгхэн…"
-
-msgctxt "@action:button"
-msgid "Change Te&xt…"
-msgstr "&Хубилгаха текст…"
-
-msgctxt "@action:button"
-msgid "Delete"
-msgstr "Усадхаха"
-
-msgctxt "@action:button"
-msgid "New…"
-msgstr "Шэнэ…"
-
-msgctxt "@action:button"
-msgid "Remove"
-msgstr "Арилгаха"
-
-msgctxt "@action:button Send an email to a contributor"
-msgid "Email contributor"
-msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ"
-
-msgctxt "@action:inmenu"
-msgid "Configure Shortcut…"
-msgstr "Тааралдуулха файлтай холбогшо…"
-
-msgctxt "@info:tooltip"
-msgid "Email contributor: %1"
-msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ %1"
-
-msgctxt "@item:inmenu Icon size"
-msgid "Default"
-msgstr "Үгэгдэһэн удха"
-
-msgctxt "@option:radio"
-msgid "Default:"
-msgstr "Үгэгдэһэн удха:"
-
-msgctxt "@title:menu"
-msgid "Toolbar Settings"
-msgstr "Зэбсэгүүдэй панель Тааралдуулга"
-
-msgctxt "@title:menu Game move"
-msgid "&Move"
-msgstr "&Шэлжүүлхэ"
-
-msgctxt "@title:tab"
-msgid "About"
-msgstr "Тухай"
-
-msgctxt "@title:tab About KDE"
-msgid "&About"
-msgstr "&Тухай"
-
+#: kaboutapplicationdialog.cpp:59 kaboutplugindialog.cpp:65
+#, kde-format
 msgctxt "@title:window"
 msgid "About %1"
 msgstr "Тухай %1"
 
+#: kaboutapplicationdialog.cpp:78 kaboutplugindialog.cpp:84
+#, kde-format
+msgctxt "@title:tab"
+msgid "About"
+msgstr "Тухай"
+
+#: kaboutapplicationdialog.cpp:84
+#, kde-format
+msgctxt "@title:tab"
+msgid "Components"
+msgstr "Гэшүүд"
+
+#: kaboutapplicationdialog.cpp:94 kaboutplugindialog.cpp:92
+#, kde-format
+msgctxt "@title:tab"
+msgid "Author"
+msgid_plural "Authors"
+msgstr[0] "Зохёогшод"
+
+#: kaboutapplicationdialog.cpp:101 kaboutplugindialog.cpp:99
+#, kde-format
+msgctxt "@title:tab"
+msgid "Thanks To"
+msgstr "Баяр хүргэлгэ"
+
+#: kaboutapplicationdialog.cpp:108 kaboutplugindialog.cpp:105
+#, kde-format
+msgctxt "@title:tab"
+msgid "Translation"
+msgstr "Оршуулга"
+
+#: kaboutkdedialog_p.cpp:31
+#, kde-format
 msgctxt "@title:window"
-msgid "Change Text"
-msgstr "Хубилгаха текст"
+msgid "About KDE"
+msgstr "KDE тухай"
 
-msgctxt "@title:window"
-msgid "Configure Language"
-msgstr "Тааралдуулха хэлэн"
+#: kaboutkdedialog_p.cpp:34
+#, kde-format
+msgid "<html><font size=\"5\">KDE</font><br />Be Free!</html>"
+msgstr "<html><font size=\"5\">KDE</font><br />Эрхэ сүлөөтэй бай!</html>"
 
-msgctxt "@title:window"
-msgid "Shortcut conflict"
-msgstr "Файлтай холбогшо зүрилдөөн"
+#: kaboutkdedialog_p.cpp:45
+#, kde-format
+msgid "<html><b>KDE</b> is a world-wide community of software engineers, artists, writers, translators and creators who are committed to <a href=\"%1\">Free Software</a> development. KDE produces the Plasma desktop environment, hundreds of applications, and the many software libraries that support them.<br /><br />KDE is a cooperative enterprise: no single entity controls its direction or products. Instead, we work together to achieve the common goal of building the world's finest Free Software. Everyone is welcome to <a href=\"%2\">join and contribute</a> to KDE, including you.<br /><br />Visit <a href=\"%3\">%3</a> for more information about the KDE community and the software we produce.</html>"
+msgstr "<html><b>KDE</b> хадаа <a href=\"%1\">эрхэ сүлөөтэй программна хангамжа</a> хүгжөөхэ хэрэгтэ өөһэдыгөө зорюулһан программистнууд, уран зураашад, зохёолшод, оршуулагшад болон бүтээгшэдэй бүхэдэлхэйн бүлгэм юм. KDE хадаа Plasma ажалай орон, хэдэн зуун хабсаргалта болон тэдэниие дэмжэдэг олон программна библиотекэнүүдые бүтээдэг.<br /><br />KDE хадаа хамтын хэрэг юм: тэрэнэй шэглэлые гү, али бүтээлнүүдые ямаршье ганса эмхи хинадаггүй. Харин бидэ дэлхэй дээрэхи эгээл һайн эрхэ сүлөөтэй программна хангамжа бүтээхэ гэһэн хамтын зорилгодо хүрэхын тула суг хүдэлнэбди. Хүн бүхэн, тэрэ тоодо та, KDE-дэ <a href=\"%2\">нэгэдэжэ, хубитаяа оруулха</a> аргатай.<br /><br />KDE бүлгэм болон манай бүтээдэг программна хангамжа тухай үшөө дэлгэрэнгы мэдээсэл абахын тула <a href=\"%3\">%3</a> сайтда орогты.</html>"
 
-msgid "Action"
-msgstr "Үйлэдэлгэ"
+#: kaboutkdedialog_p.cpp:66
+#, kde-format
+msgid "<html>Software can always be improved, and the KDE team is ready to do so. However, you - the user - must tell us when something does not work as expected or could be done better.<br /><br />KDE has a bug tracking system. Visit <a href=\"%1\">%1</a> or use the \"Report Bug...\" dialog from the \"Help\" menu to report bugs.<br /><br />If you have a suggestion for improvement then you are welcome to use the bug tracking system to register your wish. Make sure you use the severity called \"Wishlist\".</html>"
+msgstr "<html>Программна хангамжые хододоо һайжаруулжа болохо, KDE-гэй баг тэрэниие хэхэдэ бэлэн. Гэбэшье та — хэрэглэгшэ — ямар нэгэ юумэн хүлеэгдэһэн ёһоор хүдэлнэгүй гү, али үшөө һайнаар хэгдэжэ болохо байгаа һаа, бидэндэ мэдээсэхэ ёһотойт.<br /><br />KDE алдуунуудые мүрдэдэг системэтэй. Алдуунууд тухай мэдээсэхын тула <a href=\"%1\">%1</a> сайтда орогты гү, али \"Туһаламжа\" менюгэй \"Алдуу тухай мэдээсэхэ...\" диалог хэрэглэгты.<br /><br />Хэрбээ һайжаруулха дурадхалтай байбал, хүсэлөө бүридхэхын тула алдуунуудые мүрдэдэг системые хэрэглэжэ болоно. \"Wishlist\" гэһэн бэрхэтэй байдалай хэмжээ илгахаяа бү мартагты.</html>"
 
-msgid "Action Name"
-msgstr "Үйлэдэлгэ Нэрэ"
+#: kaboutkdedialog_p.cpp:85
+#, kde-format
+msgid "<html>You do not have to be a software developer to be a member of the KDE team. You can join the language teams that translate program interfaces. You can provide graphics, themes, sounds, and improved documentation. You decide!<br /><br />Visit <a href=\"%1\">%1</a> for information on some projects in which you can participate.<br /><br />If you need more information or documentation, then a visit to <a href=\"%2\">%2</a> will provide you with what you need.</html>"
+msgstr "<html>KDE-гэй багай хабаадагша болохын тула заатагүй программна хангамжа зохёогшо байха хэрэггүй. Та программануудай интерфейсые оршуулдаг хэлэнэй багуудта нэгэдэжэ болохот. Та зураг, темэ, абяа болон һайжаруулһан хүтэлбэри бэлдэжэ болохот. Өөрөө шиидэгты!<br /><br />Танай хабаадажа болохо зарим проектнүүд тухай мэдээсэлые <a href=\"%1\">%1</a> сайтда харагты.<br /><br />Хэрбээ танда үшөө мэдээсэл гү, али хүтэлбэри хэрэгтэй байбал, <a href=\"%2\">%2</a> сайтда хэрэгтэй юумэеэ олохот.</html>"
 
-msgid "Application: "
-msgstr "Хабсаргалта:"
+#: kaboutkdedialog_p.cpp:108
+#, kde-format
+msgid "<html>KDE software is and will always be available free of charge, however creating it is not free.<br /><br />To support development the KDE community has formed the KDE e.V., a non-profit organization legally founded in Germany. KDE e.V. represents the KDE community in legal and financial matters. See <a href=\"%1\">%1</a> for information on KDE e.V.<br /><br />KDE benefits from many kinds of contributions, including financial. We use the funds to reimburse members and others for expenses they incur when contributing. Further funds are used for legal support and organizing conferences and meetings. <br /> <br />We would like to encourage you to support our efforts with a financial donation, using one of the ways described at <a href=\"%2\">%2</a>.<br /><br />Thank you very much in advance for your support.</html>"
+msgstr "<html>KDE-гэй программна хангамжа түлбэригүй байна, хододоо түлбэригүй байха, гэбэшье тэрэниие бүтээлгэ түлбэригүй бэшэ.<br /><br />Хүгжэлтые дэмжэхын тула KDE бүлгэм Германида хуулиин ёһоор байгуулагдаһан олзын бэшэ эмхи — KDE e.V. байгуулаа. KDE e.V. хуулиин болон мүнгэн сангай асуудалнуудаар KDE бүлгэмые түлөөлдэг. KDE e.V. тухай мэдээсэлые <a href=\"%1\">%1</a> сайтда харагты.<br /><br />KDE-дэ олон янзын туһаламжа, тэрэ тоодо мүнгэнэй туһаламжа, аша туһатай. Бидэ энэ мүнгые хабаадагшадай болон бусадай хубитаяа оруулхадаа гаргаһан гаргашые бусаахада хэрэглэнэбди. Үлэһэн мүнгэн хуулиин дэмжэлтэдэ, конференци болон уулзалгануудые эмхидхэхэдэ хэрэглэгдэнэ. <br /> <br /><a href=\"%2\">%2</a> хуудаһанда бэшэгдэһэн аргануудай нэгээр мүнгэн хандиб оруулжа, манай оролдолгые дэмжэхыетнай уринабди.<br /><br />Дэмжэһэндэтнай урид баяр хүргэнэбди.</html>"
 
-msgid "Change Icon"
-msgstr "Хубилгаха тэмдэгхэн"
+#: kaboutkdedialog_p.cpp:128
+#, kde-format
+msgctxt "@title:tab About KDE"
+msgid "&About"
+msgstr "&Тухай"
 
-msgid "Description"
-msgstr "Найруулан бэшэлгэ"
+#: kaboutkdedialog_p.cpp:129
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Report Bugs or Wishes"
+msgstr "&Алдуунууд гү, али хүсэлнүүд тухай мэдээсэхэ"
 
-msgid "Filter"
-msgstr "Фильтр"
+#: kaboutkdedialog_p.cpp:130
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Join KDE"
+msgstr "&KDE-дэ нэгэдэхэ"
 
-msgid "Find Action…"
-msgstr "Бэдэрхэ үйлэдэлгэ…"
+#: kaboutkdedialog_p.cpp:131
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Support KDE"
+msgstr "&KDE дэмжэхэ"
 
-msgid "Global"
-msgstr "Глобальна"
-
-msgid "Global:"
-msgstr "Глобальна:"
-
-msgid "Icon Size"
-msgstr "Тэмдэгхэн Хэмжээ"
-
-msgid "License: %1"
-msgstr "Гүрэнэй зүбшөөрэл %1"
-
-msgctxt "Linux packaging format"
-msgid "Snap"
-msgstr "Торгохо"
-
-msgid "Mouse Button Gesture"
-msgstr "Хулгана тобшо зангаһан тэмдэг"
-
-msgid "Mouse Shape Gesture"
-msgstr "Хулгана фигура зангаһан тэмдэг"
-
-msgid "New Text"
-msgstr "Шэнэ текст"
-
-msgid "OS:"
-msgstr "Үйлэдэлгын системэ:"
-
-msgid "Old Text"
-msgstr "Үтэлһэн текст"
-
-msgid "Primary language:"
-msgstr "Үндэһэн, гол хэлэн:"
-
-msgid "Redo"
-msgstr "Дахин хэхэ"
-
-msgid "Reset"
-msgstr "Абажа хаяха"
-
-msgid "Shortcut"
-msgstr "Файлтай холбогшо"
-
-msgctxt "Toolbar orientation"
-msgid "Orientation"
-msgstr "Тааруулжа хараалалга"
-
-msgid "Undo"
-msgstr "Болюулха"
-
+#: kabstractaboutdialog_p.cpp:47
+#, kde-format
 msgctxt "Version version-number"
 msgid "Version %1"
 msgstr "Верси %1"
 
+#: kabstractaboutdialog_p.cpp:91
+#, kde-format
+msgid "License: %1"
+msgstr "Гүрэнэй зүбшөөрэл %1"
+
+#: kabstractaboutdialog_p.cpp:118
+#, kde-format
+msgctxt "@info Platform name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kabstractaboutdialog_p.cpp:123
+#, kde-format
+msgid "KDE Frameworks"
+msgstr "KDE Frameworks"
+
+#: kabstractaboutdialog_p.cpp:124
+#, kde-format
+msgctxt "@info"
+msgid "Collection of libraries created by the KDE Community to extend Qt."
+msgstr "Qt үргэдхэхын тула KDE бүлгэмэй бүтээһэн библиотекэнүүдэй суглуулбари."
+
+#: kabstractaboutdialog_p.cpp:128
+#, kde-format
+msgid "Qt"
+msgstr "Qt"
+
+#: kabstractaboutdialog_p.cpp:129
+#, kde-format
+msgctxt "@info"
+msgid "Cross-platform application development framework."
+msgstr "Олон платформын хабсаргалтануудые зохёохо фреймворк."
+
+#: kabstractaboutdialog_p.cpp:130
+#, kde-format
+msgid "Using %1 and built against %2"
+msgstr "%1 хэрэглэгдэнэ, %2 дээрэ суглуулагдаһан"
+
+#: kabstractaboutdialog_p.cpp:136
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: kabstractaboutdialog_p.cpp:139
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Snap"
+msgstr "Торгохо"
+
+#: kabstractaboutdialog_p.cpp:142
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "AppImage"
+msgstr "AppImage"
+
+#: kabstractaboutdialog_p.cpp:145
+#, kde-format
+msgctxt "@info"
+msgid "Distribution method."
+msgstr "Тараалгын арга."
+
+#: kabstractaboutdialog_p.cpp:148
+#, kde-format
+msgctxt "@info"
+msgid "Underlying platform."
+msgstr "Үндэһэн платформо."
+
+#: kabstractaboutdialog_p.cpp:176
+#, kde-format
+msgctxt "@action:button"
+msgid "Visit component's homepage"
+msgstr "Гэшүүнэй гэрэй хуудаһанда орохо"
+
+#: kabstractaboutdialog_p.cpp:177
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Visit components's homepage\n"
+"%1"
+msgstr ""
+"Гэшүүнэй гэрэй хуудаһанда орохо\n"
+"%1"
+
+#: kabstractaboutdialog_p.cpp:199
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy to Clipboard"
+msgstr "Һэлгүүлгын буфер руу буулгаха"
+
+#: kabstractaboutdialog_p.cpp:259
+#, kde-format
+msgctxt "@action:button"
+msgid "Visit author's homepage"
+msgstr "Зохёогшын гэрэй хуудаһанда орохо"
+
+#: kabstractaboutdialog_p.cpp:260
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Visit author's homepage\n"
+"%1"
+msgstr ""
+"Зохёогшын гэрэй хуудаһанда орохо\n"
+"%1"
+
+#: kabstractaboutdialog_p.cpp:274
+#, kde-format
+msgctxt "@action:button Send an email to a contributor"
+msgid "Email contributor"
+msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ"
+
+#: kabstractaboutdialog_p.cpp:275
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Email contributor: %1"
+msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ %1"
+
+#: kabstractaboutdialog_p.cpp:314
+#, kde-format
+msgctxt "Reference to website"
+msgid "Please use %1 to report bugs.<br/>If you have questions or need help, please visit %2.<br/>"
+msgstr "Алдуунууд тухай мэдээсэхын тула %1 хэрэглэгты.<br/>Хэрбээ асуудалтай гү, али туһаламжа хэрэгтэй байбал, %2 сайтда орогты.<br/>"
+
+#: kabstractaboutdialog_p.cpp:324
+#, kde-format
+msgctxt "Reference to email address"
+msgid "Please report bugs to %1.\n"
+msgstr "Алдуунууд тухай %1 хаягаар мэдээсэгты.\n"
+
+#: kactionconflictdetector_p.h:37
+#, kde-format
+msgid ""
+"The key sequence '%1' is ambiguous. Use 'Configure Keyboard Shortcuts'\n"
+"from the 'Settings' menu to solve the ambiguity.\n"
+"No action will be triggered."
+msgstr ""
+"'%1' клавишануудай удаа дараалал хоёр удхатай. Энэ хоёр удхые усадхахын тула\n"
+"'Тааралдуулга' менюгэй 'Клавишануудай хурдан холболдолгонуудые тааралдуулха' зүйл хэрэглэгты.\n"
+"Ямаршье үйлэдэлгэ гүйсэдхэгдэхэгүй."
+
+#: kactionconflictdetector_p.h:41
+#, kde-format
+msgctxt "@title:window"
+msgid "Ambiguous shortcut detected"
+msgstr "Хоёр удхатай клавишануудай хурдан холболдолго олдоо"
+
+#: kbugreport.cpp:68
+#, kde-format
+msgctxt "@title:window"
+msgid "Submit Bug Report"
+msgstr "Алдуу тухай отчёт эльгээхэ"
+
+#: kbugreport.cpp:90
+#, kde-format
+msgid "Submit Bug Report"
+msgstr "Алдуу тухай отчёт эльгээхэ"
+
+#: kbugreport.cpp:102
+#, kde-format
+msgid "The application for which you wish to submit a bug report - if incorrect, please use the Report Bug menu item of the correct application"
+msgstr "Алдуу тухай отчёт эльгээхэ гэһэн хабсаргалта — хэрбээ буруу байбал, зүб хабсаргалтын «Алдуу тухай мэдээсэхэ» менюгэй зүйл хэрэглэгты"
+
+#: kbugreport.cpp:103
+#, kde-format
+msgid "Application: "
+msgstr "Хабсаргалта:"
+
+#: kbugreport.cpp:113
+#, kde-format
+msgid "The version of this application - please make sure that no newer version is available before sending a bug report"
+msgstr "Энэ хабсаргалтын верси — алдуу тухай отчёт эльгээхын урда үлүү шэнэ верси үгы гэжэ шалгагты"
+
+#: kbugreport.cpp:114
+#, kde-format
 msgid "Version:"
 msgstr "Верси:"
 
+#: kbugreport.cpp:119
+#, kde-format
+msgid "no version set (programmer error)"
+msgstr "верси заагдаагүй (программистын алдуу)"
+
+#: kbugreport.cpp:123
+#, kde-format
+msgctxt "%1 is the program version, %2 is the kde framework version"
+msgid "%1 with KDE Frameworks %2"
+msgstr "%1, KDE Frameworks %2"
+
+#: kbugreport.cpp:131
+#, kde-format
+msgid "OS:"
+msgstr "Үйлэдэлгын системэ:"
+
+#: kbugreport.cpp:136
+#, kde-format
+msgctxt "%1 is the operating system name, e.g. 'Windows 10', %2 is the CPU architecture, e.g. 'x86_64'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kbugreport.cpp:143
+#, kde-format
+msgctxt "%1 is the operating system name, e.g. 'Fedora Linux', %2 is the operating system version, e.g. '35', %3 is the CPU architecture, e.g. 'x86_64'"
+msgid "%1 %2 (%3)"
+msgstr "%1 %2 (%3)"
+
+#: kbugreport.cpp:149
+#, kde-format
+msgctxt "%1 is the operating system name, e.g. 'Fedora Linux', %2 is the CPU architecture, e.g. 'x86_64'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kbugreport.cpp:163
+#, kde-format
+msgid "<qt>To submit a bug report, click on the button below. This will open a web browser window on <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> where you will find a form to fill in. The information displayed above will be transferred to that server.</qt>"
+msgstr "<qt>Алдуу тухай отчёт эльгээхын тула доохи тобшо дарагты. Веб-браузерэй сонхо соо <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> хаяг нээгдэхэ, тэндэ дүүргэхэ маяг олохот. Дээрэ харуулагдаһан мэдээсэл тэрэ сервер руу дамжуулагдаха.</qt>"
+
+#: kbugreport.cpp:169
+#, kde-format
+msgid "<qt>To submit a bug report, click on the button below. This will open a web browser window on <a href=\"%1\">%2</a>.</qt>"
+msgstr "<qt>Алдуу тухай отчёт эльгээхын тула доохи тобшо дарагты. Веб-браузерэй сонхо соо <a href=\"%1\">%2</a> хаяг нээгдэхэ.</qt>"
+
+#: kbugreport.cpp:186
+#, kde-format
+msgctxt "@action:button"
+msgid "&Launch Bug Report Wizard"
+msgstr "&Алдуу тухай отчёдой мастерые ябуулха"
+
+#: kbugreport.cpp:188
+#, kde-format
+msgctxt "@action:button"
+msgid "&Submit Bug Report"
+msgstr "&Алдуу тухай отчёт эльгээхэ"
+
+#: kcheckaccelerators.cpp:121
+#, kde-format
+msgctxt "@title:window"
+msgid "Dr. Klash' Accelerator Diagnosis"
+msgstr "Dr. Klash-ай акселераторнуудай шалгалта"
+
+#: kcheckaccelerators.cpp:128
+#, kde-format
+msgctxt "@option:check"
+msgid "Disable automatic checking"
+msgstr "Автомат шалгалтые унтарааха"
+
+#: kcheckaccelerators.cpp:174
+#, kde-format
+msgid "<h2>Accelerators changed</h2>"
+msgstr "<h2>Акселераторнууд хубилгагдаа</h2>"
+
+#: kcheckaccelerators.cpp:178 kcheckaccelerators.cpp:182
+#, kde-format
+msgid "Old Text"
+msgstr "Үтэлһэн текст"
+
+#: kcheckaccelerators.cpp:178 kcheckaccelerators.cpp:187
+#, kde-format
+msgid "New Text"
+msgstr "Шэнэ текст"
+
+#: kcheckaccelerators.cpp:182
+#, kde-format
+msgid "<h2>Accelerators removed</h2>"
+msgstr "<h2>Акселераторнууд усадхагдаа</h2>"
+
+#: kcheckaccelerators.cpp:186
+#, kde-format
+msgid "<h2>Accelerators added (just for your info)</h2>"
+msgstr "<h2>Акселераторнууд нэмэгдээ (мэдээсэлэй түлөө)</h2>"
+
+#: kedittoolbar.cpp:353
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Text"
+msgstr "Хубилгаха текст"
+
+#: kedittoolbar.cpp:363
+#, kde-format
+msgid "Icon te&xt:"
+msgstr "&Тэмдэгхэнэй текст:"
+
+#: kedittoolbar.cpp:368
+#, kde-format
+msgctxt "@option:check"
+msgid "&Hide text when toolbar shows text alongside icons"
+msgstr "&Зэбсэгүүдэй панель тэмдэгхэнүүдэй хажууда текст харуулхада текстые нюуха"
+
+#: kedittoolbar.cpp:621
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Toolbars"
+msgstr "Зэбсэгүүдэй панельнуудые тааралдуулга"
+
+#: kedittoolbar.cpp:684
+#, kde-format
+msgid "Do you really want to reset all toolbars of this application to their default? The changes will be applied immediately."
+msgstr "Энэ хабсаргалтын бүхы зэбсэгүүдэй панельнуудые үгэгдэһэн байдалда үнэхөөрөө бусааха гээ гүт? Хубилалганууд тэрэ дары ажаллуулагдаха."
+
+#: kedittoolbar.cpp:685
+#, kde-format
+msgid "Reset Toolbars"
+msgstr "Зэбсэгүүдэй панельнуудые анхан байдалда бусааха"
+
+#: kedittoolbar.cpp:686
+#, kde-format
+msgid "Reset"
+msgstr "Абажа хаяха"
+
+#: kedittoolbar.cpp:1007
+#, kde-format
+msgid "&Toolbar:"
+msgstr "&Зэбсэгүүдэй панель:"
+
+#. i18n("&New"), this);
+#. new_toolbar->setPixmap(BarIcon("document-new", KIconLoader::SizeSmall));
+#. new_toolbar->setEnabled(false); // disabled until implemented
+#. QPushButton *del_toolbar = new QPushButton(i18n("&Delete"), this);
+#. del_toolbar->setPixmap(BarIcon("edit-delete", KIconLoader::SizeSmall));
+#. del_toolbar->setEnabled(false); // disabled until implemented
+#. our list of inactive actions
+#: kedittoolbar.cpp:1023
+#, kde-format
+msgid "A&vailable actions:"
+msgstr "&Бэлэн байгаа үйлэдэлгэнүүд:"
+
+#: kedittoolbar.cpp:1044 kedittoolbar.cpp:1069
+#, kde-format
+msgid "Filter"
+msgstr "Фильтр"
+
+#: kedittoolbar.cpp:1047
+#, kde-format
+msgid "Curr&ent actions:"
+msgstr "&Мүнөөнэй үйлэдэлгэнүүд:"
+
+#: kedittoolbar.cpp:1072
+#, kde-format
+msgctxt "@action:button"
+msgid "Change &Icon…"
+msgstr "&Хубилгаха тэмдэгхэн…"
+
+#: kedittoolbar.cpp:1081
+#, kde-format
+msgctxt "@action:button"
+msgid "Change Te&xt…"
+msgstr "&Хубилгаха текст…"
+
+#: kedittoolbar.cpp:1223
+#, kde-format
+msgid "--- separator ---"
+msgstr "тусгаарлаха тэмдэг"
+
+#: kedittoolbar.cpp:1224
+#, kde-format
+msgid "--- expanding spacer ---"
+msgstr "--- үргэдхэгдэдэг забһар ---"
+
+#: kedittoolbar.cpp:1246
+#, kde-format
+msgctxt "@item:intable Action name in toolbar editor"
+msgid "%1"
+msgstr "%1"
+
+#: kedittoolbar.cpp:1274
+#, kde-format
+msgid "This element will be replaced with all the elements of an embedded component."
+msgstr "Энэ элемент оруулагдаһан гэшүүнэй бүхы элементнүүдээр һэлгүүлэгдэхэ."
+
+#: kedittoolbar.cpp:1276
+#, kde-format
+msgid "<Merge>"
+msgstr "<Нэгэдүүлхэ>"
+
+#: kedittoolbar.cpp:1278
+#, kde-format
+msgid "<Merge %1>"
+msgstr "<Нэгэдүүлхэ %1>"
+
+#: kedittoolbar.cpp:1288
+#, kde-format
+msgid "This is a dynamic list of actions. You can move it, but if you remove it you will not be able to re-add it."
+msgstr "Энэ хадаа үйлэдэлгэнүүдэй динамическа жагсаалта. Та тэрэниие зөөжэ болохот, харин һалгаабал, дахин нэмэжэ шадахагүйт."
+
+#: kedittoolbar.cpp:1289
+#, kde-format
+msgid "ActionList: %1"
+msgstr "Үйлэдэлгэнүүдэй жагсаалта: %1"
+
+#: kedittoolbar.cpp:1390 kedittoolbar.cpp:1415
+#, kde-format
+msgctxt "@label Action tooltip in toolbar editor, below the action list"
+msgid "%1"
+msgstr "%1"
+
+#: kedittoolbar.cpp:1643
+#, kde-format
+msgid "Change Icon"
+msgstr "Хубилгаха тэмдэгхэн"
+
+#. i18n: ectx: Menu (help)
+#: khelpmenu.cpp:172 ui_standards.rc:179
+#, kde-format
+msgid "&Help"
+msgstr "&Туһаламжа"
+
+#: kkeysequencewidget.cpp:147
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Click on the button, then enter the shortcut like you would in the program.\n"
+"Example for Ctrl+A: hold the Ctrl key and press A."
+msgstr ""
+"Тобшо дараад, программа соо хэдэг шэнгеэр клавишануудай хурдан холболдолго оруулагты.\n"
+"Ctrl+A-гай жэшээ: Ctrl клавиша дараад барижа байгаад, A дарагты."
+
+#: kkeysequencewidget.cpp:151
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear"
+msgstr "Арилгаха"
+
+#: kkeysequencewidget.cpp:170
+#, kde-format
+msgctxt "%1 is the number of conflicts"
+msgid "Shortcut Conflict"
+msgid_plural "Shortcut Conflicts"
+msgstr[0] "Клавишануудай хурдан холболдолгонуудай зүрилдөөн"
+
+#: kkeysequencewidget.cpp:174
+#, kde-format
+msgid "Shortcut '%1' for action '%2'\n"
+msgstr "'%2' үйлэдэлгын '%1' клавишануудай хурдан холболдолго\n"
+
+#: kkeysequencewidget.cpp:179
+#, kde-format
+msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
+msgid ""
+"The \"%2\" shortcut is ambiguous with the following shortcut.\n"
+"Do you want to assign an empty shortcut to this action?\n"
+"%3"
+msgid_plural ""
+"The \"%2\" shortcut is ambiguous with the following shortcuts.\n"
+"Do you want to assign an empty shortcut to these actions?\n"
+"%3"
+msgstr[0] ""
+"\"%2\" клавишануудай хурдан холболдолго доро үгэгдэһэн холболдолгонуудтай зүрилдэнэ.\n"
+"Эдэ үйлэдэлгэнүүдтэ хооһон клавишануудай хурдан холболдолго томилхо гү?\n"
+"%3"
+
+#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296 kkeysequencewidget.cpp:358
+#, kde-format
+msgctxt "@action:button"
+msgid "Reassign"
+msgstr "Дахин томилхо"
+
+#: kkeysequencewidget.cpp:194
+#, kde-format
+msgctxt "@title:window"
+msgid "Shortcut conflict"
+msgstr "Файлтай холбогшо зүрилдөөн"
+
+#: kkeysequencewidget.cpp:196
+#, kde-format
+msgid "<qt>The '%1' key combination is already used by the <b>%2</b> action.<br>Please select a different one.</qt>"
+msgstr "<qt>'%1' клавишануудые тохёолдуулга <b>%2</b> үйлэдэлгөөр хэдыннэ хэрэглэгдэнэ.<br>Ондоо тохёолдуулга илгагты.</qt>"
+
+#: kkeysequencewidget.cpp:276
+#, kde-format
+msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
+msgstr "'%2' хабсаргалтын '%3' үйлэдэлгын '%1' клавишануудай хурдан холболдолго\n"
+
+#: kkeysequencewidget.cpp:285
+#, kde-format
+msgctxt "%1 is the number of conflicts (hidden), %2 is the key sequence of the shortcut that is problematic"
+msgid "The shortcut '%2' conflicts with the following key combination:\n"
+msgid_plural "The shortcut '%2' conflicts with the following key combinations:\n"
+msgstr[0] "'%2' клавишануудай хурдан холболдолго иимэ клавишануудые тохёолдуулгануудтай зүрилдэнэ:\n"
+
+#: kkeysequencewidget.cpp:292
+#, kde-format
+msgctxt "%1 is the number of shortcuts with which there is a conflict"
+msgid "Conflict with Registered Global Shortcut"
+msgid_plural "Conflict with Registered Global Shortcuts"
+msgstr[0] "Бүридхэгдэһэн глобальна клавишануудай хурдан холболдолгонуудтай зүрилдөөн"
+
+#: kkeysequencewidget.cpp:305
+#, kde-format
+msgid "Reserved Shortcut"
+msgstr "Нөөсэлэгдэһэн клавишануудай хурдан холболдолго"
+
+#: kkeysequencewidget.cpp:307
+#, kde-format
+msgid ""
+"The F12 key is reserved on Windows, so cannot be used for a global shortcut.\n"
+"Please choose another one."
+msgstr ""
+"Windows дээрэ F12 клавиша нөөсэлэгдэнхэй, тиимэһээ тэрэниие глобальна клавишануудай хурдан холболдолгодо хэрэглэжэ болохогүй.\n"
+"Ондоо нэгые шэлэгты."
+
+#: kkeysequencewidget.cpp:350
+#, kde-format
+msgctxt "@title:window"
+msgid "Conflict with Standard Application Shortcut"
+msgstr "Хабсаргалтын стандартна клавишануудай хурдан холболдолготой зүрилдөөн"
+
+#: kkeysequencewidget.cpp:352
+#, kde-format
+msgid ""
+"The '%1' key combination is also used for the standard action \"%2\" that some applications use.\n"
+"Do you really want to use it as a global shortcut as well?"
+msgstr ""
+"'%1' клавишануудые тохёолдуулга зарим хабсаргалтануудай хэрэглэдэг \"%2\" стандартна үйлэдэлгэдэ баһа хэрэглэгдэнэ.\n"
+"Тэрэниие үнэхөөрөө глобальна клавишануудай хурдан холболдолго болгожо баһа хэрэглэхэ гээ гүт?"
+
+#: kkeysequencewidget.cpp:396
+#, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "Мэнэ һаяхан"
 
-msgctxt "toolbar position string"
-msgid "Bottom"
-msgstr "Доро"
+#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#, kde-format
+msgctxt "No shortcut defined"
+msgid "None"
+msgstr "Үгы"
 
+#: klicensedialog_p.cpp:33
+#, kde-format
+msgctxt "@title:window"
+msgid "License Agreement"
+msgstr "Лицензиин хэлсээн"
+
+#: kmainwindow.cpp:263
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Буряад оршуулгын бүлгэм"
+
+#: kmainwindow.cpp:264
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "burdic.lite@gmail.com"
+
+#: kmenumenuhandler_p.cpp:37
+#, kde-format
+msgid "Add to Toolbar"
+msgstr "Зэбсэгүүдэй панельда нэмэхэ"
+
+#: kmenumenuhandler_p.cpp:224
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Shortcut…"
+msgstr "Тааралдуулха файлтай холбогшо…"
+
+#: kshortcuteditwidget.cpp:58
+#, kde-format
+msgctxt "@option:radio"
+msgid "Default:"
+msgstr "Үгэгдэһэн удха:"
+
+#: kshortcuteditwidget.cpp:65
+#, kde-format
+msgctxt "@option:radio"
+msgid "Custom:"
+msgstr "Ондоо:"
+
+#: kshortcutschemeseditor.cpp:32
+#, kde-format
+msgctxt "@title:group"
+msgid "Shortcut Schemes"
+msgstr "Клавишануудай хурдан холболдолгонуудай схемэнүүд"
+
+#: kshortcutschemeseditor.cpp:37
+#, kde-format
+msgid "Current scheme:"
+msgstr "Мүнөөнэй схемэ:"
+
+#: kshortcutschemeseditor.cpp:47
+#, kde-format
+msgctxt "@action:button"
+msgid "New…"
+msgstr "Шэнэ…"
+
+#: kshortcutschemeseditor.cpp:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Усадхаха"
+
+#: kshortcutschemeseditor.cpp:53
+#, kde-format
+msgctxt "@action:button"
+msgid "More Actions"
+msgstr "Нэмэри үйлэдэлгэнүүд"
+
+#: kshortcutschemeseditor.cpp:58
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save shortcuts to scheme"
+msgstr "Клавишануудай хурдан холболдолгонуудые схемэдэ хадагалха"
+
+#: kshortcutschemeseditor.cpp:62
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export Scheme…"
+msgstr "Схемэ экспортлохо…"
+
+#: kshortcutschemeseditor.cpp:66
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import Scheme…"
+msgstr "Схемэ импортлохо…"
+
+#: kshortcutschemeseditor.cpp:115
+#, kde-format
+msgctxt "@title:window"
+msgid "Name for New Scheme"
+msgstr "Шэнэ схемын нэрэ"
+
+#: kshortcutschemeseditor.cpp:115
+#, kde-format
+msgid "Name for new scheme:"
+msgstr "Шэнэ схемын нэрэ:"
+
+#: kshortcutschemeseditor.cpp:115
+#, kde-format
+msgid "New Scheme"
+msgstr "Шэнэ схемэ"
+
+#: kshortcutschemeseditor.cpp:121
+#, kde-format
+msgid "A scheme with this name already exists."
+msgstr "Иимэ нэрэтэй схемэ хэдыннэ бии."
+
+#: kshortcutschemeseditor.cpp:151
+#, kde-format
+msgid ""
+"Do you really want to delete the scheme %1?\n"
+"Note that this will not remove any system wide shortcut schemes."
+msgstr ""
+"%1 схемые үнэхөөрөө усадхаха гээ гүт?\n"
+"Иигэхэдэ бүхы системын клавишануудай хурдан холболдолгонуудай схемэнүүд һалгагдахагүй гэжэ анхарагты."
+
+#: kshortcutschemeseditor.cpp:187
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Shortcuts"
+msgstr "Клавишануудай хурдан холболдолгонуудые экспортлолго"
+
+#: kshortcutschemeseditor.cpp:187 kshortcutschemeseditor.cpp:202
+#, kde-format
+msgid "Shortcuts (*.shortcuts)"
+msgstr "Клавишануудай хурдан холболдолгонууд (*.shortcuts)"
+
+#: kshortcutschemeseditor.cpp:202
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Shortcuts"
+msgstr "Клавишануудай хурдан холболдолгонуудые импортлолго"
+
+#: kshortcutschemeseditor.cpp:213
+#, kde-format
+msgid "Shortcut scheme successfully saved."
+msgstr "Клавишануудай хурдан холболдолгонуудай схемэ амжалтатай хадагалагдаа."
+
+#: kshortcutschemeseditor.cpp:216
+#, kde-format
+msgid "Error saving the shortcut scheme."
+msgstr "Клавишануудай хурдан холболдолгонуудай схемэ хадагалхада алдуу гараа."
+
+#: kshortcutsdialog.cpp:70
+#, kde-format
+msgid "The current shortcut scheme is modified. Save before switching to the new one?"
+msgstr "Мүнөөнэй клавишануудай хурдан холболдолгонуудай схемэ хубилгагдаа. Шэнэ схемэдэ шэлжэхын урда хадагалха гү?"
+
+#: kshortcutsdialog.cpp:124
+#, kde-format
+msgid "Manage &Schemes"
+msgstr "&Схемэнүүдые хүтэлхэ"
+
+#: kshortcutsdialog.cpp:151
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Keyboard Shortcuts"
+msgstr "Клавишануудай хурдан холболдолгонуудые тааралдуулга"
+
+#. i18n: ectx: property (whatsThis), widget (KTreeWidgetSearchLineWidget, searchFilter)
+#: kshortcutsdialog.ui:16
+#, kde-format
+msgid "Search interactively for shortcut names (e.g. Copy) or combination of keys (e.g. Ctrl+C) by typing them here."
+msgstr "Клавишануудай хурдан холболдолгонуудай нэрэнүүдые (жэшээнь, Буулгаха) гү, али клавишануудые тохёолдуулгануудые (жэшээнь, Ctrl+C) эндэ барлажа, интерактивнаар бэдэрэгты."
+
+#. i18n: ectx: property (whatsThis), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:23
+#, kde-format
+msgid "Here you can see a list of key bindings, i.e. associations between actions (e.g. 'Copy') shown in the left column and keys or combination of keys (e.g. Ctrl+V) shown in the right column."
+msgstr "Эндэ клавишануудай уялдуулгануудай жагсаалта харагдана, гэхэдээ зүүн столбец соо харуулагдаһан үйлэдэлгэнүүд (жэшээнь, 'Буулгаха') болон баруун столбец соо харуулагдаһан клавишанууд гү, али клавишануудые тохёолдуулганууд (жэшээнь, Ctrl+V) хоорондохи холбоонууд."
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:33
+#, kde-format
+msgid "Action"
+msgstr "Үйлэдэлгэ"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:38
+#, kde-format
+msgid "Shortcut"
+msgstr "Файлтай холбогшо"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:43
+#, kde-format
+msgid "Alternate"
+msgstr "Нэмэлтэ"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:48
+#, kde-format
+msgid "Global"
+msgstr "Глобальна"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:53
+#, kde-format
+msgid "Global Alternate"
+msgstr "Глобальна нэмэлтэ"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:58
+#, kde-format
+msgid "Mouse Button Gesture"
+msgstr "Хулгана тобшо зангаһан тэмдэг"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:63
+#, kde-format
+msgid "Mouse Shape Gesture"
+msgstr "Хулгана фигура зангаһан тэмдэг"
+
+#: kshortcutseditor.cpp:526
+#, kde-format
+msgctxt "header for an applications shortcut list"
+msgid "Shortcuts for %1"
+msgstr "%1 хабсаргалтын клавишануудай хурдан холболдолгонууд"
+
+#. i18n: ectx: property (text), widget (QLabel, priLabel)
+#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#, kde-format
+msgid "Main:"
+msgstr "Гол:"
+
+#. i18n: ectx: property (text), widget (QLabel, altLabel)
+#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#, kde-format
+msgid "Alternate:"
+msgstr "Нэмэлтэ:"
+
+#: kshortcutseditor.cpp:548
+#, kde-format
+msgid "Global:"
+msgstr "Глобальна:"
+
+#: kshortcutseditor.cpp:549
+#, kde-format
+msgid "Global alternate:"
+msgstr "Глобальна нэмэлтэ:"
+
+#: kshortcutseditor.cpp:565
+#, kde-format
+msgid "Action Name"
+msgstr "Үйлэдэлгэ Нэрэ"
+
+#: kshortcutseditor.cpp:569
+#, kde-format
+msgid "Shortcuts"
+msgstr "Клавишануудай хурдан холболдолгонууд"
+
+#: kshortcutseditor.cpp:573
+#, kde-format
+msgid "Description"
+msgstr "Найруулан бэшэлгэ"
+
+#: kshortcutseditoritem.cpp:33
+#, kde-format
+msgctxt "@item:intable Action name in shortcuts configuration"
+msgid "%1"
+msgstr "%1"
+
+#: kswitchlanguagedialog_p.cpp:138
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Language"
+msgstr "Тааралдуулха хэлэн"
+
+#: kswitchlanguagedialog_p.cpp:142
+#, kde-format
+msgid "Please choose the language which should be used for this application:"
+msgstr "Энэ хабсаргалтада хэрэглэгдэхэ хэлэ шэлэгты:"
+
+#: kswitchlanguagedialog_p.cpp:169
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Fallback Language"
+msgstr "Нөөсэ хэлэ нэмэхэ"
+
+#: kswitchlanguagedialog_p.cpp:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Adds one more language which will be used if other translations do not contain a proper translation."
+msgstr "Бусад оршуулганууд соо таараха оршуулга үгы байбал хэрэглэгдэхэ үшөө нэгэ хэлэ нэмэнэ."
+
+#: kswitchlanguagedialog_p.cpp:262 kswitchlanguagedialog_p.cpp:283
+#, kde-format
+msgid "The language for this application has been changed. The change will take effect the next time the application is started."
+msgstr "Энэ хабсаргалтын хэлэн хубилгагдаа. Хубилалга хабсаргалтые удаадахи удаа ябуулхада хүсэндөө орохо."
+
+#: kswitchlanguagedialog_p.cpp:263
+#, kde-format
+msgctxt "@title:window"
+msgid "Application Language Changed"
+msgstr "Хабсаргалтын хэлэн хубилгагдаа"
+
+#: kswitchlanguagedialog_p.cpp:284
+#, kde-format
+msgid "Application Language Changed"
+msgstr "Хабсаргалтын хэлэн хубилгагдаа"
+
+#: kswitchlanguagedialog_p.cpp:363
+#, kde-format
+msgid "Primary language:"
+msgstr "Үндэһэн, гол хэлэн:"
+
+#: kswitchlanguagedialog_p.cpp:363
+#, kde-format
+msgid "Fallback language:"
+msgstr "Нөөсэ хэлэн:"
+
+#: kswitchlanguagedialog_p.cpp:378
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Арилгаха"
+
+#: kswitchlanguagedialog_p.cpp:384
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This is the main application language which will be used first, before any other languages."
+msgstr "Энэ хадаа хабсаргалтын гол хэлэн, тэрэ бусад хэлэнүүдһээ урид, түрүүн хэрэглэгдэхэ."
+
+#: kswitchlanguagedialog_p.cpp:385
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This is the language which will be used if any previous languages do not contain a proper translation."
+msgstr "Энэ хадаа урдахи хэлэнүүд соо таараха оршуулга үгы байбал хэрэглэгдэхэ хэлэн."
+
+#: ktoolbar.cpp:311 ktoolbar.cpp:318
+#, kde-format
+msgctxt "@title:menu"
+msgid "Toolbar Settings"
+msgstr "Зэбсэгүүдэй панель Тааралдуулга"
+
+#: ktoolbar.cpp:313
+#, kde-format
+msgctxt "@title:menu"
+msgid "Show Text"
+msgstr "Текст харуулха"
+
+#: ktoolbar.cpp:320
+#, kde-format
+msgctxt "Toolbar orientation"
+msgid "Orientation"
+msgstr "Тааруулжа хараалалга"
+
+#: ktoolbar.cpp:322
+#, kde-format
+msgctxt "toolbar position string"
+msgid "Top"
+msgstr "Дээрэ"
+
+#: ktoolbar.cpp:326
+#, kde-format
 msgctxt "toolbar position string"
 msgid "Left"
 msgstr "Зүүн тээһээ"
 
+#: ktoolbar.cpp:329
+#, kde-format
 msgctxt "toolbar position string"
 msgid "Right"
 msgstr "Баруун тээһээ"
 
+#: ktoolbar.cpp:332
+#, kde-format
 msgctxt "toolbar position string"
-msgid "Top"
-msgstr "Дээрэ"
+msgid "Bottom"
+msgstr "Доро"
+
+#: ktoolbar.cpp:343
+#, kde-format
+msgid "Text Position"
+msgstr "Текстын байра"
+
+#: ktoolbar.cpp:345
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Icons Only"
+msgstr "Гансал тэмдэгхэнүүд"
+
+#: ktoolbar.cpp:348
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Text Only"
+msgstr "Гансал текст"
+
+#: ktoolbar.cpp:351
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Text Alongside Icons"
+msgstr "Тэмдэгхэнүүдэй хажууда текст"
+
+#: ktoolbar.cpp:354
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Text Under Icons"
+msgstr "Тэмдэгхэнүүдэй доро текст"
+
+#: ktoolbar.cpp:365
+#, kde-format
+msgid "Icon Size"
+msgstr "Тэмдэгхэн Хэмжээ"
+
+#: ktoolbar.cpp:367
+#, kde-format
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "Үгэгдэһэн удха"
+
+#: ktoolbar.cpp:387 ktoolbar.cpp:411
+#, kde-format
+msgid "Small (%1x%2)"
+msgstr "Бага (%1x%2)"
+
+#: ktoolbar.cpp:389 ktoolbar.cpp:413
+#, kde-format
+msgid "Medium (%1x%2)"
+msgstr "Дунда (%1x%2)"
+
+#: ktoolbar.cpp:391 ktoolbar.cpp:415
+#, kde-format
+msgid "Large (%1x%2)"
+msgstr "Томо (%1x%2)"
+
+#: ktoolbar.cpp:393 ktoolbar.cpp:417
+#, kde-format
+msgid "Huge (%1x%2)"
+msgstr "Ехэ томо (%1x%2)"
+
+#: ktoolbar.cpp:443
+#, kde-format
+msgid "Lock Toolbar Positions"
+msgstr "Зэбсэгүүдэй панельнуудай байрые хүдэлхыень болюулха"
+
+#: ktoolbarhandler.cpp:93
+#, kde-format
+msgid "Toolbars Shown"
+msgstr "Харуулагдаһан зэбсэгүүдэй панельнууд"
+
+#: ktooltiphelper.cpp:211
+#, kde-format
+msgctxt "@info:tooltip %1 is the tooltip of an action, %2 is its keyboard shorcut"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ktooltiphelper.cpp:279
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<small><font color=\"%1\">Press <b>Shift</b> for more Info.</font></small>"
+msgstr "<small><font color=\"%1\">Үшөө мэдээсэл абахын тула <b>Shift</b> дарагты.</font></small>"
+
+#: ktooltiphelper.cpp:295
+#, kde-format
+msgctxt "@info:tooltip keep short"
+msgid "%1<br/><small><font color=\"%2\">Press <b>Shift</b> for more.</font></small>"
+msgstr "%1<br/><small><font color=\"%2\">Үшөө харахын тула <b>Shift</b> дарагты.</font></small>"
+
+#: kundoactions.cpp:30
+#, kde-format
+msgid "Redo"
+msgstr "Дахин хэхэ"
+
+#: kundoactions.cpp:49
+#, kde-format
+msgid "Undo"
+msgstr "Болюулха"
+
+#: kxmlguibuilder.cpp:173 kxmlguibuilder.cpp:352
+#, kde-format
+msgid "No text"
+msgstr "Текст үгы"
+
+#: kxmlguiwindow.cpp:203
+#, kde-format
+msgid "Find Action…"
+msgstr "Бэдэрхэ үйлэдэлгэ…"
+
+#: kxmlguiwindow.cpp:572
+#, kde-format
+msgid "There are two actions (%1, %2) that want to use the same shortcut (%3). This is most probably a bug. Please report it in <a href=\"%4\">%4</a>"
+msgstr "Хоёр үйлэдэлгэ (%1, %2) нэгэ адли клавишануудай хурдан холболдолго (%3) хэрэглэхэ гэнэ. Энэ алдуу байжа магад. Тэрээн тухай <a href=\"%4\">%4</a> хаягаар мэдээсэгты"
+
+#: kxmlguiwindow.cpp:578
+#, kde-format
+msgid "Ambiguous Shortcuts"
+msgstr "Хоёр удхатай клавишануудай хурдан холболдолгонууд"
+
+#. i18n: ectx: Menu (file)
+#: ui_standards.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Файл"
+
+#. i18n: ectx: Menu (game)
+#: ui_standards.rc:34
+#, kde-format
+msgid "&Game"
+msgstr "&Наадан"
+
+#. i18n: ectx: Menu (edit)
+#: ui_standards.rc:61
+#, kde-format
+msgid "&Edit"
+msgstr "&Заһабари"
+
+#. i18n: ectx: Menu (move)
+#: ui_standards.rc:84
+#, kde-format
+msgctxt "@title:menu Game move"
+msgid "&Move"
+msgstr "&Шэлжүүлхэ"
+
+#. i18n: ectx: Menu (view)
+#: ui_standards.rc:102
+#, kde-format
+msgid "&View"
+msgstr "&Үзүүлгэ"
+
+#. i18n: ectx: Menu (go)
+#: ui_standards.rc:122
+#, kde-format
+msgid "&Go"
+msgstr "&Шэглэн ошолго"
+
+#. i18n: ectx: Menu (bookmarks)
+#: ui_standards.rc:143
+#, kde-format
+msgid "&Bookmarks"
+msgstr "&Тэмдэгнүүд"
+
+#. i18n: ectx: Menu (tools)
+#: ui_standards.rc:149
+#, kde-format
+msgid "&Tools"
+msgstr "&Зэбсэгүүд"
+
+#. i18n: ectx: Menu (settings)
+#: ui_standards.rc:153
+#, kde-format
+msgid "&Settings"
+msgstr "&Тааралдуулга"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: ui_standards.rc:195
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Зэбсэгүүдэй гол панель"
