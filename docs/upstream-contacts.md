@@ -9,7 +9,7 @@ burdic.lite@gmail.com.
 
 | Дата | Проект | Что сделано | Состояние |
 |---|---|---|---|
-| 2026-12-07 | glibc | баг [35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122) «New locale: bua_RU (Buriat, Russian Federation)», локаль во вложении 17352 | подан; следующий шаг — патч в libc-alpha@sourceware.org со ссылкой на баг |
+| 2026-12-07 | glibc | баг [35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122) «New locale: bua_RU (Buriat, Russian Federation)», локаль во вложении 17352 | подан; патч отправлен в libc-alpha 2026-12-07: [письмо в архиве](https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html); ждём рецензии (ответы придут на burdic.lite@gmail.com) |
 | 2026-12-07 | Qt | баг [QTBUG-153057](https://bugreports.qt.io/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | подан |
 | 2026-12-07 | CLDR | форма «Request a CLDR Survey Tool Account» отправлена координатором | ждём ответа на burdic.lite@gmail.com |
 | 2026-12-07 | GNOME | заявка [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) «New language/team request: Buriat (bua)» | подана; метку «Language teams» ставят координаторы. Нужен merge request с одним полностью переведённым модулем (`bua.po`) |
