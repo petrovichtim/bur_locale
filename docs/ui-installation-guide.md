@@ -362,6 +362,6 @@ sudo dnf install google-noto-fonts dejavu-fonts-all
 
 Если что-то не работает или непонятно — пишите:
 
-- **Issue в репозитории:** https://gitverse.ru/petrovichtim/bur_locale/issues
+- **Issue в репозитории:** https://github.com/petrovichtim/bur_locale/issues
 - **Email:** help.atools@gmail.com
 - **Сайт проекта:** [android-tools.ru](https://android-tools.ru)

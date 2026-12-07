@@ -120,4 +120,4 @@ sudo ./kde-bua/install.sh
 
 - **Email координатора:** help.atools@gmail.com
 - **Сайт проекта:** https://android-tools.ru
-- **Репозиторий:** https://gitverse.ru/petrovichtim/bur_locale
+- **Репозиторий:** https://github.com/petrovichtim/bur_locale

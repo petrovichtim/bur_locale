@@ -5,6 +5,8 @@
 подставьте ссылки на созданные баги. Координатор — Vladimir Timofeev,
 burdic.lite@gmail.com.
 
+> **Репозиторий проекта с 2026-12-07 — https://github.com/petrovichtim/bur_locale.** GitVerse без входа отвечает «Доступно после входа» (429), поэтому рецензентам он недоступен. Старый адрес GitVerse остался в первой версии патча glibc, в письме в xfce-i18n и в форме CLDR; репозиторий на GitVerse не удалять, пока заявки не приняты.
+
 ## Статус заявок
 
 | Дата | Проект | Что сделано | Состояние |
@@ -96,7 +98,7 @@ https://patchwork.sourceware.org/project/glibc/list/ .
 > Could you create a Survey Tool vetter account for the Buriat locale?
 > Name: Vladimir Timofeev, e-mail: burdic.lite@gmail.com.
 >
-> Project: https://gitverse.ru/petrovichtim/bur_locale
+> Project: https://github.com/petrovichtim/bur_locale
 >
 > Thank you.
 
@@ -204,7 +206,7 @@ https://patchwork.sourceware.org/project/glibc/list/ .
 > - Translations of kcoreaddons, kio, ki18n and kxmlgui are attached.
 >
 > Terminology follows the Microsoft Buryat Style Guide and IT glossary.
-> Project repository: https://gitverse.ru/petrovichtim/bur_locale
+> Project repository: https://github.com/petrovichtim/bur_locale
 
 ## 6. GNOME
 

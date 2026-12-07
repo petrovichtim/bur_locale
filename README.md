@@ -15,14 +15,14 @@
 Базируется на словаре [Бурдик](https://android-tools.ru/app/) (16 357 слов + 2 990 фраз), IT-глоссарии Microsoft (2 626 одобренных терминов) и официальном Microsoft Buryat Style Guide.
 
 **Сайт проекта:** [android-tools.ru](https://android-tools.ru)
-**Репозиторий:** https://gitverse.ru/petrovichtim/bur_locale
+**Репозиторий:** https://github.com/petrovichtim/bur_locale
 
 ---
 
 ## Клонирование
 
 ```bash
-git clone https://gitverse.ru/petrovichtim/bur_locale.git
+git clone https://github.com/petrovichtim/bur_locale.git
 cd bur_locale
 ```
 
@@ -315,5 +315,5 @@ export LANGUAGE=bua:ru:en
 
 - **Сайт проекта:** [android-tools.ru](https://android-tools.ru)
 - **Бурдик (Android-словарь):** [android-tools.ru/app](https://android-tools.ru/app/)
-- **Репозиторий:** https://gitverse.ru/petrovichtim/bur_locale
+- **Репозиторий:** https://github.com/petrovichtim/bur_locale
 - **Email:** help.atools@gmail.com

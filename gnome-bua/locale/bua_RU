@@ -10,7 +10,7 @@ escape_char /
 
 % Buriat locale for the Russian Federation
 % Source: Buriat localization project (bur_locale)
-% Address: https://gitverse.ru/petrovichtim/bur_locale
+% Address: https://github.com/petrovichtim/bur_locale
 % Contact: Vladimir Timofeev
 % Email: burdic.lite@gmail.com
 % Language: bua
@@ -28,7 +28,7 @@ escape_char /
 LC_IDENTIFICATION
 title      "Buriat locale for Russian Federation"
 source     "Buriat localization project"
-address    "https:////gitverse.ru//petrovichtim//bur_locale"
+address    "https:////github.com//petrovichtim//bur_locale"
 contact    "Vladimir Timofeev"
 email      "burdic.lite@gmail.com"
 tel        ""
