@@ -1,12 +1,16 @@
 # Бурятская локализация Linux
 
-[![Language: bxr](https://img.shields.io/badge/language-bxr-blue)](https://iso639-3.sil.org/code/bxr)
+[![Language: bua](https://img.shields.io/badge/language-bua-blue)](https://iso639-3.sil.org/code/bua)
 [![License: MIT + CC-BY-SA](https://img.shields.io/badge/license-MIT_%2B_CC--BY--SA-green)](LICENSE)
 [![Сайт: android-tools.ru](https://img.shields.io/badge/site-android--tools.ru-orange)](https://android-tools.ru)
 
-Полноценный комплект локализации рабочих окружений Linux на бурятский язык (`bxr`).
+Полноценный комплект локализации рабочих окружений Linux на бурятский язык (`bua`).
 
-Покрывает **7 окружений**: KDE Plasma, GNOME, XFCE, Cinnamon, MATE, LXQt и Budgie. Включает системный locale `bxr_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.) и инструкции по установке.
+> **Код языка.** С декабря 2026 года проект использует `bua` (макроязык «Buriat», ISO 639-2/639-3) вместо `bxr` («Russia Buriat»): именно под этим кодом бурятский заведён в Unicode CLDR и в таблице языков glibc, а `bxr` в CLDR — алиас `bua`. Установщики сами убирают старую установку `bxr`.
+>
+> **Куда и что писать, чтобы язык попал в дистрибутивы** — в [`docs/upstream-contacts.md`](docs/upstream-contacts.md).
+
+Покрывает **7 окружений**: KDE Plasma, GNOME, XFCE, Cinnamon, MATE, LXQt и Budgie. Включает системный locale `bua_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.) и инструкции по установке.
 
 Базируется на словаре [Бурдик](https://android-tools.ru/app/) (16 357 слов + 2 990 фраз), IT-глоссарии Microsoft (2 626 одобренных терминов) и официальном Microsoft Buryat Style Guide.
 
@@ -30,55 +34,59 @@ cd bur_locale
 .
 ├── data/                          ← словари (исходные данные)
 │   ├── vocabulary.json            ← основной словарь Бурдик (16 357 слов)
-│   └── en_bxr_dict.json           ← English → Buryat словарь (2 467 IT-терминов)
+│   └── en_bua_dict.json           ← English → Buryat словарь (2 467 IT-терминов)
 │
-├── kde-bxr/                       ← локализация для KDE Plasma
-│   ├── locale/bxr_RU              ← определение системного locale
+├── locale/bua_RU                  ← локаль в формате glibc (для отправки в upstream)
+│
+├── kde-bua/                       ← локализация для KDE Plasma
+│   ├── locale/bua_RU              ← определение системного locale
 │   ├── po/                        ← 11 файлов перевода (.po)
 │   ├── compile.sh                 ← .po → .mo
 │   ├── install.sh                 ← полная установка
 │   └── README.md
 │
-├── gnome-bxr/                     ← локализация для GNOME
-│   ├── locale/bxr_RU
+├── gnome-bua/                     ← локализация для GNOME
+│   ├── locale/bua_RU
 │   ├── po/                        ← 11 файлов
 │   ├── compile.sh
 │   ├── install.sh
 │   └── README.md
 │
-├── xfce-bxr/                      ← локализация для XFCE
-│   ├── locale/bxr_RU
+├── xfce-bua/                      ← локализация для XFCE
+│   ├── locale/bua_RU
 │   ├── po/                        ← 11 файлов
 │   ├── compile.sh
 │   ├── install.sh
 │   └── README.md
 │
-├── cinnamon-bxr/                  ← локализация для Cinnamon (Linux Mint)
-│   ├── locale/bxr_RU
+├── cinnamon-bua/                  ← локализация для Cinnamon (Linux Mint)
+│   ├── locale/bua_RU
 │   ├── po/                        ← 9 файлов
 │   ├── compile.sh, install.sh, README.md
 │
-├── mate-bxr/                      ← локализация для MATE
-│   ├── locale/bxr_RU
+├── mate-bua/                      ← локализация для MATE
+│   ├── locale/bua_RU
 │   ├── po/                        ← 11 файлов
 │   ├── compile.sh, install.sh, README.md
 │
-├── lxqt-bxr/                      ← локализация для LXQt (Lubuntu)
-│   ├── locale/bxr_RU
+├── lxqt-bua/                      ← локализация для LXQt (Lubuntu)
+│   ├── locale/bua_RU
 │   ├── po/                        ← 11 файлов
 │   ├── compile.sh, install.sh, README.md
 │
-├── budgie-bxr/                    ← локализация для Budgie (Solus, Ubuntu Budgie)
-│   ├── locale/bxr_RU
+├── budgie-bua/                    ← локализация для Budgie (Solus, Ubuntu Budgie)
+│   ├── locale/bua_RU
 │   ├── po/                        ← 7 файлов
 │   ├── compile.sh, install.sh, README.md
 │
 ├── scripts/                       ← скрипты воспроизведения
 │   ├── merge_glossary.py          ← объединить glossary в vocabulary.json
 │   ├── generate_po.py             ← сгенерировать .po для всех DE
+│   ├── fix_po.py                  ← техническая нормализация .po и словарей
 │   └── README.md
 │
 ├── docs/
+│   ├── upstream-contacts.md            ← куда и что писать в upstream (контакты, тексты заявок)
 │   ├── article-linux-localization.md   ← статья «Локализация Linux на бурятский»
 │   └── ui-installation-guide.md        ← подробная инструкция по UI (со скриншотами шагов)
 │
@@ -97,57 +105,57 @@ cd bur_locale
 ### KDE Plasma
 
 ```bash
-cd kde-bxr
+cd kde-bua
 sudo ./install.sh
 ```
 
 ### GNOME
 
 ```bash
-cd gnome-bxr
+cd gnome-bua
 sudo ./install.sh
 ```
 
 ### XFCE
 
 ```bash
-cd xfce-bxr
+cd xfce-bua
 sudo ./install.sh
 ```
 
 ### Cinnamon (Linux Mint)
 
 ```bash
-cd cinnamon-bxr
+cd cinnamon-bua
 sudo ./install.sh
 ```
 
 ### MATE
 
 ```bash
-cd mate-bxr
+cd mate-bua
 sudo ./install.sh
 ```
 
 ### LXQt (Lubuntu)
 
 ```bash
-cd lxqt-bxr
+cd lxqt-bua
 sudo ./install.sh
 ```
 
 ### Budgie (Solus, Ubuntu Budgie)
 
 ```bash
-cd budgie-bxr
+cd budgie-bua
 sudo ./install.sh
 ```
 
 Каждый `install.sh` делает три вещи:
 
-1. Регистрирует системный locale `bxr_RU.UTF-8` (`/usr/share/i18n/locales/bxr_RU` → `locale-gen`).
-2. Компилирует все `.po` в `.mo` и кладёт их в `/usr/share/locale/bxr/LC_MESSAGES/`.
-3. Создаёт `/usr/share/locale/bxr/entry.desktop` для отображения языка в настройках.
+1. Регистрирует системный locale `bua_RU.UTF-8` (`/usr/share/i18n/locales/bua_RU` → `locale-gen`).
+2. Компилирует все `.po` в `.mo` и кладёт их в `/usr/share/locale/bua/LC_MESSAGES/`.
+3. Создаёт `/usr/share/locale/bua/entry.desktop` для отображения языка в настройках.
 
 Подробные инструкции по активации и откату — в `README.md` каждой папки.
 
@@ -177,9 +185,9 @@ sudo ./install.sh
 `budgie-desktop`, `budgie-control-center`, `budgie-screensaver`, `raven`, `budgie-mutter`, `gnome-terminal` + мастер-словарь. Solus, Ubuntu Budgie.
 
 ### Системный locale
-- `LC_TIME` — бурятские названия дней недели (`гарагай үдэр`, `дабаа үдэр`, …)
+- `LC_TIME` — названия дней недели и месяцев по Unicode CLDR (`нима`, `дабаа`, …; `нэгэдүгээр һара`, …)
 - `LC_MESSAGES` — `yesstr`/`nostr` на бурятском (`тиимэ` / `үгы`)
-- `LC_ADDRESS` — название языка `Буряад хэлэн`
+- `LC_ADDRESS` — название языка `буряад`, код `bua`
 - Остальные категории — наследуются от `ru_RU`
 
 ---
@@ -225,23 +233,23 @@ python3 generate_po.py           # перегенерирует все .po фа�
 Или в `~/.config/plasma-localerc`:
 ```ini
 [Translations]
-LANGUAGE=bxr:ru:en
+LANGUAGE=bua:ru:en
 ```
 
 ### GNOME
 ```bash
-sudo localectl set-locale LANG=bxr_RU.UTF-8
+sudo localectl set-locale LANG=bua_RU.UTF-8
 ```
 Или в `~/.profile`:
 ```bash
-export LANGUAGE=bxr:ru:en
+export LANGUAGE=bua:ru:en
 ```
 
 ### XFCE
 В `~/.xprofile`:
 ```bash
-export LANG=bxr_RU.UTF-8
-export LANGUAGE=bxr:ru:en
+export LANG=bua_RU.UTF-8
+export LANGUAGE=bua:ru:en
 ```
 Затем выйти и зайти заново. Для применения без выхода: `xfce4-panel -r`.
 
@@ -252,7 +260,8 @@ export LANGUAGE=bxr:ru:en
 - **Бурдик** — словарь бурятского языка для Android: https://android-tools.ru/app/
 - **Microsoft Buryat Style Guide** — правила перевода UI на бурятский
 - **Microsoft IT Glossary (Buryat)** — 2 626 одобренных IT-терминов
-- **iso-codes** — стандартная база языков (`bxr` уже зарегистрирован)
+- **iso-codes** — стандартная база языков (`bua` и `bxr` уже зарегистрированы)
+- **Unicode CLDR 49** — названия дней и месяцев, форматы дат в локали `bua_RU`
 
 ### Авторство переводов Microsoft Glossary
 
@@ -263,7 +272,7 @@ export LANGUAGE=bxr:ru:en
 
 Огромная благодарность за многолетний труд по созданию IT-терминологии на бурятском языке.
 
-Файлы Microsoft в репозитории **не распространяются** (вопрос лицензирования). Извлечённые из них пары переводов (`data/en_bxr_dict.json`) являются производным результатом обработки.
+Файлы Microsoft в репозитории **не распространяются** (вопрос лицензирования). Извлечённые из них пары переводов (`data/en_bua_dict.json`) являются производным результатом обработки.
 
 ---
 
@@ -279,6 +288,8 @@ export LANGUAGE=bxr:ru:en
 
 - [ ] Полные `.pot` шаблоны от upstream-проектов KDE/GNOME (через `msgmerge`)
 - [ ] Раскладка клавиатуры с буквами `ү ө һ`
+- [ ] Отправить локаль `bua_RU` в glibc и дорастить данные `bua` в CLDR
+- [ ] Запросить включение Buriat в Qt (`QLocale`)
 - [ ] Регистрация команды переводчиков на l10n.kde.org и l10n.gnome.org
 - [ ] Расширение словаря современными IT-терминами (kubernetes, container, webhook…)
 - [ ] Бурятский язык для Android и iOS

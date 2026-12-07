@@ -1,0 +1,29 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kioclient\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buriat <help.atools@gmail.com>\n"
+"Language: bua\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid ""
+"\n"
+"Syntax:\n"
+msgstr ""
+"\n"
+"Синтаксис:\n"
+
+msgid "Destination URL"
+msgstr "Томилолто URL"
+
+msgid "command"
+msgstr "команда"
+
+msgid "url"
+msgstr "URL"

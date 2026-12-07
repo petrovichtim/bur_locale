@@ -82,13 +82,13 @@ python3 merge_results.py
 
 ```bash
 # 1. Импорт новых переводов в словарь (вручную или скриптом)
-#    добавьте пары {r: ru, b: bxr} из новые_переводы.json в data/vocabulary.json
+#    добавьте пары {r: ru, b: bua} из новые_переводы.json в data/vocabulary.json
 
 # 2. Регенерация .po файлов
 python3 scripts/generate_kde_from_ru_mo.py
 
 # 3. Применение на машине
-sudo ./kde-bxr/install.sh
+sudo ./kde-bua/install.sh
 ```
 
 ---

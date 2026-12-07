@@ -36,8 +36,8 @@ SOFTWARE.
 2. CC BY-SA 4.0 (для словарей и переводов)
 ================================================
 
-Файлы data/vocabulary.json, data/en_bxr_dict.json, и все .po/.mo файлы
-в директориях kde-bxr/, gnome-bxr/, xfce-bxr/ — распространяются под
+Файлы data/vocabulary.json, data/en_bua_dict.json, и все .po/.mo файлы
+в директориях kde-bua/, gnome-bua/, xfce-bua/ — распространяются под
 Creative Commons Attribution-ShareAlike 4.0 International License.
 
 Вы можете:

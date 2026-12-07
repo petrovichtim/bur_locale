@@ -44,12 +44,12 @@ def parse_translator_file(path):
         # Какой режим — «Требуют перевода» или «Проверить»
         is_check = 'Статус' in headers
         if is_check:
-            col_bxr = headers.index('Текущий бурятский')
+            col_bua = headers.index('Текущий бурятский')
             col_status = headers.index('Статус')
             col_fix = headers.index('Исправленный перевод')
             col_comment = headers.index('Комментарий') if 'Комментарий' in headers else None
         else:
-            col_bxr = headers.index('Бурятский (заполнить)')
+            col_bua = headers.index('Бурятский (заполнить)')
             col_comment = headers.index('Комментарий') if 'Комментарий' in headers else None
 
         for row in ws.iter_rows(min_row=2, values_only=True):
@@ -69,12 +69,12 @@ def parse_translator_file(path):
                         'comment': comment, 'source': path.name,
                     }
             else:
-                bxr = (row[col_bxr] or '').strip() if row[col_bxr] else ''
+                bua = (row[col_bua] or '').strip() if row[col_bua] else ''
                 comment = (row[col_comment] or '').strip() if col_comment is not None and row[col_comment] else ''
-                if bxr and bxr != '?':
+                if bua and bua != '?':
                     result[row_id] = {
                         'mode': 'new', 'ru': ru,
-                        'bxr': bxr, 'comment': comment, 'source': path.name,
+                        'bua': bua, 'comment': comment, 'source': path.name,
                     }
     return result
 
@@ -118,7 +118,7 @@ def main():
     ws = wb.active
     headers = [c.value for c in ws[1]]
     col_id = headers.index('ID')
-    col_bxr = headers.index('Текущий бурятский')
+    col_bua = headers.index('Текущий бурятский')
     col_status = headers.index('Статус')
     col_fix = headers.index('Исправленный')
     col_comment = headers.index('Комментарий')
@@ -138,12 +138,12 @@ def main():
         en = ws.cell(row_idx, headers.index('English') + 1).value
 
         if data['mode'] == 'new':
-            ws.cell(row_idx, col_bxr + 1, data['bxr'])
+            ws.cell(row_idx, col_bua + 1, data['bua'])
             ws.cell(row_idx, col_status + 1, 'Готово')
             if data.get('comment'):
                 ws.cell(row_idx, col_comment + 1, data['comment'])
             new_translations.append({
-                'id': rid, 'en': en, 'ru': ru, 'bxr': data['bxr'],
+                'id': rid, 'en': en, 'ru': ru, 'bua': data['bua'],
                 'comment': data.get('comment', ''),
             })
         else:

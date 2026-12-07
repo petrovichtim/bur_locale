@@ -1,0 +1,222 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kxmlgui6\n"
+"POT-Creation-Date: 2026-05-18 23:16\n"
+"PO-Revision-Date: 2026-05-18 23:16\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buriat <help.atools@gmail.com>\n"
+"Language: bua\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "&Bookmarks"
+msgstr "&Тэмдэгнүүд"
+
+msgid "&Edit"
+msgstr "&Заһабари"
+
+msgid "&File"
+msgstr "&Файл"
+
+msgid "&Game"
+msgstr "&Наадан"
+
+msgid "&Go"
+msgstr "&Шэглэн ошолго"
+
+msgid "&Help"
+msgstr "&Туһаламжа"
+
+msgid "&Settings"
+msgstr "&Тааралдуулга"
+
+msgid "&Toolbar:"
+msgstr "&Зэбсэгүүдэй панель:"
+
+msgid "&Tools"
+msgstr "&Зэбсэгүүд"
+
+msgid "&View"
+msgstr "&Үзүүлгэ"
+
+msgid "--- separator ---"
+msgstr "тусгаарлаха тэмдэг"
+
+msgid "<Merge %1>"
+msgstr "<Нэгэдүүлхэ %1>"
+
+msgid "<Merge>"
+msgstr "<Нэгэдүүлхэ>"
+
+msgctxt "@action:button"
+msgid "Change &Icon…"
+msgstr "&Хубилгаха тэмдэгхэн…"
+
+msgctxt "@action:button"
+msgid "Change Te&xt…"
+msgstr "&Хубилгаха текст…"
+
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Усадхаха"
+
+msgctxt "@action:button"
+msgid "New…"
+msgstr "Шэнэ…"
+
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Арилгаха"
+
+msgctxt "@action:button Send an email to a contributor"
+msgid "Email contributor"
+msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ"
+
+msgctxt "@action:inmenu"
+msgid "Configure Shortcut…"
+msgstr "Тааралдуулха файлтай холбогшо…"
+
+msgctxt "@info:tooltip"
+msgid "Email contributor: %1"
+msgstr "Email-ээр эльгээхэ эдэбхитэй бэшэгшэ %1"
+
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "Үгэгдэһэн удха"
+
+msgctxt "@option:radio"
+msgid "Default:"
+msgstr "Үгэгдэһэн удха:"
+
+msgctxt "@title:menu"
+msgid "Toolbar Settings"
+msgstr "Зэбсэгүүдэй панель Тааралдуулга"
+
+msgctxt "@title:menu Game move"
+msgid "&Move"
+msgstr "&Шэлжүүлхэ"
+
+msgctxt "@title:tab"
+msgid "About"
+msgstr "Тухай"
+
+msgctxt "@title:tab About KDE"
+msgid "&About"
+msgstr "&Тухай"
+
+msgctxt "@title:window"
+msgid "About %1"
+msgstr "Тухай %1"
+
+msgctxt "@title:window"
+msgid "Change Text"
+msgstr "Хубилгаха текст"
+
+msgctxt "@title:window"
+msgid "Configure Language"
+msgstr "Тааралдуулха хэлэн"
+
+msgctxt "@title:window"
+msgid "Shortcut conflict"
+msgstr "Файлтай холбогшо зүрилдөөн"
+
+msgid "Action"
+msgstr "Үйлэдэлгэ"
+
+msgid "Action Name"
+msgstr "Үйлэдэлгэ Нэрэ"
+
+msgid "Application: "
+msgstr "Хабсаргалта:"
+
+msgid "Change Icon"
+msgstr "Хубилгаха тэмдэгхэн"
+
+msgid "Description"
+msgstr "Найруулан бэшэлгэ"
+
+msgid "Filter"
+msgstr "Фильтр"
+
+msgid "Find Action…"
+msgstr "Бэдэрхэ үйлэдэлгэ…"
+
+msgid "Global"
+msgstr "Глобальна"
+
+msgid "Global:"
+msgstr "Глобальна:"
+
+msgid "Icon Size"
+msgstr "Тэмдэгхэн Хэмжээ"
+
+msgid "License: %1"
+msgstr "Гүрэнэй зүбшөөрэл %1"
+
+msgctxt "Linux packaging format"
+msgid "Snap"
+msgstr "Торгохо"
+
+msgid "Mouse Button Gesture"
+msgstr "Хулгана тобшо зангаһан тэмдэг"
+
+msgid "Mouse Shape Gesture"
+msgstr "Хулгана фигура зангаһан тэмдэг"
+
+msgid "New Text"
+msgstr "Шэнэ текст"
+
+msgid "OS:"
+msgstr "Үйлэдэлгын системэ:"
+
+msgid "Old Text"
+msgstr "Үтэлһэн текст"
+
+msgid "Primary language:"
+msgstr "Үндэһэн, гол хэлэн:"
+
+msgid "Redo"
+msgstr "Дахин хэхэ"
+
+msgid "Reset"
+msgstr "Абажа хаяха"
+
+msgid "Shortcut"
+msgstr "Файлтай холбогшо"
+
+msgctxt "Toolbar orientation"
+msgid "Orientation"
+msgstr "Тааруулжа хараалалга"
+
+msgid "Undo"
+msgstr "Болюулха"
+
+msgctxt "Version version-number"
+msgid "Version %1"
+msgstr "Верси %1"
+
+msgid "Version:"
+msgstr "Верси:"
+
+msgctxt "What the user inputs now will be taken as the new shortcut"
+msgid "Input"
+msgstr "Мэнэ һаяхан"
+
+msgctxt "toolbar position string"
+msgid "Bottom"
+msgstr "Доро"
+
+msgctxt "toolbar position string"
+msgid "Left"
+msgstr "Зүүн тээһээ"
+
+msgctxt "toolbar position string"
+msgid "Right"
+msgstr "Баруун тээһээ"
+
+msgctxt "toolbar position string"
+msgid "Top"
+msgstr "Дээрэ"

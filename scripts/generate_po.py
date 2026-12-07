@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
 generate_po.py — генерирует .po файлы для KDE, GNOME и XFCE
-из словаря data/en_bxr_dict.json + ручного набора UI-терминов.
+из словаря data/en_bua_dict.json + ручного набора UI-терминов.
 
 Использование:
     python3 generate_po.py
 
 Перезаписывает все .po файлы в:
-    ../kde-bxr/po/
-    ../gnome-bxr/po/
-    ../xfce-bxr/po/
+    ../kde-bua/po/
+    ../gnome-bua/po/
+    ../xfce-bua/po/
 
-И создаёт мастер-файл <de>-bxr-master.po в каждой папке.
+И создаёт мастер-файл <de>-bua-master.po в каждой папке.
 """
 import json
 from datetime import datetime
@@ -19,7 +19,7 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent
-DICT_PATH = ROOT / "data" / "en_bxr_dict.json"
+DICT_PATH = ROOT / "data" / "en_bua_dict.json"
 
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M%z")
 YEAR = datetime.now().year
@@ -553,7 +553,7 @@ def po_header(component: str) -> str:
         f'"PO-Revision-Date: {NOW}\\n"\n'
         '"Last-Translator: Buryat Translation Team\\n"\n'
         '"Language-Team: Buryat\\n"\n'
-        '"Language: bxr\\n"\n'
+        '"Language: bua\\n"\n'
         '"MIME-Version: 1.0\\n"\n'
         '"Content-Type: text/plain; charset=UTF-8\\n"\n'
         '"Content-Transfer-Encoding: 8bit\\n"\n'
@@ -589,8 +589,8 @@ def write_po(path: Path, component: str, keys: list, translations: dict) -> int:
 
 def write_master(path: Path, component: str, translations: dict) -> int:
     content = po_header(component)
-    for en, bxr in sorted(translations.items(), key=lambda x: x[0].lower()):
-        content += entry(en, bxr)
+    for en, bua in sorted(translations.items(), key=lambda x: x[0].lower()):
+        content += entry(en, bua)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
     return len(translations)
@@ -603,26 +603,26 @@ def main():
         return
 
     with open(DICT_PATH, "r", encoding="utf-8") as f:
-        en_bxr_list = json.load(f)
+        en_bua_list = json.load(f)
 
     # Объединение: ручные термины приоритетны
     translations = dict(UI_TERMS)
-    for item in en_bxr_list:
+    for item in en_bua_list:
         en = item["en"]
-        bxr = item["bxr"]
+        bua = item["bua"]
         if en not in translations:
-            translations[en] = bxr
+            translations[en] = bua
 
-    print(f"Всего EN→BXR: {len(translations)}")
+    print(f"Всего EN→BUA: {len(translations)}")
 
     de_components = [
-        ("kde-bxr", KDE_COMPONENTS),
-        ("gnome-bxr", GNOME_COMPONENTS),
-        ("xfce-bxr", XFCE_COMPONENTS),
-        ("cinnamon-bxr", CINNAMON_COMPONENTS),
-        ("mate-bxr", MATE_COMPONENTS),
-        ("lxqt-bxr", LXQT_COMPONENTS),
-        ("budgie-bxr", BUDGIE_COMPONENTS),
+        ("kde-bua", KDE_COMPONENTS),
+        ("gnome-bua", GNOME_COMPONENTS),
+        ("xfce-bua", XFCE_COMPONENTS),
+        ("cinnamon-bua", CINNAMON_COMPONENTS),
+        ("mate-bua", MATE_COMPONENTS),
+        ("lxqt-bua", LXQT_COMPONENTS),
+        ("budgie-bua", BUDGIE_COMPONENTS),
     ]
 
     for de_name, components in de_components:

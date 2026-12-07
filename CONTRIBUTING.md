@@ -10,7 +10,7 @@
 
 Самая нужная помощь — это перевод. Если вы знаете бурятский язык:
 
-- Откройте любой `.po` файл в `kde-bxr/po/`, `gnome-bxr/po/` или `xfce-bxr/po/`.
+- Откройте любой `.po` файл в `kde-bua/po/`, `gnome-bua/po/` или `xfce-bua/po/`.
 - Найдите пустые `msgstr ""` или строки, которые кажутся неточными.
 - Заполните перевод. Соблюдайте правила из Microsoft Buryat Style Guide (см. ниже).
 - Откройте Pull Request.
@@ -93,7 +93,7 @@
 
 ```bash
 # Проверить, что все .po файлы валидны
-for po in kde-bxr/po/*.po gnome-bxr/po/*.po xfce-bxr/po/*.po; do
+for po in kde-bua/po/*.po gnome-bua/po/*.po xfce-bua/po/*.po; do
     msgfmt --check "$po" -o /tmp/test.mo || echo "FAIL: $po"
 done
 rm /tmp/test.mo

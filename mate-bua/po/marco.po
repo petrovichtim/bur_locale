@@ -1,0 +1,50 @@
+# Buryat translation for marco
+# Copyright (C) 2026
+# This file is distributed under the same license as the marco package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: marco\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-18 05:12\n"
+"PO-Revision-Date: 2026-05-18 05:12\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buriat <help.atools@gmail.com>\n"
+"Language: bua\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Window"
+msgstr "Сонхо"
+
+msgid "Windows"
+msgstr "Сонхонууд"
+
+msgid "Workspace"
+msgstr "Ажалай талмай"
+
+msgid "Workspaces"
+msgstr "Ажалай талмайнууд"
+
+msgid "Close"
+msgstr "Хааха"
+
+msgid "Minimize"
+msgstr "Багадхуулха"
+
+msgid "Maximize"
+msgstr "Ехэдхүүлхэ"
+
+msgid "Move"
+msgstr "Шэлжүүлхэ"
+
+msgid "Resize"
+msgstr "Хэмжээ хубилгаха"
+
+msgid "Always on Top"
+msgstr "Үргэлжэ дээрэ"
+
+msgid "Always on Visible Workspace"
+msgstr "Бүгэдэ талмайнуудта"

@@ -4,7 +4,7 @@ generate_kde_from_ru_mo.py — генерация .po на основе РЕАЛ
 из системных русских .mo + словаря + MS-глоссария.
 
 Использует 4-уровневый алгоритм матчинга:
-  1. Прямой English → Buryat (из en_bxr_dict.json — MS Glossary)
+  1. Прямой English → Buryat (из en_bua_dict.json — MS Glossary)
   2. Через русский: ru_msgstr → Buryat (из vocabulary.json)
   3. Пословный перевод английской фразы
   4. Пословный перевод русской фразы
@@ -39,30 +39,30 @@ except ImportError:
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent
 VOCAB_PATH = ROOT / 'data' / 'vocabulary.json'
-EN_BXR_PATH = ROOT / 'data' / 'en_bxr_dict.json'
+EN_BUA_PATH = ROOT / 'data' / 'en_bua_dict.json'
 RU_MO_DIR = Path('/usr/share/locale/ru/LC_MESSAGES')
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M%z")
 
 # Компоненты для каждого DE
 DE_COMPONENTS = {
-    'kde-bxr': ['dolphin', 'ki18n6', 'kxmlgui6', 'kio6', 'kio', 'kwin',
+    'kde-bua': ['dolphin', 'ki18n6', 'kxmlgui6', 'kio6', 'kio', 'kwin',
                 'plasma_applet_org.kde.plasma.kicker',
                 'plasma_shell_org.kde.plasma.desktop', 'systemsettings',
                 'konsole', 'kscreenlocker', 'powerdevil', 'kglobalaccel',
                 'kioclient'],
-    'gnome-bxr': ['gnome-shell', 'nautilus', 'gnome-control-center',
+    'gnome-bua': ['gnome-shell', 'nautilus', 'gnome-control-center',
                   'gnome-terminal', 'mutter', 'gnome-session', 'gedit',
                   'gtk30', 'gtk40', 'glib20', 'eog', 'evince'],
-    'xfce-bxr': ['xfce4-panel', 'xfwm4', 'thunar', 'xfce4-settings',
+    'xfce-bua': ['xfce4-panel', 'xfwm4', 'thunar', 'xfce4-settings',
                  'xfce4-terminal', 'xfce4-session', 'mousepad'],
-    'cinnamon-bxr': ['cinnamon', 'nemo', 'cinnamon-control-center',
+    'cinnamon-bua': ['cinnamon', 'nemo', 'cinnamon-control-center',
                      'cinnamon-session', 'cinnamon-screensaver',
                      'muffin', 'xed'],
-    'mate-bxr': ['mate-panel', 'marco', 'caja', 'mate-control-center',
+    'mate-bua': ['mate-panel', 'marco', 'caja', 'mate-control-center',
                  'mate-terminal', 'mate-session-manager', 'pluma'],
-    'lxqt-bxr': ['lxqt-panel', 'lxqt-config', 'pcmanfm-qt', 'qterminal',
+    'lxqt-bua': ['lxqt-panel', 'lxqt-config', 'pcmanfm-qt', 'qterminal',
                  'lxqt-session', 'lxqt-runner'],
-    'budgie-bxr': ['budgie-desktop', 'budgie-control-center',
+    'budgie-bua': ['budgie-desktop', 'budgie-control-center',
                    'gnome-terminal', 'mutter'],
 }
 
@@ -95,15 +95,15 @@ MANUAL_EN = {
 }
 
 
-def is_clean(bxr):
+def is_clean(bua):
     """Отсеивает «мусорные» переводы со множественными вариантами."""
-    if not bxr:
+    if not bua:
         return False
-    if bxr.count(',') >= 2:
+    if bua.count(',') >= 2:
         return False
-    if re.search(r',\s*\w+,\s*\w+', bxr):
+    if re.search(r',\s*\w+,\s*\w+', bua):
         return False
-    if ' - ' in bxr:
+    if ' - ' in bua:
         return False
     return True
 
@@ -111,28 +111,28 @@ def is_clean(bxr):
 def load_dictionaries():
     with open(VOCAB_PATH, 'r', encoding='utf-8') as f:
         vocab = json.load(f)
-    with open(EN_BXR_PATH, 'r', encoding='utf-8') as f:
+    with open(EN_BUA_PATH, 'r', encoding='utf-8') as f:
         en_list = json.load(f)
 
-    ru_to_bxr = {}
+    ru_to_bua = {}
     for w in vocab['words']:
         k = w['r'].strip().lower()
         if k and is_clean(w['b']):
-            ru_to_bxr.setdefault(k, w['b'].strip())
+            ru_to_bua.setdefault(k, w['b'].strip())
     for p in vocab['phrases']:
         k = p['r'].strip().lower()
         if k and is_clean(p['b']):
-            ru_to_bxr.setdefault(k, p['b'].strip())
+            ru_to_bua.setdefault(k, p['b'].strip())
 
-    en_to_bxr = {}
+    en_to_bua = {}
     for item in en_list:
         en = item['en'].strip().lower()
-        if en and is_clean(item['bxr']):
-            en_to_bxr.setdefault(en, item['bxr'].strip())
+        if en and is_clean(item['bua']):
+            en_to_bua.setdefault(en, item['bua'].strip())
     for k, v in MANUAL_EN.items():
-        en_to_bxr[k.lower()] = v
+        en_to_bua[k.lower()] = v
 
-    return ru_to_bxr, en_to_bxr
+    return ru_to_bua, en_to_bua
 
 
 def clean(s):
@@ -147,22 +147,22 @@ def cap_first(s):
     return s[0].upper() + s[1:] if s else s
 
 
-def find_direct(en, en_to_bxr):
+def find_direct(en, en_to_bua):
     if not en:
         return None
     c = clean(en).lower()
     if not c:
         return None
-    return en_to_bxr.get(c) or en_to_bxr.get(re.sub(r'[^\w\s]', '', c).strip())
+    return en_to_bua.get(c) or en_to_bua.get(re.sub(r'[^\w\s]', '', c).strip())
 
 
-def find_via_ru(ru, ru_to_bxr):
+def find_via_ru(ru, ru_to_bua):
     if not ru:
         return None
     c = clean(ru).lower()
     if not c:
         return None
-    return ru_to_bxr.get(c) or ru_to_bxr.get(re.sub(r'[^\w\s]', '', c).strip())
+    return ru_to_bua.get(c) or ru_to_bua.get(re.sub(r'[^\w\s]', '', c).strip())
 
 
 def translate_words(text, lookup):
@@ -184,11 +184,11 @@ def translate_words(text, lookup):
     return ' '.join(out)
 
 
-def find_translation(en, ru, en_to_bxr, ru_to_bxr):
-    return (find_direct(en, en_to_bxr) or
-            find_via_ru(ru, ru_to_bxr) or
-            translate_words(en, en_to_bxr) or
-            translate_words(ru, ru_to_bxr))
+def find_translation(en, ru, en_to_bua, ru_to_bua):
+    return (find_direct(en, en_to_bua) or
+            find_via_ru(ru, ru_to_bua) or
+            translate_words(en, en_to_bua) or
+            translate_words(ru, ru_to_bua))
 
 
 def match_newlines(a, b):
@@ -210,7 +210,7 @@ def make_metadata(component):
         'PO-Revision-Date': NOW,
         'Last-Translator': 'Buryat Translation Team',
         'Language-Team': 'Buryat',
-        'Language': 'bxr',
+        'Language': 'bua',
         'MIME-Version': '1.0',
         'Content-Type': 'text/plain; charset=UTF-8',
         'Content-Transfer-Encoding': '8bit',
@@ -218,7 +218,7 @@ def make_metadata(component):
     }
 
 
-def process_de(de_name, components, ru_to_bxr, en_to_bxr, all_ru):
+def process_de(de_name, components, ru_to_bua, en_to_bua, all_ru):
     de_path = ROOT / de_name / 'po'
     de_path.mkdir(parents=True, exist_ok=True)
     for old in de_path.glob('*.po'):
@@ -245,28 +245,28 @@ def process_de(de_name, components, ru_to_bxr, en_to_bxr, all_ru):
             if e.msgid_plural:
                 local_seen += 1
                 ps = e.msgstr_plural.get(0, '') if e.msgstr_plural else ''
-                bxr = find_translation(e.msgid, ps, en_to_bxr, ru_to_bxr)
-                if bxr:
+                bua = find_translation(e.msgid, ps, en_to_bua, ru_to_bua)
+                if bua:
                     first = e.msgid.lstrip('&\n ').lstrip()
                     if first and first[0].isupper():
-                        bxr = cap_first(bxr)
+                        bua = cap_first(bua)
                     po.append(polib.POEntry(
                         msgid=e.msgid, msgid_plural=e.msgid_plural,
-                        msgstr_plural={0: bxr, 1: bxr},
+                        msgstr_plural={0: bua, 1: bua},
                         msgctxt=e.msgctxt,
                     ))
                     matched += 1
                 continue
             local_seen += 1
-            bxr = find_translation(e.msgid, e.msgstr, en_to_bxr, ru_to_bxr)
-            if not bxr:
+            bua = find_translation(e.msgid, e.msgstr, en_to_bua, ru_to_bua)
+            if not bua:
                 continue
             first = e.msgid.lstrip('&\n ').lstrip()
             if first and first[0].isupper():
-                bxr = cap_first(bxr)
-            bxr = match_newlines(e.msgid, bxr)
+                bua = cap_first(bua)
+            bua = match_newlines(e.msgid, bua)
             po.append(polib.POEntry(
-                msgid=e.msgid, msgstr=bxr, msgctxt=e.msgctxt,
+                msgid=e.msgid, msgstr=bua, msgctxt=e.msgctxt,
             ))
             matched += 1
 
@@ -295,8 +295,8 @@ def main():
         print(f"ОШИБКА: не найден {RU_MO_DIR}")
         return
 
-    ru_to_bxr, en_to_bxr = load_dictionaries()
-    print(f'Словари: ru_to_bxr={len(ru_to_bxr)}, en_to_bxr={len(en_to_bxr)}')
+    ru_to_bua, en_to_bua = load_dictionaries()
+    print(f'Словари: ru_to_bua={len(ru_to_bua)}, en_to_bua={len(en_to_bua)}')
 
     all_ru = {f.stem for f in RU_MO_DIR.glob('*.mo')}
     print(f'Доступно русских .mo: {len(all_ru)}\n')
@@ -306,7 +306,7 @@ def main():
         if not (ROOT / de).exists():
             continue
         print(f'=== {de} ===')
-        t, s = process_de(de, comps, ru_to_bxr, en_to_bxr, all_ru)
+        t, s = process_de(de, comps, ru_to_bua, en_to_bua, all_ru)
         grand_total += t
         grand_seen += s
         print()

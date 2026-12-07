@@ -35,29 +35,29 @@
 
 ---
 
-## `en_bxr_dict.json`
+## `en_bua_dict.json`
 
 Словарь English → Buryat, извлечённый из Microsoft IT Glossary.
 
 **Структура:**
 ```json
 [
-  {"en": "Save file", "bxr": "файл хадагалаха"},
-  {"en": "Network", "bxr": "Һүлжээн"},
+  {"en": "Save file", "bua": "файл хадагалаха"},
+  {"en": "Network", "bua": "Һүлжээн"},
   ...
 ]
 ```
 
 **Размер:** ~190 КБ, 2 467 пар.
 
-**Применение:** служит основой для генерации `.po`-файлов в `kde-bxr/po/`, `gnome-bxr/po/`, `xfce-bxr/po/` через скрипт `scripts/generate_po.py`.
+**Применение:** служит основой для генерации `.po`-файлов в `kde-bua/po/`, `gnome-bua/po/`, `xfce-bua/po/` через скрипт `scripts/generate_po.py`.
 
 ---
 
 ## Источники
 
 - **`vocabulary.json` — Бурдик.** Многолетний труд переводчиков, начатый ещё в первой версии приложения. Авторские права: android-tools.ru. Лицензия: CC BY-SA 4.0.
-- **`en_bxr_dict.json` — Microsoft IT Glossary (Buryat).** Извлечено из официального глоссария Microsoft (~2013 г.), содержащего одобренные сообществом переводы IT-терминов. Сами файлы Microsoft в этом репозитории не распространяются.
+- **`en_bua_dict.json` — Microsoft IT Glossary (Buryat).** Извлечено из официального глоссария Microsoft (~2013 г.), содержащего одобренные сообществом переводы IT-терминов. Сами файлы Microsoft в этом репозитории не распространяются.
 
 ### Авторы бурятского Microsoft Glossary
 

@@ -1,6 +1,6 @@
 # Чек-лист полной локализации Linux
 
-Что нужно для **полной** интеграции нового языка (`bxr`) в Linux — на основе анализа KDE Plasma 6, GNOME, XFCE и других окружений.
+Что нужно для **полной** интеграции нового языка (`bua`) в Linux — на основе анализа KDE Plasma 6, GNOME, XFCE и других окружений.
 
 Источники: [KDE Community Wiki — ISO Codes](https://community.kde.org/KDE_Core/ISO_Codes), [KDE TechBase — Localization](https://techbase.kde.org/Development/Tutorials/Localization), [ArchWiki — Locale](https://wiki.archlinux.org/title/Locale).
 
@@ -9,28 +9,28 @@
 ## Уровень 1. Минимум — система видит язык
 
 ### ✅ Системный locale
-- `/usr/share/i18n/locales/bxr_RU` — определение локали
-- `/etc/locale.gen` — `bxr_RU.UTF-8 UTF-8`
+- `/usr/share/i18n/locales/bua_RU` — определение локали
+- `/etc/locale.gen` — `bua_RU.UTF-8 UTF-8`
 - `locale-gen` — генерация в `/usr/lib/locale/`
 
-**Сделано.** Источник: `kde-bxr/locale/bxr_RU`.
+**Сделано.** Источник: `kde-bua/locale/bua_RU`.
 
 ### ✅ ISO codes
 - Регистрация языка в `/usr/share/xml/iso-codes/iso_639_3.xml`
 
-**Уже есть в системе.** `bxr` зарегистрирован в ISO 639-3 (Russia Buriat).
+**Уже есть в системе.** `bua` — макроязык Buriat (ISO 639-2 и 639-3), `bxr` — Russia Buriat (ISO 639-3). Upstream (CLDR, glibc) использует `bua`.
 
 ---
 
 ## Уровень 2. KDE Plasma
 
 ### ✅ gettext-переводы (`.mo` файлы)
-- `/usr/share/locale/bxr/LC_MESSAGES/*.mo` для каждого компонента
+- `/usr/share/locale/bua/LC_MESSAGES/*.mo` для каждого компонента
 
 **Сделано.** Покрытие: 542 строки (~12% от ~4 268 реальных msgid).
 
 ### ❌ Метаданные языка для KCM Locale — НЕ работает на Plasma 6
-- `/usr/share/locale/bxr/kf6_entry.desktop`
+- `/usr/share/locale/bua/kf6_entry.desktop`
 
 **Не работает на Plasma 6 из-за ограничения Qt!**
 
@@ -38,29 +38,29 @@ KCM Region & Language в Plasma 6 (модуль `kcm_regionandlang.so`) полу
 
 **Проверка:**
 ```cpp
-QLocale("bxr").name()      // = "C"  ❌
-QLocale("bxr").language()  // = 1 = QLocale::C  ❌
+QLocale("bua").name()      // = "C"  ❌
+QLocale("bua").language()  // = 1 = QLocale::C  ❌
 ```
 
-В библиотеке `/usr/lib/libQt6Core.so.6` нет ни строки `Buryat`, ни кода `bxr`. Список языков **жёстко прописан в исходниках Qt** (`qlocale_data_p.h`), и `bxr` туда не включён.
+В библиотеке `/usr/lib/libQt6Core.so.6` нет ни строки `Buryat`, ни кода `bua`. Список языков **жёстко прописан в исходниках Qt** (`qlocale_data_p.h`), и `bua` туда не включён.
 
-**Побочный эффект:** если положить `kf6_entry.desktop` для bxr, в списке Settings → Language появляется фантомный пункт «**C**» (потому что Qt возвращает C-locale для неизвестного `bxr`).
+**Побочный эффект:** если положить `kf6_entry.desktop` для bua, в списке Settings → Language появляется фантомный пункт «**C**» (потому что Qt возвращает C-locale для неизвестного `bua`).
 
 ### ✅ Обходной путь: ручная правка `plasma-localerc`
 
 Plasma 6 читает `~/.config/plasma-localerc` напрямую, минуя KCM GUI. Если положить туда:
 ```ini
 [Translations]
-LANGUAGE=bxr:ru:en
+LANGUAGE=bua:ru:en
 ```
 …переводы применятся при следующем входе в сессию.
 
-**Это работает прямо сейчас** — не нужно ждать пока Qt добавит bxr.
+**Это работает прямо сейчас** — не нужно ждать пока Qt добавит bua.
 
 ### ⏳ Долгосрочное решение: патч в Qt upstream
-Чтобы bxr появлялся в GUI Plasma, нужно:
+Чтобы bua появлялся в GUI Plasma, нужно:
 1. Открыть Issue в Qt: https://bugreports.qt.io/
-2. Запросить добавление `QLocale::Buryat` в `qlocale_data_p.h`
+2. Запросить включение `("Buriat", "bua")` в `util/locale_database/enumdata.py` (сейчас язык там в списке пропущенных); текст запроса — в `upstream-contacts.md`
 3. Дождаться нового релиза Qt + Plasma
 
 Альтернатива — добавить в KDE собственный fallback на чтение `kf6_entry.desktop` если Qt вернул C-locale.
@@ -74,9 +74,9 @@ kbuildsycoca6
 **Включено в install.sh.**
 
 ### ⚠️ Qt-переводы (`.qm`)
-- `/usr/share/qt6/translations/qt_bxr.qm`
-- `/usr/share/qt6/translations/qtbase_bxr.qm`
-- `/usr/share/qt6/translations/qtdeclarative_bxr.qm`
+- `/usr/share/qt6/translations/qt_bua.qm`
+- `/usr/share/qt6/translations/qtbase_bua.qm`
+- `/usr/share/qt6/translations/qtdeclarative_bua.qm`
 
 **Не сделано.** Нужен `lconvert` из пакета `qt6-tools` для конвертации `.po` → `.qm`. Без них **не-KDE Qt-приложения** (Telegram, qBittorrent, etc.) не получат бурятского.
 
@@ -86,12 +86,12 @@ sudo pacman -S qt6-tools   # Arch / Manjaro
 sudo apt install qt6-tools-dev-tools   # Debian / Ubuntu
 
 # Конвертация:
-lconvert -i po/kde-bxr-master.po -o qtbase_bxr.ts
-lrelease qtbase_bxr.ts -qm qtbase_bxr.qm
+lconvert -i po/kde-bua-master.po -o qtbase_bua.ts
+lrelease qtbase_bua.ts -qm qtbase_bua.qm
 ```
 
 ### ⚠️ KDoctools customization
-- `/usr/share/kf6/kdoctools/customization/bxr/` — для документации KDE
+- `/usr/share/kf6/kdoctools/customization/bua/` — для документации KDE
 
 **Не сделано.** Простая копия `ru/` директории даст частичную поддержку.
 
@@ -100,12 +100,12 @@ lrelease qtbase_bxr.ts -qm qtbase_bxr.qm
 ## Уровень 3. GNOME
 
 ### ✅ gettext-переводы
-- `/usr/share/locale/bxr/LC_MESSAGES/*.mo`
+- `/usr/share/locale/bua/LC_MESSAGES/*.mo`
 
 **Сделано.**
 
 ### ⚠️ AccountsService
-- `/var/lib/AccountsService/users/<user>` — `Language=bxr_RU.UTF-8`
+- `/var/lib/AccountsService/users/<user>` — `Language=bua_RU.UTF-8`
 
 GNOME хранит выбор языка пользователя в AccountsService. Если язык не подхватывается из переменных, нужно отредактировать файл вручную. **LightDM/GDM** автоматически подхватывают язык отсюда.
 
@@ -128,7 +128,7 @@ Cinnamon использует **тот же** gettext + `.mo` файлы. Наш
 
 ### ⚠️ `mintlocale`
 - Linux Mint имеет собственный инструмент управления языками — `mintlocale`.
-- Чтобы добавить bxr в список, нужны метаданные в `/usr/share/locale-langpack/` (Mint-стиль) или просто наличие сгенерированной локали `bxr_RU.UTF-8`.
+- Чтобы добавить bua в список, нужны метаданные в `/usr/share/locale-langpack/` (Mint-стиль) или просто наличие сгенерированной локали `bua_RU.UTF-8`.
 
 ### ⚠️ Cinnamon апплеты
 - Каждый апплет на рабочем столе/панели имеет свой `po/`-каталог.
@@ -153,7 +153,7 @@ MATE — это форк GNOME 2 на GTK, использует тот же ст
 ```
 [Desktop]
 Session=mate
-Language=bxr_RU.UTF-8
+Language=bua_RU.UTF-8
 ```
 
 ---
@@ -164,7 +164,7 @@ Language=bxr_RU.UTF-8
 
 LXQt-нативные компоненты (`lxqt-panel`, `pcmanfm-qt`, `qterminal`) используют формат **`.ts → .qm`** через Qt Linguist, а не `.po → .mo`.
 
-Наши `.po` файлы для LXQt в `lxqt-bxr/po/` **не сработают напрямую** для нативных LXQt-приложений. Нужно:
+Наши `.po` файлы для LXQt в `lxqt-bua/po/` **не сработают напрямую** для нативных LXQt-приложений. Нужно:
 
 ```bash
 # Установить qt6-tools
@@ -172,11 +172,11 @@ sudo pacman -S qt6-tools           # Arch / Manjaro
 sudo apt install qttools5-dev-tools   # Debian / Ubuntu
 
 # Конвертация .po → .ts → .qm
-lconvert lxqt-bxr/po/lxqt-panel.po -o lxqt-panel_bxr.ts
-lrelease lxqt-panel_bxr.ts -qm lxqt-panel_bxr.qm
+lconvert lxqt-bua/po/lxqt-panel.po -o lxqt-panel_bua.ts
+lrelease lxqt-panel_bua.ts -qm lxqt-panel_bua.qm
 
 # Установка в систему
-sudo cp lxqt-panel_bxr.qm /usr/share/lxqt-panel/translations/
+sudo cp lxqt-panel_bua.qm /usr/share/lxqt-panel/translations/
 ```
 
 Платформа официального перевода LXQt: [translate.lxqt-project.org](https://translate.lxqt-project.org/).
@@ -209,9 +209,9 @@ XFCE прозрачно использует системный gettext. Ник�
 **Сделано.**
 
 ### ⚠️ xfce4-panel смотрит на `LC_MESSAGES`, не `LANGUAGE`!
-**Важный нюанс:** xfce4-panel читает локаль из `LC_MESSAGES`, а не из переменной `LANGUAGE`. Поэтому установка только `export LANGUAGE=bxr` для панели не сработает — нужно ещё:
+**Важный нюанс:** xfce4-panel читает локаль из `LC_MESSAGES`, а не из переменной `LANGUAGE`. Поэтому установка только `export LANGUAGE=bua` для панели не сработает — нужно ещё:
 ```bash
-export LC_MESSAGES=bxr_RU.UTF-8
+export LC_MESSAGES=bua_RU.UTF-8
 ```
 
 ### Перезапуск компонентов
@@ -249,12 +249,12 @@ sudo apt install fonts-noto-core   # Debian / Ubuntu
 
 ### ❌ AppStream metadata
 - `/usr/share/metainfo/*.metainfo.xml` — для отображения переводов имён приложений в магазинах (Discover, GNOME Software, KDE App Store).
-- Добавление `<name xml:lang="bxr">...</name>` в metadata.
+- Добавление `<name xml:lang="bua">...</name>` в metadata.
 
 **Не сделано.** Нужно для каждого приложения отдельно.
 
 ### ❌ Desktop-файлы приложений
-- `/usr/share/applications/*.desktop` — `Name[bxr]=...`, `Comment[bxr]=...`
+- `/usr/share/applications/*.desktop` — `Name[bua]=...`, `Comment[bua]=...`
 - Бурятские названия программ в меню запуска.
 
 **Не сделано.** Большая работа: ~500-1000 desktop-файлов на средней системе.
@@ -265,7 +265,7 @@ sudo apt install fonts-noto-core   # Debian / Ubuntu
 - `.rpm` для Fedora / openSUSE
 - Flatpak / Snap
 
-**Не сделано.** Сейчас установка — через `install.sh`. Упаковка позволила бы `pacman -S bxr-locale` или `apt install language-pack-bxr`.
+**Не сделано.** Сейчас установка — через `install.sh`. Упаковка позволила бы `pacman -S bua-locale` или `apt install language-pack-bua`.
 
 ---
 
@@ -279,10 +279,10 @@ sudo apt install fonts-noto-core   # Debian / Ubuntu
 **Не сделано.** После того как команда создана — все будущие переводы пойдут официальным путём, и язык появится во всех дистрибутивах автоматически.
 
 ### ❌ Расширение `iso-codes` на старых системах
-- `/usr/share/iso-codes/iso_639_3/bxr.po` — переводы названия языка на разные языки
+- `/usr/share/iso-codes/iso_639_3/bua.po` — переводы названия языка на разные языки
 - Pull request в проект iso-codes
 
-**Не сделано.** На современных дистрибутивах не нужно (bxr уже есть), но на старых может пригодиться.
+**Не сделано.** На современных дистрибутивах не нужно (bua уже есть), но на старых может пригодиться.
 
 ---
 
@@ -319,18 +319,18 @@ sudo apt install fonts-noto-core   # Debian / Ubuntu
 ## Что делать прямо сейчас
 
 ```bash
-cd "/home/user/Android/Projects/Бур линукс/для гита/kde-bxr"
+cd "/home/user/Android/Projects/Бур линукс/для гита/kde-bua"
 sudo ./install.sh
 
 # Перелогиньтесь в Plasma, либо:
-LANGUAGE=bxr:ru:en dolphin &
+LANGUAGE=bua:ru:en dolphin &
 ```
 
 Если хочется видеть Buryat в **GUI Параметров системы → Язык**:
 
 ```bash
 # Убедитесь что kf6_entry.desktop установлен:
-ls -la /usr/share/locale/bxr/kf6_entry.desktop
+ls -la /usr/share/locale/bua/kf6_entry.desktop
 
 # Пересоберите кеш KDE:
 rm -rf ~/.cache/ksycoca6*
@@ -348,7 +348,7 @@ kbuildsycoca6
 
 `/usr/share/i18n/SUPPORTED` — это системный файл с перечислением **всех известных glibc локалей**. Можно добавить туда:
 ```
-bxr_RU.UTF-8 UTF-8
+bua_RU.UTF-8 UTF-8
 ```
 
 Это позволит установщикам дистрибутивов (например, Calamares, Anaconda) показывать бурятский в выборе языка при инсталляции.

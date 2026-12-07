@@ -13,7 +13,7 @@ Microsoft Language Portal) и положить рядом со скриптам�
 
 Скрипт извлекает:
   - русские термины с одобренным бурятским переводом → words/phrases
-  - английские термины с одобренным бурятским переводом → en_bxr_dict.json
+  - английские термины с одобренным бурятским переводом → en_bua_dict.json
   - категория "Компьютер и интернет" для фраз
 
 Требует: openpyxl
@@ -36,7 +36,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent
 
 VOCAB_PATH = ROOT / "data" / "vocabulary.json"
-DICT_OUT_PATH = ROOT / "data" / "en_bxr_dict.json"
+DICT_OUT_PATH = ROOT / "data" / "en_bua_dict.json"
 
 
 def extract_english(desc: str) -> str | None:
@@ -94,7 +94,7 @@ def main():
     it_topic_bu = "Компьютер ба Интернет"
     added_words = 0
     added_phrases = 0
-    en_bxr = {}
+    en_bua = {}
 
     for term, desc, tr in rows:
         if "@" in term or "@" in tr:
@@ -126,12 +126,12 @@ def main():
         eng = extract_english(desc)
         if eng:
             ekey = eng.lower()
-            if ekey not in en_bxr:
-                en_bxr[ekey] = {"en": eng, "bxr": tr}
+            if ekey not in en_bua:
+                en_bua[ekey] = {"en": eng, "bua": tr}
 
     print(f"Добавлено в words: {added_words}")
     print(f"Добавлено в phrases: {added_phrases}")
-    print(f"English→Buryat словарь: {len(en_bxr)} записей")
+    print(f"English→Buryat словарь: {len(en_bua)} записей")
 
     # Сохранение
     with open(VOCAB_PATH, "w", encoding="utf-8") as f:
@@ -139,7 +139,7 @@ def main():
     print(f"Сохранено: {VOCAB_PATH}")
 
     with open(DICT_OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(list(en_bxr.values()), f, ensure_ascii=False, indent=2)
+        json.dump(list(en_bua.values()), f, ensure_ascii=False, indent=2)
     print(f"Сохранено: {DICT_OUT_PATH}")
 
     print(f"\nИтого: {len(vocab['words'])} words, {len(vocab['phrases'])} phrases")

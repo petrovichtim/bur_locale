@@ -1,0 +1,128 @@
+# Buryat translation for nemo
+# Copyright (C) 2026
+# This file is distributed under the same license as the nemo package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nemo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-18 05:12\n"
+"PO-Revision-Date: 2026-05-18 05:12\n"
+"Last-Translator: Buryat Translation Team\n"
+"Language-Team: Buriat <help.atools@gmail.com>\n"
+"Language: bua\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Edit"
+msgstr "Заһалга"
+
+msgid "View"
+msgstr "Үзүүлгэ"
+
+msgid "Go"
+msgstr "шэглэн ошолго"
+
+msgid "Tools"
+msgstr "Зэбсэгүүд"
+
+msgid "Help"
+msgstr "Туһаламжа"
+
+msgid "New"
+msgstr "Бүтээхэ"
+
+msgid "New Window"
+msgstr "Шэнэ сонхо"
+
+msgid "New Tab"
+msgstr "Шэнэ таб"
+
+msgid "Open"
+msgstr "Нээхэ"
+
+msgid "Close"
+msgstr "Хааха"
+
+msgid "Save"
+msgstr "Хадагалха"
+
+msgid "Save as"
+msgstr "Гэжэ хадагалха"
+
+msgid "Delete"
+msgstr "Усадхаха"
+
+msgid "Move to Trash"
+msgstr "Хогой саба руу шэлжүүлхэ"
+
+msgid "Trash"
+msgstr "Хогой саба"
+
+msgid "Copy"
+msgstr "Хуулаха"
+
+msgid "Cut"
+msgstr "Хайшалха"
+
+msgid "Paste"
+msgstr "Оруулха"
+
+msgid "Properties"
+msgstr "Шанарнууд"
+
+msgid "Folder"
+msgstr "Хабтаһан"
+
+msgid "Folders"
+msgstr "Хабтаһанууд"
+
+msgid "File name"
+msgstr "Файлай нэрэ"
+
+msgid "Files"
+msgstr "Файлнууд"
+
+msgid "Documents"
+msgstr "Документнүүд"
+
+msgid "Pictures"
+msgstr "Зурагууд"
+
+msgid "Music"
+msgstr "Хүгжэм"
+
+msgid "Videos"
+msgstr "Видео"
+
+msgid "Downloads"
+msgstr "Татаагдаһан"
+
+msgid "Desktop"
+msgstr "Ажалай шэрээ"
+
+msgid "Home"
+msgstr "Гэр"
+
+msgid "Recent"
+msgstr "Һүүлшын"
+
+msgid "Bookmarks"
+msgstr "Тэмдэгнүүд"
+
+msgid "Search"
+msgstr "Бэдэрэлгэ"
+
+msgid "Find"
+msgstr "Бэдэрхэ"
+
+msgid "Refresh"
+msgstr "Шэнэлхэ"
+
+msgid "Connect"
+msgstr "Холбохо"
