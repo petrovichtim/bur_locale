@@ -1,0 +1,2318 @@
+{
+  "auth": {
+    "fingerprint": {
+      "disconnected": "Хурганай хээ уншагша һалаба",
+      "error": "Хурганай хээгээр баталгаажуулгын алдуу",
+      "no-match": "Хурганай хээ таарабагүй",
+      "not-centered": "Хурганаа голдо табяад, дахин оролдогты",
+      "present": "Хурганай хээ уншажа байна…",
+      "ready": "Хурганаа уншагша дээрэ табигты",
+      "remove-and-retry": "Хурганаа абаад, дахин оролдогты",
+      "retry": "Хурганай хээгээ дахин уншуулагты",
+      "swipe-too-short": "Хурганаа хэтэ түргэн гүйлгэбэт, дахин оролдогты",
+      "too-many-attempts": "Хурганай хээ унтараагдаба (хэтэ олон оролдолго)"
+    },
+    "pam": {
+      "authentication-failed": "Баталгаажуулга бүтэбэгүй",
+      "start-failed": "PAM эхилүүлжэ шадабагүй",
+      "user-unavailable": "Мүнөөнэй хэрэглэгшые элирүүлжэ шадабагүй"
+    },
+    "polkit": {
+      "authenticate": "Баталгаажуулха",
+      "authenticating": "Баталгаажуулжа байна…",
+      "default-message": "Баталгаажуулга хэрэгтэй",
+      "invalid-password": "Нюуса үгэ буруу",
+      "password-placeholder": "Нюуса үгэ",
+      "title": "Баталгаажуулга хэрэгтэй"
+    }
+  },
+  "bar": {
+    "annotate": {
+      "backdrop": "Хойто дэбисхэр",
+      "backdrop-angle": "Үнсэг",
+      "backdrop-enabled": "Хойто дэбисхэр",
+      "backdrop-gradient": "Градиент",
+      "backdrop-padding": "Дотоодо зай",
+      "backdrop-radius": "Булангууд",
+      "backdrop-shadow": "Һүүдэр",
+      "backdrop-shadow-blur": "Бүрүүлгэ",
+      "backdrop-shadow-offset-x": "X шэлжэлгэ",
+      "backdrop-shadow-offset-y": "Y шэлжэлгэ",
+      "backdrop-shadow-opacity": "Тунгалаг бэшэ байдал",
+      "capture": "Дахин буулгаха",
+      "capture-new-region": "Шэнэ хэһэг буулгаха (Ctrl+R) · мүнөөнэй заһабари хаягдаха",
+      "capture-window": "Заһабарилагша нээгдэхэдэ эдэбхитэй байһан сонхые буулгаха (Ctrl+W) · мүнөөнэй заһабари хаягдаха",
+      "close": "Заһабарилагшые хааха",
+      "color-black": "Хара (8)",
+      "color-blue": "Хүхэ (4)",
+      "color-green": "Ногоон (3)",
+      "color-orange": "Улаан шара (5)",
+      "color-purple": "Хүрин ягаан (6)",
+      "color-red": "Улаан (1)",
+      "color-white": "Сагаан (7)",
+      "color-yellow": "Шара (2)",
+      "copy": "Тэмдэглэлтэй зурагые хуулаха (Ctrl+C)",
+      "cursor": "Дэлгэсэтэй хамта буулгаһан заагшые харуулха (p)",
+      "cursor-capture-failed": "Заагшые һэлгэхэ боломжогүй: композитор заагшын тусгай зураг үгэжэ шадаагүй",
+      "cursor-live": "Буулгаһан заагшые һэлгэхын тула түрүүн дэлгэсые зогсоогты (Z)",
+      "cursor-not-captured": "Заагшые һэлгэхэ боломжогүй: энэ композитор заагшые тусгаар буулгажа шададаггүй",
+      "done": "Дэлгэсын зурагай тохиргоо хэрэглэхэ (Enter)",
+      "fill-off": "Дүрсэ будалга: унтараалттай (f)",
+      "fill-opaque": "Дүрсэ будалга: тунгалаг бэшэ (f)",
+      "fill-semi": "Дүрсэ будалга: хахад тунгалаг (f)",
+      "freeze": "Бэхын доро дэлгэсые зогсоохо (z)",
+      "gradient-graphite": "Графит",
+      "gradient-mint": "Мята",
+      "gradient-paper": "Саарһан",
+      "gradient-sky": "Тэнгэри",
+      "gradient-sunset": "Наран һуулга",
+      "gradient-theme": "Темэ",
+      "gradient-theme-accent": "Темын онсо үнгэ",
+      "gradient-theme-soft": "Темын зөөлэн үнгэ",
+      "gradient-theme-subtle": "Темын бүдэг үнгэ",
+      "move-toolbar": "Хэрэгсэлэй панелиие шэлжүүлхын тула татагты",
+      "redo": "Дахин хэхэ (Ctrl+Shift+Z)",
+      "save": "Тэмдэглэлтэй зурагые хадгалха (Ctrl+S)",
+      "size-decrease": "Нарин ([)",
+      "size-increase": "Бүдүүн (])",
+      "size-large": "Ехэ",
+      "size-medium": "Дунда",
+      "size-small": "Бага",
+      "stroke": "Үнгэ ба бүдүүн",
+      "tool-arrow": "Һомон заагша (a) · үнсэг тааруулхын тула Shift дарагты",
+      "tool-blur": "Хэһэг бүрүүлхэ (u)",
+      "tool-brush": "Бийр (b)",
+      "tool-circle": "Эллипс (o) · тойрог зурахын тула Shift дарагты",
+      "tool-crop": "Экспорт отолхо (c)",
+      "tool-eraser": "Арилгагша (e)",
+      "tool-highlighter": "Тодорхойлогшо (h)",
+      "tool-line": "Шугам (l) · үнсэг тааруулхын тула Shift дарагты",
+      "tool-move": "Тэмдэглэл шэлжүүлхэ (m)",
+      "tool-numbering": "Дугаартай тэмдэг (n)",
+      "tool-rectangle": "Тэгшэ өнсэгтэ (s) · дүрбэлжэн зурахын тула Shift дарагты",
+      "tool-text": "Текст (t)",
+      "undo": "Болюулха (Ctrl+Z)",
+      "zoom": "Томоруулга · Ctrl+дугы — томоруулха, Ctrl+татаха — шэлжүүлхэ",
+      "zoom-in": "Томоруулха (Ctrl++)",
+      "zoom-out": "Жэжэгрүүлхэ (Ctrl+-)",
+      "zoom-reset": "Дэлгэсэдэ тааруулха (Ctrl+0)"
+    },
+    "screenshot": {
+      "annotate-export-failed": "Тэмдэглэлтэй зураг бүтээжэ шадабагүй",
+      "choose-display": "Дэлгэсэ шэлэхэ",
+      "confirm-region": "{copy} — хуулаха · {save} — хадгалха · Enter али Space — үгэгдэһэн тохиргоо · {cancel} — булиха · Татажа дахин шэлэхэ",
+      "confirm-region-space": "{copy} — хуулаха · {save} — хадгалха · Enter — үгэгдэһэн тохиргоо · {cancel} — булиха · Татажа дахин шэлэхэ · Шэлжүүлхын тула Space дарагты",
+      "fullscreen": "Бүтэн дэлгэсэ",
+      "overlay-alloc-failed": "Дэлгэсын зурагай давхаргые харуулжа шадабагүй (GPU-гай видео һанамжа хүрэнэгүй?)",
+      "region": "Хэһэг шэлэхэ"
+    },
+    "widgets": {
+      "active-window": {
+        "no-active-window": "Эдэбхитэй сонхо үгы"
+      },
+      "bluetooth": {
+        "connected": "Холбогдоһон"
+      },
+      "brightness": {
+        "brightness": "Гэрэлтэлгэ",
+        "display": "Дэлгэсэ",
+        "unavailable": "Гэрэлтэлгэ тааруулха боломжогүй"
+      },
+      "lock-keys": {
+        "caps": "Caps",
+        "caps-short": "C",
+        "num": "Num",
+        "num-short": "N",
+        "scroll": "Scroll",
+        "scroll-short": "S"
+      },
+      "media": {
+        "nothing-playing": "Юуншье табигданагүй",
+        "playing": "Табигдажа байна"
+      },
+      "network": {
+        "active": "Эдэбхитэй",
+        "band": "Зурбас",
+        "cellular": "Үүрэн холбоо",
+        "connected": "Холбогдоһон",
+        "connecting": "Холбогдожо байна",
+        "download": "Татаха",
+        "interface": "Интерфейс",
+        "ip": "IP",
+        "network": "Һүлжээн",
+        "networks": "Һүлжээнүүд",
+        "networks-count": "{count} һүлжээн",
+        "networks-count-plural": "{count} һүлжээн",
+        "no": "Үгы",
+        "not-connected": "Холбогдоогүй",
+        "off": "Унтараалттай",
+        "on": "Асаалттай",
+        "operator": "Оператор",
+        "scanning": "Хайжа байна",
+        "signal": "Сигнал",
+        "technology": "Технологи",
+        "upload": "Эльгээхэ",
+        "vpn": "VPN",
+        "wan-ip": "WAN IP",
+        "wifi": "Wi-Fi",
+        "wired": "Утаһатай",
+        "yes": "Тиимэ"
+      },
+      "privacy": {
+        "camera": "Камера",
+        "microphone": "Микрофон",
+        "screen-sharing": "Дэлгэсэ хубаалга"
+      },
+      "scripted": {
+        "reload-failed": "Скрипт дахин ачаалжа шадабагүй",
+        "reloaded": "Скрипт дахин ачаалагдаба"
+      },
+      "sysmon": {
+        "cpu": "CPU",
+        "cpu-freq": "CPU давтамжа",
+        "cpu-temp": "CPU дулаан",
+        "disk": "Диск",
+        "disk-free": "Диск сүлөө",
+        "disk-free-pct": "Диск сүлөө %",
+        "disk-used": "Диск хэрэглэгдэһэн",
+        "disk-used-pct": "Диск хэрэглэгдэһэн %",
+        "download": "Татаха",
+        "gpu-temp": "GPU дулаан",
+        "gpu-usage": "GPU ашаалал",
+        "gpu-vram": "GPU VRAM",
+        "ram": "RAM",
+        "swap": "Swap",
+        "system": "Систем",
+        "upload": "Эльгээхэ"
+      },
+      "volume": {
+        "device": "Түхеэрэмжэ",
+        "mic": "Микр.",
+        "volume": "Абяанай шангадал"
+      },
+      "weather": {
+        "default": "Агаарай байдал",
+        "error": "Агаар: алдуу",
+        "loading": "Агаар…",
+        "no-location": "Байрлал үгы",
+        "off": "Агаар унтараалттай",
+        "tooltip": {
+          "condition": "Байдал",
+          "feels-like": "Мэдэрэгдэхэдээ",
+          "high": "Дээдэ",
+          "humidity": "Нойтоншог",
+          "low": "Доодо",
+          "sunrise": "Наран гарга",
+          "sunset": "Наран һуулга",
+          "temperature": "Дулаан",
+          "uv": "УФ индекс",
+          "wind": "Һалхин"
+        }
+      }
+    }
+  },
+  "calendar": {
+    "sync": {
+      "connecting": "Таарулга: холбогдожо байна…",
+      "downloading": "Таарулга: үйлэ хэрэгүүдые татажа байна…",
+      "failed": "Таарулга бүтэбэгүй: {reason}",
+      "failure": {
+        "access-denied": "Сервер нөөсэдэ нэбтэрхые зүбшөөбэгүй.",
+        "authentication": "Сервер хэрэглэгшын нэрэ али нюуса үгые абаагүй.",
+        "client-certificate": "Клиентын сертификат али түлхюурэй файл уншагдабагүй.",
+        "configuration": "Дансын тохиргоо дүүрэн бэшэ.",
+        "credentials": "Энэ дансанай нюуса үгэ хадгалагдаагүй, али уншагдабагүй.",
+        "credentials-locked": "Үнэмшэлгэнүүдые хадагалһан түлхюурэй сан түгжээтэй; түгжээ тайлаад, дахин оролдогты.",
+        "google-authorization": "Google-ай зүбшөөрэл үгы али хүсэнгүй болгогдоһон; дансаа дахин холбогты.",
+        "invalid-response": "Серверэй харюу уншагдабагүй.",
+        "network": "Сервертэй холбогдожо шадабагүй.",
+        "no-calendars": "Үйлэ хэрэгтэй литэ олдобогүй.",
+        "not-found": "Тохируулһан хаягаар литэ олдобогүй.",
+        "server": "Сервер алдуу мэдээсэбэ.",
+        "timeout": "Сервер хэтэ удаан харюусаба."
+      },
+      "not-synced": "Таарулагдаагүй байна",
+      "synced": "Таарулагдаһан: {when}"
+    }
+  },
+  "clipboard": {
+    "actions": {
+      "clear-all": "Бүгэдые арилгаха",
+      "delete-item": "Элементые усадхаха",
+      "keep-pinned": "Бэхилэгдэһэниие үлөөхэ"
+    },
+    "confirm": {
+      "clear-desc": "Бэхилэгдэһэн элементнүүдые үлөөхэ эсэхые шэлэгты.",
+      "clear-desc-all-pinned": "Бүхы бэшэлгэнүүд бэхилэгдэһэн. Бүгэдые усадхахын тула «Бүгэдые арилгаха» хэрэглэгты.",
+      "clear-desc-no-pinned": "Энэ һэлгүүлгын буферэй түүхэһээ бүхы бэшэлгэнүүдые усадхаха.",
+      "clear-title": "Һэлгүүлгын буферэй түүхые арилгаха гү?",
+      "delete-desc": "Энэ һэлгүүлгын буферэй түүхэһээ шэлэгдэһэн элементые усадхаха.",
+      "delete-title": "Һэлгүүлгын буферэй элементые усадхаха гү?"
+    },
+    "empty": {
+      "history-message": "Һэлгүүлгын буферэй түүхэдэ бэшэлгэ үгы.",
+      "history-title": "Һэлгүүлгын буферэй түүхэ хоосон",
+      "no-matches-message": "Мүнөөнэй шүүлтэдэ тохирохо бэшэлгэ үгы.",
+      "no-matches-title": "Тохирохо бэшэлгэ үгы"
+    },
+    "entry": {
+      "image": "Зураг",
+      "title": "Һэлгүүлгын буферэй бэшэлгэ"
+    },
+    "filter-placeholder": "Һэлгүүлгын буфер шүүхэ…",
+    "preview": {
+      "empty-text-payload": "(хоосон текст)",
+      "image-title": "Һэлгүүлгын буферэй зураг",
+      "loading": "Урдаша харалга ачаалжа байна…",
+      "text-title": "Һэлгүүлгын буферэй текст",
+      "truncated": "… таһалагдаба"
+    },
+    "title": "Һэлгүүлгын буфер"
+  },
+  "common": {
+    "actions": {
+      "apply": "Хэрэглэхэ",
+      "cancel": "Булиха"
+    },
+    "minimize": "Жэжэгрүүлхэ",
+    "minimized": "Жэжэгрүүлэгдэһэн",
+    "minimized-count": "{count} жэжэгрүүлэгдэһэн",
+    "restore": "Һэргээхэ",
+    "states": {
+      "auto": "Автомат",
+      "custom": "Өөрын",
+      "inherit": "Удамшаха",
+      "inherit-value": "Удамшаха ({value})",
+      "off": "Унтараалттай",
+      "on": "Асаалттай"
+    }
+  },
+  "control-center": {
+    "audio": {
+      "application-volumes": "Программануудай абяан",
+      "choose-effects-profile": "Профиль шэлэхэ",
+      "default-device": "Үгэгдэһэн түхеэрэмжэ",
+      "effects-profile": "Эффектнүүд",
+      "input-device-prefix": "Оруулга",
+      "no-application-audio": "Программануудай абяан үгы",
+      "no-application-audio-body": "Мүнөө абяан табидаг программа үгы.",
+      "no-input-devices": "Оруулгын түхеэрэмжэ үгы",
+      "no-input-devices-body": "Мүнөө бэшэлгын эхин үүсэбэри үгы.",
+      "no-input-selected": "Оруулгын түхеэрэмжэ шэлэгдээгүй",
+      "no-output-devices": "Гаралгын түхеэрэмжэ үгы",
+      "no-output-devices-body": "Мүнөө абяан гаргаха түхеэрэмжэ үгы.",
+      "no-output-selected": "Гаралгын түхеэрэмжэ шэлэгдээгүй",
+      "output-device-prefix": "Гаралга",
+      "unavailable-body": "PipeWire ажаллажа байнагүй.",
+      "unavailable-title": "Абяан боломжогүй"
+    },
+    "bluetooth": {
+      "accept": "Зүбшөөхэ",
+      "address": "Хаяг",
+      "auto-reconnect": "Автоматаар дахин холбогдохо",
+      "bluetooth": "Bluetooth",
+      "enter-code": "Код оруулха",
+      "no-devices": "Түхеэрэмжэ олдобогүй. Ойрын Bluetooth түхеэрэмжэнүүдые олохын тула хайлга эхилүүлэгты.",
+      "off": "Bluetooth унтараалттай",
+      "pair-title": "{device} холбохо",
+      "pairing-detail": {
+        "authorize": "Ерэһэн холболгын хүсэлтые зүбшөөхэ гү?",
+        "authorize-service": "{uuid} албанда нэбтэрхые зүбшөөхэ гү?",
+        "confirm": "Энэ код түхеэрэмжэ дээрэ харагдаһан кодтой таарана гэжэ баталагты:",
+        "display-passkey": "Энэ кодые түхеэрэмжэ дээрэ оруулагты:",
+        "display-pin": "Энэ PIN-кодые түхеэрэмжэ дээрэ оруулагты:",
+        "passkey": "Түхеэрэмжэ дээрэ харагдаһан түлхюур оруулагты:",
+        "pin-code": "Түхеэрэмжэ дээрэ харагдаһан PIN-кодые оруулагты:"
+      },
+      "reject": "Арсаха",
+      "rfkill-blocked": "Bluetooth систем тээһээ хаагдаһан. Хаалгые абахын тула асаагты.",
+      "sections": {
+        "available": "Боломжотой",
+        "connected": "Холбогдоһон",
+        "paired": "Холбогдоһон"
+      },
+      "trust-and-allow": "Итэжэ зүбшөөхэ",
+      "unavailable": "Bluetooth алба боломжогүй",
+      "unknown-device": "Мэдэгдээгүй түхеэрэмжэ",
+      "visible": "Ойрын түхеэрэмжэнүүдтэ харагдана"
+    },
+    "calendar": {
+      "all-day": "Бүтэн үдэр",
+      "events": "Үйлэ хэрэгүүд",
+      "hide-past-events": "Үнгэрһэн {count} үйлэ хэрэг нюуха",
+      "hide-past-events-plural": "Үнгэрһэн {count} үйлэ хэрэг нюуха",
+      "no-events": "Үйлэ хэрэг үгы.",
+      "show-past-events": "Үнгэрһэн {count} үйлэ хэрэг харуулха",
+      "show-past-events-plural": "Үнгэрһэн {count} үйлэ хэрэг харуулха",
+      "today": "Мүнөөдэр",
+      "toggle-events-card": "Үйлэ хэрэгүүдэй карточка һэлгэхэ"
+    },
+    "display": {
+      "disabled": "Унтараагдаһан",
+      "no-displays": "Монитор үгы",
+      "rescan": "DDC/CI мониторнуудые дахин хайха",
+      "unknown-resolution": "Мэдэгдээгүй нягтарал"
+    },
+    "home": {
+      "avatar-error-title": "Аватар шэнэлэгдээгүй",
+      "media": {
+        "idle": "Хүдэлгөөнгүй",
+        "no-active-player": "Эдэбхитэй тоглуулагша үгы",
+        "nothing-playing": "Юуншье табигданагүй",
+        "paused": "Зогсоогдоһон",
+        "playback-unavailable": "Тоглуулга боломжогүй",
+        "playing": "Табигдажа байна",
+        "unavailable": "Боломжогүй",
+        "unknown-artist": "Мэдэгдээгүй уран бүтээлшэ",
+        "unknown-track": "Мэдэгдээгүй дуун"
+      },
+      "select-avatar": "Аватар шэлэхэ",
+      "unknown": "мэдэгдээгүй",
+      "uptime": "Ажаллаһан саг – {uptime}",
+      "weather": {
+        "data-unavailable": "Агаарай байдалай мэдээсэл үгы.",
+        "fetching": "Агаарай байдалай урьдашалан мэдээсэл абажа байна…"
+      }
+    },
+    "media": {
+      "active-player": "Эдэбхитэй тоглуулагша",
+      "nothing-playing": "Юуншье табигданагүй",
+      "now-playing": "Мүнөө табигдажа байна",
+      "start-playback": "MPRIS программа соо тоглуулга эхилүүлэгты",
+      "toggle-visualizer": "Визуализатор һэлгэхэ"
+    },
+    "network": {
+      "anonymous-identity": "Нэрэгүй үнэмшэлгэ (заабол бэшэ)",
+      "available": "Боломжотой",
+      "ca-certificate": "CA сертификадай зам (заабол бэшэ)",
+      "cellular": "Үүрэн холбоо",
+      "cellular-connected": "Холбогдоһон",
+      "cellular-connecting": "Холбогдожо байна…",
+      "cellular-connection": "Үүрэн холбоо",
+      "cellular-enabling": "Асаажа байна…",
+      "cellular-failed": "Бүтэбэгүй",
+      "cellular-locked": "SIM түгжээтэй",
+      "cellular-no-service": "Холбоо үгы",
+      "cellular-off": "Унтараалттай",
+      "cellular-registered": "Бүридхэгдэһэн",
+      "cellular-searching": "Хайжа байна…",
+      "connect": "Холбохо",
+      "current-connection": "Мүнөөнэй холбоо",
+      "domain-suffix-match": "Серверэй доменэй дагабари",
+      "eap-method": "EAP арга",
+      "enterprise-prompt-for": "{ssid} руу орохо",
+      "error-ca-not-absolute": "Сертификадай зам / тэмдэгһээ эхилһэн бүтэн зам байха ёһотой.",
+      "error-certificate-required": "Энэ һүлжээн сертификадаар баталгаажуулга (EAP-TLS) эрилхэ, энэниие мүнөөхэндөө дэмжэдэггүй.",
+      "error-enterprise-unsupported": "Эдэбхитэй һүлжээнэй бэкенд 802.1X һүлжээнүүдые тохируулжа шададаггүй.",
+      "error-missing-identity": "Эмхи зургаанайтнай үгэһэн үнэмшэлгые оруулагты.",
+      "error-missing-password": "Нюуса үгөө оруулагты.",
+      "error-unsupported-phase2": "PEAP дотоодо MSCHAPv2 баталгаажуулга эрилнэ.",
+      "external-ip": "WAN {ip}",
+      "hotspot-active": "Wi-Fi хотспот ажаллуулжа байна; Wi-Fi унтарааха һаа, хотспот зогсохо",
+      "identity": "Үнэмшэлгэ",
+      "no-networks": "Ойро һүлжээн үгы",
+      "not-connected": "Холбогдоогүй",
+      "password": "Нюуса үгэ",
+      "password-prompt": "Нюуса үгэ оруулха",
+      "password-prompt-for": "{ssid} һүлжээнэй нюуса үгэ оруулха",
+      "phase2-auth": "Дотоодо баталгаажуулга",
+      "saved": "Хадгалагдаһан",
+      "unavailable-detail": "Эндэһээ һүлжээнүүдые удирдахын тула NetworkManager, wpa_supplicant али iwd суулгажа асаагты.",
+      "unavailable-title": "Һүлжээнэй алба боломжогүй",
+      "vpns": "VPN-нүүд",
+      "wi-fi": "Wi-Fi",
+      "wifi": "Wi-Fi",
+      "wifi-off": "Wi-Fi унтараалттай",
+      "wifi-on": "Wi-Fi асаалттай",
+      "wired-connection": "Утаһатай холбоо"
+    },
+    "notifications": {
+      "clear-all": "Бүхы соносхолнуудые арилгаха",
+      "collapse": "Эбхэхэ",
+      "collapse-group": "Бүлэг эбхэхэ",
+      "dismiss": "Хуряаха",
+      "dismiss-group": "Бүлэг хуряаха",
+      "dnd-off": "«Бү һаад хэ» унтарааха",
+      "dnd-on": "«Бү һаад хэ» асааха",
+      "empty-body": "Һүүлэй соносхолнууд эндэ харагдаха.",
+      "empty-title": "Соносхол үгы",
+      "expand": "Дэлгээхэ",
+      "expand-group": "Бүлэг дэлгээхэ",
+      "filter": {
+        "all": "Бүгэдэ",
+        "older": "Урдахи",
+        "today": "Мүнөөдэр",
+        "yesterday": "Үсэгэлдэр"
+      },
+      "filter-empty-body": "Энэ шүүлтэдэ тохирохо соносхол үгы.",
+      "filter-empty-title": "Эндэ юуншье үгы",
+      "untitled": "Нэрэгүй соносхол"
+    },
+    "power": {
+      "battery": "Батарей",
+      "charging": {
+        "configured": "Тохируулһан: {limits}",
+        "display-only": "Зүгөөр харуулха",
+        "error-denied": "Зүбшөөрэл үгэгдөөгүй. Сэнэглэлгын хилэнүүд хубилаагүй.",
+        "error-failed": "Сэнэглэлгын хилэнүүдые хубилгажа шадабагүй.",
+        "externally-managed": "Ондоо хэрэгсэлээр тохируулагдаһан. Сэнэглэлгын хилэнүүдые удирдахын тула UPower тохируулагты.",
+        "firmware-managed": "Сэнэглэлгые системын микропрограмма удирдана",
+        "full-charge": "100% хүрэтэр сэнэглэжэ болоно",
+        "starts": "{start}%-һаа доошо болоходо эхилнэ",
+        "starts-stops": "{start}%-һаа доошо болоходо эхилнэ · {end}%-да зогсоно",
+        "stops": "{end}%-да зогсоно",
+        "title": "Батарей сэнэглэгдэжэ байна",
+        "unreadable": "Боломжогүй",
+        "unsupported": "Сэнэглэлгын хилэнүүд дэмжэгдэдэггүй",
+        "use-thresholds": "Сэнэглэлгын хилэнүүдые хэрэглэхэ"
+      },
+      "design-capacity": "Түсэблэһэн багтаамжаһаа",
+      "health": "Батарейн байдал",
+      "performance-inhibited": "Бүтээсэ боломжогүй",
+      "peripherals": "Холбогдоһон түхеэрэмжэнүүд",
+      "power-profile": "Тэжээлгын профиль",
+      "time-to-empty": "{time} үлөөбэ",
+      "time-to-full": "Дүүрэтэр {time}",
+      "unknown-device": "Мэдэгдээгүй түхеэрэмжэ"
+    },
+    "screen-time": {
+      "back": "Бусаха",
+      "disabled": "Дэлгэсэ хэрэглэһэн сагай хиналта унтараалттай. Программа бүхэнэй хэрэглээ бэшэхын тула Тохиргоо соо асаагты.",
+      "empty": "Программануудай хэрэглээ бэшэгдээгүй байна. Хиналта эхилүүлхын тула нэгэ сонхо эдэбхижүүлэгты.",
+      "hour-0": "12 AM",
+      "hour-12": "12 PM",
+      "hour-18": "6 PM",
+      "hour-6": "6 AM",
+      "most-used": "ЭДЭ ОЛОНОО ХЭРЭГЛЭГДЭҺЭН",
+      "range": {
+        "14-days": "14 үдэр",
+        "3-days": "3 үдэр",
+        "today": "Мүнөөдэр"
+      },
+      "view-day": "Үдэрэй дэлгэрэнгы харуулха"
+    },
+    "shortcuts": {
+      "audio": "Абяан",
+      "bluetooth": "Bluetooth",
+      "caffeine": "Кофеин",
+      "clipboard": "Һэлгүүлгын буфер",
+      "dark-mode": {
+        "auto": "Автомат гурим",
+        "dark": "Харанхы гурим",
+        "light": "Гэгээн гурим"
+      },
+      "keyboard-layout": "Гартай хубаари",
+      "media": "Медиа",
+      "mic-mute": "Микрофон",
+      "nightlight": "Һүниин гэрэл",
+      "nightlight-states": {
+        "forced": "Үргэлжэ асаалттай",
+        "off": "Һүниин гэрэл",
+        "scheduled-day": "Хуваарияар",
+        "scheduled-night": "Ажаллажа байна"
+      },
+      "notification": "Бү һаад хэ",
+      "power-profile": "Тэжээлгэ",
+      "screen-time": "Дэлгэсын саг",
+      "session": "Сеанс",
+      "system": "Систем",
+      "wallpaper": "Ханын зураг",
+      "weather": "Агаарай байдал",
+      "wifi": "Wi-Fi"
+    },
+    "system": {
+      "labels": {
+        "load": "CPU ашаалал",
+        "ram": "RAM",
+        "swap": "Swap"
+      },
+      "titles": {
+        "cpu": "CPU",
+        "gpu": "GPU",
+        "memory": "Һанамжа",
+        "network": "Һүлжээн",
+        "resources": "Нөөсэнүүд",
+        "system": "Систем"
+      },
+      "tooltips": {
+        "load": "1 / 5 / 15 минутын дундаж ашаалал"
+      },
+      "unknown": "мэдэгдээгүй",
+      "uptime-prefix": "Ажаллаһан {uptime} · {osAge}"
+    },
+    "tabs": {
+      "audio": "Абяан",
+      "bluetooth": "Bluetooth",
+      "calendar": "Литэ",
+      "home": "Нюур",
+      "media": "Медиа",
+      "monitor": "Монитор",
+      "network": "Һүлжээн",
+      "notifications": "Соносхолнууд",
+      "power": "Тэжээлгэ",
+      "screen-time": "Дэлгэсын саг",
+      "system": "Систем",
+      "weather": "Агаарай байдал"
+    },
+    "weather": {
+      "daily": {
+        "tooltip": {
+          "condition": "Байдал",
+          "high": "Дээдэ",
+          "low": "Доодо",
+          "sunrise": "Наран гарга",
+          "sunset": "Наран һуулга"
+        }
+      },
+      "data-unavailable": "Агаарай байдалай мэдээсэл үгы",
+      "details": {
+        "elevation": "Үндэр",
+        "feels-like": "Мэдэрэгдэхэдээ",
+        "sunrise": "Наран гарга",
+        "sunset": "Наран һуулга",
+        "temp-max": "Дээдэ дулаан",
+        "temp-min": "Доодо дулаан",
+        "timezone": "Сагай бүһэ",
+        "uv-index": "УФ индекс",
+        "wind": "Һалхин"
+      },
+      "disabled": "config.toml соо [weather] асаагты",
+      "fetching": "Агаарай байдалай урьдашалан мэдээсэл абажа байна…",
+      "forecast-placeholder": {
+        "day": "Нима",
+        "description": "Агаарай байдал",
+        "temperature": "10 / 4°C"
+      },
+      "forecast-view": {
+        "daily": "Үдэр бүри",
+        "hourly": "Час бүри"
+      },
+      "hourly": {
+        "summary": "{condition} / Бороо {precip}%",
+        "tooltip": {
+          "condition": "Байдал",
+          "humidity": "Нойтоншог",
+          "rain": "Бороо",
+          "wind": "Һалхин"
+        }
+      },
+      "location-unavailable": "Байрлал боломжогүй",
+      "no-location-body": "Хаягаа нэмэгты али Байрлалай тохиргоо соо автоматаар тодорхойлхые асаагты.",
+      "no-location-title": "Байрлал тохируулагдаагүй",
+      "refreshing": "Агаарай байдал шэнэлжэ байна…",
+      "waiting": "Агаарай байдалай мэдээсэл хүлеэжэ байна"
+    }
+  },
+  "desktop-widgets": {
+    "editor": {
+      "actions": {
+        "add": "Нэмэхэ",
+        "clone": "Дабхарлаха (хуулаха/наалгаха — Ctrl+C, Ctrl+V)",
+        "done": "Бэлэн",
+        "flip-horizontal": "Хэбтээ эрьюулхэ",
+        "flip-vertical": "Босоо эрьюулхэ",
+        "hide": "Нюуха",
+        "settings": "Тохиргоо",
+        "show": "Харуулха",
+        "stack-back": "Хойно табиха",
+        "stack-front": "Урда табиха",
+        "trash": "Усадхаха"
+      },
+      "dialogs": {
+        "select-sticker-image": "Наалтын зураг шэлэхэ"
+      },
+      "settings": {
+        "album-art-background": "Альбомой хабтаһанай дэбисхэр",
+        "album-art-blur": "Альбомой хабтаһанай бүрүүлгэ",
+        "aspect-ratio": "Хэмжээнэй харилсаа",
+        "audio-visualizer": "Абяанай визуализатор",
+        "background": "Дэбисхэр",
+        "background-color": "Үнгэ",
+        "background-opacity": "Тунгалаг бэшэ байдал",
+        "background-padding": "Дотоодо зай",
+        "background-radius": "Радиус",
+        "background-section": "Дэбисхэр",
+        "bands": "Зурбаснууд",
+        "bar-width": "Багана өргэн",
+        "bloom-intensity": "Гэрэлтүүлгэ",
+        "center-password-text": "Нюуса үгын текст голдо",
+        "center-text": "Текст голдо",
+        "centered": "Голдо",
+        "change-image": "Хубилгаха…",
+        "circle": "Тойрог",
+        "clock-style": "Сагай хэб маяг",
+        "clock-style-analog": "Аналог",
+        "clock-style-digital": "Тоото",
+        "color": "Үнгэ",
+        "color-1": "Үнгэ 1",
+        "color-2": "Үнгэ 2",
+        "color2": "Үнгэ 2",
+        "command": "Команда",
+        "custom-color": "Өөрын",
+        "description": "Тайлбари",
+        "device": "Түхеэрэмжэ",
+        "display": "Дэлгэсэ",
+        "display-gauge": "Хэмжүүр",
+        "display-graph": "График",
+        "fade-when-idle": "Хүдэлгөөнгүй үедэ бүдэгрүүлхэ",
+        "fill-color": "Будалгын үнгэ",
+        "font-family": "Шрифт",
+        "font-family-default": "Системын үгэгдэһэн",
+        "forecast-days": "Урьдашалан мэдээсэлэй үдэрнүүд",
+        "format": "Формат",
+        "gauge-layout": "Хэмжүүрэй байрлал",
+        "glyph": "Глиф",
+        "hide-when-no-media": "Медиа үгы үедэ нюуха",
+        "highlight-color": "Тодорхойлолгын үнгэ",
+        "horizontal": "Хэбтээ",
+        "hover-background": "Заагша дээрэ байхада дэбисхэр",
+        "hover-foreground": "Заагша дээрэ байхада текстын үнгэ",
+        "image-path": "Зураг",
+        "inner-diameter": "Дотоодо диаметр",
+        "input-opacity": "Оруулгын тунгалаг бэшэ байдал",
+        "input-radius": "Оруулгын радиус",
+        "interface": "Интерфейс",
+        "label": "Шошго",
+        "label-min-width": "Шошгын доодо өргэн",
+        "layout": "Байрлал",
+        "mirrored": "Толитой",
+        "network-speed-compact": "Һүлжээнэй хурдые ехэ бага харуулха",
+        "network-speed-decimal-places": "Һүлжээнэй хурдын аравтын орон",
+        "network-speed-unit": "Һүлжээнэй хурдын нэгэжэ",
+        "network-speed-unit-auto": "Автомат",
+        "network-speed-unit-kilobytes": "кБ/с",
+        "network-speed-unit-megabytes": "МБ/с",
+        "opacity": "Тунгалаг бэшэ байдал",
+        "primary-color": "Гол үнгэ",
+        "reset-defaults": "Үгэгдэһэн тохиргоо һэргээхэ",
+        "reversed": "Урбуу",
+        "ring-opacity": "Тойрогой тунгалаг бэшэ байдал",
+        "rotation-speed": "Эрьелгын хурдан",
+        "scroll-step": "Гүйлгэлгын алхам",
+        "secondary-color": "Хоёрдохи үнгэ",
+        "sensitivity": "Мэдэрхы шанар",
+        "shadow": "Һүүдэр",
+        "show-caps-lock": "Caps Lock һануулга",
+        "show-device": "Түхеэрэмжэ харуулха",
+        "show-events": "Үйлэ хэрэгүүдые харуулха",
+        "show-events-location": "Үйлэ хэрэгэй газар харуулха",
+        "show-forecast": "Урьдашалан мэдээсэл харуулха",
+        "show-keyboard-layout": "Гартай хубаари",
+        "show-label": "Шошго харуулха",
+        "show-login-button": "Орохо тобшо",
+        "show-media": "Медиа",
+        "show-media-controls": "Медиа удирдалга",
+        "show-password-hint": "Нюуса үгын һануулга",
+        "show-password-reveal": "Нюуса үгэ харуулха",
+        "show-seconds": "Секундын зүү",
+        "show-session-buttons": "Сеансын тобшонууд",
+        "show-unlock-hint": "Түгжээ тайлха һануулга",
+        "show-vpn-label": "VPN шошго харуулха",
+        "show-wave": "Долгин харуулха",
+        "show-weather": "Агаарай байдал",
+        "show-week-numbers": "Долоо хоногой дугаар харуулха",
+        "show-when-idle": "Хүдэлгөөнгүй үедэ харуулха",
+        "stat": "Үзүүлэлтэ",
+        "stat-cpu-freq": "CPU давтамжа",
+        "stat-cpu-temp": "CPU дулаан",
+        "stat-cpu-usage": "CPU ашаалал",
+        "stat-gpu-temp": "GPU дулаан",
+        "stat-gpu-usage": "GPU ашаалал",
+        "stat-gpu-vram": "GPU VRAM",
+        "stat-gpu-vram-used": "Хэрэглэгдэһэн GPU VRAM",
+        "stat-net-rx": "Һүлжээ: абаха",
+        "stat-net-tx": "Һүлжээ: эльгээхэ",
+        "stat-none": "Үгы",
+        "stat-ram-pct": "RAM %",
+        "stat-swap-pct": "Swap %",
+        "stat2": "Үзүүлэлтэ 2",
+        "title": "Гаршаг",
+        "track-color": "Замай үнгэ",
+        "variant": "Хэб маяг",
+        "variant-default": "Үгэгдэһэн",
+        "variant-destructive": "Аюултай",
+        "variant-ghost": "Һүнэһэн",
+        "variant-outline": "Хүреэлэл",
+        "variant-primary": "Гол",
+        "variant-secondary": "Хоёрдохи",
+        "vertical": "Босоо",
+        "visualization-mode": "Гурим",
+        "visualization-mode-all": "Бүгэдэ",
+        "visualization-mode-bars": "Багана",
+        "visualization-mode-bars-rings": "Багана + тойрог",
+        "visualization-mode-rings": "Тойрог",
+        "visualization-mode-wave": "Долгин",
+        "visualization-mode-wave-rings": "Долгин + тойрог",
+        "wave-thickness": "Долгинойн бүдүүн",
+        "widget-section": "Виджет"
+      },
+      "state": {
+        "grid": "Тор"
+      },
+      "title": "Ажалай шэрээнэй виджетнүүд",
+      "title-lockscreen": "Түгжэлгын дэлгэсын виджетнүүд",
+      "types": {
+        "audio-visualizer": "Абяанай визуализатор",
+        "button": "Тобшо",
+        "calendar": "Литэ",
+        "clock": "Саг",
+        "fancy-audio-visualizer": "Гоё абяанай визуализатор",
+        "label": "Шошго",
+        "login-box": "Орохо хайрсаг",
+        "media-player": "Медиа тоглуулагша",
+        "sticker": "Наалта",
+        "system-monitor": "Системын хиналта",
+        "volume": "Абяанай шангадал",
+        "weather": "Агаарай байдал"
+      }
+    },
+    "media": {
+      "nothing-playing": "Юуншье табигданагүй"
+    },
+    "volume": {
+      "mic": "Микр.",
+      "muted": "Абяагүй",
+      "volume": "Абяанай шангадал"
+    },
+    "weather": {
+      "error": "Алдуу",
+      "loading": "Ачаалжа байна…",
+      "no-location": "Байрлал үгы",
+      "off": "Агаар унтараалттай"
+    }
+  },
+  "dock": {
+    "actions": {
+      "close": "Хааха",
+      "close-all": "Бүгэдые хааха"
+    },
+    "launcher": "Эхилүүлэгшэ"
+  },
+  "internal-apps": {
+    "settings": {
+      "display-name": "Тохиргоо"
+    }
+  },
+  "launcher": {
+    "browser": {
+      "actions": {
+        "power": "Тэжээлгэ",
+        "settings": "Тохиргоо"
+      },
+      "navigation": {
+        "all": "Бүгэдэ",
+        "all-apps": "Бүхы программанууд",
+        "categories": "Ангилалнууд",
+        "pinned": "Бэхилэгдэһэн",
+        "providers": "Үгэгшэд",
+        "recent": "Һүүлшын"
+      },
+      "options": {
+        "show-grid": "Торой харагдал",
+        "show-list": "Жагсаалтын харагдал",
+        "sort-by-frequency": "Дахин дахин хэрэглэгдэдэгые урда табиха",
+        "use-default-order": "Үгэгдэһэн дараалал хэрэглэхэ"
+      },
+      "sections": {
+        "all-apps": "Бүхы программанууд",
+        "other-apps": "Бусад программанууд",
+        "pinned": "Бэхилэгдэһэн",
+        "providers": "Үгэгшэд",
+        "recent": "Һүүлшын",
+        "search-results": "Хайлгын үрэ дүн"
+      }
+    },
+    "categories": {
+      "all": "Бүгэдэ",
+      "applications": {
+        "development": "Хүгжөөлгэ",
+        "education": "Һуралсал",
+        "games": "Нааданууд",
+        "graphics": "График",
+        "internet": "Интернет",
+        "multimedia": "Мультимедиа",
+        "office": "Оффис",
+        "system": "Систем",
+        "utilities": "Хэрэгсэлнүүд"
+      },
+      "emoji": {
+        "activity": "Эдэбхи",
+        "animals": "Амитад",
+        "flags": "Тугууд",
+        "food": "Эдеэ хоол",
+        "nature": "Байгаали",
+        "objects": "Юумэнүүд",
+        "people": "Хүнүүд",
+        "symbols": "Тэмдэгүүд",
+        "travel": "Аяншалга",
+        "unicode": "Юникод"
+      },
+      "recently-used": "Һаяхан хэрэглэгдэһэн"
+    },
+    "context-menu": {
+      "open": "Нээхэ",
+      "pin": "Эхилүүлэгшэдэ бэхилхэ",
+      "pin-to-dock": "Докдо бэхилхэ",
+      "unpin": "Эхилүүлэгшэһээ һуллаха",
+      "unpin-from-dock": "Докһоо һуллаха"
+    },
+    "empty": {
+      "loading": "Үрэ дүн ачаалжа байна...",
+      "no-results": "Юуншье олдобогүй",
+      "type-to-search": "Хайхын тула бэшэгты…"
+    },
+    "origins": {
+      "appimage": "AppImage",
+      "flatpak": "Flatpak",
+      "nix": "Nix",
+      "snap": "Snap",
+      "system": "Систем",
+      "user": "Хэрэглэгшэ"
+    },
+    "providers": {
+      "applications": {
+        "title": "Программанууд"
+      },
+      "calculator": {
+        "title": "Тоолуур"
+      },
+      "emoji": {
+        "title": "Эмодзи"
+      },
+      "panel": {
+        "builtin": {
+          "clipboard": "Һэлгүүлгын буфер",
+          "control-center": "Удирдалгын түб",
+          "launcher": "Эхилүүлэгшэ",
+          "polkit": "Баталгаажуулгын асуулга",
+          "session": "Сеанс",
+          "setup-wizard": "Тохируулгын туһаламжа",
+          "test": "Туршалгын панель",
+          "tray-drawer": "Трейн хайрсаг",
+          "wallpaper": "Ханын зураг"
+        },
+        "title": "Панельнууд"
+      },
+      "session": {
+        "action-subtitle": "Сеансын үйлэдэл хэхэ",
+        "command-subtitle": "Тохируулһан команда ажаллуулха",
+        "title": "Сеанс"
+      },
+      "wallpaper": {
+        "title": "Ханын зураг"
+      },
+      "window": {
+        "title": "Сонхонууд"
+      }
+    },
+    "search-placeholder": "Программа хайха…"
+  },
+  "location": {
+    "errors": {
+      "address-lookup-failed": "Хаяг хайлга бүтэбэгүй",
+      "ip-geolocation-failed": "IP-гээр байрлал тодорхойлжо шадабагүй",
+      "parse-geocode": "Геокодой харюу уншажа шадабагүй",
+      "parse-ip-geolocation": "IP байрлалай харюу уншажа шадабагүй"
+    },
+    "locations": {
+      "current": "Мүнөөнэй байрлал"
+    },
+    "source": {
+      "address": "Хаяг",
+      "auto": "Автомат",
+      "manual": "Гараар"
+    }
+  },
+  "lockscreen": {
+    "authenticating": "Баталгаажуулжа байна…",
+    "authentication-failed": "Баталгаажуулга бүтэбэгүй",
+    "caps-lock-on": "Caps Lock асаалттай",
+    "password-cleared": "Нюуса үгэ арилгагдаба",
+    "password-placeholder": "Нюуса үгэ",
+    "ready": "Нюуса үгөө бэшээд, Enter дарагты.",
+    "unlocked": "Түгжээ тайлагдаба",
+    "waiting": "Түгжэлгын баталгаа хүлеэжэ байна…"
+  },
+  "notifications": {
+    "actions": {
+      "fallback": "Үйлэдэл",
+      "open": "Нээхэ",
+      "show-in-folder": "Хабтаһан соо харуулха"
+    },
+    "inline-reply": {
+      "button": "Харюусаха",
+      "placeholder": "Харюу бэшэхэ…"
+    },
+    "internal": {
+      "battery": "Батарей",
+      "battery-critical-body": "{device}: {percent}%; компьютер удангүй унтараха",
+      "battery-critical-title": "Батарей тон багатай",
+      "battery-device": "Батарейн түхеэрэмжэ",
+      "battery-low-body": "{device}: {percent}% үлөөбэ",
+      "battery-low-title": "Батарей багатай",
+      "bluetooth": "Bluetooth",
+      "bluetooth-connect-failed-title": "{device} түхеэрэмжэтэй холбогдожо шадабагүй",
+      "bluetooth-connected-title": "{device} холбогдобо",
+      "bluetooth-disconnected-title": "{device} һалаба",
+      "calendar": "Литэ",
+      "calendar-credential-locked-body": "Secret Service хэрэглэдэг түлхюурэй санай түгжээ тайлаад, Тохиргоо соо дахин оролдогты. GNOME Keyring хэрэглэбэл, Login гэхэ мэтэ автоматаар тайлагдадаг түлхюурэй санг үгэгдэһэн болгогты.",
+      "calendar-credential-locked-title": "Литын түлхюурэй сан түгжээтэй",
+      "calendar-digest-more": "+{count} дахин",
+      "calendar-digest-title": "Мүнөөдэр бүтэн үдэр",
+      "calendar-google-connect-browser-failed": "Google зүбшөөрэлэй тула хүтэлэгшэ нээжэ шадабагүй. Үгэгдэһэн хүтэлэгшэ али xdg-open тохиргоогоо шалгагты.",
+      "calendar-google-connect-credential-store-failed": "Зүбшөөрэл дүүрэбэ, гэбэшье шэнэлэлгын токен хадгалагдабагүй. Secret Service-эй түгжээ тайлаад али эхилүүлээд, дахин холбогты.",
+      "calendar-google-connect-expired": "Ороходо Google зүбшөөрэлэй саг дууһаба. Холболго дахин эхилүүлэгты.",
+      "calendar-google-connect-failed-title": "Google литэтэй холбогдожо шадабагүй",
+      "calendar-google-connect-missing-account": "Тохируулһан Google литын дансануудай нэгэншье «{account}»-тай таарабагүй.",
+      "calendar-google-connect-rate-limited": "Google зүбшөөрэл түр хугасаагаар хизаарлагдаба. Бага зэрэг хүлеэгээд, дахин оролдогты.",
+      "calendar-google-connect-result-failed": "Google зүбшөөрэл дүүргэжэ шадабагүй. Холболго дахин эхилүүлэгты.",
+      "calendar-google-connect-start-failed": "Google зүбшөөрэл эхилүүлжэ шадабагүй. Һүлжээнэй холбоогоо шалгаад, дахин оролдогты.",
+      "calendar-google-connect-start-http": "Google зүбшөөрэл эхилүүлжэ шадабагүй. OAuth брокер HTTP {status} харюу бусааба.",
+      "calendar-google-connect-timeout": "Google зүбшөөрэлэй саг дууһаба. Орохо бэлэн болоходоо холболгые дахин эхилүүлэгты.",
+      "calendar-reminder-catchup-body": "Удангүй дахин {count} үйлэ хэрэг эхилхэ.",
+      "calendar-reminder-catchup-title": "Удахагүй болохо бусад үйлэ хэрэгүүд",
+      "calendar-reminder-in": "{minutes} минутын һүүлээр эхилнэ · {time}",
+      "calendar-reminder-now": "Мүнөө эхилнэ · {time}",
+      "calendar-reminder-open": "Нээхэ",
+      "calendar-reminder-untitled": "Нэрэгүй үйлэ хэрэг",
+      "calendar-reminder-with-location": "{when}\n{location}",
+      "config-migration-body": "Эхин файл соо {path} шэнэлэгты. Noctalia энэ һэлгэлтые түр зуура хэрэглэжэ байна. Хэрэгтэй бүхы хубилалтануудые харахын тула noctalia config validate ажаллуулагты.",
+      "config-migration-title": "Тохиргоо шэнэлхэ хэрэгтэй",
+      "dbus-disabled": "DBus соносхолнууд унтараагдаһан",
+      "desktop-widgets-editor": "Виджет заһабарилагша",
+      "desktop-widgets-editor-enabled": "Ажалай шэрээнэй виджет заһабарилагша асаалттай. Нээлтэй сонхонууд заһабарилагшые хаахагүйн тула хоосон ажалай талмай руу шэлжэгты.",
+      "greeter-sync": "Noctalia орохо дэлгэсэ",
+      "greeter-sync-pending": "Газаада түхэлые орохо дэлгэсэтэй таарулжа байна. Администраторай асуулга гарабал, зүбшөөгты; нюуса үгэгүй зүбшөөрэл системын бодолгоһоо дулдыдана.",
+      "greeter-sync-pending-console": "Газаада түхэлые орохо дэлгэсэтэй таарулжа байна. Зүбшөөрэл хэрэгтэй һаа, Noctalia соо, TTY дээрэ али консоль дээрэ polkit асуулгые зүбшөөгты.",
+      "greeter-sync-pending-legacy": "Баталгаажуулһан хуушан туһалагшаар таарулжа байна. Администраторай зүбшөөрэл хэрэгтэй.",
+      "greeter-sync-pending-manual": "Файлнууд баталгаажуулһан хуушан таарулгада бэлэн. Терминал соо позициин apply туһалагшые ажаллуулагты (өөрын зам хэрэглэбэл, NOCTALIA_GREETER_STATE_DIR хадгалагты), али shell.greeter_sync.privilege_command тохируулаад, дахин таарулагты.",
+      "greeter-sync-pending-manual-pkexec": "Газаада түхэлые орохо дэлгэсэтэй таарулжа байна. Администраторай зүбшөөрэл хэрэгтэй, гэбэшье асуулга гарахагүй һаа, терминал соо ажаллуулагты: pkexec noctalia-greeter-apply-appearance --sync \"/run/user/$(id -u)/noctalia-greeter-sync\".",
+      "greeter-sync-success": "Газаада түхэл таарулагдаба. Хубилалтанууд дараагай орохо дэлгэсэ дээрэ хэрэглэгдэхэ.",
+      "greeter-sync-timeout": "Орохо дэлгэсын таарулга зүбшөөрэл хүлеэһээр. TTY али консоль дээрэ polkit асуулга шалгагты, Аюулгүй байдалай тохиргоо соо polkit агент асаагты, али pkexec гараар ажаллуулагты.",
+      "greeter-sync-timeout-manual": "Баталгаажуулһан хуушан таарулгада администраторай зүбшөөрэл хэрэгтэй хэбээр. Терминал соо позициин apply туһалагшые ажаллуулагты, өөрын зам хэрэглэбэл, NOCTALIA_GREETER_STATE_DIR хадгалагты.",
+      "greeter-sync-timeout-manual-pkexec": "Орохо дэлгэсын таарулгада зүбшөөрэл хэрэгтэй хэбээр. Терминал соо ажаллуулагты: pkexec noctalia-greeter-apply-appearance --sync \"/run/user/$(id -u)/noctalia-greeter-sync\"",
+      "keybind-app": "Noctalia",
+      "keybind-invalid-modifier": "Энэ түргэн тобшо модификаторгүй нэгэ тобшо абана.",
+      "keybind-invalid-printable": "Хэблэгдэхэ тобшонууд (үзэг, тоо, тэмдэг) Ctrl али Alt мэтэ модификатор эрилнэ.",
+      "keybind-invalid-super": "Super/Windows тобшые бүреэһэнэй түргэн тобшодо хэрэглэжэ болохогүй.",
+      "keybind-invalid-title": "Түргэн тобшо зүбшөөрэгдөөгүй",
+      "launcher-usage-reset": "Эхилүүлэгшэ",
+      "launcher-usage-reset-success": "Хэрэглээнэй мэдээсэл арилгагдаба.",
+      "lockscreen-widgets-editor": "Түгжэлгын дэлгэсын виджет заһабарилагша",
+      "lockscreen-widgets-editor-blocked-locked": "Түгжэлгын дэлгэсын виджетнүүдые заһахын урда сеансай түгжээ тайлагты.",
+      "lockscreen-widgets-editor-enabled": "Түгжэлгын дэлгэсын виджет заһабарилагша асаалттай. Нээлтэй сонхонууд заһабарилагшые хаахагүйн тула хоосон ажалай талмай руу шэлжэгты.",
+      "mpris-disabled": "MPRIS унтараагдаһан",
+      "network": "Һүлжээн",
+      "network-connect-failed-auth": "Нюуса үгэ абтабагүй али оруулагдаагүй.",
+      "network-connect-failed-generic": "NetworkManager холболго дүүргэжэ шадабагүй.",
+      "network-connect-failed-ip": "Һүлжээндэ холбогдобо, гэбэшье IP хаяг абажа шадабагүй.",
+      "network-connect-failed-no-reply": "NetworkManager харюусабагүй. Polkit агентгүйгөөр зүбшөөрэлэй хүсэлтэ хүлеэжэ байха магадгүй.",
+      "network-connect-failed-not-found": "Һүлжээн ойро байхаа болёо.",
+      "network-connect-failed-permission": "Һүлжээнэй холболго хубилгаха эрхэ үгы. Аюулгүй байдалай тохиргоо соо polkit агент асаагты, али polkit дүрим соо NetworkManager үйлэдэлнүүдые зүбшөөгты.",
+      "network-connect-failed-timeout": "Һүлжээн сагтаа харюусабагүй.",
+      "network-connect-failed-title": "{ssid} һүлжээндэ холбогдожо шадабагүй",
+      "polkit-agent": "Polkit агент",
+      "polkit-no-session": "Polkit агентда logind, elogind али XDG_SESSION_ID хэрэгтэй. Зүгөөр seatd хэрэглэһэн системэ дээрэ график асуулгада бүридхэгдэжэ шадахагүй. Орохо дэлгэсын таарулгада терминалай pkexec хэрэглэгты, али сеанс соо баталгаажуулхын тула elogind суулгагты.",
+      "screen-time-reset": "Дэлгэсын саг",
+      "screen-time-reset-success": "Хэрэглээнэй түүхэ арилгагдаба.",
+      "session-bus-unavailable": "Сеансай шина боломжогүй",
+      "wallpaper-palette-export": "Өөрын палитра",
+      "wallpaper-palette-export-success": "«{name}» хадгалагдаба, палитрын эхин үүсэбэри өөрын болгогдобо."
+    }
+  },
+  "osd": {
+    "bluetooth": {
+      "off": "Bluetooth унтараалттай",
+      "on": "Bluetooth асаалттай"
+    },
+    "caffeine": {
+      "off": "Кофеин унтараалттай",
+      "on": "Кофеин асаалттай"
+    },
+    "dnd": {
+      "off": "«Бү һаад хэ» унтараалттай",
+      "on": "«Бү һаад хэ» асаалттай"
+    },
+    "effects": {
+      "input": "Оруулгын эффектнүүд",
+      "output": "Гаралгын эффектнүүд"
+    },
+    "lock-keys": {
+      "caps-off": "Caps Lock унтараалттай",
+      "caps-on": "Caps Lock асаалттай",
+      "num-off": "Num Lock унтараалттай",
+      "num-on": "Num Lock асаалттай",
+      "scroll-off": "Scroll Lock унтараалттай",
+      "scroll-on": "Scroll Lock асаалттай"
+    },
+    "nightlight": {
+      "forced": "Үргэлжэ асаалттай",
+      "off": "Һүниин гэрэл унтараалттай",
+      "running": "Ажаллажа байна",
+      "scheduled": "Хуваарияар"
+    },
+    "privacy": {
+      "camera-off": "Камера зогсобо",
+      "camera-on": "Камера эдэбхитэй",
+      "mic-off": "Микрофон зогсобо",
+      "mic-on": "Микрофон эдэбхитэй",
+      "screen-off": "Дэлгэсэ хубаалга зогсобо",
+      "screen-on": "Дэлгэсэ хубаалга эдэбхитэй"
+    },
+    "wifi": {
+      "off": "Wi-Fi унтараалттай",
+      "on": "Wi-Fi асаалттай"
+    }
+  },
+  "plugins": {
+    "auto-disabled": {
+      "body-errors": "{plugin} хэтэ олон алдуу гаргажа, унтараагдаба. Асуудал заһаад, дахин ачаалагты.",
+      "body-timeouts": "{plugin} харюусахаа болиод, унтараагдаба. Асуудал заһаад, дахин ачаалагты.",
+      "title": "Плагин унтараагдаба"
+    },
+    "enable-failed": {
+      "body-error": "{plugin}: {error}",
+      "body-incompatible": "{plugin} плагин API {version} хэрэглэнэ; энэ Noctalia API {oldest}–{current} дэмжэнэ.",
+      "body-timeout": "{plugin} суулгалга хэтэ удааба.",
+      "title": "Плагин асаагдаагүй"
+    }
+  },
+  "power": {
+    "battery": {
+      "states": {
+        "battery": "Батарей",
+        "charging": "Сэнэглэгдэжэ байна",
+        "discharging": "Сэнэглэлгэ бууража байна",
+        "empty": "Хоосон",
+        "pending-discharge": "Сэнэглэлгэ буурахые хүлеэжэ байна",
+        "plugged-in": "Залгаатай"
+      },
+      "tooltip": {
+        "device": "Батарей",
+        "device-numbered": "Батарей {index}",
+        "health": "Байдал",
+        "rate": "Хурдан",
+        "status": "Байдал",
+        "time-left": "Үлэһэн саг",
+        "time-to-full": "Дүүрэтэр саг",
+        "unknown-device": "Мэдэгдээгүй түхеэрэмжэ"
+      }
+    },
+    "profiles": {
+      "balanced": "Тэнсүүртэй",
+      "performance": "Бүтээсэ",
+      "power-saver": "Тэжээлгэ хэмнэхэ"
+    }
+  },
+  "session": {
+    "actions": {
+      "custom": "Өөрын",
+      "lock": "Түгжэхэ",
+      "lock-and-suspend": "Түгжээд унтуулха",
+      "logout": "Сеанһаа гараха",
+      "reboot": "Дахин ачаалха",
+      "reboot-uefi": "UEFI руу дахин ачаалха",
+      "shutdown": "Унтарааха",
+      "suspend": "Унтуулха"
+    },
+    "errors": {
+      "lock-body": "Сеансай түгжэлгын протокол боломжогүй.",
+      "lock-title": "Түгжэлгэ боломжогүй"
+    }
+  },
+  "settings": {
+    "badges": {
+      "community": "Олон нийтын",
+      "monitor": "Монитор",
+      "official": "Албан ёһоной"
+    },
+    "calendar-accounts": {
+      "color-label": "Үнгэ",
+      "save": "Хадгалха"
+    },
+    "controls": {
+      "list": {
+        "drag": "Дахин эмхидхэхэ"
+      }
+    },
+    "entities": {
+      "bar": {
+        "create": "Бүтээхэ",
+        "delete": "Усадхаха",
+        "delete-confirm-desc": "GUI-гаар бүтээгдэһэн энэ панель settings.toml-һоо усадхагдаха.",
+        "delete-confirm-title": "«{name}» усадхаха гү?",
+        "id-placeholder": "Панелиин ID",
+        "label": "Панель: {name}",
+        "management": "Панель",
+        "move-down": "Доошоо шэлжүүлхэ",
+        "move-up": "Дээшээ шэлжүүлхэ",
+        "new": "Шэнэ панель",
+        "rename": "Нэрэ һэлгэхэ",
+        "rename-save": "Хадгалха"
+      },
+      "monitor-override": {
+        "create": "Бүтээхэ",
+        "custom": "Өөрын",
+        "delete": "Усадхаха",
+        "delete-confirm-title": "«{name}» усадхаха гү?",
+        "exists": "Энэ мониторой тусгай тохиргоо урдаһаань бии.",
+        "label": "Монитор: {name}",
+        "management": "Мониторой тусгай тохиргоо",
+        "match-placeholder": "Мониторой таарамжа",
+        "new": "Мониторой тусгай тохиргоо",
+        "new-title": "Мониторой шэнэ тусгай тохиргоо",
+        "rename": "Нэрэ һэлгэхэ",
+        "rename-save": "Хадгалха"
+      },
+      "widget": {
+        "add": "Виджет нэмэхэ",
+        "detail": {
+          "custom": "өөрын виджет"
+        },
+        "editor": {
+          "description": "Виджетнүүдые панелиин эгнээнүүдээр байрлуулха",
+          "title": "Панелиин виджетнүүд"
+        },
+        "group": {
+          "accordion": "Аккордеон",
+          "accordion-delay": "Дэлгэхын саатал",
+          "accordion-direction": "Дэлгэхэ зүг",
+          "accordion-direction-description": "Нюугдаһан виджетнүүд дэлгэгдэхэ нэгэдэхи виджедэй тала",
+          "accordion-duration": "Дэлгэхэ саг",
+          "action": "Бүлэг",
+          "border": "Хүреэ",
+          "border-description": "Капсулын хүреэнэй үнгын үүргэ; хүреэгүй болгохын тула «Үгэгдэһэн» үлөөгты",
+          "border-width": "Хүреэнэй өргэн",
+          "clear": "Сэлмэг",
+          "deselect": "Шэлэлтэ болюулха",
+          "drag": "Дахин эмхидхэхэ",
+          "drawer-columns": "Хайрсагай багана",
+          "drawer-columns-description": "Хайрсагай панелиин мүр бүхэн дэхи виджедэй тоо",
+          "drawer-detached": "Тусгаарлагдаһан панель",
+          "drawer-enabled": "Хайрсаг",
+          "drawer-enabled-description": "Бүлэгэй виджетнүүдые тобшоор нээгддэг хайрсагай панель руу шэлжүүлхэ",
+          "drawer-glyph-closed": "Хаалтатай тэмдэгэй дүрсэ",
+          "drawer-glyph-opened": "Нээлтэй тэмдэгэй дүрсэ",
+          "edit": "Хэб маяг заһаха",
+          "fill": "Дэбисхэр",
+          "foreground": "Урда үнгэ",
+          "foreground-description": "Энэ бүлэгэй виджетнүүдэй тэмдэгэй дүрсэ ба шошгын үнгын үүргэ",
+          "hide": "Энэ бүлэг нюуха",
+          "hide-widget": "Энэ виджет нюуха",
+          "hint": "Капсулын бүлэгэй хэһэг",
+          "members": "{count} виджет",
+          "opacity": "Тунгалаг бэшэ байдал",
+          "opacity-description": "Капсулын дэбисхэрэй тунгалаг бэшэ байдал",
+          "orphan": "Мэдэгдээгүй бүлэг",
+          "padding": "Дотоодо зай",
+          "radius": "Радиус",
+          "remove-from-group": "Бүлэгһээ усадхаха",
+          "remove-orphan": "Мэдэгдээгүй бүлэг усадхаха",
+          "remove-widget": "Панельһаа усадхаха",
+          "select": "Бүлэглэхын тула шэлэхэ",
+          "selected": "{count} шэлэгдэһэн",
+          "settings-widget": "Виджедэй тохиргоо",
+          "show": "Энэ бүлэг харуулха",
+          "show-widget": "Энэ виджет харуулха",
+          "style": "Хэб маяг",
+          "title": "Капсулын бүлэг",
+          "ungroup": "Бүлэг задалха",
+          "widget-spacing": "Зай"
+        },
+        "inspector": {
+          "add-instance-title": "{lane} руу шэнэ нэрэтэй {widget} виджет нэмэхэ",
+          "add-title": "{lane} руу виджет нэмэхэ",
+          "move-to-lane": "{lane} руу шэлжүүлхэ",
+          "reset-defaults": "Үгэгдэһэн тохиргоо һэргээхэ"
+        },
+        "instance": {
+          "create-save": "Бүтээхэ",
+          "delete": "Усадхаха",
+          "delete-confirm-title": "«{name}» усадхаха гү?",
+          "id-placeholder": "Виджедэй ID",
+          "rename": "Нэрэ һэлгэхэ",
+          "rename-save": "Хадгалха"
+        },
+        "lanes": {
+          "center": "Голдо",
+          "customize": "Өөртөө тааруулха",
+          "empty": "Виджет үгы",
+          "empty-hint": "Энэ эгнээ дүүргэхын тула виджет нэмэгты.",
+          "end": "End",
+          "start": "Эхин"
+        },
+        "picker": {
+          "empty": "Виджет олдобогүй",
+          "instance-description": "«{type}» янзын нэрэтэй виджет",
+          "instance-toggle": "Нэрэтэй виджет",
+          "placeholder": "Виджет хайха…"
+        },
+        "raw": {
+          "delete": "Усадхаха",
+          "description": "Энэ виджедэй тохиргооной дэмжэгдээгүй түлхюурнүүд хадгалагдаба.",
+          "title": "Түүхэй тохиргоо"
+        },
+        "settings": {
+          "empty": "Мүнөөнэй шүүлтэдэ тохирохо тохиргоо үгы.",
+          "groups": {
+            "actions": "Үйлэдэлнүүд",
+            "behavior": "Аяг зан",
+            "capsule": "Капсула",
+            "colors": "Үнгэнүүд",
+            "content": "Агуулга",
+            "size-text": "Хэмжээ ба текст",
+            "taskbar": {
+              "grouping": "Бүлэглэлгэ",
+              "windows": "Сонхонууд",
+              "workspace-labels": "Ажалай талмайнуудай шошго"
+            },
+            "tray": {
+              "drawer": "Хайрсаг",
+              "icon-overrides": "Тэмдэгэй дүрсын һэлгэлтэ"
+            },
+            "widget": "Виджет",
+            "workspaces": {
+              "colors": "Үнгэнүүд",
+              "list": "Ажалай талмайнууд",
+              "pills": "Таблетка хэб маяг"
+            }
+          }
+        }
+      }
+    },
+    "errors": {
+      "avatar-accounts": "Системын дансанай аватар шэнэлжэ шадабагүй.",
+      "avatar-invalid-path": "Шэлэгдэһэн аватарай зам уншагдаха зурагай файл бэшэ.",
+      "avatar-write": "Аватарай зураг хадгалхада бэлдэжэ шадабагүй.",
+      "bar": {
+        "create": "Панель бүтээжэ шадабагүй.",
+        "delete": "Панель усадхажа шадабагүй.",
+        "move": "Панель шэлжүүлжэ шадабагүй.",
+        "rename": "Панелиин нэрэ һэлгэжэ шадабагүй."
+      },
+      "batch-write": "Зарим тохиргоо хадгалагдабагүй.",
+      "export-config": "Тохиргооной экспорт хадгалжа шадабагүй.",
+      "export-wallpaper-palette": "Ханын зурагай палитрые өөрын палитра болгон хадгалжа шадабагүй.",
+      "monitor-override": {
+        "create": "Мониторой тусгай тохиргоо бүтээжэ шадабагүй.",
+        "delete": "Мониторой тусгай тохиргоо усадхажа шадабагүй.",
+        "rename": "Мониторой тусгай тохиргооной нэрэ һэлгэжэ шадабагүй."
+      },
+      "reset-page": "Зарим тохиргоо һэргээжэ шадабагүй.",
+      "support-report": "Туһаламжын тайлан хадгалжа шадабагүй.",
+      "sync-greeter": "Газаада түхэлые Noctalia орохо дэлгэсэтэй таарулжа шадабагүй.",
+      "sync-greeter-timeout": "Орохо дэлгэсын таарулга зүбшөөрэл хүлеэһээр. TTY али консоль дээрэ polkit асуулга шалгагты, Аюулгүй байдалай тохиргоо соо polkit агент асаагты, али pkexec гараар ажаллуулагты.",
+      "sync-greeter-timeout-manual": "Баталгаажуулһан хуушан таарулгада администраторай зүбшөөрэл хэрэгтэй хэбээр. Терминал соо позициин apply туһалагшые ажаллуулагты, өөрын зам хэрэглэбэл, NOCTALIA_GREETER_STATE_DIR хадгалагты.",
+      "sync-greeter-timeout-manual-pkexec": "Орохо дэлгэсын таарулгада зүбшөөрэл хэрэгтэй хэбээр. Терминал соо ажаллуулагты: pkexec noctalia-greeter-apply-appearance --sync \"/run/user/$(id -u)/noctalia-greeter-sync\"",
+      "widget": {
+        "rename": "Нэрэтэй виджедэй нэрэ һэлгэжэ шадабагүй."
+      },
+      "write": "Тохиргоо хадгалжа шадабагүй."
+    },
+    "idle": {
+      "behavior": {
+        "kind": {
+          "custom": "Өөрын",
+          "lock": "Түгжэхэ",
+          "lock-and-suspend": "Түгжээд унтуулха",
+          "suspend": "Унтуулха"
+        },
+        "kind-section-label": "Үйлэдэл",
+        "name-label": "Нэрэ"
+      },
+      "live-status": {
+        "active": "Эдэбхитэй",
+        "inhibit-reason-caffeine": "Кофеин"
+      }
+    },
+    "navigation": {
+      "groups": {
+        "accessibility": "Тусхай боломжонууд",
+        "audio": "Абяан",
+        "authentication": "Баталгаажуулга",
+        "automation": "Автоматжуулга",
+        "backdrop": "Хойто дэбисхэр",
+        "background": "Дэбисхэр",
+        "battery": "Батарей",
+        "behavior": "Аяг зан",
+        "bluetooth": "Bluetooth",
+        "borders": "Хүреэнүүд",
+        "brightness": "Гэрэлтэлгэ",
+        "built-in": "Суурилагдаһан",
+        "calendar-accounts": "Дансанууд",
+        "calendar-reminders": "Һануулганууд",
+        "capsules": "Капсуланууд",
+        "clipboard": "Һэлгүүлгын буфер",
+        "community": "Олон нийтын",
+        "control-center": "Удирдалгын түб",
+        "dead-zone": "Үхэһэн бүһэ",
+        "directories": "Хабтаһанууд",
+        "display": "Дэлгэсэ",
+        "effects": "Эффектнүүд",
+        "filtering": "Шүүлтэ",
+        "focus-styling": "Анхарал тодорхойлолго",
+        "formats": "Форматууд",
+        "general": "Юрэнхы",
+        "greeter": "Орохо дэлгэсэ",
+        "grouping": "Бүлэглэлгэ",
+        "history": "Түүхэ",
+        "home": "Нюур",
+        "hot-corners": "Халуун булангууд",
+        "idle": "Хүдэлгөөнгүй",
+        "interface": "Интерфейс",
+        "keybinds": "Түргэн тобшонууд",
+        "keyboard-layout": "Гартай хубаари",
+        "kinds": "Янзанууд",
+        "launcher": "Эхилүүлэгшэ",
+        "layout": "Байрлал",
+        "lifecycle": "Ажалай мүшэлгэ",
+        "location": "Байрлал",
+        "lock-screen": "Түгжэлгын дэлгэсэ",
+        "media": "Медиа",
+        "monitor": "Системын хиналта",
+        "monitor-polling": "Шалгалтын хугасаанууд",
+        "monitor-thresholds": "Тодорхойлолгын хилэнүүд",
+        "monitors": "Мониторнууд",
+        "motion": "Хүдэлгөөн",
+        "navigation": "Навигаци",
+        "network": "Һүлжээн",
+        "night-light": "Һүниин гэрэл",
+        "notifications": "Соносхолнууд",
+        "osd": "OSD",
+        "overview": "Тойм",
+        "pinned-apps": "Бэхилэгдэһэн программанууд",
+        "polkit": "Polkit",
+        "power": "Тэжээлгэ",
+        "privacy": "Хубиин нюуса",
+        "profile": "Профиль",
+        "providers": "Үгэгшэд",
+        "screen-corners": "Дэлгэсын булангууд",
+        "screen-time": "Дэлгэсын саг",
+        "screenshot": "Дэлгэсын зураг",
+        "screenshot-annotation": "Тэмдэглэл",
+        "screenshot-capture": "Буулгалга",
+        "screenshot-output": "Гаралга",
+        "security": "Аюулгүй байдал",
+        "session-panel": "Сеансын панель",
+        "shape": "Дүрсэ",
+        "system": "Систем",
+        "theme": "Темэ",
+        "toasts": "Түргэн соносхолнууд",
+        "transition": "Шэлжэлгэ",
+        "user": "Хэрэглэгшэ",
+        "wallpaper": "Ханын зураг",
+        "weather": "Агаарай байдал",
+        "widget-list": "Виджедэй жагсаалта",
+        "widgets": "Виджетнүүд",
+        "window-switcher": "Сонхо һэлгэгшэ"
+      },
+      "sections": {
+        "accessibility": "Тусхай боломжонууд",
+        "appearance": "Газаада түхэл",
+        "backdrop": "Хойто дэбисхэр",
+        "bar": "Панель",
+        "calendar": "Литэ",
+        "control-center": "Удирдалгын түб",
+        "desktop": "Ажалай шэрээ",
+        "dock": "Док",
+        "hooks": "Дэгээнүүд",
+        "keybinds": "Түргэн тобшонууд",
+        "launcher": "Эхилүүлэгшэ",
+        "location": "Байрлал",
+        "lock-screen": "Түгжэлгын дэлгэсэ",
+        "niri": "Niri",
+        "notifications": "Соносхолнууд",
+        "osd": "OSD",
+        "panels": "Панельнууд",
+        "plugins": "Плагинууд",
+        "popups": "Гарадаг сонхонууд",
+        "power": "Тэжээлгэ",
+        "screenshot": "Дэлгэсын зураг",
+        "security": "Хубиин нюуса ба аюулгүй байдал",
+        "services": "Албанууд",
+        "shell": "Бүреэһэн",
+        "system": "Систем",
+        "templates": "Загуурнууд",
+        "umbriel": "Umbriel",
+        "wallpaper": "Ханын зураг"
+      }
+    },
+    "options": {
+      "accordion-direction": {
+        "end": "Нэгэдэхи виджедэй һүүлдэ",
+        "start": "Нэгэдэхи виджедэй урда"
+      },
+      "bar": {
+        "auto-hide": {
+          "off": "Унтараалттай",
+          "on": "Асаалттай",
+          "smart": "Ухаалаг"
+        }
+      },
+      "clipboard": {
+        "auto-paste": {
+          "ctrl-shift-v": "Ctrl+Shift+V",
+          "ctrl-v": "Ctrl+V",
+          "shift-insert": "Shift+Insert"
+        }
+      },
+      "control-center": {
+        "sidebar": {
+          "compact": "Ехэ бага",
+          "full": "Бүтэн",
+          "none": "Үгы"
+        }
+      },
+      "dock-launcher-position": {
+        "end": "End",
+        "none": "Үгы",
+        "start": "Эхин"
+      },
+      "edge": {
+        "bottom": "Доро",
+        "left": "Зүүн",
+        "right": "Баруун",
+        "top": "Дээрэ"
+      },
+      "font-weight": {
+        "bold": "Тодо",
+        "book": "Ном",
+        "default": "Үгэгдэһэн (панель)",
+        "heavy": "Хүндэ",
+        "light": "Хүнгэн",
+        "medium": "Дунда",
+        "regular": "Юрын",
+        "semi-bold": "Хахад тодо",
+        "semi-light": "Хахад хүнгэн",
+        "thin": "Нарин",
+        "ultra-bold": "Тон тодо",
+        "ultra-heavy": "Тон хүндэ",
+        "ultra-light": "Тон хүнгэн"
+      },
+      "hot-corners": {
+        "command": "Команда ажаллуулха",
+        "control-center": "Удирдалгын түб",
+        "launcher": "Эхилүүлэгшэ",
+        "none": "Үгы",
+        "window-switcher": "Сонхо һэлгэгшэ"
+      },
+      "layer": {
+        "auto": "Автомат",
+        "follow": "Дахаха",
+        "overlay": "Дээгүүр давхарга",
+        "top": "Дээрэ"
+      },
+      "lockscreen": {
+        "transition": {
+          "crt": "CRT",
+          "diamond": "Алмааз",
+          "disc": "Диск",
+          "fade": "Бүдэгрэлгэ",
+          "golden": "Алтан",
+          "honeycomb": "Зүгын үүр",
+          "melt": "Хайлалга",
+          "pixel": "Пиксель",
+          "stripes": "Зурааһанууд",
+          "vortex": "Эрьюулгэ",
+          "wipe": "Арилгалга",
+          "zoom": "Томоруулга"
+        }
+      },
+      "notification-urgency": {
+        "critical": "Аюултай",
+        "low": "Доодо",
+        "normal": "Юрын"
+      },
+      "orientation": {
+        "horizontal": "Хэбтээ",
+        "vertical": "Босоо"
+      },
+      "panel-position": {
+        "auto": "Панель дахаха"
+      },
+      "plugins": {
+        "auto-update": {
+          "all": "Бүгэдэ",
+          "none": "Үгы",
+          "official": "Албан ёһоной"
+        }
+      },
+      "screen-position": {
+        "bottom-center": "Доодо голдо",
+        "bottom-left": "Доодо зүүн",
+        "bottom-right": "Доодо баруун",
+        "center": "Голдо",
+        "center-left": "Голой зүүн",
+        "center-right": "Голой баруун",
+        "top-center": "Дээдэ голдо",
+        "top-left": "Дээдэ зүүн",
+        "top-right": "Дээдэ баруун"
+      },
+      "screenshot": {
+        "format": {
+          "jpeg": "JPEG",
+          "jxl": "JPEG XL",
+          "png": "PNG",
+          "webp": "WebP"
+        },
+        "region-modifier": {
+          "alt": "Alt",
+          "ctrl": "Ctrl",
+          "none": "Үгы",
+          "shift": "Shift",
+          "space": "Space",
+          "super": "Super"
+        }
+      },
+      "shell": {
+        "launcher-default-view": {
+          "all": "Бүгэдэ",
+          "categories": "Ангилалнууд",
+          "pinned": "Бэхилэгдэһэн",
+          "recent": "Һүүлшын"
+        },
+        "launcher-layout": {
+          "full": "Бүтэн",
+          "simple": "Энгийн"
+        },
+        "launcher-search-position": {
+          "bottom": "Доро",
+          "top": "Дээрэ"
+        },
+        "panel-placement": {
+          "attached": "Залгаатай",
+          "floating": "Хобоорхо"
+        },
+        "panel-transparency": {
+          "glass": "Шэл",
+          "soft": "Зөөлэн",
+          "solid": "Нэгэ үнгэтэ"
+        },
+        "password-style": {
+          "filled-circles": "Дүүрэн тойрогууд",
+          "random-icons": "Һанамсаргүй тэмдэгэй дүрсэнүүд"
+        },
+        "shadow-direction": {
+          "center": "Голдо",
+          "down": "Доошоо",
+          "down-left": "Доошоо зүүн",
+          "down-right": "Доошоо баруун",
+          "left": "Зүүн",
+          "right": "Баруун",
+          "up": "Дээшээ",
+          "up-left": "Дээшээ зүүн",
+          "up-right": "Дээшээ баруун"
+        },
+        "window-switcher-style": {
+          "carousel": "Карусель",
+          "compact": "Ехэ бага",
+          "grid": "Тор",
+          "icons": "Зүгөөр тэмдэгэй дүрсэнүүд"
+        }
+      },
+      "theme": {
+        "mode": {
+          "dark": "Харанхы",
+          "light": "Хүнгэн"
+        },
+        "shell-mode": {
+          "follow": "Дахаха"
+        },
+        "source": {
+          "built-in": "Суурилагдаһан",
+          "community": "Олон нийтын",
+          "custom": "Өөрын",
+          "wallpaper": "Ханын зураг"
+        },
+        "terminal-colors": {
+          "palette": "Палитра",
+          "standard": "Стандарт"
+        }
+      },
+      "theme-role": {
+        "custom": "Өөрын",
+        "default": "Үгэгдэһэн"
+      },
+      "wallpaper": {
+        "fill": {
+          "center": "Голдо",
+          "crop": "Отолхо",
+          "fit": "Тааруулха",
+          "repeat": "Дабтаха",
+          "span": "Һунгаха",
+          "stretch": "Һунгажа дүүргэхэ"
+        },
+        "order": {
+          "alphabetical": "Үзэгэй дараалалаар",
+          "random": "Һанамсаргүй"
+        },
+        "transition": {
+          "crt": "CRT",
+          "diamond": "Алмааз",
+          "disc": "Диск",
+          "fade": "Бүдэгрэлгэ",
+          "golden": "Алтан",
+          "honeycomb": "Зүгын үүр",
+          "melt": "Хайлалга",
+          "pixel": "Пиксель",
+          "stripes": "Зурааһанууд",
+          "vortex": "Эрьюулгэ",
+          "wipe": "Арилгалга",
+          "zoom": "Томоруулга"
+        }
+      },
+      "weather": {
+        "unit": {
+          "imperial": "Англи нэгэжэ",
+          "metric": "Метрийн"
+        }
+      }
+    },
+    "palette-inspector": {
+      "filter-palette": "Палитра",
+      "missing": "Боломжогүй"
+    },
+    "plugins": {
+      "plugins": {
+        "delete": "Усадхаха",
+        "delete-confirm-title": "«{name}» усадхаха гү?",
+        "title": "Плагинууд"
+      },
+      "sources": {
+        "location-label": "Байрлал",
+        "save": "Хадгалха"
+      },
+      "store": {
+        "categories": "Ангилалнууд",
+        "category-all": "Бүгэдэ",
+        "sort-name-asc": "Нэрээр (А-Я)",
+        "sort-name-desc": "Нэрээр (Я-А)"
+      }
+    },
+    "schema": {
+      "appearance": {
+        "builtin-palette": {
+          "label": "Суурилагдаһан палитра"
+        },
+        "custom-palette": {
+          "label": "Өөрын палитра"
+        }
+      },
+      "bar": {
+        "border": {
+          "label": "Хүреэ"
+        },
+        "border-width": {
+          "label": "Хүреэнэй өргэн"
+        }
+      },
+      "desktop": {
+        "hot-corners-bottom-left-command": {
+          "label": "Команда"
+        },
+        "hot-corners-bottom-right-command": {
+          "label": "Команда"
+        },
+        "hot-corners-enabled": {
+          "label": "Халуун булангууд"
+        },
+        "hot-corners-top-left-command": {
+          "label": "Команда"
+        },
+        "hot-corners-top-right-command": {
+          "label": "Команда"
+        },
+        "screen-corners-enabled": {
+          "label": "Дэлгэсын булангууд"
+        },
+        "widgets": {
+          "label": "Ажалай шэрээнэй виджетнүүд"
+        }
+      },
+      "dock": {
+        "border": {
+          "label": "Хүреэ"
+        },
+        "border-width": {
+          "label": "Хүреэнэй өргэн"
+        },
+        "pinned-apps": {
+          "label": "Бэхилэгдэһэн программанууд"
+        }
+      },
+      "keybinds": {
+        "cancel": {
+          "label": "Булиха"
+        },
+        "delete": {
+          "label": "Усадхаха"
+        },
+        "save": {
+          "label": "Хадгалха"
+        }
+      },
+      "lockscreen": {
+        "enabled": {
+          "label": "Түгжэлгын дэлгэсэ"
+        },
+        "monitors": {
+          "label": "Мониторнууд"
+        },
+        "wallpaper": {
+          "label": "Ханын зураг"
+        },
+        "widgets": {
+          "label": "Түгжэлгын дэлгэсын виджетнүүд"
+        }
+      },
+      "notifications": {
+        "border": {
+          "label": "Хүреэ"
+        },
+        "border-width": {
+          "label": "Хүреэнэй өргэн"
+        },
+        "monitors": {
+          "label": "Мониторнууд"
+        },
+        "scale": {
+          "label": "Хэмжээ"
+        }
+      },
+      "panels": {
+        "border-width": {
+          "label": "Хүреэнэй өргэн"
+        },
+        "borders": {
+          "label": "Хүреэнүүд"
+        },
+        "launcher-layout": {
+          "label": "Байрлал"
+        },
+        "launcher-pinned-apps": {
+          "label": "Бэхилэгдэһэн программанууд"
+        }
+      },
+      "services": {
+        "calendar": {
+          "label": "Литэ"
+        },
+        "calendar-show-events-location": {
+          "label": "Үйлэ хэрэгэй газар харуулха"
+        },
+        "location-address": {
+          "label": "Хаяг"
+        },
+        "night-light": {
+          "label": "Һүниин гэрэл"
+        },
+        "sound-theme": {
+          "default": "Үгэгдэһэн"
+        },
+        "sunrise": {
+          "label": "Наран гарга"
+        },
+        "sunset": {
+          "label": "Наран һуулга"
+        },
+        "system-monitor": {
+          "label": "Системын хиналта",
+          "stats": {
+            "cpu-freq": "CPU давтамжа",
+            "cpu-temp": "CPU дулаан",
+            "cpu-usage": "CPU ашаалал",
+            "disk-free": "Диск сүлөө",
+            "disk-free-pct": "Диск сүлөө %",
+            "disk-used": "Диск хэрэглэгдэһэн",
+            "disk-used-pct": "Диск хэрэглэгдэһэн %",
+            "gpu-temp": "GPU дулаан",
+            "gpu-usage": "GPU ашаалал",
+            "gpu-vram": "GPU VRAM",
+            "network-rx": "Татаха",
+            "network-tx": "Эльгээхэ"
+          }
+        },
+        "weather": {
+          "label": "Агаарай байдал"
+        }
+      },
+      "shared": {
+        "shadow": {
+          "label": "Һүүдэр"
+        }
+      },
+      "shell": {
+        "clipboard-enabled": {
+          "label": "Һэлгүүлгын буфер"
+        },
+        "osd-border": {
+          "label": "Хүреэ"
+        },
+        "osd-border-width": {
+          "label": "Хүреэнэй өргэн"
+        },
+        "osd-kinds-bluetooth": {
+          "label": "Bluetooth"
+        },
+        "osd-kinds-brightness": {
+          "label": "Гэрэлтэлгэ"
+        },
+        "osd-kinds-caffeine": {
+          "label": "Кофеин"
+        },
+        "osd-kinds-custom": {
+          "label": "Өөрын"
+        },
+        "osd-kinds-keyboard-layout": {
+          "label": "Гартай хубаари"
+        },
+        "osd-kinds-media": {
+          "label": "Мүнөө табигдажа байна"
+        },
+        "osd-kinds-nightlight": {
+          "label": "Һүниин гэрэл"
+        },
+        "osd-kinds-power-profile": {
+          "label": "Тэжээлгын профиль"
+        },
+        "osd-kinds-privacy": {
+          "label": "Хубиин нюуса"
+        },
+        "osd-kinds-volume": {
+          "label": "Абяанай шангадал"
+        },
+        "osd-kinds-wifi": {
+          "label": "Wi-Fi"
+        },
+        "osd-monitors": {
+          "label": "Мониторнууд"
+        },
+        "polkit-agent": {
+          "label": "Polkit агент"
+        },
+        "screen-time-enabled": {
+          "label": "Дэлгэсын саг"
+        },
+        "sync-greeter": {
+          "label": "Noctalia орохо дэлгэсэ"
+        }
+      },
+      "wallpaper": {
+        "fill-color": {
+          "label": "Будалгын үнгэ"
+        }
+      }
+    },
+    "session-actions": {
+      "add": "Үйлэдэл нэмэхэ",
+      "clear-glyph": "Сэлмэг",
+      "command-label": "Бүреэһэнэй команда",
+      "command-placeholder": "Заабол бэшэ bash команда; суурилагдаһан аяг занда хоосон үлөөгты",
+      "command-required-placeholder": "Ажаллуулха бүреэһэнэй команда",
+      "countdown-seconds-label": "Тоолол (секунда)",
+      "glyph-label": "Глиф",
+      "glyph-picker-title": "Үйлэдэлэй глиф",
+      "kind-section-label": "Аяг зан",
+      "label-field": "Шошго",
+      "label-placeholder": "Заабол бэшэ тобшын текст",
+      "lockscreen-shortcut-label": "Түгжэлгын дэлгэсын түргэн тобшо",
+      "shortcut-label": "Түргэн тобшо",
+      "variant": {
+        "default": "Үгэгдэһэн",
+        "destructive": "Аюултай",
+        "ghost": "Һүнэһэн",
+        "outline": "Хүреэлэл",
+        "primary": "Гол",
+        "secondary": "Хоёрдохи"
+      },
+      "variant-label": "Тобшын хэб маяг"
+    },
+    "templates": {
+      "store": {
+        "categories": "Ангилалнууд",
+        "category-all": "Бүгэдэ",
+        "filter-all": "Бүгэдэ",
+        "sort-name-asc": "Нэрээр (А-Я)",
+        "sort-name-desc": "Нэрээр (Я-А)"
+      }
+    },
+    "widgets": {
+      "actions": {
+        "command-placeholder": "Бүреэһэнэй команда",
+        "default": "Үгэгдэһэн",
+        "disabled": "Унтараагдаһан"
+      },
+      "instances": {
+        "cpu": "CPU",
+        "date": "Үдэр",
+        "ram": "RAM",
+        "temp": "Дулаан"
+      },
+      "map-placeholders": {
+        "label": "Шошго"
+      },
+      "options": {
+        "auto": "Автомат",
+        "compact": "Ехэ бага",
+        "cpu-freq": "CPU давтамжа",
+        "cpu-usage": "CPU ашаалал",
+        "default": "Үгэгдэһэн",
+        "desktop": "Ажалай шэрээ",
+        "disk-free": "Диск сүлөө",
+        "disk-free-percent": "Диск сүлөө %",
+        "disk-used": "Диск хэрэглэгдэһэн",
+        "disk-used-percent": "Диск хэрэглэгдэһэн %",
+        "full": "Бүтэн",
+        "gauge": "Хэмжүүр",
+        "glyph": "Глиф",
+        "gpu-usage": "GPU ашаалал",
+        "gpu-vram": "GPU VRAM",
+        "gpu-vram-used": "Хэрэглэгдэһэн GPU VRAM",
+        "graph": "График",
+        "input": "Оруулга",
+        "kilobytes": "кБ/с",
+        "megabytes": "МБ/с",
+        "name": "Нэрэ",
+        "none": "Үгы",
+        "output": "Гаралга",
+        "ram-percent": "RAM %",
+        "rate": "Хурдан",
+        "regular": "Юрын",
+        "swap-percent": "Swap %",
+        "workspace-label-centered": "Голдо"
+      },
+      "settings": {
+        "bands": {
+          "label": "Зурбаснууд"
+        },
+        "capsule": {
+          "label": "Капсула"
+        },
+        "centered": {
+          "label": "Голдо"
+        },
+        "color": {
+          "label": "Үнгэ"
+        },
+        "color-1": {
+          "label": "Үнгэ 1"
+        },
+        "color-2": {
+          "label": "Үнгэ 2"
+        },
+        "detached-panel": {
+          "label": "Тусгаарлагдаһан панель"
+        },
+        "device": {
+          "label": "Түхеэрэмжэ"
+        },
+        "display": {
+          "label": "Дэлгэсэ"
+        },
+        "drawer-columns": {
+          "label": "Хайрсагай багана"
+        },
+        "expand": {
+          "label": "Дэлгээхэ"
+        },
+        "format": {
+          "label": "Формат"
+        },
+        "glyph": {
+          "label": "Глиф"
+        },
+        "hide-when-no-media": {
+          "label": "Медиа үгы үедэ нюуха"
+        },
+        "highlight-color": {
+          "label": "Тодорхойлолгын үнгэ"
+        },
+        "interface": {
+          "label": "Интерфейс"
+        },
+        "label": {
+          "label": "Шошго"
+        },
+        "label-min-width": {
+          "label": "Шошгын доодо өргэн"
+        },
+        "mirrored": {
+          "label": "Толитой"
+        },
+        "network-speed-compact": {
+          "label": "Һүлжээнэй хурдые ехэ бага харуулха"
+        },
+        "network-speed-decimal-places": {
+          "label": "Һүлжээнэй хурдын аравтын орон"
+        },
+        "network-speed-unit": {
+          "label": "Һүлжээнэй хурдын нэгэжэ"
+        },
+        "pinned": {
+          "taskbar-label": "Бэхилэгдэһэн программанууд"
+        },
+        "reversed": {
+          "label": "Урбуу"
+        },
+        "show-label": {
+          "label": "Шошго харуулха"
+        },
+        "show-unlock-hint": {
+          "label": "Түгжээ тайлха һануулга"
+        },
+        "show-vpn-label": {
+          "label": "VPN шошго харуулха"
+        },
+        "show-wave": {
+          "label": "Долгин харуулха"
+        },
+        "show-when-idle": {
+          "label": "Хүдэлгөөнгүй үедэ харуулха"
+        },
+        "stat": {
+          "label": "Үзүүлэлтэ"
+        },
+        "style": {
+          "label": "Хэб маяг"
+        },
+        "timezone": {
+          "label": "Сагай бүһэ"
+        }
+      },
+      "types": {
+        "audio-visualizer": "Абяанай визуализатор",
+        "battery": "Батарей",
+        "bluetooth": "Bluetooth",
+        "brightness": "Гэрэлтэлгэ",
+        "caffeine": "Кофеин",
+        "clipboard": "Һэлгүүлгын буфер",
+        "clock": "Саг",
+        "control-center": "Удирдалгын түб",
+        "keyboard-layout": "Гартай хубаари",
+        "launcher": "Эхилүүлэгшэ",
+        "media": "Медиа",
+        "network": "Һүлжээн",
+        "nightlight": "Һүниин гэрэл",
+        "notifications": "Соносхолнууд",
+        "power-profile": "Тэжээлгын профиль",
+        "screenshot": "Дэлгэсын зураг",
+        "session": "Сеанс",
+        "settings": "Тохиргоо",
+        "sysmon": "Системын хиналта",
+        "volume": "Абяанай шангадал",
+        "wallpaper": "Ханын зураг",
+        "weather": "Агаарай байдал",
+        "workspaces": "Ажалай талмайнууд"
+      }
+    },
+    "window": {
+      "title": "Тохиргоо"
+    }
+  },
+  "setup-wizard": {
+    "browse": "Хараха…",
+    "builtin-palette": "Суурилагдаһан палитра",
+    "footer-note": "Эдэниие һүүлдэ тохиргоо соо хубилгажа болоно.",
+    "get-started": "Эхилхэ",
+    "mode": "Гурим",
+    "no-wallpaper-selected": "Ханын зураг шэлэгдээгүй",
+    "select-wallpaper": "Ханын зураг шэлэхэ",
+    "subtitle": "Эхилхэдэ туһалха хэдэн түргэн шэлэлтэ.",
+    "title": "Noctalia-да морилогты",
+    "wallpaper": "Ханын зураг",
+    "wallpaper-scheme": "Ханын зурагай үнгын схемэ"
+  },
+  "system": {
+    "hardware": {
+      "unknown": "Мэдэгдээгүй",
+      "unknown-cpu": "Мэдэгдээгүй CPU",
+      "unknown-distro": "Мэдэгдээгүй дистрибутив",
+      "unknown-gpu": "Мэдэгдээгүй GPU"
+    }
+  },
+  "theme": {
+    "scheme": {
+      "dysfunctional": "Эбдэрһэн",
+      "faithful": "Үнэн зүб",
+      "m3-content": "M3 Content",
+      "m3-fruit-salad": "M3 Fruit Salad",
+      "m3-monochrome": "M3 Monochrome",
+      "m3-rainbow": "M3 Rainbow",
+      "m3-tonal-spot": "M3 Tonal Spot",
+      "muted": "Абяагүй",
+      "soft": "Зөөлэн",
+      "vibrant": "Тодо"
+    }
+  },
+  "time": {
+    "duration": {
+      "less-than-day": "1 үдэрһөө бага",
+      "less-than-minute": "<1м",
+      "three-parts": "{first} {second} {third}",
+      "two-parts": "{first} {second}"
+    },
+    "file": {
+      "unknown": "Мэдэгдээгүй"
+    },
+    "relative": {
+      "days-ago": "{count} үдэрэй урда",
+      "days-ago-plural": "{count} үдэрэй урда",
+      "hours-ago": "{count} сагай урда",
+      "hours-ago-plural": "{count} сагай урда",
+      "just-now": "мэнэ һаяхан",
+      "minutes-ago": "{count} минутын урда",
+      "minutes-ago-plural": "{count} минутын урда"
+    },
+    "units": {
+      "day": "{count} үдэр",
+      "day-plural": "{count} үдэр",
+      "hour": "{count} саг",
+      "hour-compact": "{count}с",
+      "hour-plural": "{count} саг",
+      "minute": "{count} минута",
+      "minute-compact": "{count}м",
+      "minute-plural": "{count} минута",
+      "month": "{count} һара",
+      "month-plural": "{count} һара",
+      "year": "{count} жэл",
+      "year-plural": "{count} жэл"
+    }
+  },
+  "tray": {
+    "menu": {
+      "empty": "Сэсэгэй элемент үгы…",
+      "pin": "Бэхилхэ",
+      "unpin": "Һуллаха"
+    }
+  },
+  "ui": {
+    "controls": {
+      "key-names": {
+        "backspace": "Backspace",
+        "delete": "Усадхаха",
+        "down": "Доошоо",
+        "end": "End",
+        "enter": "Enter",
+        "escape": "Escape",
+        "home": "Нюур",
+        "insert": "Insert",
+        "left": "Зүүн",
+        "numpad-enter": "Numpad Enter",
+        "page-down": "Page Down",
+        "page-up": "Page Up",
+        "right": "Баруун",
+        "space": "Space",
+        "tab": "Tab",
+        "up": "Дээшээ"
+      },
+      "search-picker": {
+        "empty": "Үрэ дүн үгы",
+        "placeholder": "Хайха…"
+      },
+      "select": {
+        "placeholder": "Сонголто шэлэхэ"
+      }
+    },
+    "dialogs": {
+      "color-picker": {
+        "copy": "Үнгын кодые мүнөөнэй форматаар хуулаха",
+        "title": "Үнгэ"
+      },
+      "file": {
+        "actions": {
+          "open": "Нээхэ",
+          "save": "Хадгалха",
+          "select-folder": "Хабтаһан шэлэхэ"
+        },
+        "empty-filtered": "Мүнөөнэй шүүлтэдэ тохирохо файл үгы",
+        "entry": {
+          "folder": "Хабтаһан"
+        },
+        "filename-placeholder": "Файлай нэрэ",
+        "filter-placeholder": "Шүүхэ…",
+        "sort": {
+          "ascending": "↑",
+          "date": "Үдэр",
+          "descending": "↓",
+          "name": "Нэрэ",
+          "size": "Хэмжээ"
+        },
+        "title": {
+          "default": "Файлай диалог",
+          "open": "Файл нээхэ",
+          "save": "Файл хадгалха",
+          "select-folder": "Хабтаһан шэлэхэ"
+        }
+      },
+      "glyph-picker": {
+        "all-categories": "Бүгэдэ",
+        "search-placeholder": "Глиф хайха…",
+        "title": "Глиф шэлэхэ"
+      }
+    }
+  },
+  "wallpaper": {
+    "panel": {
+      "all-monitors": "БҮГЭДЭ",
+      "choose-color": "Ханын зурагай үнгэ шэлэхэ",
+      "close": "Ханын зурагай панель хааха",
+      "color-title": "Ханын зурагай үнгэ",
+      "favorite-add": "Дуратайдаа нэмэхэ",
+      "favorite-current": "Мүнөөнэй ханын зурагые дуратайдаа нэмэхэ",
+      "favorite-remove": "Дуратайһаа усадхаха",
+      "filter-placeholder": "Шүүхэ…",
+      "flatten": "Хабтаргажуулха",
+      "loading": "Ханын зурагууд ачаалжа байна…",
+      "navigate-up": "Дээдэ хабтаһан руу",
+      "refresh": "Ханын зурагууд шэнэлхэ",
+      "sort-date-asc": "Үдэрөөр (хуушанһаа)",
+      "sort-date-desc": "Үдэрөөр (шэнэһээ)",
+      "sort-name-asc": "Нэрээр (А-Я)",
+      "sort-name-desc": "Нэрээр (Я-А)",
+      "sort-random": "Һанамсаргүйгөөр (холихо)",
+      "title": "Ханын зураг",
+      "unfavorite-current": "Мүнөөнэй ханын зурагые дуратайһаа усадхаха"
+    }
+  },
+  "weather": {
+    "conditions": {
+      "full": {
+        "clear-sky": "Сэлмэг тэнгэри",
+        "drizzle": "Шэршэг бороо",
+        "fog": "Манан",
+        "mainly-clear": "Ехэнхидээ сэлмэг",
+        "overcast": "Үүлэтэй",
+        "partly-cloudy": "Хэһэгээр үүлэтэй",
+        "rain-showers": "Аадар бороо",
+        "snow": "Саһан",
+        "snow-showers": "Саһан аадар",
+        "thunderstorm": "Аянга сахилгаан",
+        "unknown": "Мэдэгдээгүй"
+      },
+      "short": {
+        "clear": "Сэлмэг",
+        "cloudy": "Үүлэтэй",
+        "drizzle": "Шэршэг бороо",
+        "fog": "Манан",
+        "mostly-clear": "Ехэнхидээ сэлмэг",
+        "overcast": "Үүлэтэй",
+        "showers": "Аадар",
+        "snow": "Саһан",
+        "snow-showers": "Саһан аадар",
+        "storm": "Шуурга",
+        "weather": "Агаарай байдал"
+      }
+    },
+    "errors": {
+      "fetch-failed": "Агаарай байдал абажа шадабагүй",
+      "parse-weather": "Агаарай байдалай харюу уншажа шадабагүй"
+    }
+  },
+  "window-switcher": {
+    "count": "{count} сонхо",
+    "count-plural": "{count} сонхо",
+    "empty": "Нээлтэй сонхо үгы",
+    "hint": "Tab · Shift+Tab · Һомон тобшонууд · Шэлжэхын тула түргэн тобшоой модификатор табигты · Esc — булиха",
+    "title": "Сонхонууд"
+  }
+}
