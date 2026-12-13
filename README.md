@@ -19,6 +19,24 @@
 
 ---
 
+## Статус проекта
+
+На 13 декабря 2026.
+
+| Платформа | Состояние | Ссылка |
+|---|---|---|
+| glibc | ✅ принят, milestone 2.45 | [баг 35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122), [коммит 8c860cb](https://sourceware.org/git/gitweb.cgi?p=glibc.git;h=8c860cb2ac88aa9328d4c4969c5846d0c0a04510) |
+| Xfce | 🟡 доступ в Transifex | [команда bua](https://app.transifex.com/xfce/teams/16840/bua/) |
+| KDE Plasma | 🟡 2 052 строки, заявка не отправлена | [шаблоны](https://invent.kde.org/localization/l10n-templates) |
+| Qt | 🟡 P2 Important, нужны детали | [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) |
+| LXQt | 🟡 8 PR открыты | [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356) |
+| xkeyboard-config | 🟡 CI пройден, на ревью | [MR !940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) |
+| Android | 🟡 Assigned, P3/S3 | [594492429](https://issuetracker.google.com/issues/594492429) |
+| GNOME | 🟡 заявка ждёт, лимит форков | [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) |
+| Unicode CLDR | ⏳ ждём аккаунт Survey Tool | [Survey Tool](https://st.unicode.org) |
+
+---
+
 ## Клонирование
 
 ```bash
@@ -36,11 +54,11 @@ cd bur_locale
 │   ├── vocabulary.json            ← основной словарь Бурдик (16 357 слов)
 │   └── en_bua_dict.json           ← English → Buryat словарь (2 467 IT-терминов)
 │
-├── locale/bua_RU                  ← локаль в формате glibc (для отправки в upstream)
+├── locale/bua_RU                  ← локаль glibc (принята в 2.45, week как в ru_RU)
 │
 ├── kde-bua/                       ← локализация для KDE Plasma
 │   ├── locale/bua_RU              ← определение системного locale
-│   ├── po/                        ← 11 файлов перевода (.po)
+│   ├── po/                        ← 17 файлов перевода (.po)
 │   ├── compile.sh                 ← .po → .mo
 │   ├── install.sh                 ← полная установка
 │   └── README.md
@@ -163,8 +181,13 @@ sudo ./install.sh
 
 ## Что покрыто
 
-### KDE Plasma (11 компонентов)
-`plasma-desktop`, `kwin`, `kdelibs4`, `dolphin`, `konsole`, `systemsettings`, `kio`, `kscreenlocker`, `powerdevil`, `kglobalaccel` + мастер-словарь на 2 588 пар.
+### KDE Plasma
+
+Настоящие upstream-шаблоны, 2 052 строки: `kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt`, `kio._desktop_`, `kio._json_`, `kioclient`, `kde6_xml_mimetypes`.
+
+Видимый интерфейс пока на своих шаблонах. Для него нужны `.pot` с [l10n-templates](https://invent.kde.org/localization/l10n-templates): `dolphin`, `konsole`, `kwin`, `systemsettings`, `powerdevil`, `kscreenlocker`, `plasma_shell_org.kde.plasma.desktop`, `plasma_applet_org.kde.plasma.kicker`.
+
+Мастер-словарь: `kde-bua-master.po`.
 
 ### GNOME (11 компонентов)
 `gnome-shell`, `nautilus`, `gnome-control-center`, `gnome-terminal`, `mutter`, `gnome-session`, `gedit`, `gtk30`, `gtk40`, `glib20` + мастер-словарь.
@@ -180,6 +203,8 @@ sudo ./install.sh
 
 ### LXQt (11 компонентов)
 `lxqt-panel`, `lxqt-config`, `pcmanfm-qt`, `qterminal`, `lxqt-session`, `lxqt-runner`, `lxqt-powermanagement`, `lxqt-notificationd`, `lxqt-openssh-askpass`, `lxqt-policykit` + мастер-словарь. Lubuntu.
+
+В upstream открыты 8 PR, например [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356). Они ждут, пока Qt заведёт язык ([QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057)). Сервер Weblate новые языки добавить не может, поэтому переводы идут прямыми PR.
 
 ### Budgie (7 компонентов)
 `budgie-desktop`, `budgie-control-center`, `budgie-screensaver`, `raven`, `budgie-mutter`, `gnome-terminal` + мастер-словарь. Solus, Ubuntu Budgie.
@@ -228,9 +253,8 @@ python3 generate_po.py           # перегенерирует все .po фа�
 > Полная пошаговая инструкция с UI-навигацией для каждого окружения — в [`docs/ui-installation-guide.md`](docs/ui-installation-guide.md). Ниже — краткая версия.
 
 ### KDE Plasma
-**Параметры системы → Региональные параметры → Язык** → добавить «Buryat / Буряад хэлэн».
+Список языков в KCM Plasma 6 заработает, когда Qt закроет [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057). До этого язык задаётся в `~/.config/plasma-localerc`:
 
-Или в `~/.config/plasma-localerc`:
 ```ini
 [Translations]
 LANGUAGE=bua:ru:en
@@ -284,15 +308,14 @@ export LANGUAGE=bua:ru:en
 
 ---
 
-## Что осталось сделать
+## Текущий план
 
-- [ ] Полные `.pot` шаблоны от upstream-проектов KDE/GNOME (через `msgmerge`)
-- [ ] Раскладка клавиатуры с буквами `ү ө һ`
-- [ ] Отправить локаль `bua_RU` в glibc и дорастить данные `bua` в CLDR
-- [ ] Запросить включение Buriat в Qt (`QLocale`)
-- [ ] Регистрация команды переводчиков на l10n.kde.org и l10n.gnome.org
-- [ ] Расширение словаря современными IT-терминами (kubernetes, container, webhook…)
-- [ ] Бурятский язык для Android и iOS
+На 13 декабря 2026. Заявки в glibc, Qt, xkeyboard-config и Android уже поданы. Ближайшая цель — рабочий бурятский рабочий стол.
+
+- [ ] **KDE Plasma.** Взять настоящие `.pot` с [l10n-templates](https://invent.kde.org/localization/l10n-templates) для Dolphin, Konsole, KWin и остальных видимых модулей и слить их с переводами (`msgmerge`). Отправить заявку команды в kde-i18n-doc — черновик в [`docs/upstream-contacts.md`](docs/upstream-contacts.md). Пока открыт [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057), язык задаётся через `~/.config/plasma-localerc`.
+- [ ] **Xfce.** Доступ в Transifex есть ([команда bua](https://app.transifex.com/xfce/teams/16840/bua/)). Запросить `bua` в 2–3 проектах из 21 (`thunar`, `xfce4-panel`, `xfce4-settings`) и перевести их upstream-шаблоны. Чистый gettext, Qt не нужен.
+- [ ] **Qt.** Ответить в [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) на просьбу уточнить детали (приоритет P2).
+- [ ] **Остальной upstream.** Ревью раскладки [!940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) (CI пройден), 8 открытых PR LXQt, заявка GNOME [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) (лимит форков на новом аккаунте), ответ по аккаунту CLDR Survey Tool. Android [594492429](https://issuetracker.google.com/issues/594492429) в статусе Assigned (P3/S3).
 
 ---
 

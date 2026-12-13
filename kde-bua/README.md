@@ -14,17 +14,23 @@ kde-bua/
 ├── locale/
 │   └── bua_RU                 ← определение системного locale
 ├── po/
-│   ├── kde-bua-master.po      ← мастер-файл (2588 строк EN→БУР)
-│   ├── kdelibs4.po
-│   ├── dolphin.po             ← файловый менеджер
-│   ├── kwin.po                ← оконный менеджер
-│   ├── plasma-desktop.po      ← рабочий стол
-│   ├── systemsettings.po      ← параметры системы
-│   ├── konsole.po             ← терминал
-│   ├── kio.po                 ← сетевые операции
-│   ├── kscreenlocker.po       ← блокировка экрана
-│   ├── powerdevil.po          ← питание
-│   └── kglobalaccel.po        ← горячие клавиши
+│   ├── kde-bua-master.po      ← мастер-файл
+│   ├── kio6.po                ← upstream: файловые операции
+│   ├── kxmlgui6.po            ← upstream: меню и панели
+│   ├── ki18n6.po              ← upstream: строки KI18n
+│   ├── kcoreaddons6_qt.po     ← upstream: KCoreAddons
+│   ├── kio._desktop_.po
+│   ├── kio._json_.po
+│   ├── kioclient.po
+│   ├── kde6_xml_mimetypes.po
+│   ├── dolphin.po             ← свой шаблон, нужен upstream .pot
+│   ├── konsole.po
+│   ├── kwin.po
+│   ├── systemsettings.po
+│   ├── powerdevil.po
+│   ├── kscreenlocker.po
+│   ├── plasma_shell_org.kde.plasma.desktop.po
+│   └── plasma_applet_org.kde.plasma.kicker.po
 ├── en_bua_dict.json           ← English → Buryat словарь (2467 IT-терминов)
 ├── compile.sh                 ← .po → .mo
 ├── install.sh                 ← полная установка
@@ -70,9 +76,9 @@ sudo ./compile.sh
 Файлы появятся в `/usr/share/locale/bua/LC_MESSAGES/`:
 ```
 dolphin.mo
-kdelibs4.mo
+kio6.mo
 kwin.mo
-plasma-desktop.mo
+konsole.mo
 ...
 kde-bua-master.mo
 ```
