@@ -2,44 +2,273 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
-"POT-Creation-Date: 2026-05-18 23:16\n"
-"PO-Revision-Date: 2026-05-18 23:16\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-09 21:09+0000\n"
+"PO-Revision-Date: 2026-12-13 04:46+0000\n"
 "Last-Translator: Vladimir Timofeev <burdic.lite@gmail.com>\n"
 "Language-Team: Buriat <burdic.lite@gmail.com>\n"
 "Language: bua\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Шэлэхэ…"
+#: code/tools.js:53
+#, fuzzy, kde-format
+#| msgid "Add to Favorites"
+msgid "Remove from Favorites"
+msgstr "Нэмэхэ соо шэлэмэл"
 
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Clear Icon"
-msgstr "Арилгаха тэмдэгхэн"
-
+#: code/tools.js:57
+#, kde-format
 msgid "Add to Favorites"
 msgstr "Нэмэхэ соо шэлэмэл"
 
+#: code/tools.js:83
+#, kde-format
+msgid "On All Activities"
+msgstr ""
+
+#: code/tools.js:133
+#, kde-format
+msgid "On the Current Activity"
+msgstr ""
+
+#: code/tools.js:147
+#, fuzzy, kde-format
+#| msgid "Favorites"
+msgid "Show in Favorites"
+msgstr "Шэлэмэл"
+
+#: config.qml:13
+#, kde-format
+msgctxt "@title:group for configuration dialog page"
+msgid "General"
+msgstr "Юрэнхы"
+
+#: ConfigGeneral.qml:55
+#, fuzzy, kde-format
+#| msgid "Edit Applications…"
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "Редактировалха меню…"
+
+#: ConfigGeneral.qml:56
+#, kde-format
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr ""
+
+#: ConfigGeneral.qml:65
+#, kde-format
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Аяг зан:"
 
-msgid "Description (Name)"
-msgstr "Найруулан бэшэлгэ нэрэ"
+#: ConfigGeneral.qml:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Flatten sub-menus to a single level"
+msgstr ""
 
-msgid "Edit Applications…"
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Бэдэрэлгэ:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr ""
+
+#: ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr ""
+
+#: ConfigGeneral.qml:97
+#, kde-format
+msgctxt "@option:check"
+msgid "Show icons on the root level of the menu"
+msgstr ""
+
+#: ConfigGeneral.qml:104
+#, kde-format
+msgctxt "@option:check"
+msgid "Align search results to bottom"
+msgstr ""
+
+#: ConfigGeneral.qml:109
+#, kde-format
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr ""
+
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr ""
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, kde-format
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, kde-format
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr ""
+
+#: ConfigGeneral.qml:135
+#, fuzzy, kde-format
+#| msgid "Edit Applications…"
+msgctxt "@option:check"
+msgid "Recent applications"
 msgstr "Редактировалха меню…"
 
+#: ConfigGeneral.qml:136
+#, fuzzy, kde-format
+#| msgid "Edit Applications…"
+msgctxt "@option:check"
+msgid "Often used applications"
+msgstr "Редактировалха меню…"
+
+#: ConfigGeneral.qml:144
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent files"
+msgstr ""
+
+#: ConfigGeneral.qml:145
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used files"
+msgstr ""
+
+#: ConfigGeneral.qml:153
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent places"
+msgstr ""
+
+#: ConfigGeneral.qml:154
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used places"
+msgstr ""
+
+#: DashboardRepresentation.qml:425
+#, kde-format
+msgctxt "@title:group for column with app and system action grids"
 msgid "Favorites"
 msgstr "Шэлэмэл"
 
-msgid "Icon:"
-msgstr "Тэмдэгхэн:"
+#: DashboardRepresentation.qml:951 ItemListDelegate.qml:97
+#, kde-format
+msgctxt "Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Шэнэ"
 
-msgid "Name (Description)"
-msgstr "Нэрэ найруулан бэшэлгэ"
+#: DashboardRepresentation.qml:952 ItemListDelegate.qml:98
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for badge"
+msgid "There is a newly-installed application in this category"
+msgstr ""
 
-msgid "Search:"
-msgstr "Бэдэрэлгэ:"
+#: ItemGridDelegate.qml:85
+#, kde-format
+msgctxt "@label Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Шэнэ"
+
+#: ItemGridDelegate.qml:87
+#, kde-format
+msgctxt "@label Accessible name for badge"
+msgid "Newly-installed application"
+msgstr ""
+
+#: ItemListDelegate.qml:40
+#, kde-format
+msgctxt "@action:inmenu accessible description for opening submenu"
+msgid "Open category"
+msgstr ""
+
+#: ItemListDelegate.qml:41
+#, kde-format
+msgctxt "@action:inmenu accessible description for opening app or file"
+msgid "Launch"
+msgstr ""
+
+#: ItemListDelegate.qml:99
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for badge"
+msgid "Newly-installed application"
+msgstr ""
+
+#: main.qml:217
+#, kde-format
+msgctxt "@action:inmenu launches kmenuedit"
+msgid "Edit Applications…"
+msgstr "Редактировалха меню…"
+
+#: MenuRepresentation.qml:198
+#, kde-format
+msgctxt "@title:group accessible name for favorite group in sidebar"
+msgid "Favorites"
+msgstr "Шэлэмэл"
+
+#: MenuRepresentation.qml:368
+#, kde-format
+msgctxt "@info:status"
+msgid "No matches"
+msgstr ""
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Шэлэхэ…"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Clear Icon"
+#~ msgstr "Арилгаха тэмдэгхэн"
+
+#~ msgid "Behavior:"
+#~ msgstr "Аяг зан:"
+
+#~ msgid "Description (Name)"
+#~ msgstr "Найруулан бэшэлгэ нэрэ"
+
+#~ msgid "Edit Applications…"
+#~ msgstr "Редактировалха меню…"
+
+#~ msgid "Favorites"
+#~ msgstr "Шэлэмэл"
+
+#~ msgid "Icon:"
+#~ msgstr "Тэмдэгхэн:"
+
+#~ msgid "Name (Description)"
+#~ msgstr "Нэрэ найруулан бэшэлгэ"
+
+#~ msgid "Search:"
+#~ msgstr "Бэдэрэлгэ:"
