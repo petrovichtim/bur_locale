@@ -1,0 +1,234 @@
+[
+  {
+    "en": "object",
+    "bua": "объект"
+  },
+  {
+    "en": "object class",
+    "bua": "объектнүүдэй класс"
+  },
+  {
+    "en": "Object Description Language",
+    "bua": "ODL хэлэн"
+  },
+  {
+    "en": "object file",
+    "bua": "объектын файл"
+  },
+  {
+    "en": "object layout",
+    "bua": "объектын байра"
+  },
+  {
+    "en": "object library",
+    "bua": "объектнүүдэй библиотекэ"
+  },
+  {
+    "en": "object type",
+    "bua": "объектын түхэл"
+  },
+  {
+    "en": "object zoom",
+    "bua": "ехэдхэһэн объект"
+  },
+  {
+    "en": "objective KPI",
+    "bua": "зорилгын  үрэ ашагай  харуулагша"
+  },
+  {
+    "en": "OCR",
+    "bua": "OCR"
+  },
+  {
+    "en": "OCT",
+    "bua": "Офис дэлгэлгын түб"
+  },
+  {
+    "en": "ODBC",
+    "bua": "ODBC"
+  },
+  {
+    "en": "off-axis",
+    "bua": "голой гадаагуур"
+  },
+  {
+    "en": "Office Online Sharing Service",
+    "bua": "Офис онлайнда хамтаран хандалтын албан"
+  },
+  {
+    "en": "offline",
+    "bua": "оффлайн"
+  },
+  {
+    "en": "offline data source",
+    "bua": "үгэгдэлнүүдэй оффлайн эшэ үндэһэн"
+  },
+  {
+    "en": "offline Help",
+    "bua": "оффлайн туһаламжа"
+  },
+  {
+    "en": "offline mode",
+    "bua": "оффлайн гурим"
+  },
+  {
+    "en": "OLE",
+    "bua": "OLE"
+  },
+  {
+    "en": "OLE DB",
+    "bua": "OLE DB"
+  },
+  {
+    "en": "OLE/DDE link",
+    "bua": "OLE/DDE холболто"
+  },
+  {
+    "en": "one-to-many relationship",
+    "bua": "нэгэ-олоной хамаадал"
+  },
+  {
+    "en": "online",
+    "bua": "онлайн"
+  },
+  {
+    "en": "online account",
+    "bua": "онлайн бүридхэл бэшэлгэ"
+  },
+  {
+    "en": "online analytical processing",
+    "bua": "OLAP"
+  },
+  {
+    "en": "online content",
+    "bua": "интернедэй дотоодо удха"
+  },
+  {
+    "en": "Open Sync Center",
+    "bua": "Синхронизациин түб нээлтэ"
+  },
+  {
+    "en": "opening parenthesis",
+    "bua": "нээхэ дүхэриг хаалта"
+  },
+  {
+    "en": "operating system",
+    "bua": "үйлэдэлгын системэ"
+  },
+  {
+    "en": "operation",
+    "bua": "үйлэдэлгэ"
+  },
+  {
+    "en": "operator",
+    "bua": "оператор"
+  },
+  {
+    "en": "optical character recognition",
+    "bua": "текст  танилга"
+  },
+  {
+    "en": "optimize",
+    "bua": "эмхидхэхэ"
+  },
+  {
+    "en": "option button",
+    "bua": "һэлгүүлдэг тобшо"
+  },
+  {
+    "en": "Options",
+    "bua": "параметрнууд"
+  },
+  {
+    "en": "ordinary character",
+    "bua": "юрын һүлдэ тэмдэг"
+  },
+  {
+    "en": "organization",
+    "bua": "эмхи зургаан"
+  },
+  {
+    "en": "organization chart",
+    "bua": "эмхи зургаанай диаграмма"
+  },
+  {
+    "en": "orientation",
+    "bua": "тааруулжа хараалалга"
+  },
+  {
+    "en": "Out of Office",
+    "bua": "байрадаа үгы"
+  },
+  {
+    "en": "out-of-box experience",
+    "bua": "компьютерэй түрүүшын ябуулга"
+  },
+  {
+    "en": "out-of-box experience application",
+    "bua": "түрүүшын ябуулгын хабсаргалта"
+  },
+  {
+    "en": "outbox",
+    "bua": "эльгээгдэһэн"
+  },
+  {
+    "en": "outline",
+    "bua": "структура"
+  },
+  {
+    "en": "outline data",
+    "bua": "үгэгдэһэн структуранууд"
+  },
+  {
+    "en": "outline effect",
+    "bua": "бараа дүрсэ"
+  },
+  {
+    "en": "outline layout view",
+    "bua": "структурын гурим"
+  },
+  {
+    "en": "outline level",
+    "bua": "байгууламжын шата"
+  },
+  {
+    "en": "Outlook E-Mail Postmark",
+    "bua": "Outlook  тамга"
+  },
+  {
+    "en": "Outlook item",
+    "bua": "Outlook элемент"
+  },
+  {
+    "en": "Outlook Web App",
+    "bua": "Outlook Web App"
+  },
+  {
+    "en": "overallocation",
+    "bua": "хэтэрһэн ажал"
+  },
+  {
+    "en": "overflow",
+    "bua": "хэтэрэлгын хизаар"
+  },
+  {
+    "en": "overlap",
+    "bua": "дабхасаха"
+  },
+  {
+    "en": "override",
+    "bua": "дахин тодорхойлхо"
+  },
+  {
+    "en": "overtype",
+    "bua": "һэлгүүлхэ"
+  },
+  {
+    "en": "overwrite",
+    "bua": "дахин бэшэжэ абаха"
+  },
+  {
+    "en": "owner",
+    "bua": "эзэн"
+  }
+]

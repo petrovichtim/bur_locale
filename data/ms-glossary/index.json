@@ -1,0 +1,33 @@
+{
+  "source": "en_bua_dict.json",
+  "total": 2467,
+  "files": {
+    "a.json": 173,
+    "b.json": 108,
+    "c.json": 287,
+    "d.json": 196,
+    "e.json": 103,
+    "f.json": 107,
+    "g.json": 49,
+    "h.json": 57,
+    "i.json": 82,
+    "j.json": 12,
+    "k.json": 21,
+    "l.json": 91,
+    "m.json": 133,
+    "n.json": 54,
+    "o.json": 58,
+    "p.json": 173,
+    "q.json": 17,
+    "r.json": 148,
+    "s.json": 272,
+    "t.json": 133,
+    "u.json": 43,
+    "v.json": 50,
+    "w.json": 73,
+    "x.json": 14,
+    "y.json": 0,
+    "z.json": 9,
+    "other.json": 4
+  }
+}

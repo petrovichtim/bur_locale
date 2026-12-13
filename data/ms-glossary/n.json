@@ -1,0 +1,218 @@
+[
+  {
+    "en": "name",
+    "bua": "нэрэ"
+  },
+  {
+    "en": "named set",
+    "bua": "нэрлэгдэһэн үгэгдэлнүүдэй бүлэглэл"
+  },
+  {
+    "en": "named skin",
+    "bua": "нэрлэгдэһэн гадар"
+  },
+  {
+    "en": "namespace",
+    "bua": "нэрэнүүдэй дайда"
+  },
+  {
+    "en": "Narrator",
+    "bua": "экранай диктор"
+  },
+  {
+    "en": "natural pencil",
+    "bua": "текстурна карандаш"
+  },
+  {
+    "en": "navigate",
+    "bua": "шэглэн ошохо"
+  },
+  {
+    "en": "navigation bar",
+    "bua": "шэглэлгын панель"
+  },
+  {
+    "en": "navigation pane",
+    "bua": "шэглэлгын хизаар"
+  },
+  {
+    "en": "navigation property",
+    "bua": "шэглэлгын шэнжэ"
+  },
+  {
+    "en": "nested table",
+    "bua": "хабсаруулһан таблица"
+  },
+  {
+    "en": "network",
+    "bua": "һүлжээ"
+  },
+  {
+    "en": "network adapter",
+    "bua": "һүлжээнэй адаптер"
+  },
+  {
+    "en": "network administrator",
+    "bua": "һүлжээнэй администратор"
+  },
+  {
+    "en": "Network Center",
+    "bua": "һүлжээн хүтэлэлгын түб"
+  },
+  {
+    "en": "network connection",
+    "bua": "һүлжээндэ холболдуулга"
+  },
+  {
+    "en": "Network Diagram",
+    "bua": "һүлжээнэй диаграмма"
+  },
+  {
+    "en": "network drive",
+    "bua": "һүлжээнэй диск"
+  },
+  {
+    "en": "Network Explorer",
+    "bua": "һүлжээнэй газаршалагша"
+  },
+  {
+    "en": "network mix",
+    "bua": "холимол һүлжээнэй профиль"
+  },
+  {
+    "en": "Network Printer Installation Wizard",
+    "bua": "һүлжээнэй принтер байгуулха мастер"
+  },
+  {
+    "en": "network profile",
+    "bua": "һүлжээнэй профиль"
+  },
+  {
+    "en": "network share",
+    "bua": "һүлжээнэй папка"
+  },
+  {
+    "en": "network site",
+    "bua": "һүлжээнэй сайт"
+  },
+  {
+    "en": "News Banner",
+    "bua": "һонинуудай гаршаг"
+  },
+  {
+    "en": "newsfeed",
+    "bua": "һонинуудай  канал"
+  },
+  {
+    "en": "newsgroup",
+    "bua": "баг мэдээсэл"
+  },
+  {
+    "en": "Newspaper",
+    "bua": "сонин"
+  },
+  {
+    "en": "nickname",
+    "bua": "далда нэрэ"
+  },
+  {
+    "en": "no-bar fraction",
+    "bua": "зурлаагүй юрын бутархай тоо"
+  },
+  {
+    "en": "node",
+    "bua": "уулзуур"
+  },
+  {
+    "en": "nonadjacent selection",
+    "bua": "холын үүрнүүдые шэлэлгэ"
+  },
+  {
+    "en": "nonprinting region",
+    "bua": "хуудаһанай барлагдахагүй газар"
+  },
+  {
+    "en": "normalization",
+    "bua": "хэмдэ оруулалга"
+  },
+  {
+    "en": "normalize",
+    "bua": "хэмтэй болгохо"
+  },
+  {
+    "en": "not applicable",
+    "bua": "үгэгдэл  үгы"
+  },
+  {
+    "en": "note board",
+    "bua": "тэмдэглэлэй самбар"
+  },
+  {
+    "en": "note container",
+    "bua": "тэмдэглэлэй контейнер"
+  },
+  {
+    "en": "note tag",
+    "bua": "тэмдэглэлтын ярлаг"
+  },
+  {
+    "en": "notebook",
+    "bua": "тэмдэглэлэй дэбтэр"
+  },
+  {
+    "en": "Notes E-mailed To Me",
+    "bua": "абагдаһан тэмдэглэлнүүд"
+  },
+  {
+    "en": "notes page",
+    "bua": "тэмдэглэлэй хуудаһан"
+  },
+  {
+    "en": "notification",
+    "bua": "мэдүүлгэ"
+  },
+  {
+    "en": "notification area",
+    "bua": "мэдүүлгын хизаар"
+  },
+  {
+    "en": "Now Playing",
+    "bua": "медиа харуулжа байна"
+  },
+  {
+    "en": "ntext",
+    "bua": "ntext"
+  },
+  {
+    "en": "NTFS",
+    "bua": "NTFS"
+  },
+  {
+    "en": "NTFS file system",
+    "bua": "NTFS файлын системэ"
+  },
+  {
+    "en": "NTLM",
+    "bua": "NTLM"
+  },
+  {
+    "en": "nudge",
+    "bua": "дорьбуулан дуудалга"
+  },
+  {
+    "en": "null",
+    "bua": "NULL"
+  },
+  {
+    "en": "null character",
+    "bua": "ноль һүлдэ тэмдэг"
+  },
+  {
+    "en": "numbered list",
+    "bua": "дугаарлаһан жагсаалта"
+  },
+  {
+    "en": "numeric expression",
+    "bua": "тоогоор элирэлгэ"
+  }
+]

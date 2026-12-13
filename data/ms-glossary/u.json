@@ -1,0 +1,174 @@
+[
+  {
+    "en": "UAC",
+    "bua": "UAC"
+  },
+  {
+    "en": "un-sign",
+    "bua": "гар табиһаниие һалгаха"
+  },
+  {
+    "en": "underline",
+    "bua": "доогуурынь зураха"
+  },
+  {
+    "en": "underscore",
+    "bua": "_ доогуурхи зурлаа"
+  },
+  {
+    "en": "undo",
+    "bua": "үйлэдэлгэ бусааха"
+  },
+  {
+    "en": "unfreeze",
+    "bua": "бэхилэлтэ хуулаха"
+  },
+  {
+    "en": "Unicode",
+    "bua": "юникод"
+  },
+  {
+    "en": "Unified Modeling Language",
+    "bua": "UML хэлэн"
+  },
+  {
+    "en": "uninstall",
+    "bua": "амяарлаха"
+  },
+  {
+    "en": "unique identifier",
+    "bua": "дабташагүй ИД"
+  },
+  {
+    "en": "universal serial bus",
+    "bua": "USB"
+  },
+  {
+    "en": "universally unique identifier",
+    "bua": "UUID"
+  },
+  {
+    "en": "unpair",
+    "bua": "холболгые болюулха"
+  },
+  {
+    "en": "unpark",
+    "bua": "ажал дахин эхилүүлхэ"
+  },
+  {
+    "en": "unpin",
+    "bua": "зайлуулха"
+  },
+  {
+    "en": "unshare",
+    "bua": "хамтын хандалтые болюулха"
+  },
+  {
+    "en": "unshelve",
+    "bua": "хубилгагдаһанһаа һэргээн ажаллуулха"
+  },
+  {
+    "en": "unwanted software",
+    "bua": "танигдаагүй программанууд"
+  },
+  {
+    "en": "unzip",
+    "bua": "задалха"
+  },
+  {
+    "en": "up and running",
+    "bua": "ябуулагдаад хүдэлжэ байна"
+  },
+  {
+    "en": "update",
+    "bua": "шэнэлхэ"
+  },
+  {
+    "en": "update group",
+    "bua": "шэнэлэгдэдэг бүлгэм"
+  },
+  {
+    "en": "update query",
+    "bua": "шэнэлэлтые эрилтэ"
+  },
+  {
+    "en": "update rollup",
+    "bua": "шэнэлэлтэ нөөсэлһэн пакет"
+  },
+  {
+    "en": "upload",
+    "bua": "дамжуулха"
+  },
+  {
+    "en": "uppercase",
+    "bua": "ехэ үзэгөөр"
+  },
+  {
+    "en": "uppercase letter",
+    "bua": "ехэ үзэг"
+  },
+  {
+    "en": "URL",
+    "bua": "URL"
+  },
+  {
+    "en": "USB",
+    "bua": "USB"
+  },
+  {
+    "en": "USB drive",
+    "bua": "мэдээ суглуулдаг USB"
+  },
+  {
+    "en": "USB flash drive",
+    "bua": "USB флэш"
+  },
+  {
+    "en": "USB port",
+    "bua": "USB-порт"
+  },
+  {
+    "en": "user",
+    "bua": "хэрэглэгшэ"
+  },
+  {
+    "en": "User Account Control",
+    "bua": "бүридхэмэл бэшэлгын хиналта"
+  },
+  {
+    "en": "user agent",
+    "bua": "хэрэглэгшын агент"
+  },
+  {
+    "en": "user identifier",
+    "bua": "хэрэглэгшые танигша"
+  },
+  {
+    "en": "user locale",
+    "bua": "хэрэглэгшын параметрнууд"
+  },
+  {
+    "en": "user name",
+    "bua": "хэрэглэгшын нэрэ"
+  },
+  {
+    "en": "user profile",
+    "bua": "хэрэглэгшын профиль"
+  },
+  {
+    "en": "user-based policies",
+    "bua": "хэрэглэгшэнүүдэй шатын политиканууд"
+  },
+  {
+    "en": "user-controlled scheduling",
+    "bua": "хэрэглэгшын түсэблэлгэ"
+  },
+  {
+    "en": "user-interface object",
+    "bua": "хэрэглэгшын интерфейсын объект"
+  },
+  {
+    "en": "UUID",
+    "bua": "UUID"
+  }
+]

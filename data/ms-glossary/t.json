@@ -1,0 +1,534 @@
+[
+  {
+    "en": "tab",
+    "bua": "хабшуулга"
+  },
+  {
+    "en": "TAB key",
+    "bua": "TAB"
+  },
+  {
+    "en": "tab order",
+    "bua": "табуляциин гурим"
+  },
+  {
+    "en": "tab set",
+    "bua": "хабшуулгануудай бүлэглэл"
+  },
+  {
+    "en": "tab stop",
+    "bua": "табуляциин байрлал"
+  },
+  {
+    "en": "tabbed browsing",
+    "bua": "хабшуулгатайгаар веб-хуудаһа харалга"
+  },
+  {
+    "en": "tabify",
+    "bua": "табуляци хэхэ"
+  },
+  {
+    "en": "table",
+    "bua": "таблица"
+  },
+  {
+    "en": "table name",
+    "bua": "таблицын нэрэ"
+  },
+  {
+    "en": "tablet",
+    "bua": "планшет"
+  },
+  {
+    "en": "tag",
+    "bua": "сараа хэхэ"
+  },
+  {
+    "en": "tag tree",
+    "bua": "ярлагуудай иерархи"
+  },
+  {
+    "en": "Tags",
+    "bua": "ярлагууд"
+  },
+  {
+    "en": "take advantage",
+    "bua": "булюу талые ашаглаха"
+  },
+  {
+    "en": "tap",
+    "bua": "хүрэлгэ тааруулга"
+  },
+  {
+    "en": "tap and hold",
+    "bua": "хүрөөд дараад байха"
+  },
+  {
+    "en": "target",
+    "bua": "зорилго"
+  },
+  {
+    "en": "target directory",
+    "bua": "зорилгын каталог"
+  },
+  {
+    "en": "targets file",
+    "bua": "байгуулгын зорилгонуудай файл"
+  },
+  {
+    "en": "task",
+    "bua": "даалгабари"
+  },
+  {
+    "en": "task input panel",
+    "bua": "даалгабари оруулха панель"
+  },
+  {
+    "en": "Task List",
+    "bua": "даалгабаринуудай жагсаалта"
+  },
+  {
+    "en": "task pane",
+    "bua": "даалгабаринуудай панель"
+  },
+  {
+    "en": "task pane app",
+    "bua": "даалгабариин панелиин хабсаргалта"
+  },
+  {
+    "en": "task path",
+    "bua": "даалгабариин зам"
+  },
+  {
+    "en": "task request",
+    "bua": "даалгабариин эрилтэ"
+  },
+  {
+    "en": "Task Scheduler",
+    "bua": "даабаринуудые түсэблэгшэ"
+  },
+  {
+    "en": "taskbar",
+    "bua": "даалгабаринуудай панель"
+  },
+  {
+    "en": "taskbar button",
+    "bua": "даалгабаринуудай панелиин тобшо"
+  },
+  {
+    "en": "TB",
+    "bua": "ТБ"
+  },
+  {
+    "en": "TCP",
+    "bua": "TCP протокол"
+  },
+  {
+    "en": "TCP/IP",
+    "bua": "TCP/IP"
+  },
+  {
+    "en": "TDD",
+    "bua": "текстээр харилсуулдаг телефон"
+  },
+  {
+    "en": "telephone device for the deaf",
+    "bua": "текстээр харилсуулдаг телефон"
+  },
+  {
+    "en": "template",
+    "bua": "хэб"
+  },
+  {
+    "en": "tenant administrator",
+    "bua": "клиентын администратор"
+  },
+  {
+    "en": "terabyte",
+    "bua": "терабайт"
+  },
+  {
+    "en": "test",
+    "bua": "тест"
+  },
+  {
+    "en": "test case",
+    "bua": "тест тодорхойлолго"
+  },
+  {
+    "en": "test condition",
+    "bua": "тестын болзоо"
+  },
+  {
+    "en": "test file",
+    "bua": "тест хэлсэдэг файл"
+  },
+  {
+    "en": "test mix",
+    "bua": "тестнүүдэй бүлэглэл"
+  },
+  {
+    "en": "test project",
+    "bua": "тестын проект"
+  },
+  {
+    "en": "test result",
+    "bua": "тестын үрэ дүн"
+  },
+  {
+    "en": "test type",
+    "bua": "тестын түхэл"
+  },
+  {
+    "en": "text document",
+    "bua": "текстын документ"
+  },
+  {
+    "en": "text editor",
+    "bua": "текстын редактор"
+  },
+  {
+    "en": "text effect",
+    "bua": "текстын үрэ ашаг"
+  },
+  {
+    "en": "text formatting",
+    "bua": "текстхэлбэржүүлэлгэ"
+  },
+  {
+    "en": "text frame",
+    "bua": "текстын хүреэ"
+  },
+  {
+    "en": "text message",
+    "bua": "SMS мэдээн"
+  },
+  {
+    "en": "text mode",
+    "bua": "текстын гурим"
+  },
+  {
+    "en": "text prediction",
+    "bua": "текст уридшалан мэдэлгэ"
+  },
+  {
+    "en": "text suggestion",
+    "bua": "дурадхаһан текст"
+  },
+  {
+    "en": "text window",
+    "bua": "тексттэй сонхо"
+  },
+  {
+    "en": "text-only file",
+    "bua": "ганса текстын файл"
+  },
+  {
+    "en": "theme",
+    "bua": "темэ"
+  },
+  {
+    "en": "theme family",
+    "bua": "темын янзануудай бүлэглэл"
+  },
+  {
+    "en": "theme variant",
+    "bua": "темын янза"
+  },
+  {
+    "en": "thesaurus",
+    "bua": "тезаурус"
+  },
+  {
+    "en": "thread",
+    "bua": "яряан"
+  },
+  {
+    "en": "threshold",
+    "bua": "богоһо"
+  },
+  {
+    "en": "thumb control",
+    "bua": "гүйгөөшэ"
+  },
+  {
+    "en": "thumb keyboard",
+    "bua": "мини-клавиатура"
+  },
+  {
+    "en": "thumbnail",
+    "bua": "эскиз"
+  },
+  {
+    "en": "thunking",
+    "bua": "хубилалга"
+  },
+  {
+    "en": "tick mark",
+    "bua": "\"зүб\" тэмдэг"
+  },
+  {
+    "en": "TID",
+    "bua": "ИНН"
+  },
+  {
+    "en": "tile",
+    "bua": "хушаха"
+  },
+  {
+    "en": "time dimension",
+    "bua": "саг хэмжэлгэ"
+  },
+  {
+    "en": "time formula",
+    "bua": "сагай формуло"
+  },
+  {
+    "en": "time intelligence filter",
+    "bua": "автомадаар саг соо шэнэлэгшэ"
+  },
+  {
+    "en": "time stamp",
+    "bua": "сагай сараа тэмдэглэл"
+  },
+  {
+    "en": "time value",
+    "bua": "сагай удха"
+  },
+  {
+    "en": "time zone",
+    "bua": "сагай бүһэлүүр"
+  },
+  {
+    "en": "timeline",
+    "bua": "сагай шугам"
+  },
+  {
+    "en": "timer account",
+    "bua": "административна даалгабаринууд"
+  },
+  {
+    "en": "tint",
+    "bua": "үнгын зүһэ"
+  },
+  {
+    "en": "tip",
+    "bua": "зүблэл"
+  },
+  {
+    "en": "title bar",
+    "bua": "сонхын гаршагай панель"
+  },
+  {
+    "en": "title case",
+    "bua": "гаршагай үзэгүүд"
+  },
+  {
+    "en": "to-do",
+    "bua": "хэрэг"
+  },
+  {
+    "en": "To-Do Bar",
+    "bua": "хэхэ  ажалай жагсаалта"
+  },
+  {
+    "en": "to-do item",
+    "bua": "хэхэ ажалай  элемент"
+  },
+  {
+    "en": "toggle button",
+    "bua": "унтараагша"
+  },
+  {
+    "en": "toggle key",
+    "bua": "һэлгэн залгагша клавиша"
+  },
+  {
+    "en": "token",
+    "bua": "токен"
+  },
+  {
+    "en": "tool",
+    "bua": "зэбсэг"
+  },
+  {
+    "en": "toolbar",
+    "bua": "зэбсэгүүдэй панель"
+  },
+  {
+    "en": "toolbar button",
+    "bua": "зэбсэгүүдэй панелиин тобшо"
+  },
+  {
+    "en": "top-level property grid",
+    "bua": "дээдэ шатын шэнжэнүүдэй сеткэ"
+  },
+  {
+    "en": "topic feeds",
+    "bua": "тематическа каналнууд"
+  },
+  {
+    "en": "topology",
+    "bua": "топологи"
+  },
+  {
+    "en": "touch keyboard",
+    "bua": "мэдэрэгшэ клавиатура"
+  },
+  {
+    "en": "touch pointer",
+    "bua": "дайран хандалгын хэрэгсэл"
+  },
+  {
+    "en": "touch selection handle",
+    "bua": "хүрэн шэлэлгын маркер"
+  },
+  {
+    "en": "touch training",
+    "bua": "хүрэлгэ тааруулгада һургалга"
+  },
+  {
+    "en": "touchpad",
+    "bua": "мэдэрэгшэ панель"
+  },
+  {
+    "en": "touchscreen",
+    "bua": "мэдэрэгшэ экран"
+  },
+  {
+    "en": "track",
+    "bua": "дуунай зам"
+  },
+  {
+    "en": "tracking",
+    "bua": "ябасые мүрдэлгэ"
+  },
+  {
+    "en": "transaction",
+    "bua": "нэгэдэһэн үйлэдэлгэ"
+  },
+  {
+    "en": "transaction manager",
+    "bua": "транзакциин диспетчер"
+  },
+  {
+    "en": "transfer",
+    "bua": "зөөхэ"
+  },
+  {
+    "en": "transition effect",
+    "bua": "шэлжэлтын эффект"
+  },
+  {
+    "en": "transition style",
+    "bua": "шэлжэлгын стиль"
+  },
+  {
+    "en": "transmission",
+    "bua": "дамжуулга"
+  },
+  {
+    "en": "transpose",
+    "bua": "байрыень һэлгүүлхэ"
+  },
+  {
+    "en": "tree",
+    "bua": "модон"
+  },
+  {
+    "en": "tree view",
+    "bua": "модоной дүрсөөр иерархи үзүүлэлгэ"
+  },
+  {
+    "en": "trendline",
+    "bua": "шэглэлэй шугам"
+  },
+  {
+    "en": "triage",
+    "bua": "хаража үзэлгэ"
+  },
+  {
+    "en": "trim points",
+    "bua": "монтажай газарнууд"
+  },
+  {
+    "en": "Trojan downloader",
+    "bua": "троян файл татагша"
+  },
+  {
+    "en": "Trojan dropper",
+    "bua": "троян унагаагша"
+  },
+  {
+    "en": "Trojan horse",
+    "bua": "\"троян морин\""
+  },
+  {
+    "en": "Trojan mass mailer",
+    "bua": "олондо бэшэг эльгээдэг троян-программа"
+  },
+  {
+    "en": "Trojan notifier",
+    "bua": "троян мэдүүлэгшэ"
+  },
+  {
+    "en": "Trojan proxy server",
+    "bua": "прокси сервертэй троян"
+  },
+  {
+    "en": "troubleshooter",
+    "bua": "эбдэрэл заһагша"
+  },
+  {
+    "en": "trust",
+    "bua": "этигэл"
+  },
+  {
+    "en": "Trust Bar",
+    "bua": "аюулгүйн панель"
+  },
+  {
+    "en": "trust level",
+    "bua": "этигэмжын шата"
+  },
+  {
+    "en": "trusted location",
+    "bua": "найдабаритай байра"
+  },
+  {
+    "en": "trusted source",
+    "bua": "найдабаритай эшэ үндэһэн"
+  },
+  {
+    "en": "TTS",
+    "bua": "текстые хэлэлгэ болголго"
+  },
+  {
+    "en": "turbulence force",
+    "bua": "турбулентнэ хүсэн"
+  },
+  {
+    "en": "turbulence speed",
+    "bua": "турбулентнэ хурдан"
+  },
+  {
+    "en": "Tweet",
+    "bua": "твит"
+  },
+  {
+    "en": "type",
+    "bua": "барлаха"
+  },
+  {
+    "en": "type library",
+    "bua": "түхэлнүүдэй библиотекэ"
+  },
+  {
+    "en": "typed text",
+    "bua": "оруулагдаһан текст"
+  },
+  {
+    "en": "Typewriter",
+    "bua": "гаршаг гүйлгэгшэ"
+  }
+]

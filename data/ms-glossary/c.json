@@ -1,0 +1,1150 @@
+[
+  {
+    "en": "cable modem",
+    "bua": "кабельна модем"
+  },
+  {
+    "en": "cache",
+    "bua": "тусхай дид хадууса"
+  },
+  {
+    "en": "cache line",
+    "bua": "кэшэй мүр"
+  },
+  {
+    "en": "caching",
+    "bua": "түр зуура хадагалалта"
+  },
+  {
+    "en": "CAD",
+    "bua": "CAD"
+  },
+  {
+    "en": "calculated column",
+    "bua": "тоологдодог хүсэнэг"
+  },
+  {
+    "en": "calculated field",
+    "bua": "тоологдодог талмай"
+  },
+  {
+    "en": "calculated measure",
+    "bua": "тоологдодог хэмжүүр"
+  },
+  {
+    "en": "calculated member",
+    "bua": "тоологдодог элемент"
+  },
+  {
+    "en": "calculated metric",
+    "bua": "тоологдодог метрикэ"
+  },
+  {
+    "en": "calculated value",
+    "bua": "тоологдодог удха"
+  },
+  {
+    "en": "calculator",
+    "bua": "калькулятор"
+  },
+  {
+    "en": "calendar",
+    "bua": "литэ"
+  },
+  {
+    "en": "calendar item peek",
+    "bua": "литын зүйл хаража үзэлгэ"
+  },
+  {
+    "en": "Calendar peek",
+    "bua": "литэ хаража үзэлгэ"
+  },
+  {
+    "en": "Calendar Preview",
+    "bua": "литэ уридшалан харалга"
+  },
+  {
+    "en": "Calendar Snapshot",
+    "bua": "литын зураг"
+  },
+  {
+    "en": "calendar view",
+    "bua": "литэ үзүүлэлгэ"
+  },
+  {
+    "en": "call",
+    "bua": "хонхо"
+  },
+  {
+    "en": "call waiting",
+    "bua": "хонхо хүлеэлгэ"
+  },
+  {
+    "en": "callout",
+    "bua": "дуудаха дүрсэ"
+  },
+  {
+    "en": "camera",
+    "bua": "камера"
+  },
+  {
+    "en": "camera roll",
+    "bua": "плёнко"
+  },
+  {
+    "en": "canary",
+    "bua": "хамгаалагша"
+  },
+  {
+    "en": "cancel",
+    "bua": "болюулха"
+  },
+  {
+    "en": "capability",
+    "bua": "шадабари"
+  },
+  {
+    "en": "CAPI",
+    "bua": "CryptoAPI"
+  },
+  {
+    "en": "capitalization",
+    "bua": "ехэ үзэгөөр бэшэлгэ"
+  },
+  {
+    "en": "capitalize",
+    "bua": "ехэ үзэгөөр бэшэхэ"
+  },
+  {
+    "en": "CAPS LOCK",
+    "bua": "CAPS LOCK"
+  },
+  {
+    "en": "caption",
+    "bua": "статьягай гаршаг"
+  },
+  {
+    "en": "caption button",
+    "bua": "гаршагай тобшо"
+  },
+  {
+    "en": "capture device",
+    "bua": "эзэлэн абалгын түхеэрэмжэ"
+  },
+  {
+    "en": "card",
+    "bua": "карта"
+  },
+  {
+    "en": "card reader",
+    "bua": "карта уншагша"
+  },
+  {
+    "en": "card validation code",
+    "bua": "карта шалгаха код"
+  },
+  {
+    "en": "caret",
+    "bua": "^ тэмдэг"
+  },
+  {
+    "en": "carrier",
+    "bua": "холбооной оператор"
+  },
+  {
+    "en": "cascading style sheet",
+    "bua": "стильнүүдэй каскадна таблица"
+  },
+  {
+    "en": "Cascading Style Sheets",
+    "bua": "стильнүүдэй каскадна таблица"
+  },
+  {
+    "en": "case",
+    "bua": "хандалга"
+  },
+  {
+    "en": "catalog",
+    "bua": "каталог"
+  },
+  {
+    "en": "category",
+    "bua": "анги"
+  },
+  {
+    "en": "category axis",
+    "bua": "ангилалай гол"
+  },
+  {
+    "en": "cc",
+    "bua": "буулгабари"
+  },
+  {
+    "en": "CD",
+    "bua": "компакт-диск"
+  },
+  {
+    "en": "CD burner",
+    "bua": "компакт-диск бэшэгшэ"
+  },
+  {
+    "en": "CD burner speed",
+    "bua": "CD бэшэлгын хурдан"
+  },
+  {
+    "en": "CD Key",
+    "bua": "CD-түлхюур"
+  },
+  {
+    "en": "CD-R",
+    "bua": "CD-R"
+  },
+  {
+    "en": "CD-ROM",
+    "bua": "компакт-диск"
+  },
+  {
+    "en": "CD-RW",
+    "bua": "CD-RW"
+  },
+  {
+    "en": "cell",
+    "bua": "үүр"
+  },
+  {
+    "en": "cell range",
+    "bua": "үүрнүүдэй диапазон"
+  },
+  {
+    "en": "cell reference",
+    "bua": "үүрэй ссылкэ"
+  },
+  {
+    "en": "cell spacing",
+    "bua": "үүр хоорондын интервал"
+  },
+  {
+    "en": "cellular phone",
+    "bua": "мобильна телефон"
+  },
+  {
+    "en": "center",
+    "bua": "дундуурынь тэгшэрүүлхэ"
+  },
+  {
+    "en": "certificate",
+    "bua": "сертификат"
+  },
+  {
+    "en": "certificate issuer",
+    "bua": "сертификат олгогшо"
+  },
+  {
+    "en": "certificate of authenticity",
+    "bua": "үнэнтэ байдалай сертификат"
+  },
+  {
+    "en": "certification authority",
+    "bua": "сертификат олгогшо"
+  },
+  {
+    "en": "change",
+    "bua": "хубилгаха"
+  },
+  {
+    "en": "change hint",
+    "bua": "заһабаринуудай маркер"
+  },
+  {
+    "en": "change history",
+    "bua": "хубилалтануудай түүхэ"
+  },
+  {
+    "en": "changed lines",
+    "bua": "хубилгагдаһан мүрнүүд"
+  },
+  {
+    "en": "changeset",
+    "bua": "хубилалтануудай бүлэглэл"
+  },
+  {
+    "en": "channel",
+    "bua": "канал"
+  },
+  {
+    "en": "chapter",
+    "bua": "бүлэг"
+  },
+  {
+    "en": "char",
+    "bua": "char"
+  },
+  {
+    "en": "char data type",
+    "bua": "char үгэгдэлнүүдэй түхэл"
+  },
+  {
+    "en": "character",
+    "bua": "тэмдэг"
+  },
+  {
+    "en": "character code",
+    "bua": "тэмдэгэй код"
+  },
+  {
+    "en": "character data",
+    "bua": "тэмдэгтэ үгэгдэлнүүд"
+  },
+  {
+    "en": "character map",
+    "bua": "һүлдэ тэмдэгүүдэй таблица"
+  },
+  {
+    "en": "character set",
+    "bua": "һүлдэ тэмдэгүүдэй бүлэглэл"
+  },
+  {
+    "en": "character spacing",
+    "bua": "тэмдэг хоорондын интервал"
+  },
+  {
+    "en": "character style",
+    "bua": "тэмдэгэй стиль"
+  },
+  {
+    "en": "charm",
+    "bua": "шэдитэ тобшо"
+  },
+  {
+    "en": "chart",
+    "bua": "диаграмма"
+  },
+  {
+    "en": "chart area",
+    "bua": "диаграммын хизаар"
+  },
+  {
+    "en": "chart element",
+    "bua": "диаграммын элемент"
+  },
+  {
+    "en": "chart style",
+    "bua": "диаграммын стиль"
+  },
+  {
+    "en": "chat",
+    "bua": "ярилдаха"
+  },
+  {
+    "en": "check",
+    "bua": "чек"
+  },
+  {
+    "en": "check box",
+    "bua": "тугхан"
+  },
+  {
+    "en": "check in",
+    "bua": "шалгажа оруулха"
+  },
+  {
+    "en": "check mark",
+    "bua": "тугхан"
+  },
+  {
+    "en": "check out",
+    "bua": "гаргажа шалгаха"
+  },
+  {
+    "en": "Checkout",
+    "bua": "захяалга хэхэ"
+  },
+  {
+    "en": "checkout folder",
+    "bua": "гарган шалгалтын папка"
+  },
+  {
+    "en": "child element",
+    "bua": "дид элемент"
+  },
+  {
+    "en": "child node",
+    "bua": "дид уулзуур"
+  },
+  {
+    "en": "child object",
+    "bua": "дид объект"
+  },
+  {
+    "en": "choose",
+    "bua": "шэлэхэ"
+  },
+  {
+    "en": "claim",
+    "bua": "баталалга"
+  },
+  {
+    "en": "class",
+    "bua": "класс"
+  },
+  {
+    "en": "class module",
+    "bua": "классай модуль"
+  },
+  {
+    "en": "Clean Up",
+    "bua": "сэбэрлэлгэ"
+  },
+  {
+    "en": "clear",
+    "bua": "арилгаха"
+  },
+  {
+    "en": "ClearType",
+    "bua": "ClearType"
+  },
+  {
+    "en": "click",
+    "bua": "дараха"
+  },
+  {
+    "en": "client",
+    "bua": "клиент"
+  },
+  {
+    "en": "client computer",
+    "bua": "клиентын компьютер"
+  },
+  {
+    "en": "client version filter",
+    "bua": "клиентнүүдэй версинүүдэй фильтр"
+  },
+  {
+    "en": "client-side rendering",
+    "bua": "клиент талын  болбосоруулалга"
+  },
+  {
+    "en": "clip",
+    "bua": "клип"
+  },
+  {
+    "en": "clip art",
+    "bua": "зурагуудай суглуулбари"
+  },
+  {
+    "en": "clip creation",
+    "bua": "клип бүтээлгэ"
+  },
+  {
+    "en": "clipboard",
+    "bua": "һэлгүүлгын буфер"
+  },
+  {
+    "en": "close",
+    "bua": "хааха"
+  },
+  {
+    "en": "closing parenthesis",
+    "bua": "түхэреэн хаалта"
+  },
+  {
+    "en": "cloud",
+    "bua": "үүлэн"
+  },
+  {
+    "en": "Cloud App Model",
+    "bua": "Cloud App Model"
+  },
+  {
+    "en": "co-authoring",
+    "bua": "хамтаран зохёохо"
+  },
+  {
+    "en": "code access security",
+    "bua": "кодоор хандалтын хамгаалалта"
+  },
+  {
+    "en": "code access security (CAS) policy",
+    "bua": "аюулгүй хандалтын политика"
+  },
+  {
+    "en": "code page",
+    "bua": "кодой хуудаһан"
+  },
+  {
+    "en": "code snippet",
+    "bua": "кодой таһархай"
+  },
+  {
+    "en": "codec",
+    "bua": "кодек"
+  },
+  {
+    "en": "collapse",
+    "bua": "эбхэхэ"
+  },
+  {
+    "en": "collation",
+    "bua": "илгалгын параметрнууд"
+  },
+  {
+    "en": "collection item",
+    "bua": "суглуулбариин элемент"
+  },
+  {
+    "en": "color box",
+    "bua": "үнгын хайрсаг"
+  },
+  {
+    "en": "color menu button",
+    "bua": "будагай тобшо"
+  },
+  {
+    "en": "color profile",
+    "bua": "үнгын профиль"
+  },
+  {
+    "en": "color scheme",
+    "bua": "үнгын схемэ"
+  },
+  {
+    "en": "column",
+    "bua": "столбец"
+  },
+  {
+    "en": "column break",
+    "bua": "столбец таһалагша"
+  },
+  {
+    "en": "column chart",
+    "bua": "бахана диаграмма"
+  },
+  {
+    "en": "column heading",
+    "bua": "столбецэй гаршаг"
+  },
+  {
+    "en": "Column Labels",
+    "bua": "столбецуудай нэрэнүүд"
+  },
+  {
+    "en": "Column Options",
+    "bua": "столбецуудай параметрнууд"
+  },
+  {
+    "en": "column ordinal",
+    "bua": "столбецэй дугаар"
+  },
+  {
+    "en": "COM",
+    "bua": "COM-модель"
+  },
+  {
+    "en": "COM class",
+    "bua": "COM-класс"
+  },
+  {
+    "en": "COM port",
+    "bua": "COM-порт"
+  },
+  {
+    "en": "combination chart",
+    "bua": "холимол диаграмма"
+  },
+  {
+    "en": "combine",
+    "bua": "нэгэдүүлхэ"
+  },
+  {
+    "en": "combo box",
+    "bua": "жагсаалтатай талмай"
+  },
+  {
+    "en": "comma",
+    "bua": "запятой"
+  },
+  {
+    "en": "command button",
+    "bua": "тобшо"
+  },
+  {
+    "en": "command line",
+    "bua": "захиралтын мүр"
+  },
+  {
+    "en": "comment",
+    "bua": "тайлбари"
+  },
+  {
+    "en": "comment hint",
+    "bua": "тайлбариин маркер"
+  },
+  {
+    "en": "comment mark",
+    "bua": "тайлбариин тэмдэг"
+  },
+  {
+    "en": "Comments pane",
+    "bua": "\"Тайлбаринууд\" панель"
+  },
+  {
+    "en": "commodity channel index formula",
+    "bua": "бараанай индексын формуло"
+  },
+  {
+    "en": "common script",
+    "bua": "хамтын сценари"
+  },
+  {
+    "en": "communication pathway",
+    "bua": "үгэгдэл андалдаанай зам"
+  },
+  {
+    "en": "compact row axis",
+    "bua": "мүр эбхэлгэ"
+  },
+  {
+    "en": "company",
+    "bua": "фирмэ"
+  },
+  {
+    "en": "company network",
+    "bua": "компаниин һүлжээ"
+  },
+  {
+    "en": "compare",
+    "bua": "зэргэсүүлхэ"
+  },
+  {
+    "en": "comparison criteria",
+    "bua": "зэргэсүүлгын болзоонууд"
+  },
+  {
+    "en": "comparison operator",
+    "bua": "зэргэсүүлэн үзүүлэгшэ"
+  },
+  {
+    "en": "compatibility",
+    "bua": "тааруу байдал"
+  },
+  {
+    "en": "compatibility checker",
+    "bua": "таарамжа шалгагша"
+  },
+  {
+    "en": "compatibility mode",
+    "bua": "тааруу байдалай гурим"
+  },
+  {
+    "en": "compatible",
+    "bua": "таарадаг"
+  },
+  {
+    "en": "compile",
+    "bua": "найруулга хэхэ"
+  },
+  {
+    "en": "complementary colors",
+    "bua": "нэмэлтэ үнгэнүүд"
+  },
+  {
+    "en": "Complete PC Backup",
+    "bua": "CompletePC архиваци"
+  },
+  {
+    "en": "Complete PC Restore",
+    "bua": "CompletePC һэргээлгэ"
+  },
+  {
+    "en": "Complete the merge",
+    "bua": "ниилэлгэ түгэсхэлгэ"
+  },
+  {
+    "en": "complex object",
+    "bua": "бүридэмэл объект"
+  },
+  {
+    "en": "complex script",
+    "bua": "ниилэмэл үзэгүүдэй бүлэглэл"
+  },
+  {
+    "en": "complex type",
+    "bua": "орёо түхэл"
+  },
+  {
+    "en": "component",
+    "bua": "гэшүүн"
+  },
+  {
+    "en": "Component Gallery",
+    "bua": "гэшүүдэй  галерей"
+  },
+  {
+    "en": "Component Platform Interface",
+    "bua": "CPI"
+  },
+  {
+    "en": "composite application",
+    "bua": "бүридэмэл хабсаргалта"
+  },
+  {
+    "en": "compound document",
+    "bua": "орёо документ"
+  },
+  {
+    "en": "compress",
+    "bua": "агшааха"
+  },
+  {
+    "en": "compression",
+    "bua": "агшаалга"
+  },
+  {
+    "en": "compression utility",
+    "bua": "агшааха программа"
+  },
+  {
+    "en": "computer administrator",
+    "bua": "компьютерэй администратор"
+  },
+  {
+    "en": "computer build report",
+    "bua": "компьютерэй отчет"
+  },
+  {
+    "en": "computer name",
+    "bua": "компьютерэй нэрэ"
+  },
+  {
+    "en": "computer-to-computer network",
+    "bua": "\"ad hoc\" һүлжээ"
+  },
+  {
+    "en": "concordance file",
+    "bua": "конкорданс файл"
+  },
+  {
+    "en": "concurrency",
+    "bua": "нэгэ доро адли ажаллалга"
+  },
+  {
+    "en": "condition",
+    "bua": "болзоо"
+  },
+  {
+    "en": "conditional",
+    "bua": "тусхай болзоо эриһэн"
+  },
+  {
+    "en": "conditional format",
+    "bua": "болзоото формат"
+  },
+  {
+    "en": "conditional formatting",
+    "bua": "болзоотохэлбэржүүлэлгэ"
+  },
+  {
+    "en": "conference call",
+    "bua": "конференц-холбоон"
+  },
+  {
+    "en": "conferencing service",
+    "bua": "конференц-холбооной албан"
+  },
+  {
+    "en": "configuration",
+    "bua": "конфигураци"
+  },
+  {
+    "en": "configuration file",
+    "bua": "конфигурациин файл"
+  },
+  {
+    "en": "Configuration Manager",
+    "bua": "конфигурацинуудай диспетчер"
+  },
+  {
+    "en": "configuration set",
+    "bua": "конфигурациин бүлэглэл"
+  },
+  {
+    "en": "configure",
+    "bua": "тааралдуулха"
+  },
+  {
+    "en": "confirm",
+    "bua": "гэршэлхэ"
+  },
+  {
+    "en": "conflict",
+    "bua": "зүрилдөөн"
+  },
+  {
+    "en": "connect",
+    "bua": "холболдуулха"
+  },
+  {
+    "en": "connected standby",
+    "bua": "холбоотой амарха гурим"
+  },
+  {
+    "en": "connection",
+    "bua": "холболто"
+  },
+  {
+    "en": "Connection Manager",
+    "bua": "холболдолгонуудай диспетчер"
+  },
+  {
+    "en": "connectivity",
+    "bua": "холбохо боломжо"
+  },
+  {
+    "en": "connector",
+    "bua": "холбогшо"
+  },
+  {
+    "en": "constant",
+    "bua": "константа"
+  },
+  {
+    "en": "constraint",
+    "bua": "хизаарлалта"
+  },
+  {
+    "en": "contact",
+    "bua": "контакт"
+  },
+  {
+    "en": "contact card",
+    "bua": "контактын карта"
+  },
+  {
+    "en": "contact group",
+    "bua": "харилсагшадай баг"
+  },
+  {
+    "en": "contact linking",
+    "bua": "контактнуудай холболго"
+  },
+  {
+    "en": "contact list",
+    "bua": "контактнуудай жагсаалта"
+  },
+  {
+    "en": "container",
+    "bua": "контейнер"
+  },
+  {
+    "en": "content",
+    "bua": "дотоодо удха"
+  },
+  {
+    "en": "content control",
+    "bua": "дотоодо удха хиналта"
+  },
+  {
+    "en": "content master",
+    "bua": "зосоохи удхын эхэ хэб"
+  },
+  {
+    "en": "content rating",
+    "bua": "зосоохи удхын сэгнэлтэ"
+  },
+  {
+    "en": "content scoping",
+    "bua": "дотоодо удха татажа абалгын хиналта"
+  },
+  {
+    "en": "content template",
+    "bua": "зосоохи удхын хэб"
+  },
+  {
+    "en": "content type",
+    "bua": "зосоохи удхын түхэл"
+  },
+  {
+    "en": "Contents",
+    "bua": "дотоодо удхын гаршаг"
+  },
+  {
+    "en": "context menu",
+    "bua": "тухайлһан меню"
+  },
+  {
+    "en": "contrast",
+    "bua": "эрид илгаатай байдал"
+  },
+  {
+    "en": "contributor",
+    "bua": "эдэбхитэй бэшэгшэ"
+  },
+  {
+    "en": "control",
+    "bua": "хиналта"
+  },
+  {
+    "en": "control bar",
+    "bua": "хиналтын элементнүүдэй панель"
+  },
+  {
+    "en": "Control Panel",
+    "bua": "хиналтын  панель"
+  },
+  {
+    "en": "control skin",
+    "bua": "хиналтын элементнүүдэй гадар"
+  },
+  {
+    "en": "control tip",
+    "bua": "хиналтын заабарилагша"
+  },
+  {
+    "en": "convention",
+    "bua": "хэлсээтэ стандарт"
+  },
+  {
+    "en": "conversation",
+    "bua": "хөөрэлдөөн"
+  },
+  {
+    "en": "convert",
+    "bua": "хубилгаха"
+  },
+  {
+    "en": "Convert to Shape",
+    "bua": "фигура болгон хубилалга"
+  },
+  {
+    "en": "converter",
+    "bua": "хубилгагша"
+  },
+  {
+    "en": "cookie",
+    "bua": "cookie файл"
+  },
+  {
+    "en": "cooperative blocking",
+    "bua": "зохилдуулһан тогтоолго"
+  },
+  {
+    "en": "coordinate",
+    "bua": "координата"
+  },
+  {
+    "en": "Coordinated Universal Time",
+    "bua": "UTC формат"
+  },
+  {
+    "en": "copy",
+    "bua": "буулгаха"
+  },
+  {
+    "en": "copy area",
+    "bua": "буулгагдаһан хизаар"
+  },
+  {
+    "en": "copyright",
+    "bua": "зохёогшын эрхэ"
+  },
+  {
+    "en": "Corrections",
+    "bua": "зураг һайжаруулагша"
+  },
+  {
+    "en": "counter",
+    "bua": "тоологшо"
+  },
+  {
+    "en": "counter threshold",
+    "bua": "богоһын счётчик"
+  },
+  {
+    "en": "Country/Region",
+    "bua": "гүрэн гү, али регион"
+  },
+  {
+    "en": "CPI",
+    "bua": "CPI"
+  },
+  {
+    "en": "CPU",
+    "bua": "ЦП"
+  },
+  {
+    "en": "CPU speed",
+    "bua": "түб процессорэй хурдан"
+  },
+  {
+    "en": "crash",
+    "bua": "буруу һүрэхэ"
+  },
+  {
+    "en": "create",
+    "bua": "бүтээхэ"
+  },
+  {
+    "en": "Credential Manager",
+    "bua": "бүридхэмэл үгэгдэлнүүдэй диспетчер"
+  },
+  {
+    "en": "credentials",
+    "bua": "хэрэглэгшын үнэмшэлгэ"
+  },
+  {
+    "en": "credit card",
+    "bua": "зээлиин карта"
+  },
+  {
+    "en": "criteria",
+    "bua": "шалгалтын хэмжээ"
+  },
+  {
+    "en": "critical update",
+    "bua": "туйлдаа хүрэлгын шэнэлэлгэ"
+  },
+  {
+    "en": "crop",
+    "bua": "отолхо"
+  },
+  {
+    "en": "cross-functional flowchart",
+    "bua": "үүргэтэ блок-схемэ"
+  },
+  {
+    "en": "cross-site publishing",
+    "bua": "хэдэн сайтда ниитэлэлгэ"
+  },
+  {
+    "en": "cross-site request forgery",
+    "bua": "сайтын хоорондохи эрилтые хуурмагаар бэлдэлгэ"
+  },
+  {
+    "en": "CRT",
+    "bua": "ЭЛТ"
+  },
+  {
+    "en": "crypto escrow key",
+    "bua": "нэмэри крипто-түлхюур"
+  },
+  {
+    "en": "cryptographic agility",
+    "bua": "криптографическа уян хүдэлөөн"
+  },
+  {
+    "en": "Cryptography Application Programming Interface",
+    "bua": "CryptoAPI"
+  },
+  {
+    "en": "CSS",
+    "bua": "CSS"
+  },
+  {
+    "en": "CSV",
+    "bua": "CSV-файл"
+  },
+  {
+    "en": "cube",
+    "bua": "куб"
+  },
+  {
+    "en": "culture",
+    "bua": "хэлэн ба региональна параметрнүүд"
+  },
+  {
+    "en": "currency symbol",
+    "bua": "валютын тэмдэглэлгэ"
+  },
+  {
+    "en": "current cell",
+    "bua": "эдэбхитэй үүр"
+  },
+  {
+    "en": "current region",
+    "bua": "ажалта үүрнүүд"
+  },
+  {
+    "en": "current user",
+    "bua": "үнэнтэ хэрэглэгшэ"
+  },
+  {
+    "en": "current version",
+    "bua": "Һүүлшын  верси"
+  },
+  {
+    "en": "cursor",
+    "bua": "курсор"
+  },
+  {
+    "en": "custom action",
+    "bua": "нэмэри үйлэдэлгэ"
+  },
+  {
+    "en": "custom control",
+    "bua": "хэрэглэгшын хиналта"
+  },
+  {
+    "en": "custom dialog box",
+    "bua": "тааруулмаар харилсуулдаг сонхо"
+  },
+  {
+    "en": "custom dictionary",
+    "bua": "хэрэглэгшын словарь"
+  },
+  {
+    "en": "custom editor",
+    "bua": "тусхайта редактор"
+  },
+  {
+    "en": "custom extraction dictionary",
+    "bua": "үгэ холбуулал гаргалтын тааруулмаар словарь"
+  },
+  {
+    "en": "custom field",
+    "bua": "хэрэглэлгын талмай"
+  },
+  {
+    "en": "custom group",
+    "bua": "тааралдуулагдажа байһан бүлгэм"
+  },
+  {
+    "en": "custom show",
+    "bua": "шэлэгдэмэл харуулалга"
+  },
+  {
+    "en": "custom table",
+    "bua": "тааруулмаар  таблица"
+  },
+  {
+    "en": "customer service",
+    "bua": "клиентые ажаллагша түб"
+  },
+  {
+    "en": "customize",
+    "bua": "өөртөө тааралдуулха"
+  },
+  {
+    "en": "customized scorecard",
+    "bua": "хэрэглэгшын харуулагшын системэ"
+  },
+  {
+    "en": "cut",
+    "bua": "отолхо"
+  },
+  {
+    "en": "CV",
+    "bua": "тобшо намтар"
+  },
+  {
+    "en": "cyan",
+    "bua": "сэнхир"
+  },
+  {
+    "en": "Cycle",
+    "bua": "үргэлжэ дабтагдадаг"
+  },
+  {
+    "en": "cycle chart",
+    "bua": "дабтагдадаг диаграмма"
+  }
+]

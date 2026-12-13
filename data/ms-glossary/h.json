@@ -1,0 +1,230 @@
+[
+  {
+    "en": "handle",
+    "bua": "дескриптор"
+  },
+  {
+    "en": "handout",
+    "bua": "тарааха материал"
+  },
+  {
+    "en": "handwriting",
+    "bua": "гар бэшэмэл"
+  },
+  {
+    "en": "hanging indent",
+    "bua": "урагшаа гараһан мүр"
+  },
+  {
+    "en": "hard disk drive",
+    "bua": "хатуу диск"
+  },
+  {
+    "en": "hard page-break renderer",
+    "bua": "отчёдой хэблэлдэ бэлэдхэлгын модуль"
+  },
+  {
+    "en": "hardware failure",
+    "bua": "түхеэрэмжын алдагдалга"
+  },
+  {
+    "en": "hash",
+    "bua": "хэш"
+  },
+  {
+    "en": "hash code",
+    "bua": "хэш-код"
+  },
+  {
+    "en": "HD DVD",
+    "bua": "HD DVD"
+  },
+  {
+    "en": "HDMI",
+    "bua": "HDMI"
+  },
+  {
+    "en": "header",
+    "bua": "дээдэ заха"
+  },
+  {
+    "en": "header row",
+    "bua": "гаршагуудай мүр"
+  },
+  {
+    "en": "header source",
+    "bua": "гаршагуудай эшэ үндэһэн"
+  },
+  {
+    "en": "heading style",
+    "bua": "гаршагай стиль"
+  },
+  {
+    "en": "headset",
+    "bua": "гарнитура"
+  },
+  {
+    "en": "health",
+    "bua": "ажал хэхэ шадабари"
+  },
+  {
+    "en": "Help",
+    "bua": "туһаламжа"
+  },
+  {
+    "en": "help topic",
+    "bua": "туһаламжын хэһэг"
+  },
+  {
+    "en": "hibernate",
+    "bua": "гибернацида орохо"
+  },
+  {
+    "en": "hidden",
+    "bua": "харагдадаггүй"
+  },
+  {
+    "en": "hidden text",
+    "bua": "элирээгүй текст"
+  },
+  {
+    "en": "hierarchy",
+    "bua": "иерархи"
+  },
+  {
+    "en": "hierarchy level",
+    "bua": "иерархиин шата"
+  },
+  {
+    "en": "High Contrast",
+    "bua": "үнгын илгарал"
+  },
+  {
+    "en": "high priority",
+    "bua": "урид хэгдэхэ ёһотой"
+  },
+  {
+    "en": "high-low lines",
+    "bua": "дээдэ доодо шугамууд"
+  },
+  {
+    "en": "highlight",
+    "bua": "үнгөөр тодоруулха"
+  },
+  {
+    "en": "hit",
+    "bua": "юумэнэй тон тааралга"
+  },
+  {
+    "en": "Hold",
+    "bua": "Хүлеэлтэ"
+  },
+  {
+    "en": "hold down",
+    "bua": "барижа байха"
+  },
+  {
+    "en": "Home",
+    "bua": "ахалагша"
+  },
+  {
+    "en": "home address",
+    "bua": "гэрэй хаяг"
+  },
+  {
+    "en": "home page",
+    "bua": "эхин хуудаһан"
+  },
+  {
+    "en": "home phone",
+    "bua": "гэрэй телефон"
+  },
+  {
+    "en": "HomeGroup",
+    "bua": "гэрэй баг"
+  },
+  {
+    "en": "homegroup computer",
+    "bua": "гэрэй бүлгэмэй компьютер"
+  },
+  {
+    "en": "Horizontal Line",
+    "bua": "хэбтээ шугам"
+  },
+  {
+    "en": "horizontal ruler",
+    "bua": "хэбтэһэн шугам"
+  },
+  {
+    "en": "host",
+    "bua": "мэдээсэлэй эшэ үндэһэн компьютер"
+  },
+  {
+    "en": "Hot Path view",
+    "bua": "критическэ зам үзүүлэлгэ"
+  },
+  {
+    "en": "hot spot",
+    "bua": "хулганын эдэбхитэй точко"
+  },
+  {
+    "en": "hotspot",
+    "bua": "хот-спот"
+  },
+  {
+    "en": "hourglass cursor",
+    "bua": "элһэн час курсор"
+  },
+  {
+    "en": "hover",
+    "bua": "залаха"
+  },
+  {
+    "en": "hover rectangle",
+    "bua": "залагша тэбхэлжэн"
+  },
+  {
+    "en": "How do I",
+    "bua": "туһаламжын хэһэгүүд"
+  },
+  {
+    "en": "HTML",
+    "bua": "HTML"
+  },
+  {
+    "en": "HTML file",
+    "bua": "HTML-файл"
+  },
+  {
+    "en": "http",
+    "bua": "HTTP"
+  },
+  {
+    "en": "HTTP request",
+    "bua": "HTTP-эрилтэ"
+  },
+  {
+    "en": "hyperlink",
+    "bua": "гиперссылкэ"
+  },
+  {
+    "en": "hyperlink address",
+    "bua": "гиперссылкын хаяг"
+  },
+  {
+    "en": "hyperlink base",
+    "bua": "холболтын бааза"
+  },
+  {
+    "en": "hypertext",
+    "bua": "гипертекст"
+  },
+  {
+    "en": "hyphen",
+    "bua": "дефис"
+  },
+  {
+    "en": "hyphenation",
+    "bua": "үгэ таһалжа нүүлгэ"
+  }
+]

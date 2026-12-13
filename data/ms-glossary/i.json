@@ -1,0 +1,330 @@
+[
+  {
+    "en": "IAS",
+    "bua": "IAS"
+  },
+  {
+    "en": "icon",
+    "bua": "тэмдэгхэн"
+  },
+  {
+    "en": "ID",
+    "bua": "ИД"
+  },
+  {
+    "en": "identifier",
+    "bua": "танигша"
+  },
+  {
+    "en": "identity",
+    "bua": "үнэмшэлгэ"
+  },
+  {
+    "en": "IEEE 802.1X security standard",
+    "bua": "IEEE 802.1X хамгаалалтын стандарт"
+  },
+  {
+    "en": "ignore",
+    "bua": "тоохогүй"
+  },
+  {
+    "en": "IIS",
+    "bua": "IIS"
+  },
+  {
+    "en": "IKE",
+    "bua": "IKE протокол"
+  },
+  {
+    "en": "IM",
+    "bua": "агшан зуурын мэдээн"
+  },
+  {
+    "en": "image",
+    "bua": "тоото зураг"
+  },
+  {
+    "en": "image editor",
+    "bua": "дүрсэлэлгын редактор"
+  },
+  {
+    "en": "imaging",
+    "bua": "дүрсэлэлгэ"
+  },
+  {
+    "en": "imaging device",
+    "bua": "дүрсэлэл болбосоруулалгын түхеэрэмжэ"
+  },
+  {
+    "en": "immersive",
+    "bua": "иммерсивнэ"
+  },
+  {
+    "en": "Import Video",
+    "bua": "видео импорт"
+  },
+  {
+    "en": "in-app purchase",
+    "bua": "хабсаргалта соохи захяалга"
+  },
+  {
+    "en": "inactive",
+    "bua": "эдэбхигүй"
+  },
+  {
+    "en": "inactive window",
+    "bua": "эдэбхигүй сонхо"
+  },
+  {
+    "en": "Inbox",
+    "bua": "ерэһэн бэшэгүүд"
+  },
+  {
+    "en": "incompatible",
+    "bua": "суг байжа таарахагүй"
+  },
+  {
+    "en": "incremental search",
+    "bua": "бэдэрэлгын гурим"
+  },
+  {
+    "en": "indent",
+    "bua": "дохолон мүр"
+  },
+  {
+    "en": "index",
+    "bua": "индекс"
+  },
+  {
+    "en": "index entry",
+    "bua": "индексын элемент"
+  },
+  {
+    "en": "index partition",
+    "bua": "индексын хэһэглэлгэ"
+  },
+  {
+    "en": "index replica",
+    "bua": "индексын хуулбари"
+  },
+  {
+    "en": "indicator",
+    "bua": "индикатор"
+  },
+  {
+    "en": "inference rule",
+    "bua": "дулдыдалгын дүрим"
+  },
+  {
+    "en": "infinite scroll",
+    "bua": "эсэсгүй эрьюулгэ"
+  },
+  {
+    "en": "info",
+    "bua": "мэдээсэл"
+  },
+  {
+    "en": "Information Access Service",
+    "bua": "IAS"
+  },
+  {
+    "en": "Information bar",
+    "bua": "мэдээсэлэй панель"
+  },
+  {
+    "en": "information service",
+    "bua": "мэдээсэлэй албан"
+  },
+  {
+    "en": "infotip",
+    "bua": "заабари"
+  },
+  {
+    "en": "initialize",
+    "bua": "ажалда бэлдэхэ"
+  },
+  {
+    "en": "initiator",
+    "bua": "үүсхэгшэ"
+  },
+  {
+    "en": "ink",
+    "bua": "бэхэ"
+  },
+  {
+    "en": "inking",
+    "bua": "бэхээр бэшэлгэ"
+  },
+  {
+    "en": "inline discussion",
+    "bua": "инлайн хэлсээн"
+  },
+  {
+    "en": "inline image",
+    "bua": "инлайн зураг"
+  },
+  {
+    "en": "inline movie",
+    "bua": "инлайн фильм"
+  },
+  {
+    "en": "inline object",
+    "bua": "инлайн объект"
+  },
+  {
+    "en": "inline warning control",
+    "bua": "һэргылгэтэй хиналтын инлайн элемент"
+  },
+  {
+    "en": "input cell",
+    "bua": "оруулалтын үүр"
+  },
+  {
+    "en": "input device",
+    "bua": "оролтын түхеэрэмжэ"
+  },
+  {
+    "en": "input method editor",
+    "bua": "тэмдэгүүдые һэлгэгшэ"
+  },
+  {
+    "en": "insertion point",
+    "bua": "табилгын газар"
+  },
+  {
+    "en": "install",
+    "bua": "хагсарха"
+  },
+  {
+    "en": "installation",
+    "bua": "байгуулга"
+  },
+  {
+    "en": "instance",
+    "bua": "экземпляр"
+  },
+  {
+    "en": "Instant Search",
+    "bua": "түргэн бэдэрэлгэ"
+  },
+  {
+    "en": "integer",
+    "bua": "бүхэли тоо"
+  },
+  {
+    "en": "integral",
+    "bua": "бүхэли тоогой"
+  },
+  {
+    "en": "Integrated Services Digital Network",
+    "bua": "ISDN"
+  },
+  {
+    "en": "IntelliTrace file",
+    "bua": "IntelliTrace файл"
+  },
+  {
+    "en": "interactive",
+    "bua": "интерактивна"
+  },
+  {
+    "en": "interactive view gallery",
+    "bua": "үзүүлэлгын суглуулбари"
+  },
+  {
+    "en": "interface",
+    "bua": "интерфейс"
+  },
+  {
+    "en": "interface definition language",
+    "bua": "IDL"
+  },
+  {
+    "en": "Internet address",
+    "bua": "Интернет хаяг"
+  },
+  {
+    "en": "Internet connection",
+    "bua": "интернедтэ холболдолго"
+  },
+  {
+    "en": "Internet Information Services",
+    "bua": "IIS албанууд"
+  },
+  {
+    "en": "Internet Protocol",
+    "bua": "IP протокол"
+  },
+  {
+    "en": "Internet Protocol security",
+    "bua": "IPsec"
+  },
+  {
+    "en": "Internet service provider",
+    "bua": "Интернет ажаллалгануудые хангагша"
+  },
+  {
+    "en": "interoperability",
+    "bua": "харилсан үйлэдэлгэ"
+  },
+  {
+    "en": "interpolation",
+    "bua": "интерполяци"
+  },
+  {
+    "en": "interrupt",
+    "bua": "таһалдалга"
+  },
+  {
+    "en": "interrupt request",
+    "bua": "таһалдуулха эрилтэ"
+  },
+  {
+    "en": "intranet",
+    "bua": "эмхи зургаанай һүлжээ"
+  },
+  {
+    "en": "invalid",
+    "bua": "буруу"
+  },
+  {
+    "en": "invert",
+    "bua": "гэдэргэнь эрьелдүулхэ"
+  },
+  {
+    "en": "invite",
+    "bua": "уриха"
+  },
+  {
+    "en": "IP address",
+    "bua": "IP-хаяг"
+  },
+  {
+    "en": "IRQ",
+    "bua": "IRQ"
+  },
+  {
+    "en": "iSCSI initiator",
+    "bua": "iSCSI үүсхэгшэ"
+  },
+  {
+    "en": "italic",
+    "bua": "курсив"
+  },
+  {
+    "en": "Itanium",
+    "bua": "Itanium"
+  },
+  {
+    "en": "item",
+    "bua": "зүйл"
+  },
+  {
+    "en": "item type",
+    "bua": "элементын түхэл"
+  },
+  {
+    "en": "iterate",
+    "bua": "дабтаха"
+  }
+]

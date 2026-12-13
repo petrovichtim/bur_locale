@@ -1,0 +1,434 @@
+[
+  {
+    "en": "Back",
+    "bua": "гэдэргээ"
+  },
+  {
+    "en": "back reference",
+    "bua": "бусаалтын ссылкэ"
+  },
+  {
+    "en": "back up",
+    "bua": "нөөсэ буулгабари хэхэ"
+  },
+  {
+    "en": "back-end database server",
+    "bua": "ара талын сервер"
+  },
+  {
+    "en": "backdoor",
+    "bua": "нюуса үүдэн"
+  },
+  {
+    "en": "backend server",
+    "bua": "дотоодын сервер"
+  },
+  {
+    "en": "background",
+    "bua": "фон"
+  },
+  {
+    "en": "background color",
+    "bua": "фоной үнгэ"
+  },
+  {
+    "en": "Background Removal",
+    "bua": "дэбисхэр зураг амяарлалга"
+  },
+  {
+    "en": "backing store",
+    "bua": "нөөсэ хадагалдаг газар"
+  },
+  {
+    "en": "backslash",
+    "bua": "\\ тэмдэг"
+  },
+  {
+    "en": "backup",
+    "bua": "нөөсэ"
+  },
+  {
+    "en": "backup file",
+    "bua": "нөөсэ буулгабариин файл"
+  },
+  {
+    "en": "badge",
+    "bua": "үйлэ ябадалай индикатор"
+  },
+  {
+    "en": "balanced scorecard",
+    "bua": "харуулагшануудай тэнсүүлэгдэһэн системэ"
+  },
+  {
+    "en": "balloon",
+    "bua": "элирэн гарадаг һануулга"
+  },
+  {
+    "en": "banded",
+    "bua": "үнгэ үнгөөр илгагдаһан"
+  },
+  {
+    "en": "banding",
+    "bua": "диапазон хэрэглэлгэ"
+  },
+  {
+    "en": "banding setting",
+    "bua": "диапазонуудай параметрнууд"
+  },
+  {
+    "en": "bandwidth",
+    "bua": "дамжуулха шадабари"
+  },
+  {
+    "en": "banker's rounding",
+    "bua": "тоо тэгшэлгэ"
+  },
+  {
+    "en": "banner",
+    "bua": "баннер"
+  },
+  {
+    "en": "bar code",
+    "bua": "штрихкод"
+  },
+  {
+    "en": "barrel button",
+    "bua": "гуурһанай тобшо"
+  },
+  {
+    "en": "base style",
+    "bua": "гол шухала стиль"
+  },
+  {
+    "en": "baseline",
+    "bua": "үндэһэ һуури түсэб"
+  },
+  {
+    "en": "Basic authentication",
+    "bua": "үнэнтэ байдалые шалгалта"
+  },
+  {
+    "en": "basic input/output system",
+    "bua": "BIOS"
+  },
+  {
+    "en": "battery",
+    "bua": "аккумулятор"
+  },
+  {
+    "en": "battery charge",
+    "bua": "батарейн зайн гал"
+  },
+  {
+    "en": "baud",
+    "bua": "бод"
+  },
+  {
+    "en": "bcc",
+    "bua": "бэшэгэй нюуса буулгабари"
+  },
+  {
+    "en": "Be Right Back",
+    "bua": "удангүй ерэхэ"
+  },
+  {
+    "en": "behaviors",
+    "bua": "үүргын үргэдхэл"
+  },
+  {
+    "en": "Best Bet Suggestions report",
+    "bua": "эрхимые дурадхаһан отчёт"
+  },
+  {
+    "en": "bevel",
+    "bua": "3 хэмжээтэ хүреэ"
+  },
+  {
+    "en": "bidi",
+    "bua": "хоёр шэглэлтэй"
+  },
+  {
+    "en": "bill",
+    "bua": "түлбэри"
+  },
+  {
+    "en": "billfold",
+    "bua": "саарһанай хэмжүүр"
+  },
+  {
+    "en": "binary",
+    "bua": "binary"
+  },
+  {
+    "en": "binary file",
+    "bua": "бинарна файл"
+  },
+  {
+    "en": "bind",
+    "bua": "уяха"
+  },
+  {
+    "en": "Bing Maps",
+    "bua": "Bing картанууд"
+  },
+  {
+    "en": "biometric sensor",
+    "bua": "биометрикэ мэдэрэгшэ"
+  },
+  {
+    "en": "biometrics",
+    "bua": "биометри"
+  },
+  {
+    "en": "Bird’s eye",
+    "bua": "тэнгэриһээ"
+  },
+  {
+    "en": "bit",
+    "bua": "бит"
+  },
+  {
+    "en": "bit rate",
+    "bua": "хурдан"
+  },
+  {
+    "en": "bitmap",
+    "bua": "сэгүүдээр бүтээһэн зураг"
+  },
+  {
+    "en": "blank page",
+    "bua": "хооһон хуудаһан"
+  },
+  {
+    "en": "blank space",
+    "bua": "хооһон дайда"
+  },
+  {
+    "en": "blind carbon copy",
+    "bua": "нюуса буулгабари"
+  },
+  {
+    "en": "block",
+    "bua": "сараха"
+  },
+  {
+    "en": "Blocked Senders List",
+    "bua": "хаагдаһан эльгээгшэдэй жагсаалта"
+  },
+  {
+    "en": "blog",
+    "bua": "блог"
+  },
+  {
+    "en": "blur",
+    "bua": "бүрүүлтүүлгэ"
+  },
+  {
+    "en": "body text",
+    "bua": "гол шухала текст"
+  },
+  {
+    "en": "bold",
+    "bua": "тодо"
+  },
+  {
+    "en": "Bollinger Bands formula",
+    "bua": "Боллинджерой  формуло"
+  },
+  {
+    "en": "book fold",
+    "bua": "брошюра"
+  },
+  {
+    "en": "bookmark",
+    "bua": "тэмдэглэлгэ"
+  },
+  {
+    "en": "bootstrap",
+    "bua": "эхинэй татан абалга"
+  },
+  {
+    "en": "border",
+    "bua": "объектын хүрелэл"
+  },
+  {
+    "en": "Border Painter",
+    "bua": "хараа бараа зурагша"
+  },
+  {
+    "en": "Border Sampler",
+    "bua": "хүреэнэй эхэ хэб"
+  },
+  {
+    "en": "Border Styles gallery",
+    "bua": "\"Хүреэлэлнүүдэй стильнүүд\" суглуулбари"
+  },
+  {
+    "en": "bound application",
+    "bua": "холбогдоһон хабсаргалта"
+  },
+  {
+    "en": "bound control",
+    "bua": "хиналтын холбогдоһон  элемент"
+  },
+  {
+    "en": "bound system",
+    "bua": "холбогдоһон системэ"
+  },
+  {
+    "en": "bounding box",
+    "bua": "хизаарладаг тэбхэлжэн"
+  },
+  {
+    "en": "bps",
+    "bua": "бит/с"
+  },
+  {
+    "en": "branch",
+    "bua": "һалбари"
+  },
+  {
+    "en": "brightness",
+    "bua": "ялагарынь"
+  },
+  {
+    "en": "broadband",
+    "bua": "үргэн зуруудтай"
+  },
+  {
+    "en": "broadband connection",
+    "bua": "тон хурдан холболдуулга"
+  },
+  {
+    "en": "broadcast",
+    "bua": "радио дамжуулгын"
+  },
+  {
+    "en": "Broadcast Slide Show",
+    "bua": "радио дамжуулгын \"слайд-шоу\""
+  },
+  {
+    "en": "broken link",
+    "bua": "хүсэгүй ссылкэ"
+  },
+  {
+    "en": "browse",
+    "bua": "хараха"
+  },
+  {
+    "en": "browse button",
+    "bua": "харалгын тобшо"
+  },
+  {
+    "en": "browser",
+    "bua": "браузер"
+  },
+  {
+    "en": "browser modifier",
+    "bua": "браузер хубилгагша"
+  },
+  {
+    "en": "browser-compatible mode",
+    "bua": "браузерые дэмжэлгын гурим"
+  },
+  {
+    "en": "browsing history",
+    "bua": "браузерай журнал"
+  },
+  {
+    "en": "buffer",
+    "bua": "буфер"
+  },
+  {
+    "en": "buffer size",
+    "bua": "буферэй хэмжээ"
+  },
+  {
+    "en": "bug convergence",
+    "bua": "алдуу заһалгань алдуу олоһонһоо  хурдан"
+  },
+  {
+    "en": "build",
+    "bua": "найруулха"
+  },
+  {
+    "en": "build type",
+    "bua": "найруулгын түхэл"
+  },
+  {
+    "en": "building block",
+    "bua": "стандартна мэдээсэлнүүд"
+  },
+  {
+    "en": "Building Blocks Organizer",
+    "bua": "найруулагша диспетчер"
+  },
+  {
+    "en": "built-in style",
+    "bua": "үгэгдэһэн стиль"
+  },
+  {
+    "en": "built-in toolbar",
+    "bua": "зэбсэгүүдэй стандартна панель"
+  },
+  {
+    "en": "bullet",
+    "bua": "маркер"
+  },
+  {
+    "en": "bulleted list",
+    "bua": "дугааргүй жагсаалта"
+  },
+  {
+    "en": "burn",
+    "bua": "CD дискдэ файл буулгажа бэшэхэ"
+  },
+  {
+    "en": "burn rate",
+    "bua": "ажалай  хурданай зэргэ"
+  },
+  {
+    "en": "bus",
+    "bua": "дамжуулагша"
+  },
+  {
+    "en": "business",
+    "bua": "компани"
+  },
+  {
+    "en": "Business Card",
+    "bua": "нэрын карта"
+  },
+  {
+    "en": "Business Contact Manager",
+    "bua": "контактнуудай диспетчер"
+  },
+  {
+    "en": "business driver",
+    "bua": "хүдэлмэридэ нүлөөлэгшэ"
+  },
+  {
+    "en": "busy",
+    "bua": "ажалтай байна"
+  },
+  {
+    "en": "busy signal",
+    "bua": "\"забгүй\"  дохёо"
+  },
+  {
+    "en": "button",
+    "bua": "тобшо"
+  },
+  {
+    "en": "button control",
+    "bua": "\"Тобшо\" хиналта"
+  },
+  {
+    "en": "by default",
+    "bua": "үгэгдэһэн байдалаар"
+  },
+  {
+    "en": "byte",
+    "bua": "байт"
+  }
+]

@@ -1,0 +1,414 @@
+[
+  {
+    "en": "e-mail account",
+    "bua": "e-mail хаяг"
+  },
+  {
+    "en": "e-mail message",
+    "bua": "e-mail мэдээн"
+  },
+  {
+    "en": "e-mail server",
+    "bua": "почтын сервер"
+  },
+  {
+    "en": "Ease of Access Center",
+    "bua": "тусхай арга боломжын түб"
+  },
+  {
+    "en": "easily",
+    "bua": "бэлээр"
+  },
+  {
+    "en": "edge",
+    "bua": "заха"
+  },
+  {
+    "en": "edit",
+    "bua": "заһабарилха"
+  },
+  {
+    "en": "edit browse control",
+    "bua": "\"Хаража үзэлгэ\" хиналта"
+  },
+  {
+    "en": "edit control",
+    "bua": "\"Оролтын талмай\" хиналта"
+  },
+  {
+    "en": "Edit menu",
+    "bua": "\"Заһабари\" меню"
+  },
+  {
+    "en": "edit mode",
+    "bua": "заһабариин гурим"
+  },
+  {
+    "en": "editor",
+    "bua": "редактор"
+  },
+  {
+    "en": "educator",
+    "bua": "һургагша"
+  },
+  {
+    "en": "effective",
+    "bua": "үрэ ашагтай"
+  },
+  {
+    "en": "efficiency bonus",
+    "bua": "үрэ ашагай урмашуулалга"
+  },
+  {
+    "en": "Elapsed",
+    "bua": "үнгэрөө"
+  },
+  {
+    "en": "electrical sensor",
+    "bua": "зайн гал дохёотой мэдэрэгшэ"
+  },
+  {
+    "en": "electronic mail",
+    "bua": "электронно почто"
+  },
+  {
+    "en": "element",
+    "bua": "элемент"
+  },
+  {
+    "en": "elevated command prompt",
+    "bua": "үргэдхэһэн захиралтын мүр"
+  },
+  {
+    "en": "em space",
+    "bua": "ута хооһон зай"
+  },
+  {
+    "en": "email",
+    "bua": "email-ээр эльгээхэ"
+  },
+  {
+    "en": "embedded audio clip",
+    "bua": "нэбтэрүүлһэн аудиоклип"
+  },
+  {
+    "en": "embedded chart",
+    "bua": "нэбтэрүүлһэн диаграмма"
+  },
+  {
+    "en": "embedded object",
+    "bua": "нэбтэрүүлһэн объект"
+  },
+  {
+    "en": "embedded resource",
+    "bua": "нэбтэрүүлһэн ресурс"
+  },
+  {
+    "en": "embedded video clip",
+    "bua": "нэбтэрүүлһэн видеоклип"
+  },
+  {
+    "en": "emoticon",
+    "bua": "смайлик"
+  },
+  {
+    "en": "empty GUID",
+    "bua": "хооһон GUID"
+  },
+  {
+    "en": "emulation",
+    "bua": "эмуляци"
+  },
+  {
+    "en": "enable",
+    "bua": "ябуулжа болгохо"
+  },
+  {
+    "en": "encapsulated PostScript",
+    "bua": "EPS"
+  },
+  {
+    "en": "encoding",
+    "bua": "код эмхидхэлгэ"
+  },
+  {
+    "en": "encrypt",
+    "bua": "шифрлэхэ"
+  },
+  {
+    "en": "encryption",
+    "bua": "шифрлэлтэ"
+  },
+  {
+    "en": "encryption key",
+    "bua": "шифрлэлтын түлхюур"
+  },
+  {
+    "en": "end",
+    "bua": "түгэсхэхэ"
+  },
+  {
+    "en": "end user",
+    "bua": "хэрэглэгшэ"
+  },
+  {
+    "en": "End-User Spam Notification",
+    "bua": "спам тухай мэдүүлгэ"
+  },
+  {
+    "en": "endnote",
+    "bua": "эсэсэй зүүлтэ"
+  },
+  {
+    "en": "English Assistance",
+    "bua": "англи хэлэнэй туһалагша"
+  },
+  {
+    "en": "enhanced",
+    "bua": "һайжаруулһан"
+  },
+  {
+    "en": "enhanced audio CD",
+    "bua": "болбосоруулһан аудио компакт-диск"
+  },
+  {
+    "en": "enhanced DVD movie",
+    "bua": "болбосоруулһан видео диск"
+  },
+  {
+    "en": "enroll",
+    "bua": "бэшүүлхэ"
+  },
+  {
+    "en": "enter",
+    "bua": "оруулха"
+  },
+  {
+    "en": "enterprise",
+    "bua": "үйлэдбэриин газар"
+  },
+  {
+    "en": "entertainment",
+    "bua": "зугаа наадан"
+  },
+  {
+    "en": "entity",
+    "bua": "мүн шанар"
+  },
+  {
+    "en": "entity type",
+    "bua": "мүн шанарай түхэл"
+  },
+  {
+    "en": "entry",
+    "bua": "оруулалта"
+  },
+  {
+    "en": "entry criteria",
+    "bua": "оролтын болзоонууд"
+  },
+  {
+    "en": "envelope",
+    "bua": "конверт"
+  },
+  {
+    "en": "envelopes formula",
+    "bua": "финансын формуло"
+  },
+  {
+    "en": "environmental sensor",
+    "bua": "оршон байдал мэдэрэгшэ"
+  },
+  {
+    "en": "equal sign",
+    "bua": "тэнсүүриин тэмдэг"
+  },
+  {
+    "en": "Equation Builder",
+    "bua": "уравнени зохёогшо"
+  },
+  {
+    "en": "error",
+    "bua": "алдуу"
+  },
+  {
+    "en": "error code",
+    "bua": "алдуугай код"
+  },
+  {
+    "en": "Error List",
+    "bua": "алдуунуудай жагсаалта"
+  },
+  {
+    "en": "error log",
+    "bua": "алдуунуудай журнал"
+  },
+  {
+    "en": "error string",
+    "bua": "алдуугай мур"
+  },
+  {
+    "en": "Ethernet",
+    "bua": "Ethernet"
+  },
+  {
+    "en": "evaluation criteria",
+    "bua": "сэгнэлтын баримталга"
+  },
+  {
+    "en": "event",
+    "bua": "үйлэ ябадал"
+  },
+  {
+    "en": "event address",
+    "bua": "үйлэ ябадалай хаяг"
+  },
+  {
+    "en": "event handler",
+    "bua": "үйлэ ябадал болбосоруулагша"
+  },
+  {
+    "en": "event listener",
+    "bua": "үйлэ ябадал мэдүүлэгшэ"
+  },
+  {
+    "en": "Event Viewer",
+    "bua": "үйлэ ябадалнуудые уридшалан харалга"
+  },
+  {
+    "en": "exact word extraction dictionary",
+    "bua": "яг тудалдаһан  үгэнүүдтэй словарь"
+  },
+  {
+    "en": "exact word part extraction dictionary",
+    "bua": "яг тудалдаһан хубинуудтай үгэнүүдэй словарь"
+  },
+  {
+    "en": "Excel table",
+    "bua": "Excel таблица"
+  },
+  {
+    "en": "Excel Web App",
+    "bua": "Excel Web App"
+  },
+  {
+    "en": "Excel XML Format",
+    "bua": "Excel XML формат"
+  },
+  {
+    "en": "exception string",
+    "bua": "гаргалтын мүр"
+  },
+  {
+    "en": "exclusive",
+    "bua": "ганса эзэтэй"
+  },
+  {
+    "en": "execute",
+    "bua": "гүйсэдхэхэ"
+  },
+  {
+    "en": "exit",
+    "bua": "гараха"
+  },
+  {
+    "en": "exit criteria",
+    "bua": "гаралгын болзоонууд"
+  },
+  {
+    "en": "expand",
+    "bua": "дэлгээхэ"
+  },
+  {
+    "en": "expand control",
+    "bua": "\"Дэлгээхэ\" хиналта"
+  },
+  {
+    "en": "expand indicator",
+    "bua": "дэлгээлгын индикатор"
+  },
+  {
+    "en": "experience",
+    "bua": "туршалга"
+  },
+  {
+    "en": "expiration date",
+    "bua": "дууһаха он һара үдэр"
+  },
+  {
+    "en": "export",
+    "bua": "экспортлохо"
+  },
+  {
+    "en": "expression",
+    "bua": "элирэлгэ"
+  },
+  {
+    "en": "extended desktop",
+    "bua": "үргэдхэһэн ажалай шэрээ"
+  },
+  {
+    "en": "extended support",
+    "bua": "үргэдхэһэн дэмжэлгэ"
+  },
+  {
+    "en": "extensibility",
+    "bua": "үргэдхүүлгэ"
+  },
+  {
+    "en": "extensible rights markup language",
+    "bua": "XrML"
+  },
+  {
+    "en": "extent",
+    "bua": "экстент"
+  },
+  {
+    "en": "external content type",
+    "bua": "удхын  гадаадын түхэл"
+  },
+  {
+    "en": "external context",
+    "bua": "гадаадын контекст"
+  },
+  {
+    "en": "external data",
+    "bua": "гадаадын үгэгдэлнүүд"
+  },
+  {
+    "en": "external data range",
+    "bua": "гадаадын үгэгдэлнүүдэй диапазон"
+  },
+  {
+    "en": "external data source",
+    "bua": "үгэгдэлнүүдэй гадаадын эшэ үндэһэн"
+  },
+  {
+    "en": "external display",
+    "bua": "гадаадын монитор"
+  },
+  {
+    "en": "external item",
+    "bua": "гадаадын элемент"
+  },
+  {
+    "en": "external list",
+    "bua": "гадаадын жагсаалта"
+  },
+  {
+    "en": "External System",
+    "bua": "гадаадын системэ"
+  },
+  {
+    "en": "external task",
+    "bua": "гадаадын даалгабари"
+  },
+  {
+    "en": "extraction rule",
+    "bua": "гарган шалгалтын дүрим"
+  },
+  {
+    "en": "eyedropper",
+    "bua": "дуһалуур"
+  }
+]
