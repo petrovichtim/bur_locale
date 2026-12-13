@@ -180,10 +180,8 @@ msgstr ""
 #: settings/session-editor.c:198 settings/session-editor.c:290
 #: settings/xfae-dialog.c:70 xfce4-session/xfsm-manager.c:731
 #: xfce4-session/xfsm-logout-dialog.c:218
-#, fuzzy
-#| msgid "Cancel"
 msgid "_Cancel"
-msgstr "Болилго"
+msgstr "_Болилго"
 
 #: settings/session-editor.c:198
 msgid "_Proceed"
@@ -244,10 +242,8 @@ msgid "Restart Style"
 msgstr "Дахин асаалга"
 
 #: settings/xfae-dialog.c:70 xfce4-session/xfsm-manager.c:732
-#, fuzzy
-#| msgid "OK"
 msgid "_OK"
-msgstr "ОК"
+msgstr "_ОК"
 
 #: settings/xfae-dialog.c:73 settings/xfae-window.c:249
 msgid "Add application"
@@ -555,20 +551,16 @@ msgid "Log out %s"
 msgstr "Гараха"
 
 #: xfce4-session/xfsm-logout-dialog.c:236
-#, fuzzy
-#| msgid "Log Out"
 msgid "_Log Out"
-msgstr "Гараха"
+msgstr "_Гараха"
 
 #: xfce4-session/xfsm-logout-dialog.c:259
 msgid "_Restart and update"
 msgstr ""
 
 #: xfce4-session/xfsm-logout-dialog.c:259
-#, fuzzy
-#| msgid "Restart"
 msgid "_Restart"
-msgstr "Дахин асаалга"
+msgstr "_Дахин асаалга"
 
 #: xfce4-session/xfsm-logout-dialog.c:275
 msgid "Update and Shut _Down"
@@ -581,26 +573,20 @@ msgid "Shut _Down"
 msgstr "Унтараалга"
 
 #: xfce4-session/xfsm-logout-dialog.c:299
-#, fuzzy
-#| msgid "Suspend"
 msgid "Sus_pend"
-msgstr "Зогсоолго"
+msgstr "_Зогсоолго"
 
 #: xfce4-session/xfsm-logout-dialog.c:321
-#, fuzzy
-#| msgid "Hibernate"
 msgid "_Hibernate"
-msgstr "Унтахые"
+msgstr "_Унтахые"
 
 #: xfce4-session/xfsm-logout-dialog.c:343
 msgid "H_ybrid Sleep"
 msgstr ""
 
 #: xfce4-session/xfsm-logout-dialog.c:369
-#, fuzzy
-#| msgid "Switch User"
 msgid "Switch _User"
-msgstr "Хэрэглэгшэ һэлгэхэ"
+msgstr "_Хэрэглэгшэ һэлгэхэ"
 
 #: xfce4-session/xfsm-logout-dialog.c:412
 msgid "An error occurred"

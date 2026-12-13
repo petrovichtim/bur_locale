@@ -139,10 +139,8 @@ msgstr ""
 #: settings-dialogs/xfwm4-dialog.glade:94
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:88
 #: settings-dialogs/xfwm4-workspace-dialog.glade:433 src/menu.c:69
-#, fuzzy
-#| msgid "Close"
 msgid "_Close"
-msgstr "Хааха"
+msgstr "_Хааха"
 
 #: settings-dialogs/xfwm4-dialog.glade:163
 msgid "<b>The_me</b>"
@@ -551,10 +549,8 @@ msgid "Wrap workspaces when _the first or the last workspace is reached"
 msgstr ""
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:676
-#, fuzzy
-#| msgid "Workspaces"
 msgid "_Workspaces"
-msgstr "Ажалай талмайнууд"
+msgstr "_Ажалай талмайнууд"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:696
 msgid "_Minimum size of windows to trigger smart placement:"
@@ -719,10 +715,8 @@ msgid "Type \"%s --help\" for usage."
 msgstr ""
 
 #: src/menu.c:47
-#, fuzzy
-#| msgid "Maximize"
 msgid "Ma_ximize"
-msgstr "Ехэдхүүлхэ"
+msgstr "_Ехэдхүүлхэ"
 
 #: src/menu.c:48
 #, fuzzy
@@ -731,10 +725,8 @@ msgid "Unma_ximize"
 msgstr "Ехэдхүүлхэ"
 
 #: src/menu.c:49
-#, fuzzy
-#| msgid "Minimize"
 msgid "Mi_nimize"
-msgstr "Багадхуулха"
+msgstr "_Багадхуулха"
 
 #: src/menu.c:50
 msgid "Minimize _Other Windows"
@@ -745,23 +737,17 @@ msgid "S_how"
 msgstr ""
 
 #: src/menu.c:52
-#, fuzzy
-#| msgid "Move"
 msgid "_Move"
-msgstr "Шэлжүүлхэ"
+msgstr "_Шэлжүүлхэ"
 
 #: src/menu.c:53
-#, fuzzy
-#| msgid "Resize"
 msgid "_Resize"
-msgstr "Хэмжээ хубилгаха"
+msgstr "_Хэмжээ хубилгаха"
 
 #. ----------------------------------------------
 #: src/menu.c:55
-#, fuzzy
-#| msgid "Always on Top"
 msgid "Always on _Top"
-msgstr "Үргэлжэ дээрэ"
+msgstr "_Үргэлжэ дээрэ"
 
 #: src/menu.c:56
 msgid "_Same as Other Windows"
@@ -796,10 +782,8 @@ msgstr ""
 
 #. ----------------------------------------------
 #: src/menu.c:65
-#, fuzzy
-#| msgid "Always on Visible Workspace"
 msgid "Always on _Visible Workspace"
-msgstr "Бүгэдэ талмайнуудта"
+msgstr "_Бүгэдэ талмайнуудта"
 
 #: src/menu.c:66
 msgid "Move to Another _Workspace"

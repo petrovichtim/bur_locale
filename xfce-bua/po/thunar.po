@@ -25,10 +25,8 @@ msgstr ""
 #: thunar/thunar-action-manager.c:325 thunar/thunar-chooser-dialog.c:903
 #: thunar/thunar-chooser-dialog.c:1314 thunar/thunar-dialogs.c:1355
 #: thunar/thunar-renamer-dialog.c:1109 thunar/thunar-uca-editor.c:200
-#, fuzzy
-#| msgid "Open"
 msgid "_Open"
-msgstr "Нээхэ"
+msgstr "_Нээхэ"
 
 #: thunar/thunar-action-manager.c:326 thunar/thunar-dialogs.c:1349
 msgid "_Execute"
@@ -173,23 +171,17 @@ msgid "Restore and S_how"
 msgstr ""
 
 #: thunar/thunar-action-manager.c:350
-#, fuzzy
-#| msgid "Move to Trash"
 msgid "Mo_ve to Trash"
-msgstr "Хогой саба руу шэлжүүлхэ"
+msgstr "_Хогой саба руу шэлжүүлхэ"
 
 #: thunar/thunar-action-manager.c:353 thunar/thunar-application.c:2763
 #: thunar/thunar-uca-editor.c:882
-#, fuzzy
-#| msgid "Delete"
 msgid "_Delete"
-msgstr "Усадхаха"
+msgstr "_Усадхаха"
 
 #: thunar/thunar-action-manager.c:356
-#, fuzzy
-#| msgid "Paste"
 msgid "_Paste"
-msgstr "Оруулха"
+msgstr "_Оруулха"
 
 #: thunar/thunar-action-manager.c:356
 msgid "Move or copy files previously selected by a Cut or Copy command"
@@ -216,10 +208,8 @@ msgid "Create link to files previously selected by a Cut or Copy command"
 msgstr ""
 
 #: thunar/thunar-action-manager.c:360
-#, fuzzy
-#| msgid "Copy"
 msgid "_Copy"
-msgstr "Хуулаха"
+msgstr "_Хуулаха"
 
 #: thunar/thunar-action-manager.c:362
 msgid "Cu_t"
@@ -2068,18 +2058,14 @@ msgstr ""
 #: thunar/thunar-order-editor.c:134 thunar/thunar-preferences-dialog.c:271
 #: thunar/thunar-properties-dialog.c:345 thunar/thunar-renamer-dialog.c:411
 #: thunar/thunar-renamer-progress.c:203
-#, fuzzy
-#| msgid "Close"
 msgid "_Close"
-msgstr "Хааха"
+msgstr "_Хааха"
 
 #. add the "Help" button
 #: thunar/thunar-order-editor.c:139 thunar/thunar-preferences-dialog.c:279
 #: thunar/thunar-properties-dialog.c:344 thunar/thunar-window.c:730
-#, fuzzy
-#| msgid "Help"
 msgid "_Help"
-msgstr "Туһаламжа"
+msgstr "_Туһаламжа"
 
 #: thunar/thunar-path-entry.c:242
 msgid "Icon size"
@@ -4084,26 +4070,20 @@ msgid "Image Size:"
 msgstr ""
 
 #: thunar/thunar-window.c:667
-#, fuzzy
-#| msgid "File"
 msgid "_File"
-msgstr "Файл"
+msgstr "_Файл"
 
 #: thunar/thunar-window.c:668
-#, fuzzy
-#| msgid "New Tab"
 msgid "New _Tab"
-msgstr "Шэнэ таб"
+msgstr "_Шэнэ таб"
 
 #: thunar/thunar-window.c:668
 msgid "Open a new tab for the displayed location"
 msgstr ""
 
 #: thunar/thunar-window.c:669
-#, fuzzy
-#| msgid "New Window"
 msgid "New _Window"
-msgstr "Шэнэ сонхо"
+msgstr "_Шэнэ сонхо"
 
 #: thunar/thunar-window.c:669
 msgid "Open a new Thunar window for the displayed location"
@@ -4146,10 +4126,8 @@ msgid "Close all Thunar windows"
 msgstr ""
 
 #: thunar/thunar-window.c:675
-#, fuzzy
-#| msgid "Edit"
 msgid "_Edit"
-msgstr "Заһалга"
+msgstr "_Заһалга"
 
 #: thunar/thunar-window.c:676
 msgid "_Undo"
@@ -4168,10 +4146,8 @@ msgid "Edit Thunar's Preferences"
 msgstr ""
 
 #: thunar/thunar-window.c:680
-#, fuzzy
-#| msgid "View"
 msgid "_View"
-msgstr "Үзүүлгэ"
+msgstr "_Үзүүлгэ"
 
 #: thunar/thunar-window.c:681
 msgid "_Reload"
@@ -4352,30 +4328,24 @@ msgid "Display folder content in a compact list view"
 msgstr ""
 
 #: thunar/thunar-window.c:715
-#, fuzzy
-#| msgid "Go"
 msgid "_Go"
-msgstr "шэглэн ошолго"
+msgstr "_шэглэн ошолго"
 
 #: thunar/thunar-window.c:716
 msgid "F_ile System"
 msgstr ""
 
 #: thunar/thunar-window.c:717
-#, fuzzy
-#| msgid "Home"
 msgid "_Home"
-msgstr "Гэр"
+msgstr "_Гэр"
 
 #: thunar/thunar-window.c:717
 msgid "Go to the home folder"
 msgstr ""
 
 #: thunar/thunar-window.c:718
-#, fuzzy
-#| msgid "Desktop"
 msgid "_Desktop"
-msgstr "Ажалай шэрээ"
+msgstr "_Ажалай шэрээ"
 
 #: thunar/thunar-window.c:718
 msgid "Go to the desktop folder"
@@ -4399,10 +4369,8 @@ msgid "Display recently used files"
 msgstr ""
 
 #: thunar/thunar-window.c:721
-#, fuzzy
-#| msgid "Trash"
 msgid "_Trash"
-msgstr "Хогой саба"
+msgstr "_Хогой саба"
 
 #: thunar/thunar-window.c:721
 msgid "Display the contents of the trash can"
@@ -4437,10 +4405,8 @@ msgid "Browse _Network"
 msgstr ""
 
 #: thunar/thunar-window.c:728
-#, fuzzy
-#| msgid "Bookmarks"
 msgid "_Bookmarks"
-msgstr "Тэмдэгнүүд"
+msgstr "_Тэмдэгнүүд"
 
 #: thunar/thunar-window.c:731
 msgid "_Contents"

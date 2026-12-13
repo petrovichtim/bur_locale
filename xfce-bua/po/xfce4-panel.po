@@ -112,10 +112,8 @@ msgstr "Тааралдуулганууд"
 #: common/resources/sn-dialog.glade:65 common/resources/tasklist-dialog.glade:86
 #: common/resources/windowmenu-dialog.glade:51 panel/panel-item-dialog.c:205
 #: panel/panel-tic-tac-toe.c:110
-#, fuzzy
-#| msgid "Close"
 msgid "_Close"
-msgstr "Хааха"
+msgstr "_Хааха"
 
 #. help item
 #: common/resources/panel-preferences-dialog.glade:168
@@ -1140,10 +1138,8 @@ msgstr ""
 
 #. properties item
 #: libxfce4panel/xfce-panel-plugin.c:1246
-#, fuzzy
-#| msgid "Properties"
 msgid "_Properties"
-msgstr "Шанарнууд"
+msgstr "_Шанарнууд"
 
 #. about item
 #: libxfce4panel/xfce-panel-plugin.c:1257 panel/panel-window.c:3997
@@ -1159,16 +1155,12 @@ msgstr ""
 #: libxfce4panel/xfce-panel-plugin.c:1284 panel/panel-application.c:358
 #: panel/panel-plugin-external.c:427 panel/panel-preferences-dialog.c:1060
 #: plugins/launcher/launcher-dialog.c:934
-#, fuzzy
-#| msgid "Remove"
 msgid "_Remove"
-msgstr "Арилгаха"
+msgstr "_Арилгаха"
 
 #: libxfce4panel/xfce-panel-plugin.c:1302
-#, fuzzy
-#| msgid "Panel"
 msgid "Pane_l"
-msgstr "Хабтагай"
+msgstr "_Хабтагай"
 
 #. add new items
 #: libxfce4panel/xfce-panel-plugin.c:1310 panel/panel-window.c:3934
@@ -1332,10 +1324,8 @@ msgid "Plugin loading failure"
 msgstr ""
 
 #: panel/panel-application.c:358
-#, fuzzy
-#| msgid "Quit"
 msgid "_Quit"
-msgstr "Гараха"
+msgstr "_Гараха"
 
 #: panel/panel-application.c:1038
 msgid ""
