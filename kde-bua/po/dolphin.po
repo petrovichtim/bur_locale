@@ -39,7 +39,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button Finish/Stop/Done acting as an admin"
 msgid "Finish"
-msgstr "Түгэсхэхэ"
+msgstr "Дүүргэхэ"
 
 #: admin/bar.cpp:57
 #, kde-format
@@ -144,7 +144,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Empty Trash"
-msgstr "Араг хооһолхо"
+msgstr "Араг сэбэрлэхэ"
 
 #: dolphincontextmenu.cpp:163 panels/places/placespanel.cpp:53
 #: tests/placespaneltest.cpp:210 tests/placespaneltest.cpp:238
@@ -860,7 +860,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Bookmarks"
-msgstr "&Тэмдэгнүүд"
+msgstr "&Тэмдэглэлгэ"
 
 #: dolphinmainwindow.cpp:2272
 #, kde-kuit-format
@@ -1336,7 +1336,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:intoolbar Split view"
 msgid "Split"
-msgstr ""
+msgstr "Хубааха"
 
 #: dolphinmainwindow.cpp:2970
 #, kde-format
@@ -1540,7 +1540,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
-msgstr "Араг арилгаха"
+msgstr "Араг сэбэрлэхэ"
 
 #: dolphinnavigatorswidgetaction.cpp:272
 #, kde-format
@@ -2693,7 +2693,7 @@ msgstr "Хэмжээ"
 #: kitemviews/kfileitemmodel.cpp:3277
 msgctxt "@label"
 msgid "Modified"
-msgstr ""
+msgstr "Хубилгагдаһан"
 
 #: kitemviews/kfileitemmodel.cpp:3277 kitemviews/kfileitemmodel.cpp:3278
 #: kitemviews/kfileitemmodel.cpp:3279
@@ -2702,12 +2702,9 @@ msgid "The date format can be selected in settings."
 msgstr ""
 
 #: kitemviews/kfileitemmodel.cpp:3278
-#, fuzzy
-#| msgctxt "@title:menu Create new folder, file, link, etc."
-#| msgid "Create New"
 msgctxt "@label"
 msgid "Created"
-msgstr "Байгуулха"
+msgstr "Бии болоһон"
 
 #: kitemviews/kfileitemmodel.cpp:3279
 msgctxt "@label"
@@ -2717,7 +2714,7 @@ msgstr "Хандалта"
 #: kitemviews/kfileitemmodel.cpp:3280
 msgctxt "@label"
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 #: kitemviews/kfileitemmodel.cpp:3281
 msgctxt "@label"
@@ -2940,7 +2937,7 @@ msgstr ""
 #: kitemviews/kfileitemmodel.cpp:3320
 msgctxt "@label"
 msgid "Permissions"
-msgstr "Хандаха эрхэнүүүд"
+msgstr "Нэбтэрхэ эрхэ"
 
 #: kitemviews/kfileitemmodel.cpp:3320
 msgctxt "@tooltip"
@@ -3448,7 +3445,7 @@ msgstr "Арилгаха фильтр"
 #: search/dolphin_searchsettings.kcfg:10
 #, kde-format
 msgid "Location"
-msgstr "Байрлал"
+msgstr "Байдаг газар"
 
 #. i18n: ectx: label, entry (What), group (Search)
 #: search/dolphin_searchsettings.kcfg:14
@@ -4401,7 +4398,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Version"
-msgstr "Верси"
+msgstr "Хубилбари"
 
 #. i18n: ectx: whatsthis, entry (Version), group (Dolphin)
 #: settings/dolphin_directoryviewpropertysettings.kcfg:20

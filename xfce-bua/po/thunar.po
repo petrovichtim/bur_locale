@@ -117,7 +117,7 @@ msgstr[0] ""
 
 #: thunar/thunar-action-manager.c:341
 msgid "Dup_licate"
-msgstr ""
+msgstr "_Дабхарлаха"
 
 #: thunar/thunar-action-manager.c:342
 msgid "_Rename..."
@@ -127,7 +127,7 @@ msgstr "_Нэрэ һэлгэхэ..."
 #: thunar/thunar-action-manager.c:343 thunar/thunar-application.c:3018
 #: plugins/thunar-tpa/thunar-tpa.c:187
 msgid "_Empty Trash"
-msgstr ""
+msgstr "_Араг сэбэрлэхэ"
 
 #: thunar/thunar-action-manager.c:343
 msgid "Delete all files and folders in the Trash"
@@ -161,7 +161,7 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:348
 msgid "_Restore"
-msgstr ""
+msgstr "_Һэргээхэ"
 
 #: thunar/thunar-action-manager.c:349
 msgid "Restore and S_how"
@@ -230,7 +230,7 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:367 thunar/thunar-device.c:549
 msgid "_Eject"
-msgstr ""
+msgstr "_Һалгаха"
 
 #: thunar/thunar-action-manager.c:367
 msgid "Eject the selected device"
@@ -725,10 +725,8 @@ msgid "Remove all files and folders from the Trash?"
 msgstr ""
 
 #: thunar/thunar-application.c:3015 thunar/thunar-window.c:1287
-#, fuzzy
-#| msgid "Trash"
 msgid "Empty Trash"
-msgstr "Хогой саба"
+msgstr "Араг сэбэрлэхэ"
 
 #: thunar/thunar-application.c:3022
 msgid ""
@@ -818,7 +816,7 @@ msgstr ""
 #: thunar/thunar-properties-dialog.c:1245 thunar/thunar-uca-editor.c:155
 #: thunar/thunar-uca-editor.c:453 thunar/thunar-window.c:5000
 msgid "_OK"
-msgstr ""
+msgstr "_ОК"
 
 #. display an error to the user
 #: thunar/thunar-chooser-dialog.c:456
@@ -1185,7 +1183,7 @@ msgstr "Алдуу"
 
 #: thunar/thunar-dialogs.c:639 thunar/thunar-permissions-chooser.c:570
 msgid "_Yes"
-msgstr ""
+msgstr "_Тиимэ"
 
 #: thunar/thunar-dialogs.c:643
 msgid "Yes to _all"
@@ -1193,7 +1191,7 @@ msgstr ""
 
 #: thunar/thunar-dialogs.c:647 thunar/thunar-dialogs.c:839
 msgid "_Replace"
-msgstr ""
+msgstr "_Һэлгэхэ"
 
 #: thunar/thunar-dialogs.c:651
 msgid "Replace _All"
@@ -1219,7 +1217,7 @@ msgstr ""
 
 #: thunar/thunar-dialogs.c:671 thunar/thunar-dialogs.c:828
 msgid "_Merge"
-msgstr ""
+msgstr "_Нэгэдхэхэ"
 
 #: thunar/thunar-dialogs.c:675
 msgid "_Merge All"
@@ -1227,7 +1225,7 @@ msgstr ""
 
 #: thunar/thunar-dialogs.c:679 thunar/thunar-permissions-chooser.c:569
 msgid "_No"
-msgstr ""
+msgstr "_Үгы"
 
 #: thunar/thunar-dialogs.c:683
 msgid "N_o to all"
@@ -1235,7 +1233,7 @@ msgstr ""
 
 #: thunar/thunar-dialogs.c:687
 msgid "_Retry"
-msgstr ""
+msgstr "_Дахин туршаха"
 
 #: thunar/thunar-dialogs.c:691
 msgid "Copy _Anyway"
@@ -1452,7 +1450,7 @@ msgstr ""
 
 #: thunar/thunar-enum-types.c:152
 msgid "Location"
-msgstr "Байрлал"
+msgstr "Байдаг газар"
 
 #: thunar/thunar-enum-types.c:153
 msgid "Group"
@@ -1474,7 +1472,7 @@ msgstr "Эзэн"
 #. Permissions chooser
 #: thunar/thunar-enum-types.c:157 thunar/thunar-properties-dialog.c:961
 msgid "Permissions"
-msgstr "Хандаха эрхэнүүүд"
+msgstr "Нэбтэрхэ эрхэ"
 
 #: thunar/thunar-enum-types.c:158 thunar/thunar-statusbar.c:90
 msgid "Size"
@@ -1486,7 +1484,7 @@ msgstr ""
 
 #: thunar/thunar-enum-types.c:160
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 #: thunar/thunar-enum-types.c:161
 msgid "File"
@@ -1524,7 +1522,7 @@ msgstr "Хуулбарилха"
 
 #: thunar/thunar-enum-types.c:847
 msgid "Move"
-msgstr "Шэлжүүлхэ"
+msgstr "Нүүлгэхэ"
 
 #: thunar/thunar-enum-types.c:848
 msgid "Rename"
@@ -1685,7 +1683,7 @@ msgstr ""
 #. Freedesktop icon-naming-spec
 #: thunar/thunar-gio-extensions.c:94
 msgid "Camera"
-msgstr ""
+msgstr "Камера"
 
 #: thunar/thunar-gio-extensions.c:95
 msgid "Harddisk"
@@ -2622,7 +2620,7 @@ msgstr ""
 #. Advanced
 #: thunar/thunar-preferences-dialog.c:1168
 msgid "Advanced"
-msgstr ""
+msgstr "Нэмэри"
 
 #: thunar/thunar-preferences-dialog.c:1178
 #, fuzzy
@@ -2845,7 +2843,7 @@ msgstr ""
 
 #: thunar/thunar-properties-dialog.c:514
 msgid "Location:"
-msgstr "Байрлал:"
+msgstr "Байдаг газар:"
 
 #: thunar/thunar-properties-dialog.c:531
 msgid "Volume:"
@@ -2854,7 +2852,7 @@ msgstr "Шангадал:"
 #. Third box (created, modified, accessed, deleted)
 #: thunar/thunar-properties-dialog.c:573
 msgid "Created:"
-msgstr "Бүтээгдэһэн:"
+msgstr "Бии болоһон:"
 
 #: thunar/thunar-properties-dialog.c:607
 msgid "Accessed:"
@@ -3190,7 +3188,7 @@ msgstr ""
 
 #: thunar/thunar-shortcuts-model.c:1227
 msgid "Recent"
-msgstr "Һүүлшын"
+msgstr "Һаяын"
 
 #: thunar/thunar-shortcuts-model.c:1228
 msgid "Browse recently used files"
@@ -3421,7 +3419,7 @@ msgstr "_Болихо"
 #: thunar/thunar-standard-view.c:3042
 msgctxt "Select by Pattern dialog: buttons"
 msgid "_Select"
-msgstr ""
+msgstr "_Шэлэхэ"
 
 #: thunar/thunar-standard-view.c:3056
 msgctxt "Select by Pattern dialog: labels: pattern entry textbox"
@@ -4237,7 +4235,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:704
 msgid "Zoom I_n"
-msgstr ""
+msgstr "_Ехэдхэхэ"
 
 #: thunar/thunar-window.c:704
 msgid "Show the contents in more detail"
@@ -4245,7 +4243,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:707
 msgid "Zoom _Out"
-msgstr ""
+msgstr "_Багадхаха"
 
 #: thunar/thunar-window.c:707
 msgid "Show the contents in less detail"
@@ -4318,7 +4316,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:720
 msgid "_Recent"
-msgstr ""
+msgstr "_Һаяын"
 
 #: thunar/thunar-window.c:720
 msgid "Display recently used files"
@@ -4350,7 +4348,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:725
 msgid "T_emplates"
-msgstr ""
+msgstr "_Загбарнууд"
 
 #: thunar/thunar-window.c:725
 msgid "Go to the templates folder"
@@ -4362,7 +4360,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:728
 msgid "_Bookmarks"
-msgstr "_Тэмдэгнүүд"
+msgstr "_Тэмдэглэлгэ"
 
 #: thunar/thunar-window.c:731
 msgid "_Contents"
@@ -4378,7 +4376,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:734
 msgid "_Back"
-msgstr ""
+msgstr "_Һөөргөө"
 
 #: thunar/thunar-window.c:734
 msgid "Go to the previous visited folder"
@@ -4386,7 +4384,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:737
 msgid "_Forward"
-msgstr ""
+msgstr "_Урагшаа"
 
 #: thunar/thunar-window.c:737
 msgid "Go to the next visited folder"
@@ -4424,7 +4422,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:748
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 #: thunar/thunar-window.c:748
 msgid "Show the menu"

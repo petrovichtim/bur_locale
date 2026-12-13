@@ -182,7 +182,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group for column with app and system action grids"
 msgid "Favorites"
-msgstr "Шэлэмэл"
+msgstr "Дуратай"
 
 #: DashboardRepresentation.qml:951 ItemListDelegate.qml:97
 #, kde-format
@@ -236,7 +236,7 @@ msgstr "Редактировалха меню…"
 #, kde-format
 msgctxt "@title:group accessible name for favorite group in sidebar"
 msgid "Favorites"
-msgstr "Шэлэмэл"
+msgstr "Дуратай"
 
 #: MenuRepresentation.qml:368
 #, kde-format

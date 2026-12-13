@@ -2089,7 +2089,7 @@ msgstr "Заагдаһан папка үгы гү, али уншагдахаар
 #: filewidgets/kdiroperator.cpp:2045
 #, kde-format
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 #: filewidgets/kdiroperator.cpp:2050
 #, kde-format
@@ -2412,7 +2412,7 @@ msgstr "<qt>Энэ хадаа зүйлтэй холбоотой байрлал. 
 #: filewidgets/kfileplaceeditdialog.cpp:97
 #, kde-format
 msgid "&Location:"
-msgstr "&Байрлал:"
+msgstr "&Байдаг газар:"
 
 #: filewidgets/kfileplaceeditdialog.cpp:104
 #, kde-format
@@ -2450,7 +2450,7 @@ msgstr "Холодуулһан"
 #, kde-format
 msgctxt "@item The place group section name for recent dynamic lists"
 msgid "Recent"
-msgstr "Һаяынхи"
+msgstr "Һаяын"
 
 #: filewidgets/kfileplacesitem.cpp:231
 #, kde-format
@@ -2502,12 +2502,12 @@ msgstr "Ажалай шэрээ"
 #: filewidgets/kfileplacesmodel.cpp:274
 msgctxt "KFile System Bookmarks"
 msgid "Documents"
-msgstr "Документнүүд"
+msgstr "Документнууд"
 
 #: filewidgets/kfileplacesmodel.cpp:281
 msgctxt "KFile System Bookmarks"
 msgid "Downloads"
-msgstr "Татажа абаһан файлнууд"
+msgstr "Татагдаһан"
 
 #: filewidgets/kfileplacesmodel.cpp:286
 msgctxt "KFile System Bookmarks"
@@ -2611,7 +2611,7 @@ msgstr "&Таһалха"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Eject"
-msgstr "&Гаргаха"
+msgstr "&Һалгаха"
 
 #: filewidgets/kfileplacesmodel.cpp:1506
 #, kde-format
@@ -2672,7 +2672,7 @@ msgstr "харагдадаггүй %1"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Empty Trash"
-msgstr "Араг хооһолхо"
+msgstr "Араг сэбэрлэхэ"
 
 #: filewidgets/kfileplacesview.cpp:1255
 #, kde-format
@@ -2858,7 +2858,7 @@ msgstr "<qt>Энэ хадаа файлай харилсаха сонхын па�
 #: filewidgets/kfilewidget.cpp:1260
 #, kde-format
 msgid "Bookmarks"
-msgstr "Тэмдэгнүүд"
+msgstr "Тэмдэглэлгэ"
 
 #: filewidgets/kfilewidget.cpp:1264
 #, kde-format
@@ -4027,7 +4027,7 @@ msgstr "Үнэниие шалгалта дабтаха"
 #, kde-format
 msgctxt "@action:button filter-continue"
 msgid "Retry"
-msgstr "Дабтаха"
+msgstr "Дахин туршаха"
 
 #: kpasswdserver/kpasswdserver.cpp:901
 #, kde-format
@@ -4456,7 +4456,7 @@ msgstr "Араг сооһоо бүхы зүйлнүүдые бүрмүһэн у�
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
-msgstr "Араг арилгаха"
+msgstr "Араг сэбэрлэхэ"
 
 #: widgets/jobuidelegate.cpp:270 widgets/widgetsaskuseractionhandler.cpp:307
 #, kde-kuit-format
@@ -4581,7 +4581,7 @@ msgstr "Баг:"
 #: widgets/kacleditwidget.cpp:595
 #, kde-format
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 #: widgets/kacleditwidget.cpp:596
 #, kde-format
@@ -4643,7 +4643,7 @@ msgstr "Үдэр"
 #, kde-format
 msgctxt "@title:column"
 msgid "Permissions"
-msgstr "Хандаха эрхэнүүүд"
+msgstr "Нэбтэрхэ эрхэ"
 
 #: widgets/kdirmodel.cpp:1326
 #, kde-format
@@ -4661,7 +4661,7 @@ msgstr "Баг"
 #, kde-format
 msgctxt "@title:column"
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 #: widgets/kfileitemactions.cpp:251
 #, kde-format
@@ -4747,7 +4747,7 @@ msgstr "Мэдэгдээгүй"
 #: widgets/kfilepropspluginwidget.ui:88
 #, kde-format
 msgid "Type:"
-msgstr "Янза:"
+msgstr "Түхэл:"
 
 #. i18n: ectx: property (text), widget (QLabel, contentLabel)
 #: widgets/kfilepropspluginwidget.ui:118
@@ -4771,7 +4771,7 @@ msgstr "Хубилгаха..."
 #: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:44
 #, kde-format
 msgid "Location:"
-msgstr "Байрлал:"
+msgstr "Байдаг газар:"
 
 #. i18n: ectx: property (text), widget (QLabel, sizeLabelLeft)
 #: widgets/kfilepropspluginwidget.ui:233
@@ -4825,7 +4825,7 @@ msgstr "Харуулха зорилго"
 #: widgets/kfilepropspluginwidget.ui:409
 #, kde-format
 msgid "Created:"
-msgstr "Бүтээгдэһэн:"
+msgstr "Бии болоһон:"
 
 #. i18n: ectx: property (text), widget (QLabel, modifiedTimeLabel_Left)
 #: widgets/kfilepropspluginwidget.ui:432
@@ -5459,7 +5459,7 @@ msgstr "Хараха/уншаха ба хубилгаха/бэшэхэ"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1232
 #, kde-format
 msgid "&Permissions"
-msgstr "&Хандаха эрхэнүүд"
+msgstr "&Нэбтэрхэ эрхэ"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1243 widgets/kpropertiesdialogbuiltin_p.cpp:1431
 #, kde-format
@@ -6517,7 +6517,7 @@ msgstr "Һэлгэхэ"
 #: widgets/skipdialog.cpp:53
 #, kde-format
 msgid "Retry"
-msgstr "Дабтаха"
+msgstr "Дахин туршаха"
 
 #: widgets/skipdialog.cpp:60
 #, kde-format

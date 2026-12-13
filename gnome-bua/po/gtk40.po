@@ -36,7 +36,7 @@ msgid "Invalid"
 msgstr "Буруу"
 
 msgid "Accessibility"
-msgstr "Тусхай арга боломжонууд"
+msgstr "Тусхай боломжонууд"
 
 msgid "Action"
 msgstr "Үйлэдэлгэ"
@@ -461,7 +461,7 @@ msgid "Line Ending"
 msgstr "Дүүргэлтэ мүрнүүд"
 
 msgid "Location"
-msgstr "Байрлал"
+msgstr "Байдаг газар"
 
 msgid "Lock"
 msgstr "Түгжэхэ"
@@ -479,13 +479,13 @@ msgid "Markup"
 msgstr "Заһабарилга"
 
 msgid "Maximize"
-msgstr "Сонхые томо болгохо"
+msgstr "Томо болгохо"
 
 msgid "Measure map"
 msgstr "Хэмжээ зэргэсүүлхэ"
 
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 msgid "Menu bar"
 msgstr "Менюгэй мүр"
@@ -879,10 +879,10 @@ msgid "Turn off verbose output"
 msgstr "Болигохо тодорхой тобшолол"
 
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 msgid "Type:"
-msgstr "Янза:"
+msgstr "Түхэл:"
 
 msgid "Unable to create temporary file: %s\n"
 msgstr "Болохогүй байгуулха саг зуурын файл %s\n"
@@ -1256,7 +1256,7 @@ msgstr "Олошоруулха абяанай шанга һула"
 
 msgctxt "keyboard label"
 msgid "Back"
-msgstr "Урдандаа"
+msgstr "Һөөргөө"
 
 msgctxt "keyboard label"
 msgid "Backslash"
@@ -1284,7 +1284,7 @@ msgstr "Доошоо"
 
 msgctxt "keyboard label"
 msgid "Eject"
-msgstr "Гаргаха"
+msgstr "Һалгаха"
 
 msgctxt "keyboard label"
 msgid "End"

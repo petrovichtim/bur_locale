@@ -126,7 +126,7 @@ msgstr ""
 #: common/xfdesktop-keyboard-shortcuts.c:121
 #: src/xfdesktop-special-file-icon.c:388
 msgid "_Empty Trash"
-msgstr ""
+msgstr "_Араг сэбэрлэхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:122
 #: src/xfdesktop-file-icon-manager.c:2224
@@ -577,7 +577,7 @@ msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:182
 msgid "_Help"
-msgstr ""
+msgstr "_Туһаламжа"
 
 #: settings/xfdesktop-settings-ui.glade:238
 msgid "_Background"
@@ -1068,7 +1068,7 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:3393 src/xfdesktop-icon-view-manager.c:489
 msgid "_OK"
-msgstr ""
+msgstr "_ОК"
 
 #: src/xfdesktop-file-icon-manager.c:3835
 msgid "Copy _Here"

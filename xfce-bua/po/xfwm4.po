@@ -133,7 +133,7 @@ msgstr ""
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:71
 #: settings-dialogs/xfwm4-workspace-dialog.glade:416
 msgid "_Help"
-msgstr ""
+msgstr "_Туһаламжа"
 
 #. ----------------------------------------------
 #: settings-dialogs/xfwm4-dialog.glade:94
@@ -172,7 +172,7 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-dialog.glade:363
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 #: settings-dialogs/xfwm4-dialog.glade:384
 msgid "Stick"
@@ -184,11 +184,11 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-dialog.glade:426
 msgid "Minimize"
-msgstr "Багадхуулха"
+msgstr "Эбхэхэ"
 
 #: settings-dialogs/xfwm4-dialog.glade:447
 msgid "Maximize"
-msgstr "Ехэдхүүлхэ"
+msgstr "Томо болгохо"
 
 #: settings-dialogs/xfwm4-dialog.glade:468
 msgid "Close"
@@ -359,7 +359,7 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-dialog.glade:1563
 msgid "Ad_vanced"
-msgstr ""
+msgstr "_Нэмэри"
 
 #: settings-dialogs/xfwm4-settings.c:214
 msgid "Shade window"
@@ -528,7 +528,7 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:587
 msgid "_Accessibility"
-msgstr ""
+msgstr "_Тусхай боломжонууд"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:604
 msgid "Use the _mouse wheel on the desktop to switch workspaces"
@@ -663,7 +663,7 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-workspace-dialog.glade:194
 msgid "_General"
-msgstr ""
+msgstr "_Юрэнхы"
 
 #: settings-dialogs/xfwm4-workspace-dialog.glade:232
 msgid ""
@@ -716,7 +716,7 @@ msgstr ""
 
 #: src/menu.c:47
 msgid "Ma_ximize"
-msgstr "_Ехэдхүүлхэ"
+msgstr "_Томо болгохо"
 
 #: src/menu.c:48
 #, fuzzy
@@ -726,7 +726,7 @@ msgstr "Ехэдхүүлхэ"
 
 #: src/menu.c:49
 msgid "Mi_nimize"
-msgstr "_Багадхуулха"
+msgstr "_Эбхэхэ"
 
 #: src/menu.c:50
 msgid "Minimize _Other Windows"
@@ -738,7 +738,7 @@ msgstr "_Харуулха"
 
 #: src/menu.c:52
 msgid "_Move"
-msgstr "_Шэлжүүлхэ"
+msgstr "_Нүүлгэхэ"
 
 #: src/menu.c:53
 msgid "_Resize"
@@ -770,7 +770,7 @@ msgstr ""
 
 #: src/menu.c:61
 msgid "_Fullscreen"
-msgstr ""
+msgstr "_Бүтэн дэлгэс"
 
 #: src/menu.c:62
 msgid "Leave _Fullscreen"

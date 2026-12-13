@@ -584,7 +584,7 @@ msgid "axis"
 msgstr "гол"
 
 msgid "Back"
-msgstr "Урдандаа"
+msgstr "Һөөргөө"
 
 msgid "back reference"
 msgstr "бусаалтын ссылкэ"
@@ -776,7 +776,7 @@ msgid "bookmark"
 msgstr "тэмдэглэлгэ"
 
 msgid "Bookmarks"
-msgstr "Тэмдэгнүүд"
+msgstr "Тэмдэглэлгэ"
 
 msgid "bootstrap"
 msgstr "эхинэй татан абалга"
@@ -2327,7 +2327,7 @@ msgid "documentation"
 msgstr "хүтэлбэри"
 
 msgid "Documents"
-msgstr "Документнүүд"
+msgstr "Документнууд"
 
 msgid "domain"
 msgstr "домен"
@@ -2366,7 +2366,7 @@ msgid "download"
 msgstr "Татаха"
 
 msgid "Downloads"
-msgstr "Татаагдаһан"
+msgstr "Татагдаһан"
 
 msgid "draft"
 msgstr "проект"
@@ -2927,7 +2927,7 @@ msgid "filtered HTML"
 msgstr "фильтрүүлһэн HTML-код"
 
 msgid "Find"
-msgstr "Бэдэрхэ"
+msgstr "Олохо"
 
 msgid "find"
 msgstr "олохо"
@@ -4217,7 +4217,7 @@ msgid "max points"
 msgstr "тон үндэр балл"
 
 msgid "Maximize"
-msgstr "Ехэдхүүлхэ"
+msgstr "Томо болгохо"
 
 msgid "maximize"
 msgstr "сонхые томо болгохо"
@@ -4274,7 +4274,7 @@ msgid "Memory Usage"
 msgstr "хадуусые ашаглалта"
 
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 msgid "menu"
 msgstr "меню"
@@ -4379,7 +4379,7 @@ msgid "Mini Translator"
 msgstr "мини-оршуулагша"
 
 msgid "Minimize"
-msgstr "Багадхуулха"
+msgstr "Эбхэхэ"
 
 msgid "minimize"
 msgstr "эбхэхэ"
@@ -4442,7 +4442,7 @@ msgid "mouse over"
 msgstr "хулганын заагшые залаха"
 
 msgid "Move"
-msgstr "Шэлжүүлхэ"
+msgstr "Нүүлгэхэ"
 
 msgid "move"
 msgstr "зөөхэ"
@@ -4931,7 +4931,7 @@ msgid "pane"
 msgstr "панель"
 
 msgid "Panel"
-msgstr "Хабтагай"
+msgstr "Самбар"
 
 msgid "Panning Hand"
 msgstr "шэглүүлэгшэ гар"
@@ -5564,7 +5564,7 @@ msgid "recalculation animation"
 msgstr "дахин тоололгын анимаци"
 
 msgid "Recent"
-msgstr "Һүүлшын"
+msgstr "Һаяын"
 
 msgid "recipient"
 msgstr "хүлеэн абагша"
@@ -6332,7 +6332,7 @@ msgid "Sign in"
 msgstr "Орохо"
 
 msgid "Sign In"
-msgstr "орохо"
+msgstr "Орохо"
 
 msgid "Sign out"
 msgstr "Гараха"
@@ -6629,7 +6629,7 @@ msgid "standby"
 msgstr "хүлеэжэ байһан"
 
 msgid "Start"
-msgstr "Эхилэлгэ"
+msgstr "Эхилхэ"
 
 msgid "start date"
 msgstr "эхилхэ он һара үдэр"
@@ -7166,7 +7166,7 @@ msgid "touch training"
 msgstr "хүрэлгэ тааруулгада һургалга"
 
 msgid "Touchpad"
-msgstr "Хүрэлсэхэ хабтагай"
+msgstr "Тачпад"
 
 msgid "touchpad"
 msgstr "мэдэрэгшэ панель"

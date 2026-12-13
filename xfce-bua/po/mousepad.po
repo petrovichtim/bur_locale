@@ -311,7 +311,7 @@ msgstr "_Болихо"
 
 #: mousepad/mousepad-dialogs.h:34
 msgid "_OK"
-msgstr ""
+msgstr "_ОК"
 
 #: mousepad/mousepad-dialogs.h:35 mousepad/resources/gtk/menus-common.ui:54
 msgid "_Save"
@@ -516,7 +516,7 @@ msgstr "Системэ"
 
 #: mousepad/mousepad-encoding.h:25
 msgid "History"
-msgstr ""
+msgstr "Харалгын түүхэ"
 
 #: mousepad/mousepad-file.c:1013
 msgid "Invalid byte sequence in conversion input"
@@ -612,7 +612,7 @@ msgstr "Һэлгэхэ"
 #: mousepad/mousepad-replace-dialog.c:262
 #: mousepad/resources/gtk/menus-common.ui:157
 msgid "_Find"
-msgstr "_Бэдэрхэ"
+msgstr "_Олохо"
 
 #: mousepad/mousepad-replace-dialog.c:271
 msgid "_Close"
@@ -879,10 +879,8 @@ msgid "Save all document in this window"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:79
-#, fuzzy
-#| msgid "Print"
 msgid "_Print..."
-msgstr "Хэблэхэ"
+msgstr "_Хэблэхэ..."
 
 #: mousepad/resources/gtk/menus.ui:80
 msgid "Print the current document"
@@ -1310,7 +1308,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:186
 msgid "_Fullscreen"
-msgstr ""
+msgstr "_Бүтэн дэлгэс"
 
 #: mousepad/resources/gtk/menus-common.ui:235
 msgid "Paste _Special"
@@ -1429,7 +1427,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:315
 msgid "_Move"
-msgstr ""
+msgstr "_Нүүлгэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:316
 msgid "Move content in different ways"
@@ -1552,7 +1550,7 @@ msgstr ""
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:164
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:168
 msgid "Small Toolbar"

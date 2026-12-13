@@ -184,7 +184,7 @@ msgstr ""
 #, kde-format
 msgctxt "A mouse button"
 msgid "Back"
-msgstr "Урдандаа"
+msgstr "Һөөргөө"
 
 #: debug_console.cpp:106
 #, kde-format
@@ -577,7 +577,7 @@ msgstr "Агшаалга шэнэлхэ"
 #, kde-format
 msgctxt "Current scale in pinch gesture"
 msgid "Scale"
-msgstr "Масштаблаха"
+msgstr "Масштаб"
 
 #: debug_console.cpp:383
 #, kde-format
@@ -1179,7 +1179,7 @@ msgstr ""
 #: debug_console.ui:135
 #, kde-format
 msgid "Version:"
-msgstr "Верси:"
+msgstr "Хубилбари:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: debug_console.ui:142
@@ -3021,7 +3021,7 @@ msgstr "Хааха Сонхо"
 #: plugins/wobblywindows/wobblywindows_config.ui:20
 #, kde-format
 msgid "Advanced"
-msgstr ""
+msgstr "Нэмэри"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: plugins/wobblywindows/wobblywindows_config.ui:26
@@ -3508,7 +3508,7 @@ msgstr ""
 #: rulesettings.kcfg:296
 #, kde-format
 msgid "Fullscreen"
-msgstr "Экранаар дүүрэн"
+msgstr "Бүтэн дэлгэс"
 
 #. i18n: ectx: label, entry (fullscreenrule), group ($(ruleDescriptionOrNumber))
 #: rulesettings.kcfg:300
@@ -3817,7 +3817,7 @@ msgstr ""
 #: useractions.cpp:220
 #, kde-format
 msgid "&Move"
-msgstr "&Шэлжүүлхэ"
+msgstr "&Нүүлгэхэ"
 
 #: useractions.cpp:225
 #, kde-format
@@ -3832,7 +3832,7 @@ msgstr ""
 #: useractions.cpp:236
 #, kde-format
 msgid "&Fullscreen"
-msgstr "&Дээрэ бүгэдэ экран"
+msgstr "&Бүтэн дэлгэс"
 
 #: useractions.cpp:242
 #, kde-format
@@ -3862,7 +3862,7 @@ msgstr ""
 #: useractions.cpp:273
 #, kde-format
 msgid "Ma&ximize"
-msgstr "&Сонхые томо болгохо"
+msgstr "&Томо болгохо"
 
 #: useractions.cpp:279
 #, kde-format

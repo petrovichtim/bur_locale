@@ -857,7 +857,7 @@ msgstr "Клавишануудые тохёолдуулга"
 #: KeyBindingEditor.cpp:63
 #, kde-format
 msgid "Output"
-msgstr "Тобшолол"
+msgstr "Гаргалта"
 
 #: KeyBindingEditor.cpp:220 KeyBindingEditor.cpp:221
 #, kde-format
@@ -910,7 +910,7 @@ msgstr "Оруулалта:"
 #: KeyBindingEditor.ui:128
 #, kde-format
 msgid "Output:"
-msgstr "Тобшолол:"
+msgstr "Гаргалта:"
 
 #: main.cpp:173
 #, kde-format
@@ -1275,7 +1275,7 @@ msgstr "Хааха Сонхо"
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Bookmarks"
-msgstr "&Тэмдэгнүүд"
+msgstr "&Тэмдэглэлгэ"
 
 #: MainWindow.cpp:491
 #, kde-format
@@ -4803,7 +4803,7 @@ msgstr "Хулгана"
 #, kde-format
 msgctxt "@title:tab Complex options"
 msgid "Advanced"
-msgstr ""
+msgstr "Нэмэри"
 
 #: widgets/EditProfileDialog.cpp:297
 #, kde-kuit-format
@@ -5845,7 +5845,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Find..."
-msgstr "Бэдэрхэ..."
+msgstr "Олохо..."
 
 #: widgets/IncrementalSearchBar.cpp:53
 #, kde-format

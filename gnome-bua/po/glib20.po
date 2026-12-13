@@ -61,7 +61,7 @@ msgid "DIRECTORY"
 msgstr "Каталог"
 
 msgid "Eject"
-msgstr "Гаргаха"
+msgstr "Һалгаха"
 
 msgid "Emit a signal."
 msgstr "Эльгээхэ сигнал"

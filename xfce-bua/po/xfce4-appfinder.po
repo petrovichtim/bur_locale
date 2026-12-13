@@ -20,7 +20,7 @@ msgid "Search"
 msgstr "Бэдэрхэ"
 
 msgid "Find"
-msgstr "Бэдэрхэ"
+msgstr "Олохо"
 
 msgid "Applications"
 msgstr "Программууд"

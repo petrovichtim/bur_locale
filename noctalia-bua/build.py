@@ -31,6 +31,14 @@ def fix(s):
     s = re.sub(r'(?<=[А-Яа-яЁёҮүӨөҺһ])h|h(?=[А-Яа-яЁёҮүӨөҺһ])', 'һ', s)
     return s
 TR = {k: fix(v) for k, v in TR.items()}
+# The English source string is shared by more than one sense. These keys
+# do not follow the string-level glossary entry.
+def key_term(kp, src):
+    if src == "Clear" and kp.startswith("weather."):
+        return "Сэлмэг"  # weather; UI action Clear stays Сэбэрлэхэ
+    if kp == "ui.controls.key-names.home":
+        return "Гэр"  # Home key; a Home page stays the page wording
+    return None
 PH = re.compile(r'\{[^{}]*\}|%\d|\n|\$\([^)]*\)')
 def ph(s): return collections.Counter(PH.findall(s))
 def build(fallback):
@@ -39,6 +47,7 @@ def build(fallback):
         for k, v in node.items():
             kp = f"{p}.{k}" if p else k
             if isinstance(v, dict): o[k] = rec(v, kp)
+            elif (term := key_term(kp, v)) is not None: o[k] = term
             elif v in TR: o[k] = TR[v]
             elif fallback: o[k] = R.get(kp, v)
         return {k: v for k, v in o.items() if v != {}}

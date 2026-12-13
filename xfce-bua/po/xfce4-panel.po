@@ -33,7 +33,7 @@ msgstr ""
 
 #: panel-preferences.desktop.in:15 panel/panel-window.c:3922
 msgid "Panel"
-msgstr "Хабтагай"
+msgstr "Самбар"
 
 #: panel-preferences.desktop.in:16
 msgid "Customize the panel"
@@ -130,7 +130,7 @@ msgstr "_Хааха"
 #: libxfce4panel/xfce-panel-plugin.c:1354 panel/panel-item-dialog.c:201
 #: panel/panel-window.c:3988
 msgid "_Help"
-msgstr ""
+msgstr "_Туһаламжа"
 
 #: common/resources/panel-preferences-dialog.glade:213
 msgid "Profiles:"
@@ -205,7 +205,7 @@ msgstr ""
 
 #: common/resources/panel-preferences-dialog.glade:526
 msgid "O_utput:"
-msgstr ""
+msgstr "_Гаргалта:"
 
 #. I18N: name of the section (frame) in the panel preferences where the user
 #. can define the length and size of the panel
@@ -266,7 +266,7 @@ msgstr ""
 
 #: common/resources/panel-preferences-dialog.glade:875
 msgid "_File:"
-msgstr ""
+msgstr "_Файл:"
 
 #: common/resources/panel-preferences-dialog.glade:888
 msgid "Select A Background Image"
@@ -687,7 +687,7 @@ msgstr ""
 
 #: common/resources/directorymenu-dialog.glade:257
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 #: common/resources/directorymenu-dialog.glade:288
 msgid "Sort _by:"
@@ -796,7 +796,7 @@ msgstr ""
 
 #: common/resources/launcher-dialog.glade:418
 msgid "Advanced"
-msgstr ""
+msgstr "Нэмэри"
 
 #: common/resources/pager-dialog.glade:15
 msgid "Buttons"
@@ -1149,7 +1149,7 @@ msgstr "_Тухай"
 #. move item
 #: libxfce4panel/xfce-panel-plugin.c:1268
 msgid "_Move"
-msgstr ""
+msgstr "_Нүүлгэхэ"
 
 #. remove
 #: libxfce4panel/xfce-panel-plugin.c:1284 panel/panel-application.c:358
@@ -1160,7 +1160,7 @@ msgstr "_Абаха"
 
 #: libxfce4panel/xfce-panel-plugin.c:1302
 msgid "Pane_l"
-msgstr "_Хабтагай"
+msgstr "_Самбар"
 
 #. add new items
 #: libxfce4panel/xfce-panel-plugin.c:1310 panel/panel-window.c:3934
@@ -1706,7 +1706,7 @@ msgstr ""
 #: plugins/applicationsmenu/applicationsmenu.c:587
 #: plugins/directorymenu/directorymenu.c:488
 msgid "_OK"
-msgstr ""
+msgstr "_ОК"
 
 #. show an error dialog
 #: plugins/applicationsmenu/applicationsmenu.c:624 plugins/clock/clock.c:1082
