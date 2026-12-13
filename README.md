@@ -27,7 +27,7 @@
 |---|---|---|
 | glibc | ✅ принят, milestone 2.45 | [баг 35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122), [коммит 8c860cb](https://sourceware.org/git/gitweb.cgi?p=glibc.git;h=8c860cb2ac88aa9328d4c4969c5846d0c0a04510) |
 | Xfce | 🟡 доступ в Transifex | [команда bua](https://app.transifex.com/xfce/teams/16840/bua/) |
-| KDE Plasma | 🟡 2 052 строки, заявка не отправлена | [шаблоны](https://invent.kde.org/localization/l10n-templates) |
+| KDE Plasma | 🟡 2 869 строк на upstream-шаблонах, заявка не отправлена | [шаблоны](https://invent.kde.org/localization/l10n-templates) |
 | Qt | 🟡 P2 Important, нужны детали | [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) |
 | LXQt | 🟡 8 PR открыты | [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356) |
 | xkeyboard-config | 🟡 CI пройден, на ревью | [MR !940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) |
@@ -183,9 +183,9 @@ sudo ./install.sh
 
 ### KDE Plasma
 
-Настоящие upstream-шаблоны, 2 052 строки: `kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt`, `kio._desktop_`, `kio._json_`, `kioclient`, `kde6_xml_mimetypes`.
+Библиотеки KF6, 2 052 строки: `kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt`, `kio._desktop_`, `kio._json_`, `kde6_xml_mimetypes`.
 
-Видимый интерфейс пока на своих шаблонах. Для него нужны `.pot` с [l10n-templates](https://invent.kde.org/localization/l10n-templates): `dolphin`, `konsole`, `kwin`, `systemsettings`, `powerdevil`, `kscreenlocker`, `plasma_shell_org.kde.plasma.desktop`, `plasma_applet_org.kde.plasma.kicker`.
+Видимый интерфейс Plasma 6 тоже на шаблонах [l10n-templates](https://invent.kde.org/localization/l10n-templates) (`trunk6`): Dolphin, Konsole, KWin, System Settings, PowerDevil, блокировка экрана, оболочка рабочего стола, меню приложений и `kioclient`. Файлы `.pot` лежат в `kde-bua/pot/`. Из 3 124 строк переведено 817; неточные совпадения помечены `fuzzy` и в `.mo` не попадают.
 
 Мастер-словарь: `kde-bua-master.po`.
 
@@ -194,6 +194,8 @@ sudo ./install.sh
 
 ### XFCE (11 компонентов)
 `xfce4-panel`, `xfwm4`, `thunar`, `xfce4-settings`, `xfce4-terminal`, `xfce4-session`, `xfce4-appfinder`, `xfce4-power-manager`, `mousepad`, `xfdesktop` + мастер-словарь.
+
+Семь основных компонентов (`thunar`, `xfce4-panel`, `xfce4-settings`, `xfwm4`, `xfdesktop`, `xfce4-session`, `mousepad`) выровнены по upstream-каталогам, `.pot` лежат в `xfce-bua/pot/`. В репозиториях Xfce нет готовых `.pot`: каждый `msgid` взят из `po/en_GB.po` ветки master. Из 3 369 строк переведено 266.
 
 ### Cinnamon (9 компонентов)
 `cinnamon`, `nemo`, `cinnamon-control-center`, `cinnamon-settings-daemon`, `cinnamon-session`, `cinnamon-screensaver`, `muffin`, `xed` + мастер-словарь. Используется в Linux Mint.
@@ -312,8 +314,8 @@ export LANGUAGE=bua:ru:en
 
 На 13 декабря 2026. Заявки в glibc, Qt, xkeyboard-config и Android уже поданы. Ближайшая цель — рабочий бурятский рабочий стол.
 
-- [ ] **KDE Plasma.** Взять настоящие `.pot` с [l10n-templates](https://invent.kde.org/localization/l10n-templates) для Dolphin, Konsole, KWin и остальных видимых модулей и слить их с переводами (`msgmerge`). Отправить заявку команды в kde-i18n-doc — черновик в [`docs/upstream-contacts.md`](docs/upstream-contacts.md). Пока открыт [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057), язык задаётся через `~/.config/plasma-localerc`.
-- [ ] **Xfce.** Доступ в Transifex есть ([команда bua](https://app.transifex.com/xfce/teams/16840/bua/)). Запросить `bua` в 2–3 проектах из 21 (`thunar`, `xfce4-panel`, `xfce4-settings`) и перевести их upstream-шаблоны. Чистый gettext, Qt не нужен.
+- [ ] **KDE Plasma.** Шаблоны Dolphin, Konsole, KWin и остальных видимых модулей уже слиты с переводами (`kde-bua/pot/`, `msgmerge`). Осталось отправить заявку команды в kde-i18n-doc — черновик в [`docs/upstream-contacts.md`](docs/upstream-contacts.md). Пока открыт [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057), язык задаётся через `~/.config/plasma-localerc`.
+- [ ] **Xfce.** Доступ в Transifex есть ([команда bua](https://app.transifex.com/xfce/teams/16840/bua/)). Каталоги `thunar`, `xfce4-panel`, `xfce4-settings`, `xfwm4`, `xfdesktop`, `xfce4-session` и `mousepad` собраны из upstream (`xfce-bua/po/`). Осталось запросить язык `bua` в этих проектах и залить файлы. Чистый gettext, Qt не нужен.
 - [ ] **Qt.** Ответить в [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) на просьбу уточнить детали (приоритет P2).
 - [ ] **Остальной upstream.** Ревью раскладки [!940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) (CI пройден), 8 открытых PR LXQt, заявка GNOME [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) (лимит форков на новом аккаунте), ответ по аккаунту CLDR Survey Tool. Android [594492429](https://issuetracker.google.com/issues/594492429) в статусе Assigned (P3/S3).
 

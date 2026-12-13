@@ -13,6 +13,7 @@
 kde-bua/
 ├── locale/
 │   └── bua_RU                 ← определение системного locale
+├── pot/                       ← upstream .pot Plasma 6 (trunk6)
 ├── po/
 │   ├── kde-bua-master.po      ← мастер-файл
 │   ├── kio6.po                ← upstream: файловые операции
@@ -23,7 +24,7 @@ kde-bua/
 │   ├── kio._json_.po
 │   ├── kioclient.po
 │   ├── kde6_xml_mimetypes.po
-│   ├── dolphin.po             ← свой шаблон, нужен upstream .pot
+│   ├── dolphin.po             ← upstream-шаблон Plasma 6
 │   ├── konsole.po
 │   ├── kwin.po
 │   ├── systemsettings.po
@@ -174,13 +175,12 @@ sudo locale-gen
 
 ## Что НЕ покрыто (нужны дополнительные данные)
 
-- Множественные формы (`Plural-Forms`) — сейчас используется упрощённая формула `n != 1`
-- Контекстные строки KDE (`msgctxt`) — без точного `.pot` шаблона из исходников KDE некоторые строки не сматчатся
-- Help-тексты длиннее одной строки
+- Большая часть строк видимых приложений ещё без перевода. Неточные совпадения помечены `fuzzy` и в `.mo` не компилируются.
+- В KDE много отдельных каталогов (настройки KWin, апплеты панели и т.д.) сверх девяти видимых модулей в `kde-bua/pot/`.
 
-Для полного покрытия нужно скачать актуальные `.pot` шаблоны KDE с
-https://websvn.kde.org/trunk/l10n-kf6/templates/ и пропустить их через
-`msgmerge` с нашим `kde-bua-master.po`.
+Видимые модули уже слиты с шаблонами `trunk6` из
+https://invent.kde.org/localization/l10n-templates (`kde-bua/pot/`).
+Заголовок этих файлов: `Plural-Forms: nplurals=2; plural=(n != 1);`.
 
 ---
 

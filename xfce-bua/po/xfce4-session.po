@@ -5,43 +5,849 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce4-session\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 05:12\n"
-"PO-Revision-Date: 2026-05-18 05:12\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-30 12:57+0100\n"
+"PO-Revision-Date: 2026-12-13 04:46+0000\n"
 "Last-Translator: Vladimir Timofeev <burdic.lite@gmail.com>\n"
 "Language-Team: Buriat <burdic.lite@gmail.com>\n"
 "Language: bua\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Log Out"
-msgstr "Гараха"
+#: xfce.desktop.in:4
+msgid "Xfce Session"
+msgstr ""
 
-msgid "Shutdown"
-msgstr "Унтараалга"
+#: xfce.desktop.in:5
+msgid "Use this session to run Xfce as your desktop environment"
+msgstr ""
 
-msgid "Restart"
+#: xfce.desktop.in:10
+msgid "xfce;session;desktop;environment;window manager;gui;"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-dbus.c:746
+msgid "(unknown)"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-dbus.c:749
+#, c-format
+msgid "Application '%s' cancelled logout"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-wl-xdg.c:230
+msgid ""
+"Your compositor does not support the xdg-session-management-v1 protocol; "
+"attempting to fall back to the DBus interface"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-wl-xdg.c:285
+msgid "Compositor failed to respond to registration attempt in time"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-wl-xdg.c:308
+msgid "Another application took over the session during registration"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-wl-xdg.c:318
+msgid "Compositor did not respond with a client ID"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-xsmp.c:773
+#, c-format
+msgid "Failed to connect to the session manager: %s"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client-xsmp.c:781
+msgid "Session manager did not return a valid client id"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client.c:1066
+msgid "Session management client ID"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client.c:1066
+msgid "ID"
+msgstr "ИД"
+
+#: libxfce4session-client/xfce-session-client.c:1067
+msgid "Disable session management"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client.c:1083
+msgid "Session management options"
+msgstr ""
+
+#: libxfce4session-client/xfce-session-client.c:1083
+msgid "Show session management options"
+msgstr ""
+
+#: libxfsm/xfsm-util.c:377
+msgid "Session"
+msgstr ""
+
+#: libxfsm/xfsm-util.c:388
+msgid "Last accessed"
+msgstr ""
+
+#: settings/main.c:102
+msgid "Settings manager socket"
+msgstr ""
+
+#: settings/main.c:102
+msgid "SOCKET ID"
+msgstr ""
+
+#: settings/main.c:103
+msgid "Version information"
+msgstr ""
+
+#: settings/main.c:115 xfce4-session/main.c:373
+#, c-format
+msgid "Type '%s --help' for usage."
+msgstr ""
+
+#: settings/main.c:129 xfce4-session/main.c:383 xfce4-session-logout/main.c:121
+msgid "The Xfce development team. All rights reserved."
+msgstr ""
+
+#: settings/main.c:130 xfce4-session/main.c:384 xfce4-session-logout/main.c:124
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr ""
+
+#: settings/main.c:138
+msgid "Unable to contact settings server"
+msgstr ""
+
+#: settings/main.c:156
+msgid "Unable to create user interface from embedded definition data"
+msgstr ""
+
+#: settings/main.c:170
+msgid "App_lication Autostart"
+msgstr ""
+
+#: settings/main.c:176
+msgid "Currently active session:"
+msgstr ""
+
+#: settings/session-editor.c:56
+msgid "If running"
+msgstr ""
+
+#: settings/session-editor.c:57
+msgid "Always"
+msgstr "Ходо"
+
+#: settings/session-editor.c:58
+msgid "Immediately"
+msgstr ""
+
+#: settings/session-editor.c:59
+msgid "Never"
+msgstr "Хэзээшье"
+
+#: settings/session-editor.c:133
+msgid "Session Save Error"
+msgstr ""
+
+#: settings/session-editor.c:133
+msgid "Unable to save the session"
+msgstr ""
+
+#: settings/session-editor.c:135 settings/session-editor.c:318
+#: xfce4-session/xfsm-manager.c:1360 settings/xfce4-session-settings.ui:95
+msgid "_Close"
+msgstr ""
+
+#: settings/session-editor.c:191
+msgid ""
+"The saved states of your applications will not be restored during your next "
+"login."
+msgstr ""
+
+#: settings/session-editor.c:196
+msgid "Clear sessions"
+msgstr ""
+
+#: settings/session-editor.c:197
+msgid "Are you sure you want to empty the session cache?"
+msgstr ""
+
+#: settings/session-editor.c:198 settings/session-editor.c:290
+#: settings/xfae-dialog.c:70 xfce4-session/xfsm-manager.c:731
+#: xfce4-session/xfsm-logout-dialog.c:218
+#, fuzzy
+#| msgid "Cancel"
+msgid "_Cancel"
+msgstr "Болилго"
+
+#: settings/session-editor.c:198
+msgid "_Proceed"
+msgstr ""
+
+#: settings/session-editor.c:242
+#, c-format
+msgid "You might need to delete some files manually in \"%s\"."
+msgstr ""
+
+#: settings/session-editor.c:245
+msgid "All Xfce cache files could not be cleared"
+msgstr ""
+
+#: settings/session-editor.c:286
+#, c-format
+msgid "Are you sure you want to terminate \"%s\"?"
+msgstr ""
+
+#: settings/session-editor.c:287
+msgid ""
+"The application will lose any unsaved state and will not be restarted in your "
+"next session."
+msgstr ""
+
+#: settings/session-editor.c:289 settings/session-editor.c:316
+msgid "Terminate Program"
+msgstr ""
+
+#: settings/session-editor.c:291 settings/xfce4-session-settings.ui:445
+msgid "_Quit Program"
+msgstr ""
+
+#: settings/session-editor.c:316
+msgid "Unable to terminate program."
+msgstr ""
+
+#: settings/session-editor.c:556
+msgid "(Unknown program)"
+msgstr ""
+
+#: settings/session-editor.c:814
+msgid "Priority"
+msgstr ""
+
+#: settings/session-editor.c:824
+msgid "PID"
+msgstr ""
+
+#: settings/session-editor.c:831 settings/xfae-window.c:195
+msgid "Program"
+msgstr "Программа"
+
+#: settings/session-editor.c:857
+#, fuzzy
+#| msgid "Restart"
+msgid "Restart Style"
 msgstr "Дахин асаалга"
 
-msgid "Suspend"
-msgstr "Зогсоолго"
+#: settings/xfae-dialog.c:70 xfce4-session/xfsm-manager.c:732
+#, fuzzy
+#| msgid "OK"
+msgid "_OK"
+msgstr "ОК"
 
-msgid "Hibernate"
-msgstr "Унтахые"
+#: settings/xfae-dialog.c:73 settings/xfae-window.c:249
+msgid "Add application"
+msgstr ""
 
+#: settings/xfae-dialog.c:87
+msgid "Name:"
+msgstr "Нэрэ:"
+
+#: settings/xfae-dialog.c:102
+msgid "Description:"
+msgstr "Найруулан бэшэлгэ:"
+
+#: settings/xfae-dialog.c:116 settings/xfae-model.c:698
+msgid "Command:"
+msgstr "Команда:"
+
+#: settings/xfae-dialog.c:129
+msgid "Trigger:"
+msgstr ""
+
+#: settings/xfae-dialog.c:200
+msgid "Select a command"
+msgstr ""
+
+#: settings/xfae-dialog.c:201
 msgid "Cancel"
 msgstr "Болилго"
 
+#: settings/xfae-dialog.c:202
 msgid "OK"
 msgstr "ОК"
 
-msgid "Lock"
-msgstr "Хаалга"
+#: settings/xfae-dialog.c:249 settings/xfae-window.c:271
+msgid "Edit application"
+msgstr ""
 
-msgid "Lock Screen"
-msgstr "Дэлгэсэ хаалга"
+#: settings/xfae-model.c:138
+msgid "on login"
+msgstr ""
 
-msgid "Switch User"
+#: settings/xfae-model.c:139
+msgid "on logout"
+msgstr ""
+
+#: settings/xfae-model.c:140
+#, fuzzy
+#| msgid "Shutdown"
+msgid "on shutdown"
+msgstr "Унтараалга"
+
+#: settings/xfae-model.c:141
+#, fuzzy
+#| msgid "Restart"
+msgid "on restart"
+msgstr "Дахин асаалга"
+
+#: settings/xfae-model.c:142
+#, fuzzy
+#| msgid "Suspend"
+msgid "on suspend"
+msgstr "Зогсоолго"
+
+#: settings/xfae-model.c:143
+#, fuzzy
+#| msgid "Hibernate"
+msgid "on hibernate"
+msgstr "Унтахые"
+
+#: settings/xfae-model.c:144
+msgid "on hybrid sleep"
+msgstr ""
+
+#: settings/xfae-model.c:145
+#, fuzzy
+#| msgid "Switch User"
+msgid "on switch user"
 msgstr "Хэрэглэгшэ һэлгэхэ"
+
+#: settings/xfae-model.c:480 settings/xfae-model.c:1190
+#: settings/xfae-model.c:1247
+#, c-format
+msgid "Failed to open %s for writing"
+msgstr ""
+
+#: settings/xfae-model.c:829
+#, c-format
+msgid "Failed to unlink %s: %s"
+msgstr ""
+
+#: settings/xfae-model.c:990
+#, c-format
+msgid "Failed to create file %s"
+msgstr ""
+
+#: settings/xfae-model.c:1014
+#, c-format
+msgid "Failed to write file %s"
+msgstr ""
+
+#: settings/xfae-model.c:1074
+#, c-format
+msgid "Failed to open %s for reading"
+msgstr ""
+
+#: settings/xfae-window.c:105
+msgid "Failed to set run hook"
+msgstr ""
+
+#: settings/xfae-window.c:220
+msgid "Trigger"
+msgstr ""
+
+#: settings/xfae-window.c:246 settings/xfae-window.c:335
+msgid "Add"
+msgstr "Нэмэхэ"
+
+#: settings/xfae-window.c:255 settings/xfae-window.c:341
+msgid "Remove"
+msgstr "Арилгаха"
+
+#: settings/xfae-window.c:258
+msgid "Remove application"
+msgstr ""
+
+#: settings/xfae-window.c:268
+msgid "Edit"
+msgstr "Заһалга"
+
+#: settings/xfae-window.c:394
+#, c-format
+msgid "Failed adding \"%s\""
+msgstr ""
+
+#: settings/xfae-window.c:424 settings/xfae-window.c:432
+msgid "Failed to remove item"
+msgstr ""
+
+#: settings/xfae-window.c:461
+msgid "Failed to edit item"
+msgstr ""
+
+#: settings/xfae-window.c:481
+#, c-format
+msgid "Failed to edit item \"%s\""
+msgstr ""
+
+#: settings/xfae-window.c:509
+msgid "Failed to toggle item"
+msgstr ""
+
+#: xfce4-session/main.c:77
+msgid "Disable binding to TCP ports"
+msgstr ""
+
+#: xfce4-session/main.c:78 xfce4-session-logout/main.c:80
+msgid "Print version information and exit"
+msgstr ""
+
+#: xfce4-session/xfsm-chooser.c:144
+msgid "Session Manager"
+msgstr ""
+
+#: xfce4-session/xfsm-chooser.c:175
+msgid ""
+"Choose the session you want to restore. You can simply double-click the "
+"session name to restore it."
+msgstr ""
+
+#: xfce4-session/xfsm-chooser.c:191
+msgid "Create a new session."
+msgstr ""
+
+#: xfce4-session/xfsm-chooser.c:198
+msgid "Delete a saved session."
+msgstr ""
+
+#. "Logout" button
+#: xfce4-session/xfsm-chooser.c:209
+#: xfce4-session-logout/xfce4-session-logout.desktop.in:12
+msgid "Log Out"
+msgstr "Гараха"
+
+#: xfce4-session/xfsm-chooser.c:211
+msgid "Cancel the login attempt and return to the login screen."
+msgstr ""
+
+#. "Start" button
+#: xfce4-session/xfsm-chooser.c:218
+msgid "Start"
+msgstr "Эхилэлгэ"
+
+#: xfce4-session/xfsm-chooser.c:219
+msgid "Start an existing session."
+msgstr ""
+
+#: xfce4-session/xfsm-dns.c:73
+msgid "(Unknown)"
+msgstr ""
+
+#: xfce4-session/xfsm-dns.c:146
+#, c-format
+msgid ""
+"Could not look up internet address for %s.\n"
+"This will prevent Xfce from operating correctly.\n"
+"It may be possible to correct the problem by adding\n"
+"%s to the file /etc/hosts on your system."
+msgstr ""
+
+#: xfce4-session/xfsm-dns.c:152
+msgid "Continue anyway"
+msgstr ""
+
+#: xfce4-session/xfsm-dns.c:153
+msgid "Try again"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:593
+#, c-format
+msgid ""
+"Unable to determine failsafe session name.  Possible causes: xfconfd isn't "
+"running (D-Bus setup problem); environment variable $XDG_CONFIG_DIRS is set "
+"incorrectly (must include \"%s\"), or xfce4-session is installed incorrectly."
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:618
+#, c-format
+msgid "The specified failsafe session (\"%s\") is not marked as a failsafe session."
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:660
+msgid "The list of applications in the failsafe session is empty."
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:744
+msgid "Name for the new session"
+msgstr ""
+
+#. FIXME: migrate this into the splash screen somehow so the
+#. * window doesn't look ugly (right now no WM is running, so it
+#. * won't have window decorations).
+#: xfce4-session/xfsm-manager.c:820
+msgid "Session Manager Error"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:821
+msgid "Unable to load a failsafe session"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:823
+msgid "_Quit"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:1350
+#, fuzzy
+#| msgid "Shutdown"
+msgid "Shutdown Failed"
+msgstr "Унтараалга"
+
+#: xfce4-session/xfsm-manager.c:1353
+msgid "Failed to suspend session"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:1355
+msgid "Failed to hibernate session"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:1357
+msgid "Failed to hybrid sleep session"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:1358
+msgid "Failed to switch user"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:1700
+msgid "Can only terminate clients when in the idle state"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:2450
+msgid "Session manager must be in idle state when requesting a checkpoint"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:2523 xfce4-session/xfsm-manager.c:2543
+msgid "Session manager must be in idle state when requesting a shutdown"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:2580
+msgid "Session manager must be in idle state when requesting a restart"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:2616 xfce4-session/xfsm-manager.c:2655
+#: xfce4-session/xfsm-manager.c:2693
+msgid "Session manager must be in idle state when requesting a sleep"
+msgstr ""
+
+#: xfce4-session/xfsm-manager.c:2820
+msgid "Session manager must be in idle state when requesting a user switch"
+msgstr ""
+
+#: xfce4-session/xfsm-logout-dialog.c:190
+#, fuzzy, c-format
+#| msgid "Log Out"
+msgid "Log out %s"
+msgstr "Гараха"
+
+#: xfce4-session/xfsm-logout-dialog.c:236
+#, fuzzy
+#| msgid "Log Out"
+msgid "_Log Out"
+msgstr "Гараха"
+
+#: xfce4-session/xfsm-logout-dialog.c:259
+msgid "_Restart and update"
+msgstr ""
+
+#: xfce4-session/xfsm-logout-dialog.c:259
+#, fuzzy
+#| msgid "Restart"
+msgid "_Restart"
+msgstr "Дахин асаалга"
+
+#: xfce4-session/xfsm-logout-dialog.c:275
+msgid "Update and Shut _Down"
+msgstr ""
+
+#: xfce4-session/xfsm-logout-dialog.c:275
+#, fuzzy
+#| msgid "Shutdown"
+msgid "Shut _Down"
+msgstr "Унтараалга"
+
+#: xfce4-session/xfsm-logout-dialog.c:299
+#, fuzzy
+#| msgid "Suspend"
+msgid "Sus_pend"
+msgstr "Зогсоолго"
+
+#: xfce4-session/xfsm-logout-dialog.c:321
+#, fuzzy
+#| msgid "Hibernate"
+msgid "_Hibernate"
+msgstr "Унтахые"
+
+#: xfce4-session/xfsm-logout-dialog.c:343
+msgid "H_ybrid Sleep"
+msgstr ""
+
+#: xfce4-session/xfsm-logout-dialog.c:369
+#, fuzzy
+#| msgid "Switch User"
+msgid "Switch _User"
+msgstr "Хэрэглэгшэ һэлгэхэ"
+
+#: xfce4-session/xfsm-logout-dialog.c:412
+msgid "An error occurred"
+msgstr ""
+
+#: xfce4-session/xfsm-shutdown.c:162
+msgid "Shutdown is blocked by the kiosk settings"
+msgstr ""
+
+#: xfce4-session/xfsm-shutdown.c:458
+#, c-format
+msgid "Unknown shutdown method %d"
+msgstr ""
+
+#: xfce4-session-logout/main.c:56
+msgid "Log out without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:59
+msgid "Halt without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:62
+msgid "Reboot without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:65
+msgid "Suspend without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:68
+msgid "Hibernate without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:71
+msgid "Hybrid Sleep without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:74
+msgid "Switch user without displaying the logout dialog"
+msgstr ""
+
+#: xfce4-session-logout/main.c:77
+msgid "Log out quickly; don't save the session"
+msgstr ""
+
+#: xfce4-session-logout/main.c:97
+msgid "Unknown error"
+msgstr ""
+
+#: xfce4-session-logout/main.c:122
+msgid "Written by Benedikt Meurer <benny@xfce.org>"
+msgstr ""
+
+#: xfce4-session-logout/main.c:123
+msgid "and Brian Tarricone <kelnos@xfce.org>."
+msgstr ""
+
+#: xfce4-session-logout/main.c:143 xfce4-session-logout/main.c:218
+msgid "Received error while trying to log out"
+msgstr ""
+
+#: xfce4-session-logout/xfce4-session-logout.desktop.in:10
+msgid "logout;exit;quit;shutdown;"
+msgstr ""
+
+#: xfce4-session-logout/xfce4-session-logout.desktop.in:13
+msgid "Log out of the Xfce Desktop"
+msgstr ""
+
+#. SECURITY:
+#. - A normal active user on the local machine does not need permission
+#. to suspend or hibernate their system.
+#: xfce4-session/org.xfce.session.policy.in.in:23
+msgid "Shutdown, restart, suspend, or hibernate the system"
+msgstr ""
+
+#: xfce4-session/org.xfce.session.policy.in.in:24
+msgid ""
+"Authentication is required to shutdown, restart, suspend, or hibernate the "
+"system."
+msgstr ""
+
+#: settings/xfce4-session-settings.desktop.in:3
+#: settings/xfce4-session-settings.ui:61
+msgid "Session and Startup"
+msgstr ""
+
+#: settings/xfce4-session-settings.desktop.in:4
+msgid "Customize desktop startup"
+msgstr ""
+
+#: settings/xfce4-session-settings.desktop.in:11
+msgid ""
+"session;settings;preferences;manager;startup;login;logout;shutdown;lock "
+"screen;application;autostart;launch;services;daemon;agent;"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:51
+msgid ""
+"These applications are a part of the currently-running session,\n"
+"and can be saved now or when you log out.\n"
+"Changes below will only take effect when the session is saved."
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:79
+msgid "_Help"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:144
+msgid "_Display chooser on login"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:149
+msgid "Display the session chooser every time Xfce starts"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:161
+msgid "<b>Session Chooser</b>"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:192
+msgid "Automatically save session on logo_ut"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:197
+msgid "Always save the session when logging out"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:210
+msgid "Pro_mpt on logout"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:215
+msgid "Prompt for confirmation when logging out"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:235
+msgid "<b>Logout Settings</b>"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:266
+msgid "Lock screen be_fore sleep"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:289
+#, fuzzy
+#| msgid "Shutdown"
+msgid "<b>Shutdown</b>"
+msgstr "Унтараалга"
+
+#: settings/xfce4-session-settings.ui:306
+msgid "_General"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:330
+msgid "Save Sess_ion"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:384
+msgid "Currently active session: <b>Default</b>"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:485
+msgid "Current Sessio_n"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:536
+msgid "_Remove"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:540
+msgid "Delete the selected session"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:564
+msgid "Clear Save_d Sessions"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:614
+msgid "Saved _Sessions"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:649
+msgid "Launch GN_OME services on startup"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:654
+msgid "Start GNOME services, such as gnome-keyring"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:667
+msgid "Launch _KDE services on startup"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:672
+msgid "Start KDE services, such as kdeinit"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:691
+msgid "<b>Compatibility</b>"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:716
+msgid "Manage _remote applications"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:721
+msgid ""
+"Manage remote applications over the network (this may be a security risk)"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:733
+msgid "<b>Security</b>"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:753
+msgid "Ad_vanced"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:784
+msgid "Saving Session"
+msgstr ""
+
+#: settings/xfce4-session-settings.ui:860
+msgid ""
+"Your session is being saved.  If you do not wish to wait, you may close this "
+"window."
+msgstr ""
+
+#~ msgid "Shutdown"
+#~ msgstr "Унтараалга"
+
+#~ msgid "Restart"
+#~ msgstr "Дахин асаалга"
+
+#~ msgid "Suspend"
+#~ msgstr "Зогсоолго"
+
+#~ msgid "Hibernate"
+#~ msgstr "Унтахые"
+
+#~ msgid "Lock"
+#~ msgstr "Хаалга"
+
+#~ msgid "Lock Screen"
+#~ msgstr "Дэлгэсэ хаалга"
+
+#~ msgid "Switch User"
+#~ msgstr "Хэрэглэгшэ һэлгэхэ"
