@@ -13,13 +13,13 @@ burdic.lite@gmail.com.
 | Дата | Проект | Что сделано | Состояние |
 |---|---|---|---|
 | 2026-12-07 | glibc | баг [35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122) «New locale: bua_RU (Buriat, Russian Federation)», локаль во вложении 17352 | принят в milestone 2.45: коммит [8c860cb](https://sourceware.org/git/gitweb.cgi?p=glibc.git;h=8c860cb2ac88aa9328d4c4969c5846d0c0a04510). Mike FABIAN заменил `week` на `7;19971130;4` (как в `ru_RU`); локальные копии `locale/bua_RU` приведены к этому значению. Патч уходил в libc-alpha 2026-12-07: [письмо в архиве](https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html) |
-| 2026-12-07 | Qt | баг [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | подан; 2026-12-07 разобран, приоритет P2 Important. В Jira просят дополнительные детали |
+| 2026-12-07 | Qt | баг [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) «Add Buriat (bua) to QLocale::Language» | открыт; 2026-12-07 miikka.heikkinen поднял приоритет до P2: Important. Ждём ревью и реализации в upstream |
 | 2026-12-07 | CLDR | форма «Request a CLDR Survey Tool Account» отправлена координатором | ждём ответа на burdic.lite@gmail.com (на 2026-12-13 ответа нет) |
 | 2026-12-07 | GNOME | заявка [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) «New language/team request: Buriat (bua)» | подана; метку «Language teams» ставят координаторы. 2026-12-07 переведён модуль Decibels (60 из 60 строк, `upstream/gnome/decibels-bua.po`) и приложен комментарием к заявке. Merge request подать не удалось: новому аккаунту GNOME GitLab запрещены форки («Limit reached»), в комментарии попросили поднять лимит. На 2026-12-13 заявка открыта, лимит форков на месте |
-| 2026-12-07 | Xfce | письмо «New language: Buriat (bua)» в рассылку xfce-i18n@xfce.org | первое письмо отклонено (не подписчик); адрес подписан на рассылку, письмо отправлено повторно 2026-12-07 22:40. 2026-12-08 ответил Andre Miranda: язык достаточно запросить в Transifex, либо он пришлёт приглашение; в ответ отправлен логин Transifex `petrovichtim`. На 2026-12-13 доступ переводчика выдан: [команда bua](https://app.transifex.com/xfce/teams/16840/bua/). Дальше — запросить `bua` в `thunar`, `xfce4-panel` и `xfce4-settings` (2–3 проекта из 21) и переводить настоящие шаблоны. Чистый gettext, без зависимости от Qt |
+| 2026-12-07 | Xfce | письмо «New language: Buriat (bua)» в рассылку xfce-i18n@xfce.org | первое письмо отклонено (не подписчик); адрес подписан на рассылку, письмо отправлено повторно 2026-12-07 22:40. 2026-12-08 ответил Andre Miranda: язык достаточно запросить в Transifex, либо он пришлёт приглашение; в ответ отправлен логин Transifex `petrovichtim`. На 2026-12-13 доступ переводчика выдан: [команда bua](https://app.transifex.com/xfce/teams/16840/bua/). В репозитории 7 реальных шаблонов (`xfce-bua/pot/`, 266 / 3 369 строк). Дальше — запросить `bua` в `thunar`, `xfce4-panel` и `xfce4-settings` (2–3 проекта из 21) и залить переводы. Чистый gettext, без зависимости от Qt |
 | 2026-12-07 | LXQt | просьба добавить язык отправлена через форму translate.lxqt-project.org/contact/ | ответ 2026-12-07 (standreas): добавить язык в их Weblate сейчас некому (нужно обновлять сервер). Единственный путь — прямые PR в репозитории LXQt с файлами `*.ts` и `*.yaml`; Qt Linguist язык тоже пока не знает (зависит от QTBUG-153057). 2026-12-07 открыты PR «Add Buriat (bua) translation» с аккаунта GitHub `petrovichtim` (355 строк, файлы — `upstream/lxqt/`): [liblxqt#399](https://github.com/lxqt/liblxqt/pull/399), [lxqt-about#308](https://github.com/lxqt/lxqt-about/pull/308), [lxqt-notificationd#473](https://github.com/lxqt/lxqt-notificationd/pull/473), [lxqt-openssh-askpass#118](https://github.com/lxqt/lxqt-openssh-askpass/pull/118), [lxqt-policykit#177](https://github.com/lxqt/lxqt-policykit/pull/177), [lxqt-powermanagement#505](https://github.com/lxqt/lxqt-powermanagement/pull/505), [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356), [lxqt-session#661](https://github.com/lxqt/lxqt-session/pull/661). Не переведены: lxqt-panel, lxqt-config, pcmanfm-qt, qterminal. 2026-12-08 stefonarch в lxqt-runner#356 сослался на [правила LXQt об LLM](https://lxqt-project.org/wiki/Contributing-code.html#usage-of-llms); ответили там же: терминология — из глоссария Microsoft и словаря Бурдик (люди), фразы собраны из неё с машинной помощью, вычитка профессиональными переводчиками — после выхода первых переводов, исправления придут обновлениями; ждём его решения. На 2026-12-13 восемь PR всё ещё открыты и ждут [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) |
 | 2026-12-07 | xkeyboard-config | подготовлен патч `upstream/xkeyboard-config/0001-symbols-ru-add-Buriat-layout.patch`: раскладка `ru(bua)` — русская + ү, ө, һ через AltGr на клавишах у, о, х (как в якутской); проверена `xkbcli compile-keymap` | подан 2026-12-08: аккаунт `burdic.lite` на gitlab.freedesktop.org одобрен по заявке [freedesktop#4772](https://gitlab.freedesktop.org/freedesktop/freedesktop/-/issues/4772), форк `burdic.lite/xkeyboard-config`, ветка `add-buriat-layout`, запрос на слияние [!940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940). В описании честно сказано, что официального стандарта бурятской раскладки не найдено — рецензенты могут спросить подтверждение от носителей. CI запроса !940 пройден, MR на ревью (2026-12-13). В форке CI раньше не запускался (раннеры закрыты для новых аккаунтов); локально проверялись `xmllint` и `xkbcli`. Образец раскладки — клавиатура «Бурятский (Россия)» в Gboard 18.8 (проверено 2026-12-08 на Pixel 3a): русская ЙЦУКЕН, ү, ө, һ — долгим нажатием на у, о, х, то есть те же клавиши, что в патче; комментарий со ссылкой на Gboard и на алфавит из 36 букв (Microsoft Buryat Style Guide) добавлен в !940. На клавише «х» Gboard даёт латинскую `h` вместо `һ` (U+04BB) — в нашей раскладке буква кириллическая. |
-| 2026-12-13 | KDE Plasma | переведены 2 052 строки настоящих шаблонов (`kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt` и др.); видимый UI (Dolphin, Konsole, KWin и др.) пока на своих шаблонах | заявка в kde-i18n-doc не отправлена (черновик в разделе 5). Нужны `.pot` с [l10n-templates](https://invent.kde.org/localization/l10n-templates). Выбор языка в KCM Plasma 6 упирается в [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057); обход — `~/.config/plasma-localerc` |
+| 2026-12-13 | KDE Plasma | 2 052 строки библиотек KF6; 9 шаблонов Plasma 6 из l10n-templates в `kde-bua/pot/` (817 / 3 124 строк) | заявка в kde-i18n-doc не отправлена (черновик в разделе 5). Выбор языка в KCM Plasma 6 упирается в [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057); обход — `~/.config/plasma-localerc` |
 | 2026-12-08 | Android | заявка [594492429](https://issuetracker.google.com/issues/594492429) «Feature request: add Buriat (bua) to Android system languages» в Android Public Tracker > Framework; там же вопрос о программах поддержки бурятского, эвенкийского, крымскотатарского и монгольского | подана; 2026-12-08 Google взял заявку в работу: статус Assigned (P3/S3), назначен сотрудник, комментарий №3 — передано продуктовой и инженерной команде, появилась внутренняя связанная задача (blocked by 594640858). Ждём ответа команды. Гранты Google: в условиях найденных программ (Google.org AI for the Global Goals 2022, Google Academic Research Awards) организации из России исключены |
 
 ## Патч для glibc
@@ -68,7 +68,7 @@ https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html .
 | 7 | Xfce, LXQt, MATE, Budgie, Cinnamon | переводы окружений | желательно 2 |
 | 8 | Debian, Fedora, openSUSE, ALT | установщик и пакеты | 2 |
 
-Шаг 2 выполнен: локаль войдёт в glibc 2.45. Шаг 1 ждёт аккаунт Survey Tool, шаг 4 — ревью MR !940. Qt (шаг 3) разобран как P2 и ждёт уточнений в Jira.
+Шаг 2 выполнен: локаль войдёт в glibc 2.45. Шаг 1 ждёт аккаунт Survey Tool, шаг 4 — ревью MR !940. Qt (шаг 3): 2026-12-07 miikka.heikkinen поднял приоритет до P2: Important, баг открыт и ждёт ревью и реализации в upstream.
 
 ---
 
@@ -148,8 +148,10 @@ https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html .
 ## 3. Qt — язык в `QLocale`
 
 - **Состояние:** баг [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057)
-  разобран, приоритет P2 Important. В Jira просят дополнительные детали —
-  это ближайший ответ по заявке. В `util/locale_database/enumdata.py` строка
+  открыт. 2026-12-07 miikka.heikkinen поднял приоритет до P2: Important.
+  Письмо Jira от 2026-12-08 — автоматическое напоминание.
+  Ждём ревью и реализации в upstream.
+  В `util/locale_database/enumdata.py` строка
   `("Buriat", "bua")` по-прежнему в списке «известен, но пропущен», поэтому
   `QLocale("bua")` даёт `C`, а список KCM Plasma 6 язык не показывает
   (обход: `~/.config/plasma-localerc`). Открытые PR LXQt ждут того же исправления.
@@ -157,7 +159,7 @@ https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html .
   (ранее https://bugreports.qt.io/browse/QTBUG-153057), компонент
   «Core: Locales (i18n)». Ответственный — Edward Welbourne.
 - **Патч (по желанию):** Gerrit, https://codereview.qt-project.org
-- **Когда писать:** заявка подана; сейчас нужно ответить на вопрос в Jira.
+- **Когда писать:** заявка подана и открыта. Дальше — ревью и реализация в upstream.
 
 Текст бага:
 
@@ -192,11 +194,13 @@ https://sourceware.org/pipermail/libc-alpha/2026-December/182782.html .
 
 - **Условие:** локаль `bua_RU` принята в glibc 2.45 (шаг 2). В дистрибутивы
   она попадёт вместе с этим выпуском.
-- **Что перевести:** каркас уже на настоящих шаблонах — 2 052 строки
+- **Что перевести:** библиотеки KF6 — 2 052 строки
   (`kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt` и соседние файлы kio).
-  Видимый интерфейс (Dolphin, Konsole, KWin и др.) всё ещё на своих шаблонах.
-  Шаблоны: https://invent.kde.org/localization/l10n-templates
-  (`trunk6/messages/`).
+  Видимый интерфейс Plasma 6 уже на шаблонах `trunk6` из
+  [l10n-templates](https://invent.kde.org/localization/l10n-templates):
+  Dolphin, Konsole, KWin, System Settings, PowerDevil, блокировка экрана,
+  оболочка рабочего стола, меню приложений и `kioclient`
+  (`kde-bua/pot/`, 817 из 3 124 строк).
 - **Заявка:** письмо в kde-i18n-doc ещё не отправлено. Черновик ниже.
 - **Кому:** файлы почтой Альберту Асталсу Сиду — aacid@kde.org
   (так предписывает https://l10n.kde.org/quickfaq.php).

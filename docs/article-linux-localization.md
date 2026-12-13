@@ -584,7 +584,7 @@ KDE использует собственную надстройку над gett
 - подгружать переводы лениво (только когда нужно);
 - использовать `entry.desktop` в `/usr/share/locale/<lang>/` для отображения языка в настройках.
 
-Компоненты в `kde-bua/po/`: настоящие шаблоны `kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt` и соседние файлы kio; видимый интерфейс (`dolphin`, `konsole`, `kwin`, `systemsettings`, `powerdevil`, `kscreenlocker`, оболочка Plasma) пока на своих шаблонах.
+Компоненты в `kde-bua/po/`: библиотеки KF6 (`kio6`, `kxmlgui6`, `ki18n6`, `kcoreaddons6_qt` и соседние файлы kio, 2 052 строки) и видимый интерфейс Plasma 6 на шаблонах trunk6 из l10n-templates (`dolphin`, `konsole`, `kwin`, `systemsettings`, `powerdevil`, `kscreenlocker`, оболочка рабочего стола, меню приложений, `kioclient`; файлы `.pot` в `kde-bua/pot/`, 817 из 3 124 строк).
 
 ### 8.2 GNOME
 
