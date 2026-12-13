@@ -70,6 +70,46 @@ IT-глоссарий Microsoft сохранён как историческая
 
 ---
 
+## Скриншоты интерфейсов
+
+Проверенные снимки рабочего стола на бурятском (`bua`).
+
+### Xfce 4.20 и Thunar
+
+Панель, боковая панель и окно Thunar.
+
+![Xfce 4.20: панель и Thunar](docs/screenshots/xfce-desktop-thunar.png)
+
+Меню `Заһалга` с одобренными терминами: `Бусааха`, `Дабтаха`, `Хайшалха`, `Хуулбарилха`, `Оруулха`, `Усадхаха`, `Дабхарлаха`, `Нэрэ һэлгэхэ`.
+
+![Thunar: меню «Заһалга»](docs/screenshots/xfce-thunar-menu.png)
+
+### Mousepad
+
+Текстовый редактор с бурятским меню и корректным отображением букв `Һ`, `ү`, `ө`.
+
+![Mousepad: бурятский текст и меню](docs/screenshots/xfce-mousepad.png)
+
+### KDE Plasma 6 и Dolphin
+
+Боковая панель: `Байрлалнууд`, `Гэр`, `Ажалай шэрээ`, `Документнууд`, `Татагдаһан`, `Хүгжэм`, `Зурагууд`, `Видео`, `Араг`, `Һүлжээн`, `Һаяын`.
+
+![Dolphin: боковая панель](docs/screenshots/kde-dolphin.png)
+
+Меню: `Байгуулха`, `Шүүхэ…`, `Шэнэ Сонхо`, `Шэнэ хабшуулга`, `Илгалга`.
+
+![Dolphin: меню](docs/screenshots/kde-dolphin-menu.png)
+
+### Konsole
+
+Панель вкладок (`Шэнэ хабшуулга`, `Хубааха сонхо`) и вывод `date` по-бурятски.
+
+![Konsole: вкладки и вывод date](docs/screenshots/kde-konsole.png)
+
+Скриншоты **Noctalia Shell** (niri) появятся в этом же разделе, как только их снимут на оборудовании.
+
+---
+
 ## Клонирование
 
 ```bash
@@ -140,7 +180,8 @@ cd bur_locale
 ├── docs/
 │   ├── upstream-contacts.md            ← куда и что писать в upstream (контакты, тексты заявок)
 │   ├── article-linux-localization.md   ← статья «Локализация Linux на бурятский»
-│   └── ui-installation-guide.md        ← подробная инструкция по UI (со скриншотами шагов)
+│   ├── ui-installation-guide.md        ← подробная инструкция по UI (со скриншотами шагов)
+│   └── screenshots/                    ← снимки Xfce и KDE Plasma на бурятском
 │
 ├── noctalia-bua/                  ← перевод оболочки Noctalia (niri, CachyOS): bua.json + скрипты
 │
