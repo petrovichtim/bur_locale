@@ -59,8 +59,8 @@ LANGUAGE=bua:ru:en
 
 ### ⏳ Долгосрочное решение: патч в Qt upstream
 Чтобы bua появлялся в GUI Plasma, нужно:
-1. Открыть Issue в Qt: https://bugreports.qt.io/
-2. Запросить включение `("Buriat", "bua")` в `util/locale_database/enumdata.py` (сейчас язык там в списке пропущенных); текст запроса — в `upstream-contacts.md`
+1. Баг уже открыт: https://qt-project.atlassian.net/browse/QTBUG-153057 (P2 Important). Следующий шаг — ответить на просьбу уточнить детали.
+2. Включение `("Buriat", "bua")` в `util/locale_database/enumdata.py` (сейчас язык в списке пропущенных); текст запроса — в `upstream-contacts.md`
 3. Дождаться нового релиза Qt + Plasma
 
 Альтернатива — добавить в KDE собственный fallback на чтение `kf6_entry.desktop` если Qt вернул C-locale.
