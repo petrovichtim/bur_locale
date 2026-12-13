@@ -10,14 +10,11 @@
 >
 > **Куда и что писать, чтобы язык попал в дистрибутивы** — в [`docs/upstream-contacts.md`](docs/upstream-contacts.md).
 
-Покрывает **7 окружений**: KDE Plasma, GNOME, XFCE, Cinnamon, MATE, LXQt и Budgie. Включает системный locale `bua_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.) и инструкции по установке.
+Покрывает **8 окружений**: KDE Plasma, GNOME, Xfce, Cinnamon, MATE, LXQt, Budgie и **Noctalia Shell**. **COSMIC**, **Pantheon** и Wayland-утилиты записаны в планы. Включает системный locale `bua_RU.UTF-8`, переводы основных компонентов (файловый менеджер, панель, параметры, терминал и т.д.) и инструкции по установке.
 
 Основа перевода — словарь [Бурдик](https://android-tools.ru/app/) (16 357 слов + 2 990 фраз) и [`GLOSSARY.md`](GLOSSARY.md): **237 терминов** интерфейса, одобренных носителем бурятского языка 13 декабря 2026. Что уже вычитано и что осталось — в [`PROGRESS.md`](PROGRESS.md).
 
 IT-глоссарий Microsoft сохранён как историческая справка: 2 467 пар в [`data/ms-glossary/`](data/ms-glossary/), портал [microsoft.com/Language](https://www.microsoft.com/Language/).
-
-**Сайт проекта:** [android-tools.ru](https://android-tools.ru)
-**Репозиторий:** https://github.com/petrovichtim/bur_locale
 
 ---
 
@@ -61,16 +58,21 @@ IT-глоссарий Microsoft сохранён как историческая
 | 12 | KDE Plasma 6 (Linux) | Перевод основного рабочего стола и приложений (Dolphin, Konsole, KWin, System Settings) | ⏳ 2 052 строки библиотек KF6 и 9 реальных upstream-шаблонов Plasma 6 (817 / 3 124 строк, `kde-bua/pot/`). Письмо в `kde-i18n-doc` ещё не отправлено. Выбор языка в настройках ждёт Qt. [l10n-templates](https://invent.kde.org/localization/l10n-templates) |
 | 13 | GNOME (Linux) | Покрытие второго крупного рабочего стола | ⏳ заявка открыта, ответа нет. MR пока не подать из-за лимита форков на новом аккаунте. [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) |
 | 14 | LXQt (Linux) | Лёгкое окружение (Lubuntu) | ⏳ 8 PR открыты, ждут поддержки `bua` в Qt. Weblate новые языки добавить не может. [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356) |
+| 15 | Noctalia Shell (niri, Linux) | Оболочка для композитора niri (CachyOS): панель, центр управления, лаунчер и блокировка | ⏳ 1 604 / 3 401 ключей (47,2 %), весь повседневный UI готов, скриншоты сняты; осталось вычитать описания настроек и отправить PR в upstream |
+| 16 | Cinnamon и MATE (Linux) | Cinnamon — рабочий стол Linux Mint; MATE — классический стол, термины близки к Xfce и GNOME | 📋 в планах (главные следующие кандидаты): базовые каталоги cinnamon-bua/ и mate-bua/ уже в репозитории; Cinnamon — через Launchpad, MATE — через Transifex |
+| 17 | COSMIC и остальные окружения (Linux) | Покрытие Pop!_OS и панелей для Hyprland и Sway | 📋 в планах: COSMIC (Rust / Fluent .ftl на GitHub), а также нишевые Budgie, Pantheon, Deepin DDE и Wayland-утилиты для Hyprland/Sway (Waybar, Rofi/Wofi, SwayNC) |
 
 ### Этап 5 — Упаковка и дистрибутивы
 
 | № | Шаг | Зачем | Статус |
 |---|---|---|---|
-| 15 | Пакеты для дистрибутивов и метаданные (AppStream, `.desktop`) (Linux) | Чтобы язык устанавливался из репозиториев и пункты меню отображались на бурятском | ❌ не начато |
+| 18 | Пакеты для дистрибутивов и метаданные (AppStream, `.desktop`) (Linux) | Чтобы язык устанавливался из репозиториев и пункты меню отображались на бурятском | ❌ не начато |
 
 ---
 
 ## Скриншоты интерфейсов
+
+[Xfce 4.20](#xfce-420-и-thunar) · [KDE Plasma 6](#kde-plasma-6-и-dolphin) · [Noctalia Shell](#noctalia-shell-niri) · [GNOME](#gnome)
 
 Проверенные снимки рабочего стола на бурятском (`bua`).
 
@@ -219,7 +221,7 @@ cd bur_locale
 │
 ├── noctalia-bua/                  ← перевод оболочки Noctalia (niri, CachyOS): bua.json + скрипты
 │
-├── GLOSSARY.md                    ← 237 термина UI, одобренных носителем
+├── GLOSSARY.md                    ← 237 терминов UI, одобренных носителем
 ├── PROGRESS.md                    ← прогресс вычитки и что осталось
 ├── README.md                      ← этот файл
 ├── CONTRIBUTING.md                ← как помочь проекту
@@ -231,56 +233,22 @@ cd bur_locale
 
 ## Быстрый старт
 
-Выбрать своё окружение и запустить установщик:
-
-### KDE Plasma
+Для семи окружений на gettext — один установщик. Каталог берётся из таблицы:
 
 ```bash
-cd kde-bua
+cd <каталог>
 sudo ./install.sh
 ```
 
-### GNOME
-
-```bash
-cd gnome-bua
-sudo ./install.sh
-```
-
-### XFCE
-
-```bash
-cd xfce-bua
-sudo ./install.sh
-```
-
-### Cinnamon (Linux Mint)
-
-```bash
-cd cinnamon-bua
-sudo ./install.sh
-```
-
-### MATE
-
-```bash
-cd mate-bua
-sudo ./install.sh
-```
-
-### LXQt (Lubuntu)
-
-```bash
-cd lxqt-bua
-sudo ./install.sh
-```
-
-### Budgie (Solus, Ubuntu Budgie)
-
-```bash
-cd budgie-bua
-sudo ./install.sh
-```
+| Каталог | Окружение |
+|---|---|
+| `kde-bua` | KDE Plasma |
+| `gnome-bua` | GNOME |
+| `xfce-bua` | Xfce |
+| `cinnamon-bua` | Cinnamon (Linux Mint) |
+| `mate-bua` | MATE |
+| `lxqt-bua` | LXQt (Lubuntu) |
+| `budgie-bua` | Budgie (Solus, Ubuntu Budgie) |
 
 Каждый `install.sh` делает три вещи:
 
@@ -289,6 +257,18 @@ sudo ./install.sh
 3. Создаёт `/usr/share/locale/bua/entry.desktop` для отображения языка в настройках.
 
 Подробные инструкции по активации и откату — в `README.md` каждой папки.
+
+### Noctalia Shell
+
+Оболочка niri ставится своим скриптом, не через `install.sh`:
+
+```bash
+cd noctalia-bua
+bash install-noctalia-bua.sh
+./noctalia-lang.sh bua
+```
+
+Подробности — в разделе [Noctalia Shell (niri / CachyOS)](#noctalia-shell-niri--cachyos).
 
 ---
 
@@ -367,7 +347,7 @@ python3 generate_po.py
 Оболочка [Noctalia](https://noctalia.dev) 5.x (панель, центр управления, лаунчер, экран блокировки, уведомления) тоже переведена на бурятский: каталог `noctalia-bua/bua.json`.
 
 - **Покрытие:** 1 604 из 3 401 строки на бурятском (47,2 %). **Весь повседневный интерфейс (100 %):** панель, центр управления, лаунчер, экран блокировки, уведомления, OSD, питание и сеанс, календарь, погода, обои, буфер обмена, виджеты. В окне настроек переведено 603 из 2 400 строк (навигация, разделы, значения, ошибки); непереведённое показывается по-русски (из `ru.json`).
-- **Статус:** черновик, перед отправкой в upstream (noctalia-dev/noctalia) его должен вычитать носитель языка. Плейсхолдеры (`{name}`, `{count}`, `\n`) проверены скриптом: 0 расхождений.
+- **Статус:** термины повседневного интерфейса выровнены по [`GLOSSARY.md`](GLOSSARY.md) (237 терминов) и проверены на живых скриншотах. Описания настроек (~1 797 ключей) ждут вычитки перед PR в upstream (noctalia-dev/noctalia). Плейсхолдеры (`{name}`, `{count}`, `\n`) проверены скриптом: 0 расхождений.
 - **Установка** (Arch / CachyOS, нужен `sudo`):
 
 ```bash
@@ -439,14 +419,14 @@ export LANGUAGE=bua:ru:en
 
 ---
 
-## Текущий план
+## Ближайшие шаги
 
-На 13 декабря 2026. Заявки в glibc, Qt, xkeyboard-config и Android уже поданы. Ближайшая цель — рабочий бурятский рабочий стол. Вычитка терминов и переводов — в [`PROGRESS.md`](PROGRESS.md).
+На 13 декабря 2026. Статусы заявок — в [дорожной карте](#дорожная-карта). Что вычитывать — в [`PROGRESS.md`](PROGRESS.md).
 
-- [ ] **KDE Plasma.** Шаблоны Dolphin, Konsole, KWin и остальных видимых модулей уже слиты с переводами (`kde-bua/pot/`, `msgmerge`). Осталось отправить заявку команды в kde-i18n-doc — черновик в [`docs/upstream-contacts.md`](docs/upstream-contacts.md). Пока открыт [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057), язык задаётся через `~/.config/plasma-localerc`.
-- [ ] **Xfce.** Доступ в Transifex есть ([команда bua](https://app.transifex.com/xfce/teams/16840/bua/)). Каталоги `thunar`, `xfce4-panel`, `xfce4-settings`, `xfwm4`, `xfdesktop`, `xfce4-session` и `mousepad` собраны из upstream (`xfce-bua/po/`). Осталось запросить язык `bua` в этих проектах и залить файлы. Чистый gettext, Qt не нужен.
-- [ ] **Qt.** [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) открыт: 7 декабря miikka.heikkinen поднял приоритет до P2: Important. Ждём ревью и реализации в upstream.
-- [ ] **Остальной upstream.** Ревью раскладки [!940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) (CI пройден), 8 открытых PR LXQt, заявка GNOME [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) (лимит форков на новом аккаунте), ответ по аккаунту CLDR Survey Tool. Android [594492429](https://issuetracker.google.com/issues/594492429) в статусе Assigned (P3/S3).
+1. **Фидбэк носителей** по 14 скриншотам Xfce, KDE Plasma, Noctalia Shell и GNOME в разделе [«Скриншоты интерфейсов»](#скриншоты-интерфейсов).
+2. **Отправить переводы в upstream:** Xfce (Transifex), KDE Plasma (`kde-i18n-doc`), GNOME. Куда писать — [`docs/upstream-contacts.md`](docs/upstream-contacts.md).
+3. **Вычитать оставшиеся строки** — описания настроек Noctalia, нечёткие строки KDE и Xfce, новые блоки глоссария. Список — в [`PROGRESS.md`](PROGRESS.md).
+4. **Следующие окружения:** **Cinnamon** (аудитория Linux Mint, Launchpad), **MATE** (Transifex), **LXQt** (после поддержки `bua` в Qt `QLocale`), **COSMIC** (PR на GitHub, Fluent `.ftl`). Ниже по приоритету — Budgie, Pantheon и Wayland-утилиты (Waybar, Rofi/Wofi, SwayNC).
 
 ---
 

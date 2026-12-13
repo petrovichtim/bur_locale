@@ -48,8 +48,18 @@
 
 ### 4. Живые интерфейсы
 
-- [ ] Проверить готовые экраны на скриншотах вместе с носителями языка: Noctalia, KDE Plasma, Xfce. Собрать фидбэк и внести правки в глоссарий и каталоги.
+- [ ] Проверить готовые экраны на скриншотах вместе с носителями языка: Noctalia, KDE Plasma, Xfce, GNOME. Все 14 снимков лежат в [`docs/screenshots/`](docs/screenshots/) и в разделе «Скриншоты интерфейсов» [`README.md`](README.md). Собрать фидбэк и внести правки в глоссарий и каталоги.
 
 ### 5. Upstream
 
-- [ ] Подготовить и отправить переводы: KDE, Xfce, GNOME, glibc. Куда писать — [`docs/upstream-contacts.md`](docs/upstream-contacts.md).
+- [ ] Подготовить и отправить переводы: KDE, Xfce, GNOME, Noctalia. Куда писать — [`docs/upstream-contacts.md`](docs/upstream-contacts.md).
+
+Локаль glibc уже принята в 2.45 (коммит [`8c860cb`](https://sourceware.org/git/gitweb.cgi?p=glibc.git;h=8c860cb2ac88aa9328d4c4969c5846d0c0a04510)).
+
+### 6. Следующие окружения (в планах)
+
+- [ ] **Cinnamon** — Linux Mint, Launchpad (`.po`). Базовый каталог `cinnamon-bua/` уже есть.
+- [ ] **MATE** — Transifex; термины легко перенести из Xfce и GNOME. Базовый каталог `mate-bua/` уже есть.
+- [ ] **LXQt** — 8 PR открыты, ждут поддержки `bua` в Qt `QLocale`.
+- [ ] **COSMIC** — Pop!_OS / Rust, формат Fluent (`.ftl`), PR на GitHub.
+- [ ] **Нишевые и Wayland-утилиты** — Budgie, Pantheon, Deepin DDE; Waybar, Rofi/Wofi, SwayNC для Hyprland и Sway.
