@@ -19,21 +19,52 @@
 
 ---
 
-## Статус проекта
+## Дорожная карта
 
-На 13 декабря 2026.
+На 13 декабря 2026, Linux и Android.
 
-| Платформа | Состояние | Ссылка |
-|---|---|---|
-| glibc | ✅ принят, milestone 2.45 | [баг 35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122), [коммит 8c860cb](https://sourceware.org/git/gitweb.cgi?p=glibc.git;h=8c860cb2ac88aa9328d4c4969c5846d0c0a04510) |
-| Xfce | 🟡 доступ в Transifex | [команда bua](https://app.transifex.com/xfce/teams/16840/bua/) |
-| KDE Plasma | 🟡 2 869 строк на upstream-шаблонах, заявка не отправлена | [шаблоны](https://invent.kde.org/localization/l10n-templates) |
-| Qt | 🟡 P2 Important, нужны детали | [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) |
-| LXQt | 🟡 8 PR открыты | [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356) |
-| xkeyboard-config | 🟡 CI пройден, на ревью | [MR !940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) |
-| Android | 🟡 Assigned, P3/S3 | [594492429](https://issuetracker.google.com/issues/594492429) |
-| GNOME | 🟡 заявка ждёт, лимит форков | [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) |
-| Unicode CLDR | ⏳ ждём аккаунт Survey Tool | [Survey Tool](https://st.unicode.org) |
+Порядок такой: сначала базовая локаль, затем шрифты, спецсимволы и раскладка, регистрация языка в тулкитах и системе, переводы рабочих столов и только потом пакеты.  
+Каждый этап опирается на предыдущий: без кода и локали нечего регистрировать и переводить, без шрифтов и раскладки буквы `ө`, `ү`, `һ` не видны и не набираются, без регистрации в тулките перевод не появляется в интерфейсе.
+
+### Этап 1 — Базовая локаль
+
+| № | Шаг | Зачем | Статус |
+|---|---|---|---|
+| 1 | Код языка `bua` в ISO 639-2/639-3 и `iso-codes` (Linux + Android) | Единый код, по которому системы распознают язык | ✅ есть (`bxr` — алиас `bua` в CLDR). [ISO 639-3 `bua`](https://iso639-3.sil.org/code/bua) |
+| 2 | Данные языка в Unicode CLDR (`bua`, `bua_RU`) (Linux + Android) | Источник названий дней, месяцев, форматов дат и языка для ICU, Qt и Android | ✅ есть с CLDR 48 (уровень Basic). ⏳ Заявка на аккаунт Survey Tool отправлена 7 декабря, ответа пока нет. [Survey Tool](https://st.unicode.org) |
+| 3 | ICU, берёт данные из CLDR (Android + Linux/Qt) | Android и Qt получают форматы и названия именно через ICU/CLDR | ⏳ зависит от уровня данных CLDR |
+| 4 | Локаль glibc `bua_RU` (Linux) | Без неё система не знает язык: форматы, `locale-gen`, выбор языка в установщиках | ✅ принята 12 декабря, войдёт в glibc 2.45 (`week 7;19971130;4`). [Баг 35122](https://sourceware.org/bugzilla/show_bug.cgi?id=35122), [коммит 8c860cb](https://sourceware.org/git/gitweb.cgi?p=glibc.git;h=8c860cb2ac88aa9328d4c4969c5846d0c0a04510) |
+
+### Этап 2 — Шрифты, спецсимволы `ө`, `ү`, `һ` и раскладка
+
+| № | Шаг | Зачем | Статус |
+|---|---|---|---|
+| 5 | Шрифты с бурятскими буквами `ө`, `ү`, `һ` (Linux + Android) | Без поддержки глифов спецсимволы отображаются квадратами | ✅ Noto, DejaVu, Liberation покрывают символы |
+| 6 | Раскладка клавиатуры `ru(bua)` в `xkeyboard-config` (Linux) | Набор `ө`, `ү`, `һ` штатной раскладкой (AltGr на `о`, `у`, `х`) | ⏳ MR подан, CI пройден 8 декабря, ждёт ревью. [MR !940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) |
+| 7 | Бурятская клавиатура в Gboard / Android (Android) | Ввод бурятских спецсимволов на телефоне | ✅ есть «Бурятский (Россия)» в Gboard 18.8 (`ү`, `ө`, `һ` долгим нажатием на `у`, `о`, `х`). На `х` сейчас выдаётся латинская `h` вместо `һ` |
+
+### Этап 3 — Регистрация языка в тулкитах и системе
+
+| № | Шаг | Зачем | Статус |
+|---|---|---|---|
+| 8 | Поддержка `bua` в Qt `QLocale` (Linux: KDE, LXQt) | Иначе `QLocale("bua")` возвращает `C`, и бурятский не появляется в списке языков Plasma 6 | ⏳ [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) открыт, приоритет P2: Important (7 декабря его поднял miikka.heikkinen). Ждём ревью и реализации в upstream. Локальный обход — `~/.config/plasma-localerc` |
+| 9 | GTK / gettext, `.mo` в `/usr/share/locale/bua` (Linux: GNOME, Xfce, MATE, Cinnamon, Budgie) | Через gettext приложения подгружают переведённые строки интерфейса | ✅ локально ставится через `install.sh`. ⏳ В upstream GNOME команды пока нет. [GNOME #645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) |
+| 10 | Регистрация языка в Android / AOSP (Android) | Чтобы бурятский можно было выбрать в «Настройки → Язык» | ⏳ заявка Assigned (P3/S3), передана команде продукта и разработки, заблокирована задачей `594640858`. [594492429](https://issuetracker.google.com/issues/594492429) |
+
+### Этап 4 — Перевод рабочих столов и приложений
+
+| № | Шаг | Зачем | Статус |
+|---|---|---|---|
+| 11 | Xfce (Linux) | Самый быстрый путь к рабочему бурятскому столу: чистый gettext, не зависит от Qt | ⏳ доступ переводчика в Transifex получен 10 декабря. В репозитории готовы 7 реальных шаблонов (266 / 3 369 строк). Дальше — запросить `bua` в 2–3 проектах (`thunar`, `xfce4-panel`, `xfce4-settings`). [Команда bua](https://app.transifex.com/xfce/teams/16840/bua/) |
+| 12 | KDE Plasma 6 (Linux) | Перевод основного рабочего стола и приложений (Dolphin, Konsole, KWin, System Settings) | ⏳ 2 052 строки библиотек KF6 и 9 реальных upstream-шаблонов Plasma 6 (817 / 3 124 строк, `kde-bua/pot/`). Письмо в `kde-i18n-doc` ещё не отправлено. Выбор языка в настройках ждёт Qt. [l10n-templates](https://invent.kde.org/localization/l10n-templates) |
+| 13 | GNOME (Linux) | Покрытие второго крупного рабочего стола | ⏳ заявка открыта, ответа нет. MR пока не подать из-за лимита форков на новом аккаунте. [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) |
+| 14 | LXQt (Linux) | Лёгкое окружение (Lubuntu) | ⏳ 8 PR открыты, ждут поддержки `bua` в Qt. Weblate новые языки добавить не может. [lxqt-runner#356](https://github.com/lxqt/lxqt-runner/pull/356) |
+
+### Этап 5 — Упаковка и дистрибутивы
+
+| № | Шаг | Зачем | Статус |
+|---|---|---|---|
+| 15 | Пакеты для дистрибутивов и метаданные (AppStream, `.desktop`) (Linux) | Чтобы язык устанавливался из репозиториев и пункты меню отображались на бурятском | ❌ не начато |
 
 ---
 
@@ -304,9 +335,7 @@ export LANGUAGE=bua:ru:en
 
 ## Статья
 
-Подробный разбор того, как устроена локализация Linux и как сделана эта локализация — в `docs/article-linux-localization.md`.
-
-Опубликована на [android-tools.ru](https://android-tools.ru).
+Подробный разбор того, как устроена локализация Linux и как сделана эта локализация, лежит в репозитории: [`docs/article-linux-localization.md`](docs/article-linux-localization.md).
 
 ---
 
@@ -316,7 +345,7 @@ export LANGUAGE=bua:ru:en
 
 - [ ] **KDE Plasma.** Шаблоны Dolphin, Konsole, KWin и остальных видимых модулей уже слиты с переводами (`kde-bua/pot/`, `msgmerge`). Осталось отправить заявку команды в kde-i18n-doc — черновик в [`docs/upstream-contacts.md`](docs/upstream-contacts.md). Пока открыт [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057), язык задаётся через `~/.config/plasma-localerc`.
 - [ ] **Xfce.** Доступ в Transifex есть ([команда bua](https://app.transifex.com/xfce/teams/16840/bua/)). Каталоги `thunar`, `xfce4-panel`, `xfce4-settings`, `xfwm4`, `xfdesktop`, `xfce4-session` и `mousepad` собраны из upstream (`xfce-bua/po/`). Осталось запросить язык `bua` в этих проектах и залить файлы. Чистый gettext, Qt не нужен.
-- [ ] **Qt.** Ответить в [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) на просьбу уточнить детали (приоритет P2).
+- [ ] **Qt.** [QTBUG-153057](https://qt-project.atlassian.net/browse/QTBUG-153057) открыт: 7 декабря miikka.heikkinen поднял приоритет до P2: Important. Ждём ревью и реализации в upstream.
 - [ ] **Остальной upstream.** Ревью раскладки [!940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940) (CI пройден), 8 открытых PR LXQt, заявка GNOME [#645](https://gitlab.gnome.org/Teams/Translation/Coordination/-/work_items/645) (лимит форков на новом аккаунте), ответ по аккаунту CLDR Survey Tool. Android [594492429](https://issuetracker.google.com/issues/594492429) в статусе Assigned (P3/S3).
 
 ---
