@@ -19,7 +19,7 @@ msgstr ""
 #: common/resources/accessibility-dialog.glade:66
 #: dialogs/accessibility-settings/xfce4-accessibility-settings.desktop.in:4
 msgid "Accessibility"
-msgstr "Тусхай арга боломжонууд"
+msgstr "Тусхай боломжонууд"
 
 #: common/resources/accessibility-dialog.glade:85
 #: common/resources/appearance-dialog.glade:147
@@ -44,7 +44,7 @@ msgstr "_Хааха"
 #: dialogs/mime-settings/xfce-mime-window.c:187 xfce4-settings-editor/main.c:184
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:211
 msgid "_Help"
-msgstr ""
+msgstr "_Туһаламжа"
 
 #: common/resources/accessibility-dialog.glade:156
 msgid ""
@@ -569,7 +569,7 @@ msgstr "_Болихо"
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:571
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:102
 msgid "_OK"
-msgstr ""
+msgstr "_ОК"
 
 #: common/resources/color-dialog.glade:602
 msgid "Import color profile files (*.icc)"
@@ -665,17 +665,15 @@ msgstr "Үзүүлгэ"
 
 #: common/resources/display-dialog.glade:487
 msgid "R_esolution:"
-msgstr ""
+msgstr "_Дэлгэсэй нягтал:"
 
 #: common/resources/display-dialog.glade:513
 msgid "Refresh _rate:"
 msgstr ""
 
 #: common/resources/display-dialog.glade:539
-#, fuzzy
-#| msgid "Notifications"
 msgid "Ro_tation:"
-msgstr "Соносхолнууд"
+msgstr "_Эрьелтэ:"
 
 #: common/resources/display-dialog.glade:563
 msgid "Ref_lection:"
@@ -687,11 +685,11 @@ msgstr "_Хэрэглэхэ"
 
 #: common/resources/display-dialog.glade:631
 msgid "_Scale:"
-msgstr ""
+msgstr "_Масштаб:"
 
 #: common/resources/display-dialog.glade:669
 msgid "_General"
-msgstr ""
+msgstr "_Юрэнхы"
 
 #: common/resources/display-dialog.glade:689
 msgid "<b>Profiles</b>"
@@ -740,7 +738,7 @@ msgstr ""
 #: common/resources/display-dialog.glade:946
 #: common/resources/minimal-display-dialog.glade:354
 msgid "_Advanced"
-msgstr ""
+msgstr "_Нэмэри"
 
 #: common/resources/display-dialog.glade:998
 msgid "<b>Profile Name</b>"
@@ -1033,7 +1031,7 @@ msgstr "Хүрэлсэхэ хабтагай"
 
 #: common/resources/mouse-dialog.glade:283
 msgid "De_vice:"
-msgstr ""
+msgstr "_Түхеэрэмжэ:"
 
 #: common/resources/mouse-dialog.glade:360
 msgid "Le_ft-handed"
@@ -1150,17 +1148,15 @@ msgstr "Журнал"
 
 #: common/resources/mouse-dialog.glade:906
 msgid "T_ouchpad"
-msgstr "_Хүрэлсэхэ хабтагай"
+msgstr "_Тачпад"
 
 #: common/resources/mouse-dialog.glade:945
 msgid "Trac_king mode:"
 msgstr ""
 
 #: common/resources/mouse-dialog.glade:958
-#, fuzzy
-#| msgid "Notifications"
 msgid "_Rotation:"
-msgstr "Соносхолнууд"
+msgstr "_Эрьелтэ:"
 
 #: common/resources/mouse-dialog.glade:1048
 msgid "Tab_let"
@@ -1274,7 +1270,7 @@ msgstr ""
 #. * model, vendor or ID, e.g. 'LP2480zx Monitor'
 #: common/display-name.c:2698 dialogs/color-settings/color-device.c:62
 msgid "Monitor"
-msgstr ""
+msgstr "Монитор"
 
 #: common/display-name.c:2701
 msgid "Television"
@@ -1663,7 +1659,7 @@ msgstr ""
 #. TRANSLATORS: a camera device, e.g. 'Nikon D60 Camera'
 #: dialogs/color-settings/color-device.c:68
 msgid "Camera"
-msgstr ""
+msgstr "Камера"
 
 #. TRANSLATORS: a printer device, e.g. 'Epson Photosmart Printer'
 #: dialogs/color-settings/color-device.c:71
@@ -1763,7 +1759,7 @@ msgstr ""
 
 #: dialogs/color-settings/main.c:127
 msgid "_Import"
-msgstr ""
+msgstr "_Импорт"
 
 #. TRANSLATORS: filter name on the file->open dialog
 #: dialogs/color-settings/main.c:138
@@ -1943,7 +1939,7 @@ msgstr "Дэлгэс:"
 
 #: dialogs/display-settings/display-settings.c:465
 msgid "Resolution:"
-msgstr ""
+msgstr "Дэлгэсэй нягтал:"
 
 #: dialogs/display-settings/display-settings-wayland.c:1031
 msgid ""
@@ -2939,7 +2935,7 @@ msgstr "Шэнжэ"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:326
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:333
 msgid "Locked"
@@ -3079,7 +3075,7 @@ msgstr ""
 
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:158
 msgid "_Type:"
-msgstr ""
+msgstr "_Түхэл:"
 
 #. strings
 #. integers

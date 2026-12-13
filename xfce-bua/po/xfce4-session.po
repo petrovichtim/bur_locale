@@ -434,7 +434,7 @@ msgstr ""
 #. "Start" button
 #: xfce4-session/xfsm-chooser.c:218
 msgid "Start"
-msgstr "Эхилэлгэ"
+msgstr "Эхилхэ"
 
 #: xfce4-session/xfsm-chooser.c:219
 msgid "Start an existing session."
@@ -692,7 +692,7 @@ msgstr ""
 
 #: settings/xfce4-session-settings.ui:79
 msgid "_Help"
-msgstr ""
+msgstr "_Туһаламжа"
 
 #: settings/xfce4-session-settings.ui:144
 msgid "_Display chooser on login"
@@ -738,7 +738,7 @@ msgstr "Унтараалга"
 
 #: settings/xfce4-session-settings.ui:306
 msgid "_General"
-msgstr ""
+msgstr "_Юрэнхы"
 
 #: settings/xfce4-session-settings.ui:330
 msgid "Save Sess_ion"
@@ -803,7 +803,7 @@ msgstr ""
 
 #: settings/xfce4-session-settings.ui:753
 msgid "Ad_vanced"
-msgstr ""
+msgstr "_Нэмэри"
 
 #: settings/xfce4-session-settings.ui:784
 msgid "Saving Session"

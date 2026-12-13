@@ -245,11 +245,10 @@ msgid "Layout changes have been restricted by the system administrator"
 msgstr ""
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
-#, fuzzy, kde-format
-#| msgid "Remove Desktop"
+#, kde-format
 msgctxt "@label"
 msgid "Desktop:"
-msgstr "Арилгаха Ажалай шэрээ"
+msgstr "Ажалай шэрээ:"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:107
 #, kde-format

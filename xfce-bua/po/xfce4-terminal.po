@@ -53,7 +53,7 @@ msgid "Paste"
 msgstr "Оруулха"
 
 msgid "Find"
-msgstr "Бэдэрхэ"
+msgstr "Олохо"
 
 msgid "Settings"
 msgstr "Тохиргоо"

@@ -111,7 +111,7 @@
         "no-active-window": "Эдэбхитэй сонхо үгы"
       },
       "bluetooth": {
-        "connected": "Холбогдоһон"
+        "connected": "Холбоотой"
       },
       "brightness": {
         "brightness": "Ялагар",
@@ -134,7 +134,7 @@
         "active": "Эдэбхитэй",
         "band": "Зурбас",
         "cellular": "Үүрэн холбоо",
-        "connected": "Холбогдоһон",
+        "connected": "Холбоотой",
         "connecting": "Холбогдожо байна",
         "download": "Татаха",
         "interface": "Интерфейс",
@@ -293,7 +293,7 @@
       "choose-effects-profile": "Профиль шэлэхэ",
       "default-device": "Үгэгдэһэн түхеэрэмжэ",
       "effects-profile": "Эффектнүүд",
-      "input-device-prefix": "Оруулга",
+      "input-device-prefix": "Оруулалта",
       "no-application-audio": "Программануудай абяан үгы",
       "no-application-audio-body": "Мүнөө абяан табидаг программа үгы.",
       "no-input-devices": "Оруулгын түхеэрэмжэ үгы",
@@ -302,7 +302,7 @@
       "no-output-devices": "Гаралгын түхеэрэмжэ үгы",
       "no-output-devices-body": "Мүнөө абяан гаргаха түхеэрэмжэ үгы.",
       "no-output-selected": "Гаралгын түхеэрэмжэ шэлэгдээгүй",
-      "output-device-prefix": "Гаралга",
+      "output-device-prefix": "Гаргалта",
       "unavailable-body": "PipeWire ажаллажа байнагүй.",
       "unavailable-title": "Абяан боломжогүй"
     },
@@ -328,7 +328,7 @@
       "rfkill-blocked": "Bluetooth систем тээһээ хаагдаһан. Хаалгые абахын тула асаагты.",
       "sections": {
         "available": "Боломжотой",
-        "connected": "Холбогдоһон",
+        "connected": "Холбоотой",
         "paired": "Холбогдоһон"
       },
       "trust-and-allow": "Итэжэ зүбшөөхэ",
@@ -386,7 +386,7 @@
       "available": "Боломжотой",
       "ca-certificate": "CA сертификадай зам (заабол бэшэ)",
       "cellular": "Үүрэн холбоо",
-      "cellular-connected": "Холбогдоһон",
+      "cellular-connected": "Холбоотой",
       "cellular-connecting": "Холбогдожо байна…",
       "cellular-connection": "Үүрэн холбоо",
       "cellular-enabling": "Асаажа байна…",
@@ -476,7 +476,7 @@
       "unknown-device": "Мэдэгдээгүй түхеэрэмжэ"
     },
     "screen-time": {
-      "back": "Бусаха",
+      "back": "Һөөргөө",
       "disabled": "Дэлгэсэ хэрэглэһэн сагай хиналта унтараалттай. Программа бүхэнэй хэрэглээ бэшэхын тула Тохиргоо соо асаагты.",
       "empty": "Программануудай хэрэглээ бэшэгдээгүй байна. Хиналта эхилүүлхын тула нэгэ сонхо эдэбхижүүлэгты.",
       "hour-0": "12 AM",
@@ -805,7 +805,7 @@
         "categories": "Ангилалнууд",
         "pinned": "Бэхилэгдэһэн",
         "providers": "Үгэгшэд",
-        "recent": "Һүүлшын"
+        "recent": "Һаяын"
       },
       "options": {
         "show-grid": "Торой харагдал",
@@ -818,7 +818,7 @@
         "other-apps": "Бусад программанууд",
         "pinned": "Бэхилэгдэһэн",
         "providers": "Үгэгшэд",
-        "recent": "Һүүлшын",
+        "recent": "Һаяын",
         "search-results": "Хайлгын үрэ дүн"
       }
     },
@@ -1081,7 +1081,7 @@
     "battery": {
       "states": {
         "battery": "Батарей",
-        "charging": "Сэнэглэгдэжэ байна",
+        "charging": "Заряд абажа байна",
         "discharging": "Сэнэглэлгэ бууража байна",
         "empty": "Хоосон",
         "pending-discharge": "Сэнэглэлгэ буурахые хүлеэжэ байна",
@@ -1122,13 +1122,15 @@
   },
   "settings": {
     "badges": {
+      "advanced": "Нэмэри",
       "community": "Олон нийтын",
       "monitor": "Монитор",
       "official": "Албан ёһоной"
     },
     "calendar-accounts": {
       "color-label": "Үнгэ",
-      "save": "Хадагалха"
+      "save": "Хадагалха",
+      "username-label": "Хэрэглэгшын нэрэ"
     },
     "controls": {
       "list": {
@@ -1309,6 +1311,9 @@
       },
       "write": "Тохиргоо хадгалжа шадабагүй."
     },
+    "export-config": {
+      "export": "Экспорт"
+    },
     "idle": {
       "behavior": {
         "kind": {
@@ -1355,7 +1360,7 @@
         "general": "Юрэнхы",
         "greeter": "Орохо дэлгэсэ",
         "grouping": "Бүлэглэлгэ",
-        "history": "Түүхэ",
+        "history": "Харалгын түүхэ",
         "home": "Нюур",
         "hot-corners": "Халуун булангууд",
         "idle": "Хүдэлгөөнгүй",
@@ -1366,7 +1371,7 @@
         "launcher": "Эхилүүлэгшэ",
         "layout": "Байрлал",
         "lifecycle": "Ажалай мүшэлгэ",
-        "location": "Байрлал",
+        "location": "Байдаг газар",
         "lock-screen": "Түгжэлгын дэлгэсэ",
         "media": "Медиа",
         "monitor": "Системын хиналта",
@@ -1391,7 +1396,7 @@
         "screenshot": "Дэлгэсэй зураг",
         "screenshot-annotation": "Тэмдэглэл",
         "screenshot-capture": "Буулгалга",
-        "screenshot-output": "Гаралга",
+        "screenshot-output": "Гаргалта",
         "security": "Аюулгүй байдал",
         "session-panel": "Сеансын панель",
         "shape": "Дүрсэ",
@@ -1418,7 +1423,7 @@
         "hooks": "Дэгээнүүд",
         "keybinds": "Түргэн тобшонууд",
         "launcher": "Эхилүүлэгшэ",
-        "location": "Байрлал",
+        "location": "Байдаг газар",
         "lock-screen": "Түгжэлгын дэлгэсэ",
         "niri": "Niri",
         "notifications": "Мэдээсэлнүүд",
@@ -1432,7 +1437,7 @@
         "services": "Албанууд",
         "shell": "Бүреэһэн",
         "system": "Системэ",
-        "templates": "Загуурнууд",
+        "templates": "Загбарнууд",
         "umbriel": "Umbriel",
         "wallpaper": "Дэбисхэр зураг"
       }
@@ -1569,7 +1574,7 @@
           "all": "Бүгэдэ",
           "categories": "Ангилалнууд",
           "pinned": "Бэхилэгдэһэн",
-          "recent": "Һүүлшын"
+          "recent": "Һаяын"
         },
         "launcher-layout": {
           "full": "Бүтэн",
@@ -1679,7 +1684,7 @@
         "title": "Плагинууд"
       },
       "sources": {
-        "location-label": "Байрлал",
+        "location-label": "Байдаг газар",
         "save": "Хадагалха"
       },
       "store": {
@@ -1772,6 +1777,9 @@
         "border-width": {
           "label": "Хүреэнэй өргэн"
         },
+        "history-storage": {
+          "button": "Дахин туршаха"
+        },
         "monitors": {
           "label": "Мониторнууд"
         },
@@ -1797,8 +1805,17 @@
         "calendar": {
           "label": "Литэ"
         },
+        "calendar-credentials": {
+          "button": "Дахин туршаха"
+        },
+        "calendar-edit": {
+          "button-retry": "Дахин туршаха"
+        },
         "calendar-show-events-location": {
           "label": "Үйлэ хэрэгэй газар харуулха"
+        },
+        "calendar-storage": {
+          "button": "Дахин туршаха"
         },
         "location-address": {
           "label": "Хаяг"
@@ -1845,6 +1862,9 @@
         "clipboard-enabled": {
           "label": "Түр һанаан"
         },
+        "clipboard-storage": {
+          "button": "Дахин туршаха"
+        },
         "osd-border": {
           "label": "Хүреэ"
         },
@@ -1886,6 +1906,9 @@
         },
         "osd-monitors": {
           "label": "Мониторнууд"
+        },
+        "osd-scale": {
+          "label": "Масштаб"
         },
         "polkit-agent": {
           "label": "Polkit агент"
@@ -1969,15 +1992,16 @@
         "gpu-vram": "GPU VRAM",
         "gpu-vram-used": "Хэрэглэгдэһэн GPU VRAM",
         "graph": "График",
-        "input": "Оруулга",
+        "input": "Оруулалта",
         "kilobytes": "кБ/с",
         "megabytes": "МБ/с",
         "name": "Нэрэ",
         "none": "Үгы",
-        "output": "Гаралга",
+        "output": "Гаргалта",
         "ram-percent": "RAM %",
         "rate": "Хурдан",
         "regular": "Юрын",
+        "replace": "Һэлгэхэ",
         "swap-percent": "Swap %",
         "workspace-label-centered": "Голдо"
       },
@@ -2054,6 +2078,9 @@
         "reversed": {
           "label": "Урбуу"
         },
+        "scale": {
+          "label": "Масштаб"
+        },
         "show-label": {
           "label": "Шошго харуулха"
         },
@@ -2077,6 +2104,9 @@
         },
         "timezone": {
           "label": "Сагай бүһэ"
+        },
+        "type": {
+          "label": "Түхэл"
         }
       },
       "types": {
@@ -2194,7 +2224,7 @@
         "end": "End",
         "enter": "Enter",
         "escape": "Escape",
-        "home": "Нюур",
+        "home": "Гэр",
         "insert": "Insert",
         "left": "Зүүн",
         "numpad-enter": "Numpad Enter",
@@ -2290,7 +2320,7 @@
         "unknown": "Мэдэгдээгүй"
       },
       "short": {
-        "clear": "Сэбэрлэхэ",
+        "clear": "Сэлмэг",
         "cloudy": "Үүлэтэй",
         "drizzle": "Шэршэг бороо",
         "fog": "Манан",

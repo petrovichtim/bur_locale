@@ -111,7 +111,7 @@
         "no-active-window": "Эдэбхитэй сонхо үгы"
       },
       "bluetooth": {
-        "connected": "Холбогдоһон"
+        "connected": "Холбоотой"
       },
       "brightness": {
         "brightness": "Ялагар",
@@ -134,7 +134,7 @@
         "active": "Эдэбхитэй",
         "band": "Зурбас",
         "cellular": "Үүрэн холбоо",
-        "connected": "Холбогдоһон",
+        "connected": "Холбоотой",
         "connecting": "Холбогдожо байна",
         "download": "Татаха",
         "interface": "Интерфейс",
@@ -293,7 +293,7 @@
       "choose-effects-profile": "Профиль шэлэхэ",
       "default-device": "Үгэгдэһэн түхеэрэмжэ",
       "effects-profile": "Эффектнүүд",
-      "input-device-prefix": "Оруулга",
+      "input-device-prefix": "Оруулалта",
       "no-application-audio": "Программануудай абяан үгы",
       "no-application-audio-body": "Мүнөө абяан табидаг программа үгы.",
       "no-input-devices": "Оруулгын түхеэрэмжэ үгы",
@@ -302,7 +302,7 @@
       "no-output-devices": "Гаралгын түхеэрэмжэ үгы",
       "no-output-devices-body": "Мүнөө абяан гаргаха түхеэрэмжэ үгы.",
       "no-output-selected": "Гаралгын түхеэрэмжэ шэлэгдээгүй",
-      "output-device-prefix": "Гаралга",
+      "output-device-prefix": "Гаргалта",
       "unavailable-body": "PipeWire ажаллажа байнагүй.",
       "unavailable-title": "Абяан боломжогүй"
     },
@@ -328,7 +328,7 @@
       "rfkill-blocked": "Bluetooth систем тээһээ хаагдаһан. Хаалгые абахын тула асаагты.",
       "sections": {
         "available": "Боломжотой",
-        "connected": "Холбогдоһон",
+        "connected": "Холбоотой",
         "paired": "Холбогдоһон"
       },
       "trust-and-allow": "Итэжэ зүбшөөхэ",
@@ -386,7 +386,7 @@
       "available": "Боломжотой",
       "ca-certificate": "CA сертификадай зам (заабол бэшэ)",
       "cellular": "Үүрэн холбоо",
-      "cellular-connected": "Холбогдоһон",
+      "cellular-connected": "Холбоотой",
       "cellular-connecting": "Холбогдожо байна…",
       "cellular-connection": "Үүрэн холбоо",
       "cellular-enabling": "Асаажа байна…",
@@ -476,7 +476,7 @@
       "unknown-device": "Мэдэгдээгүй түхеэрэмжэ"
     },
     "screen-time": {
-      "back": "Бусаха",
+      "back": "Һөөргөө",
       "disabled": "Дэлгэсэ хэрэглэһэн сагай хиналта унтараалттай. Программа бүхэнэй хэрэглээ бэшэхын тула Тохиргоо соо асаагты.",
       "empty": "Программануудай хэрэглээ бэшэгдээгүй байна. Хиналта эхилүүлхын тула нэгэ сонхо эдэбхижүүлэгты.",
       "hour-0": "12 AM",
@@ -805,7 +805,7 @@
         "categories": "Ангилалнууд",
         "pinned": "Бэхилэгдэһэн",
         "providers": "Үгэгшэд",
-        "recent": "Һүүлшын"
+        "recent": "Һаяын"
       },
       "options": {
         "show-grid": "Торой харагдал",
@@ -818,7 +818,7 @@
         "other-apps": "Бусад программанууд",
         "pinned": "Бэхилэгдэһэн",
         "providers": "Үгэгшэд",
-        "recent": "Һүүлшын",
+        "recent": "Һаяын",
         "search-results": "Хайлгын үрэ дүн"
       }
     },
@@ -1081,7 +1081,7 @@
     "battery": {
       "states": {
         "battery": "Батарей",
-        "charging": "Сэнэглэгдэжэ байна",
+        "charging": "Заряд абажа байна",
         "discharging": "Сэнэглэлгэ бууража байна",
         "empty": "Хоосон",
         "pending-discharge": "Сэнэглэлгэ буурахые хүлеэжэ байна",
@@ -1126,7 +1126,7 @@
       "reset": "Сбросить"
     },
     "badges": {
-      "advanced": "Расширенное",
+      "advanced": "Нэмэри",
       "community": "Олон нийтын",
       "deprecated": "Устаревший",
       "inherited": "Унаследовано",
@@ -1173,7 +1173,7 @@
       "secret-service-locked": "Учётные данные календаря заблокированы или доступ запрещён. Разблокируйте Secret Service и повторите попытку.",
       "secret-service-unavailable": "Служба Secret Service не найдена. Запустите совместимый менеджер паролей и попробуйте снова.",
       "server-url-label": "URL сервера",
-      "username-label": "Имя пользователя",
+      "username-label": "Хэрэглэгшын нэрэ",
       "username-placeholder": "name@example.com",
       "vdir-path-label": "Путь к каталогу"
     },
@@ -1472,7 +1472,7 @@
         "general": "Юрэнхы",
         "greeter": "Орохо дэлгэсэ",
         "grouping": "Бүлэглэлгэ",
-        "history": "Түүхэ",
+        "history": "Харалгын түүхэ",
         "home": "Нюур",
         "hot-corners": "Халуун булангууд",
         "idle": "Хүдэлгөөнгүй",
@@ -1483,7 +1483,7 @@
         "launcher": "Эхилүүлэгшэ",
         "layout": "Байрлал",
         "lifecycle": "Ажалай мүшэлгэ",
-        "location": "Байрлал",
+        "location": "Байдаг газар",
         "lock-screen": "Түгжэлгын дэлгэсэ",
         "media": "Медиа",
         "monitor": "Системын хиналта",
@@ -1508,7 +1508,7 @@
         "screenshot": "Дэлгэсэй зураг",
         "screenshot-annotation": "Тэмдэглэл",
         "screenshot-capture": "Буулгалга",
-        "screenshot-output": "Гаралга",
+        "screenshot-output": "Гаргалта",
         "security": "Аюулгүй байдал",
         "session-panel": "Сеансын панель",
         "shape": "Дүрсэ",
@@ -1535,7 +1535,7 @@
         "hooks": "Дэгээнүүд",
         "keybinds": "Түргэн тобшонууд",
         "launcher": "Эхилүүлэгшэ",
-        "location": "Байрлал",
+        "location": "Байдаг газар",
         "lock-screen": "Түгжэлгын дэлгэсэ",
         "niri": "Niri",
         "notifications": "Мэдээсэлнүүд",
@@ -1549,7 +1549,7 @@
         "services": "Албанууд",
         "shell": "Бүреэһэн",
         "system": "Системэ",
-        "templates": "Загуурнууд",
+        "templates": "Загбарнууд",
         "umbriel": "Umbriel",
         "wallpaper": "Дэбисхэр зураг"
       }
@@ -1715,7 +1715,7 @@
           "all": "Бүгэдэ",
           "categories": "Ангилалнууд",
           "pinned": "Бэхилэгдэһэн",
-          "recent": "Һүүлшын"
+          "recent": "Һаяын"
         },
         "launcher-layout": {
           "full": "Бүтэн",
@@ -1889,7 +1889,7 @@
           "path": "Путь"
         },
         "kind-label": "Тип",
-        "location-label": "Байрлал",
+        "location-label": "Байдаг газар",
         "location-placeholder-git": "https://github.com/me/noctalia-plugins",
         "location-placeholder-path": "~/dev/noctalia-plugins",
         "name-label": "ID источника",
@@ -2735,7 +2735,7 @@
           "label": "Срок хранения"
         },
         "history-storage": {
-          "button": "Повторить попытку",
+          "button": "Дахин туршаха",
           "description-recovery": "Не удалось проверить подлинность сохранённой истории уведомлений или она повреждена. Повторите попытку после восстановления правильного ключа или сбросьте приватное хранилище.",
           "description-unavailable": "Зашифрованное хранилище истории уведомлений не открыто, поэтому уведомления сохраняются только на время текущего сеанса. Разблокируйте приватное хранилище или восстановите настроенный ключ, затем повторите попытку.",
           "label": "Хранилище истории уведомлений"
@@ -3124,7 +3124,7 @@
           "label": "Учётные записи календаря"
         },
         "calendar-credentials": {
-          "button": "Повторить",
+          "button": "Дахин туршаха",
           "description-cancelled": "Запрос Secret Service был отменён; повторите попытку, когда будете готовы",
           "description-error": "Не удалось получить доступ к учётным данным календаря через Secret Service",
           "description-locked": "Учётные данные календаря заблокированы или доступ запрещён; разблокируйте Secret Service и повторите попытку",
@@ -3148,7 +3148,7 @@
         "calendar-edit": {
           "button": "Редактировать",
           "button-reconnect": "Переподключиться",
-          "button-retry": "Повторить"
+          "button-retry": "Дахин туршаха"
         },
         "calendar-event-date-format": {
           "description": "Формат даты в списке событий календаря",
@@ -3187,7 +3187,7 @@
           "label": "Үйлэ хэрэгэй газар харуулха"
         },
         "calendar-storage": {
-          "button": "Повторить",
+          "button": "Дахин туршаха",
           "description-cancelled": "Запрос зашифрованного хранилища был отменён; события календаря останутся доступными только до конца этого сеанса",
           "description-error": "Не удалось открыть или сохранить зашифрованный кэш событий календаря",
           "description-locked": "Зашифрованное хранилище заблокировано или в доступе отказано; исправьте ошибку доступа и повторите попытку",
@@ -3482,7 +3482,7 @@
           "label": "Буфер обмена из закрытых приложений"
         },
         "clipboard-storage": {
-          "button": "Повторить",
+          "button": "Дахин туршаха",
           "description-cancelled": "Запрос Secret Service был отменён; история буфера обмена останется доступной только до конца этого сеанса",
           "description-error": "Не удалось открыть или сохранить зашифрованную историю буфера обмена",
           "description-locked": "Хранилище ключей буфера обмена заблокировано или доступ запрещён; восстановите доступ и повторите попытку",
@@ -4564,7 +4564,7 @@
         "icon-only": "Только значок",
         "icons": "Иконки",
         "id": "ID",
-        "input": "Оруулга",
+        "input": "Оруулалта",
         "instance": "Для размещения",
         "kilobytes": "кБ/с",
         "megabytes": "МБ/с",
@@ -4574,13 +4574,13 @@
         "net-tx": "Сеть TX",
         "none": "Үгы",
         "on-hover": "При наведении",
-        "output": "Гаралга",
+        "output": "Гаргалта",
         "percent": "Процент",
         "ram-percent": "RAM %",
         "ram-used": "Использовано RAM",
         "rate": "Хурдан",
         "regular": "Юрын",
-        "replace": "Заменить",
+        "replace": "Һэлгэхэ",
         "scroll-gesture": "Один на жест",
         "scroll-steps": "Каждый шаг",
         "shared": "Общий",
@@ -5229,7 +5229,7 @@
         },
         "type": {
           "description": "Тип встроенного виджета для этого именованного виджета",
-          "label": "Тип"
+          "label": "Түхэл"
         },
         "urgent-color": {
           "description": "Цветовая роль для срочных рабочих пространств; также поддерживаются фиксированные HEX-цвета",
@@ -5439,7 +5439,7 @@
         "end": "End",
         "enter": "Enter",
         "escape": "Escape",
-        "home": "Нюур",
+        "home": "Гэр",
         "insert": "Insert",
         "left": "Зүүн",
         "numpad-enter": "Numpad Enter",
@@ -5535,7 +5535,7 @@
         "unknown": "Мэдэгдээгүй"
       },
       "short": {
-        "clear": "Сэбэрлэхэ",
+        "clear": "Сэлмэг",
         "cloudy": "Үүлэтэй",
         "drizzle": "Шэршэг бороо",
         "fog": "Манан",

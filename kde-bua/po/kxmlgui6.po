@@ -287,7 +287,7 @@ msgstr "Энэ хабсаргалтын верси — алдуу тухай о�
 #: kbugreport.cpp:114
 #, kde-format
 msgid "Version:"
-msgstr "Верси:"
+msgstr "Хубилбари:"
 
 #: kbugreport.cpp:119
 #, kde-format
@@ -630,7 +630,7 @@ msgstr ""
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
-msgstr "Мэнэ һаяхан"
+msgstr "Оруулалта"
 
 #: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
 #, kde-format
@@ -1170,7 +1170,7 @@ msgstr "&Шэглэн ошолго"
 #: ui_standards.rc:143
 #, kde-format
 msgid "&Bookmarks"
-msgstr "&Тэмдэгнүүд"
+msgstr "&Тэмдэглэлгэ"
 
 #. i18n: ectx: Menu (tools)
 #: ui_standards.rc:149

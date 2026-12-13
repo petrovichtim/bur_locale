@@ -407,7 +407,7 @@ msgid "License"
 msgstr "Гүрэнэй зүбшөөрэл"
 
 msgid "Location"
-msgstr "Байрлал"
+msgstr "Байдаг газар"
 
 msgid "Location Layer"
 msgstr "Байрлал шата"
@@ -425,13 +425,13 @@ msgid "Markup"
 msgstr "Заһабарилга"
 
 msgid "Maximize"
-msgstr "Сонхые томо болгохо"
+msgstr "Томо болгохо"
 
 msgid "Medium"
 msgstr "Дамжуулгын хэрэгсэл"
 
 msgid "Menu"
-msgstr "Меню"
+msgstr "Сэс"
 
 msgid "Minimize"
 msgstr "Эбхэхэ"
@@ -443,7 +443,7 @@ msgid "Model:"
 msgstr "Модель:"
 
 msgid "Move"
-msgstr "Шэлжүүлхэ"
+msgstr "Нүүлгэхэ"
 
 msgid "NAME"
 msgstr "Нэрэ"
@@ -813,10 +813,10 @@ msgid "Trash"
 msgstr "Араг"
 
 msgid "Type"
-msgstr "Янза"
+msgstr "Түхэл"
 
 msgid "Type:"
-msgstr "Янза:"
+msgstr "Түхэл:"
 
 msgid "Unknown item"
 msgstr "Мэдэгдээгүй, танигдаагүй бодо"
@@ -913,7 +913,7 @@ msgstr "Олошоруулха абяанай шанга һула"
 
 msgctxt "keyboard label"
 msgid "Back"
-msgstr "Урдандаа"
+msgstr "Һөөргөө"
 
 msgctxt "keyboard label"
 msgid "Backslash"
@@ -941,7 +941,7 @@ msgstr "Доошоо"
 
 msgctxt "keyboard label"
 msgid "Eject"
-msgstr "Гаргаха"
+msgstr "Һалгаха"
 
 msgctxt "keyboard label"
 msgid "End"

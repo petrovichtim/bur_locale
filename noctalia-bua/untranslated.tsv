@@ -1,7 +1,6 @@
 key	en	ru
 settings.actions.confirm-reset	Confirm Reset	Подтвердить сброс
 settings.actions.reset	Reset	Сбросить
-settings.badges.advanced	Advanced	Расширенное
 settings.badges.deprecated	Deprecated	Устаревший
 settings.badges.inherited	Inherited	Унаследовано
 settings.badges.override	Override	Изменён
@@ -39,7 +38,6 @@ settings.calendar-accounts.secret-service-error	Could not access calendar creden
 settings.calendar-accounts.secret-service-locked	Calendar credentials are locked or access was denied. Unlock Secret Service and retry.	Учётные данные календаря заблокированы или доступ запрещён. Разблокируйте Secret Service и повторите попытку.
 settings.calendar-accounts.secret-service-unavailable	No Secret Service provider is available. Start a compatible provider and retry.	Служба Secret Service не найдена. Запустите совместимый менеджер паролей и попробуйте снова.
 settings.calendar-accounts.server-url-label	Server URL	URL сервера
-settings.calendar-accounts.username-label	Username	Имя пользователя
 settings.calendar-accounts.username-placeholder	name@example.com	name@example.com
 settings.calendar-accounts.vdir-path-label	Directory Path	Путь к каталогу
 settings.controls.keybind.add	Click to add keybind	Нажмите, чтобы добавить привязку клавиш
@@ -74,7 +72,6 @@ settings.export-config.credentials-keep-description	Exports credentials as confi
 settings.export-config.credentials-omit	Omit	Пропустить
 settings.export-config.credentials-omit-description	Leaves credentials out of the file.	Не включает учётные данные в файл.
 settings.export-config.credentials-title	Credentials	Учётные данные
-settings.export-config.export	Export	Экспорт
 settings.export-config.full-effective-description	Exports every active setting, including built-in defaults. Useful for inspection or sharing a snapshot, but pins current defaults explicitly.	Экспортирует все активные настройки, включая встроенные значения по умолчанию. Полезно для проверки или обмена снимками, но явно фиксирует текущие значения по умолчанию.
 settings.export-config.full-effective-save-title	Save Full Effective Config	Сохранить полную итоговую конфигурацию
 settings.export-config.full-effective-title	Full Effective Config	Полная итоговая конфигурация
@@ -561,7 +558,6 @@ settings.schema.notifications.group-by-app.description	Group notifications in th
 settings.schema.notifications.group-by-app.label	Group by Application	Группировать по приложениям
 settings.schema.notifications.history-retention-hours.description	Automatically remove notification history entries older than the specified number of hours (0 to keep forever)	Автоматически удалять уведомления из истории старше указанного количества часов (0 - не удалять)
 settings.schema.notifications.history-retention-hours.label	Retention Period	Срок хранения
-settings.schema.notifications.history-storage.button	Retry	Повторить попытку
 settings.schema.notifications.history-storage.description-recovery	Saved notification history could not be authenticated or is damaged; retry after restoring the correct key, or reset private storage	Не удалось проверить подлинность сохранённой истории уведомлений или она повреждена. Повторите попытку после восстановления правильного ключа или сбросьте приватное хранилище.
 settings.schema.notifications.history-storage.description-unavailable	Encrypted notification history is not open, so notifications are kept for this session only; unlock private storage or restore the configured key, then retry	Зашифрованное хранилище истории уведомлений не открыто, поэтому уведомления сохраняются только на время текущего сеанса. Разблокируйте приватное хранилище или восстановите настроенный ключ, затем повторите попытку.
 settings.schema.notifications.history-storage.label	Notification History Storage	Хранилище истории уведомлений
@@ -747,7 +743,6 @@ settings.schema.services.calendar.description	Show events from your online calen
 settings.schema.services.calendar-add.button	Add Account	Добавить учётную запись
 settings.schema.services.calendar-add.description	Add iCloud, CalDAV, Google accounts, or an ICS URL	Добавить учётные записи iCloud, CalDAV, Google или ICS URL
 settings.schema.services.calendar-add.label	Calendar Accounts	Учётные записи календаря
-settings.schema.services.calendar-credentials.button	Retry	Повторить
 settings.schema.services.calendar-credentials.description-cancelled	The Secret Service prompt was cancelled; retry when you are ready	Запрос Secret Service был отменён; повторите попытку, когда будете готовы
 settings.schema.services.calendar-credentials.description-error	Calendar credentials could not be accessed through Secret Service	Не удалось получить доступ к учётным данным календаря через Secret Service
 settings.schema.services.calendar-credentials.description-locked	Calendar credentials are locked or access was denied; unlock Secret Service and retry	Учётные данные календаря заблокированы или доступ запрещён; разблокируйте Secret Service и повторите попытку
@@ -763,7 +758,6 @@ settings.schema.services.calendar-digest-time.description	Time of day for a sing
 settings.schema.services.calendar-digest-time.label	All-Day Digest Time	Время сводки событий на весь день
 settings.schema.services.calendar-edit.button	Edit	Редактировать
 settings.schema.services.calendar-edit.button-reconnect	Reconnect	Переподключиться
-settings.schema.services.calendar-edit.button-retry	Retry	Повторить
 settings.schema.services.calendar-event-date-format.description	The date format shown above the event list in calendar views	Формат даты в списке событий календаря
 settings.schema.services.calendar-event-date-format.label	Event Date Format	Формат даты событий
 settings.schema.services.calendar-event-time-format.description	The time format shown for calendar events in calendar views	Формат времени в списке событий календаря
@@ -781,7 +775,6 @@ settings.schema.services.calendar-reminder-use-event.label	Use Event Reminders	�
 settings.schema.services.calendar-reminders.description	Notify before an event starts.	Уведомлять до начала события
 settings.schema.services.calendar-reminders.label	Calendar Reminders	Напоминания календаря
 settings.schema.services.calendar-show-events-location.description	Show each event's location below its time in the event list	Показывать место проведения каждого события под временем в списке событий
-settings.schema.services.calendar-storage.button	Retry	Повторить
 settings.schema.services.calendar-storage.description-cancelled	The encrypted storage prompt was cancelled; calendar events remain available for this session only	Запрос зашифрованного хранилища был отменён; события календаря останутся доступными только до конца этого сеанса
 settings.schema.services.calendar-storage.description-error	The encrypted calendar event cache could not be opened or saved	Не удалось открыть или сохранить зашифрованный кэш событий календаря
 settings.schema.services.calendar-storage.description-locked	Encrypted storage is locked or access was denied; fix access and retry	Зашифрованное хранилище заблокировано или в доступе отказано; исправьте ошибку доступа и повторите попытку
@@ -911,7 +904,6 @@ settings.schema.shell.clipboard-image-action.label	Image Action Command	Кома
 settings.schema.shell.clipboard-image-action.placeholder	gimp {path} or satty -f -	gimp {path} или satty -f -
 settings.schema.shell.clipboard-keep-from-closed-apps.description	Keep the last copied item available to paste after the application you copied it from closes	Оставлять последний скопированный элемент доступным для вставки после закрытия приложения, из которого он был скопирован
 settings.schema.shell.clipboard-keep-from-closed-apps.label	Keep Clipboard from Closed Apps	Буфер обмена из закрытых приложений
-settings.schema.shell.clipboard-storage.button	Retry	Повторить
 settings.schema.shell.clipboard-storage.description-cancelled	The Secret Service prompt was cancelled; clipboard history remains available for this session only	Запрос Secret Service был отменён; история буфера обмена останется доступной только до конца этого сеанса
 settings.schema.shell.clipboard-storage.description-error	Encrypted clipboard history could not be opened or saved	Не удалось открыть или сохранить зашифрованную историю буфера обмена
 settings.schema.shell.clipboard-storage.description-locked	Clipboard key storage is locked or access was denied; fix access and retry	Хранилище ключей буфера обмена заблокировано или доступ запрещён; восстановите доступ и повторите попытку
@@ -990,7 +982,6 @@ settings.schema.shell.osd-position.label	Screen Position	Положение на
 settings.schema.shell.osd-position-vertical.description	Screen position when slider orientation is vertical	Положение на экране при вертикальной ориентации ползунка
 settings.schema.shell.osd-position-vertical.label	Vertical Position	Вертикальное выравнивание
 settings.schema.shell.osd-scale.description	Scale OSD popups relative to the shell UI scale (1.0 keeps the default size)	Масштаб OSD относительно масштаба интерфейса оболочки (1.0 сохраняет размер по умолчанию)
-settings.schema.shell.osd-scale.label	Scale	Масштаб
 settings.schema.shell.password-style.description	Visual style for password input masking	Визуальный стиль маскировки ввода пароля
 settings.schema.shell.password-style.label	Password Style	Стиль пароля
 settings.schema.shell.polkit-agent.description	Enable the built-in authentication agent	Включить встроенный агент аутентификации
@@ -1437,7 +1428,6 @@ settings.widgets.options.net-tx	Network TX	Сеть TX
 settings.widgets.options.on-hover	On Hover	При наведении
 settings.widgets.options.percent	Percent	Процент
 settings.widgets.options.ram-used	RAM Used	Использовано RAM
-settings.widgets.options.replace	Replace	Заменить
 settings.widgets.options.scroll-gesture	Once per Gesture	Один на жест
 settings.widgets.options.scroll-steps	Every Step	Каждый шаг
 settings.widgets.options.shared	Shared	Общий
@@ -1674,7 +1664,6 @@ settings.widgets.settings.reversed.description	Reverse the low-to-high frequency
 settings.widgets.settings.rotate-album-art.description	Rotate the album artwork while media is playing	Вращать обложку альбома во время воспроизведения
 settings.widgets.settings.rotate-album-art.label	Rotate Album Art	Вращать обложку альбома
 settings.widgets.settings.scale.description	Scale this widget relative to the bar content scale	Масштаб этого виджета относительно масштаба содержимого панели
-settings.widgets.settings.scale.label	Scale	Масштаб
 settings.widgets.settings.scope.description	Run one script runtime per live widget placement, or share one runtime across bars with the same widget ID	Запускать отдельную среду выполнения скрипта для каждого активного виджета или использовать общую среду для всех панелей с одинаковым ID виджета
 settings.widgets.settings.scope.label	Runtime Scope	Область выполнения
 settings.widgets.settings.script.description	Path to the lua script	Путь к lua-скрипту
@@ -1743,7 +1732,6 @@ settings.widgets.settings.tooltip.label	Tooltip	Подсказка
 settings.widgets.settings.tooltip-format.description	Optional format for the tooltip	Необязательный формат всплывающей подсказки
 settings.widgets.settings.tooltip-format.label	Tooltip Format	Формат подсказки
 settings.widgets.settings.type.description	Built-in widget type for this named widget	Тип встроенного виджета для этого именованного виджета
-settings.widgets.settings.type.label	Type	Тип
 settings.widgets.settings.urgent-color.description	Color role used for urgent workspaces; fixed hex colors are also supported	Цветовая роль для срочных рабочих пространств; также поддерживаются фиксированные HEX-цвета
 settings.widgets.settings.urgent-color.label	Urgent Color	Цвет срочных
 settings.widgets.settings.vertical-format.description	Optional format used on vertical bars	Дополнительный формат для вертикальных панелей
