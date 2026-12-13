@@ -155,10 +155,8 @@ msgid "Bounce Keys"
 msgstr ""
 
 #: common/resources/accessibility-dialog.glade:714
-#, fuzzy
-#| msgid "Keyboard"
 msgid "Keyboa_rd"
-msgstr "Тобшолуур"
+msgstr "_Тобшолуур"
 
 #: common/resources/accessibility-dialog.glade:746
 msgid ""
@@ -247,10 +245,8 @@ msgid "Find Cursor"
 msgstr ""
 
 #: common/resources/accessibility-dialog.glade:1113
-#, fuzzy
-#| msgid "Mouse"
 msgid "_Mouse"
-msgstr "Хулгана"
+msgstr "_Хулгана"
 
 #. No assignment option
 #: common/resources/appearance-dialog.glade:44
@@ -488,10 +484,8 @@ msgid "_Window Scaling"
 msgstr ""
 
 #: common/resources/appearance-dialog.glade:1001
-#, fuzzy
-#| msgid "Settings"
 msgid "Setti_ngs"
-msgstr "Тааралдуулга"
+msgstr "_Тааралдуулга"
 
 #: common/resources/color-dialog.glade:46
 #: dialogs/color-settings/xfce4-color-settings.desktop.in:4
@@ -1157,10 +1151,8 @@ msgid "Scrolling"
 msgstr "Журнал"
 
 #: common/resources/mouse-dialog.glade:906
-#, fuzzy
-#| msgid "Touchpad"
 msgid "T_ouchpad"
-msgstr "Хүрэлсэхэ хабтагай"
+msgstr "_Хүрэлсэхэ хабтагай"
 
 #: common/resources/mouse-dialog.glade:945
 msgid "Trac_king mode:"
@@ -1269,10 +1261,8 @@ msgid "Preview"
 msgstr ""
 
 #: common/resources/mouse-dialog.glade:1678
-#, fuzzy
-#| msgid "Theme"
 msgid "_Theme"
-msgstr "Темэ"
+msgstr "_Темэ"
 
 #. Translators: "Unknown" here is used to identify a monitor for which
 #. * we don't know the vendor. When a vendor is known, the name of the

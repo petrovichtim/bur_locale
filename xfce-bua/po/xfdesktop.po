@@ -138,10 +138,8 @@ msgid "Show _Hidden Files"
 msgstr ""
 
 #: common/xfdesktop-keyboard-shortcuts.c:126
-#, fuzzy
-#| msgid "Properties"
 msgid "_Properties"
-msgstr "Шанарнууд"
+msgstr "_Шанарнууд"
 
 #: settings/main.c:95
 msgid "Settings manager socket"
@@ -582,10 +580,8 @@ msgid "_Help"
 msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:238
-#, fuzzy
-#| msgid "Background"
 msgid "_Background"
-msgstr "Дэбисхэр"
+msgstr "_Дэбисхэр"
 
 #: settings/xfdesktop-settings-ui.glade:271
 msgid "Include applications menu on _desktop right click"

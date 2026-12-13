@@ -283,10 +283,8 @@ msgstr "Файл нээхэ"
 
 #. add button
 #: mousepad/mousepad-dialogs.c:1234
-#, fuzzy
-#| msgid "Open"
 msgid "_Open"
-msgstr "Нээхэ"
+msgstr "_Нээхэ"
 
 #. create new font chooser dialog
 #: mousepad/mousepad-dialogs.c:1288
@@ -316,10 +314,8 @@ msgid "_OK"
 msgstr ""
 
 #: mousepad/mousepad-dialogs.h:35 mousepad/resources/gtk/menus-common.ui:54
-#, fuzzy
-#| msgid "Save"
 msgid "_Save"
-msgstr "Хадагалха"
+msgstr "_Хадагалха"
 
 #: mousepad/mousepad-dialogs.h:36
 #, fuzzy
@@ -602,10 +598,8 @@ msgid "_Replace All"
 msgstr "Һэлгэхэ"
 
 #: mousepad/mousepad-replace-dialog.c:169 mousepad/mousepad-replace-dialog.c:267
-#, fuzzy
-#| msgid "Replace"
 msgid "_Replace"
-msgstr "Һэлгэхэ"
+msgstr "_Һэлгэхэ"
 
 #. set dialog properties
 #: mousepad/mousepad-replace-dialog.c:256
@@ -617,16 +611,12 @@ msgstr "Һэлгэхэ"
 #. dialog buttons
 #: mousepad/mousepad-replace-dialog.c:262
 #: mousepad/resources/gtk/menus-common.ui:157
-#, fuzzy
-#| msgid "Find"
 msgid "_Find"
-msgstr "Бэдэрхэ"
+msgstr "_Бэдэрхэ"
 
 #: mousepad/mousepad-replace-dialog.c:271
-#, fuzzy
-#| msgid "Close"
 msgid "_Close"
-msgstr "Хааха"
+msgstr "_Хааха"
 
 #: mousepad/mousepad-replace-dialog.c:289
 #, fuzzy
@@ -841,10 +831,8 @@ msgid "Failed to print the document"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:19
-#, fuzzy
-#| msgid "File"
 msgid "_File"
-msgstr "Файл"
+msgstr "_Файл"
 
 #: mousepad/resources/gtk/menus.ui:20
 msgid "File menu"
@@ -911,20 +899,16 @@ msgid "Close this window"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:102
-#, fuzzy
-#| msgid "Quit"
 msgid "_Quit"
-msgstr "Гараха"
+msgstr "_Гараха"
 
 #: mousepad/resources/gtk/menus.ui:103
 msgid "Quit Mousepad"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:111
-#, fuzzy
-#| msgid "Edit"
 msgid "_Edit"
-msgstr "Заһалга"
+msgstr "_Заһалга"
 
 #: mousepad/resources/gtk/menus.ui:112
 msgid "Edit menu"
@@ -941,10 +925,8 @@ msgid "Show the preferences dialog"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:139
-#, fuzzy
-#| msgid "Search"
 msgid "_Search"
-msgstr "Бэдэрэлгэ"
+msgstr "_Бэдэрэлгэ"
 
 #: mousepad/resources/gtk/menus.ui:140
 #, fuzzy
@@ -985,10 +967,8 @@ msgid "Highlight the search matches"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:183
-#, fuzzy
-#| msgid "View"
 msgid "_View"
-msgstr "Үзүүлгэ"
+msgstr "_Үзүүлгэ"
 
 #: mousepad/resources/gtk/menus.ui:184
 #, fuzzy
@@ -1189,10 +1169,8 @@ msgid "Select the next tab"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:367
-#, fuzzy
-#| msgid "Help"
 msgid "_Help"
-msgstr "Туһаламжа"
+msgstr "_Туһаламжа"
 
 #: mousepad/resources/gtk/menus.ui:368
 #, fuzzy
@@ -1267,20 +1245,16 @@ msgid "Close the current document"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:101
-#, fuzzy
-#| msgid "Undo"
 msgid "_Undo"
-msgstr "Болюулха"
+msgstr "_Болюулха"
 
 #: mousepad/resources/gtk/menus-common.ui:102
 msgid "Undo the last action"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:110
-#, fuzzy
-#| msgid "Redo"
 msgid "_Redo"
-msgstr "Дахин хэхэ"
+msgstr "_Дахин хэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:111
 msgid "Redo the last undone action"
@@ -1295,30 +1269,24 @@ msgid "Cut the selection"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:128
-#, fuzzy
-#| msgid "Copy"
 msgid "_Copy"
-msgstr "Хуулаха"
+msgstr "_Хуулаха"
 
 #: mousepad/resources/gtk/menus-common.ui:129
 msgid "Copy the selection"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:137
-#, fuzzy
-#| msgid "Paste"
 msgid "_Paste"
-msgstr "Оруулха"
+msgstr "_Оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:138
 msgid "Paste the clipboard"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:146
-#, fuzzy
-#| msgid "Select All"
 msgid "Select _All"
-msgstr "Бүгэдые тэмдэглэхэ"
+msgstr "_Бүгэдые тэмдэглэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:147
 msgid "Select the text in the entire document"

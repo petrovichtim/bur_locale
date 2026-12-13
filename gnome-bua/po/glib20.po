@@ -200,7 +200,7 @@ msgstr "зам"
 
 msgctxt "abbreviated month name"
 msgid "May"
-msgstr "Май"
+msgstr "май"
 
 msgctxt "abbreviated month name"
 msgid "Oct"
@@ -224,79 +224,79 @@ msgstr "Заһабари Нэрэ %s\n"
 
 msgctxt "full month name"
 msgid "April"
-msgstr "Апрель"
+msgstr "дүрбэдүгээр һара"
 
 msgctxt "full month name"
 msgid "August"
-msgstr "Август"
+msgstr "наймадугаар һара"
 
 msgctxt "full month name"
 msgid "December"
-msgstr "Декабрь"
+msgstr "арбан хоёрдугаар һара"
 
 msgctxt "full month name"
 msgid "February"
-msgstr "Февраль"
+msgstr "хоёрдугаар һара"
 
 msgctxt "full month name"
 msgid "January"
-msgstr "Январь"
+msgstr "нэгэдүгээр һара"
 
 msgctxt "full month name"
 msgid "July"
-msgstr "Июль"
+msgstr "долодугаар һара"
 
 msgctxt "full month name"
 msgid "June"
-msgstr "Июнь"
+msgstr "зургадугаар һара"
 
 msgctxt "full month name"
 msgid "March"
-msgstr "Март"
+msgstr "гурбадугаар һара"
 
 msgctxt "full month name"
 msgid "May"
-msgstr "Май"
+msgstr "табадугаар һара"
 
 msgctxt "full month name"
 msgid "November"
-msgstr "Ноябрь"
+msgstr "арбан нэгэдүгээр һара"
 
 msgctxt "full month name"
 msgid "October"
-msgstr "Октябрь"
+msgstr "арбадугаар һара"
 
 msgctxt "full month name"
 msgid "September"
-msgstr "Сентябрь"
+msgstr "юһэдүгээр һара"
 
 msgctxt "full weekday name"
 msgid "Friday"
-msgstr "Пятница"
+msgstr "баасан"
 
 msgctxt "full weekday name"
 msgid "Monday"
-msgstr "Понедельник"
+msgstr "дабаа"
 
 msgctxt "full weekday name"
 msgid "Saturday"
-msgstr "Суббото"
+msgstr "бимба"
 
 msgctxt "full weekday name"
 msgid "Sunday"
-msgstr "Воскресени"
+msgstr "нима"
 
 msgctxt "full weekday name"
 msgid "Thursday"
-msgstr "Четверг"
+msgstr "пүрбэ"
 
 msgctxt "full weekday name"
 msgid "Tuesday"
-msgstr "Вторник"
+msgstr "мигмар"
 
 msgctxt "full weekday name"
 msgid "Wednesday"
-msgstr "Среда"
+msgstr "һарба"
 
 msgid "hidden\n"
 msgstr "харагдадаггүй\n"
