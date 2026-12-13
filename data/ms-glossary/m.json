@@ -1,0 +1,534 @@
+[
+  {
+    "en": "macro",
+    "bua": "макрос"
+  },
+  {
+    "en": "macro-enabled",
+    "bua": "макростой"
+  },
+  {
+    "en": "macro-free",
+    "bua": "макросой дэмжэлтэгүй"
+  },
+  {
+    "en": "Magnifier",
+    "bua": "экранай гал шэл"
+  },
+  {
+    "en": "mail app",
+    "bua": "Outlook хабсаргалта"
+  },
+  {
+    "en": "mail delivery service",
+    "bua": "почто хүргэхэ албан"
+  },
+  {
+    "en": "mail merge",
+    "bua": "мэдээсэл ниилэлгэ"
+  },
+  {
+    "en": "mail recipient",
+    "bua": "бэшэг хүлеэн абагша"
+  },
+  {
+    "en": "mailbox",
+    "bua": "почтын хайрсаг"
+  },
+  {
+    "en": "mailing address",
+    "bua": "бэшэгэй хаяг"
+  },
+  {
+    "en": "mailing label",
+    "bua": "бэшэгэй няалта"
+  },
+  {
+    "en": "mailing list",
+    "bua": "бүлэглэһэн хаягуудай жагсаалта"
+  },
+  {
+    "en": "main app",
+    "bua": "гол шухала хабсаргалта"
+  },
+  {
+    "en": "main document",
+    "bua": "гол шухала документ"
+  },
+  {
+    "en": "makefile",
+    "bua": "дүримүүдэй файл"
+  },
+  {
+    "en": "malware",
+    "bua": "хоротон программа"
+  },
+  {
+    "en": "management console",
+    "bua": "хүтэлэлгын самбар"
+  },
+  {
+    "en": "manifest file",
+    "bua": "тунхаглалай файл"
+  },
+  {
+    "en": "manual line break",
+    "bua": "мүр таһалагша"
+  },
+  {
+    "en": "manual link",
+    "bua": "гар ссылкэ"
+  },
+  {
+    "en": "manual scheduling",
+    "bua": "гар түсэблэлгэ"
+  },
+  {
+    "en": "manual test template",
+    "bua": "гар тестын хэб"
+  },
+  {
+    "en": "map",
+    "bua": "зэргэсүүлхэ"
+  },
+  {
+    "en": "MAPI",
+    "bua": "MAPI"
+  },
+  {
+    "en": "mapping specification language",
+    "bua": "MSL хэлэн"
+  },
+  {
+    "en": "margin",
+    "bua": "заха"
+  },
+  {
+    "en": "Mark as Final",
+    "bua": "һүүлэй гэжэ тэмдэглэхэ"
+  },
+  {
+    "en": "markup",
+    "bua": "заһабарилга"
+  },
+  {
+    "en": "marquee",
+    "bua": "гүйдэг мүр"
+  },
+  {
+    "en": "mashup",
+    "bua": "холимог веб-хабсаргалта"
+  },
+  {
+    "en": "mask",
+    "bua": "маска"
+  },
+  {
+    "en": "master",
+    "bua": "эхэ хэб"
+  },
+  {
+    "en": "master boot code",
+    "bua": "мастер системын хангамжын код"
+  },
+  {
+    "en": "Master Category List",
+    "bua": "ангинуудай гол шухала жагсаалта"
+  },
+  {
+    "en": "master document",
+    "bua": "түрүү документ"
+  },
+  {
+    "en": "master key",
+    "bua": "мастер түлхюур"
+  },
+  {
+    "en": "master page",
+    "bua": "мастер хуудаһан"
+  },
+  {
+    "en": "master shape",
+    "bua": "дүрсын эхэ хэб"
+  },
+  {
+    "en": "master-level guide",
+    "bua": "слайд шэглүүлэгшэ"
+  },
+  {
+    "en": "materials",
+    "bua": "материалнууд"
+  },
+  {
+    "en": "Math Autocorrect",
+    "bua": "математическа тэмдэгүүдээр авто-заһалга"
+  },
+  {
+    "en": "max points",
+    "bua": "тон үндэр балл"
+  },
+  {
+    "en": "maximize",
+    "bua": "сонхые томо болгохо"
+  },
+  {
+    "en": "MB",
+    "bua": "МБ"
+  },
+  {
+    "en": "MD5",
+    "bua": "MD5"
+  },
+  {
+    "en": "measure",
+    "bua": "хэмжээ"
+  },
+  {
+    "en": "mechanical sensor",
+    "bua": "механика мэдэрэгшэ"
+  },
+  {
+    "en": "media clip",
+    "bua": "медиа клип"
+  },
+  {
+    "en": "media file",
+    "bua": "мультимедиа файл"
+  },
+  {
+    "en": "media server",
+    "bua": "медиа сервер"
+  },
+  {
+    "en": "medium",
+    "bua": "дамжуулгын хэрэгсэл"
+  },
+  {
+    "en": "meeting",
+    "bua": "суглаан"
+  },
+  {
+    "en": "meeting organizer",
+    "bua": "суглаа эмхидхэгшэ"
+  },
+  {
+    "en": "meeting request",
+    "bua": "суглаанай уряал"
+  },
+  {
+    "en": "member",
+    "bua": "хабаадагша"
+  },
+  {
+    "en": "membership user",
+    "bua": "жэнхэни хэрэглэгшэ"
+  },
+  {
+    "en": "memory",
+    "bua": "хадууса"
+  },
+  {
+    "en": "memory address",
+    "bua": "хадуусын хаяг"
+  },
+  {
+    "en": "Memory Usage",
+    "bua": "хадуусые ашаглалта"
+  },
+  {
+    "en": "menu",
+    "bua": "меню"
+  },
+  {
+    "en": "menu bar",
+    "bua": "менюгэй мүр"
+  },
+  {
+    "en": "menu item",
+    "bua": "менюгэй зүйл"
+  },
+  {
+    "en": "menu title",
+    "bua": "менюгэй гаршаг"
+  },
+  {
+    "en": "merge",
+    "bua": "нэгэдүүлхэ"
+  },
+  {
+    "en": "merge field",
+    "bua": "нэгэдхэһэн талмай"
+  },
+  {
+    "en": "merge module",
+    "bua": "ниилэлгын модуль"
+  },
+  {
+    "en": "merged cell",
+    "bua": "нэгэдүүлһэн үүр"
+  },
+  {
+    "en": "message",
+    "bua": "мэдээн"
+  },
+  {
+    "en": "message body",
+    "bua": "мэдээнэй текст"
+  },
+  {
+    "en": "message class",
+    "bua": "мэдээнүүдэй класс"
+  },
+  {
+    "en": "message header",
+    "bua": "мэдээнэй гаршаг"
+  },
+  {
+    "en": "message window",
+    "bua": "мэдээнэй сонхо"
+  },
+  {
+    "en": "messaging",
+    "bua": "мэдээнүүдые дамжуулга"
+  },
+  {
+    "en": "Messaging Application Programming Interface",
+    "bua": "MAPI"
+  },
+  {
+    "en": "metadata",
+    "bua": "мета-үгэгдэл"
+  },
+  {
+    "en": "metered connection",
+    "bua": "хизаарлагдаһан холболдуулга"
+  },
+  {
+    "en": "metered data plan",
+    "bua": "хүдэлмэриин түлбэриин түсэб"
+  },
+  {
+    "en": "metered network",
+    "bua": "түлбэреэр хизаарлагдаһан һүлжээ"
+  },
+  {
+    "en": "method",
+    "bua": "арга"
+  },
+  {
+    "en": "metric",
+    "bua": "замай ута богони"
+  },
+  {
+    "en": "mic",
+    "bua": "микрофон"
+  },
+  {
+    "en": "microblogging",
+    "bua": "микроблогууд"
+  },
+  {
+    "en": "Microsoft",
+    "bua": "Microsoft"
+  },
+  {
+    "en": "Microsoft account",
+    "bua": "Майкрософт  бүридхэл бэшэлгэ"
+  },
+  {
+    "en": "Microsoft Disk Operating System",
+    "bua": "MS-DOS"
+  },
+  {
+    "en": "Microsoft Excel Web App",
+    "bua": "Microsoft Excel Web App"
+  },
+  {
+    "en": "Microsoft Knowledge Base",
+    "bua": "Microsoft мэдэлгын бааза"
+  },
+  {
+    "en": "Microsoft Office InterConnect",
+    "bua": "Microsoft Office InterConnect"
+  },
+  {
+    "en": "Microsoft Outlook Web App",
+    "bua": "Microsoft Outlook Web App"
+  },
+  {
+    "en": "Microsoft Software License Terms",
+    "bua": "Microsoft корпорациин программа хангамжын лицензиин болзоонууд"
+  },
+  {
+    "en": "Microsoft Update",
+    "bua": "Microsoft Update"
+  },
+  {
+    "en": "migrate",
+    "bua": "шэлжүүлэн байрлуулха"
+  },
+  {
+    "en": "Mini Translator",
+    "bua": "мини-оршуулагша"
+  },
+  {
+    "en": "minimize",
+    "bua": "эбхэхэ"
+  },
+  {
+    "en": "Mirror",
+    "bua": "толилон харуулга"
+  },
+  {
+    "en": "mirror margins",
+    "bua": "толи заханууд"
+  },
+  {
+    "en": "mix control",
+    "bua": "тестнүүдэй бүлэглэлэй хиналта"
+  },
+  {
+    "en": "Mobile",
+    "bua": "мобильна телефон"
+  },
+  {
+    "en": "mobile operator",
+    "bua": "мобильна холбооной оператор"
+  },
+  {
+    "en": "mock object",
+    "bua": "объектын макет"
+  },
+  {
+    "en": "modal dialog",
+    "bua": "харилсуулдаг сонхо"
+  },
+  {
+    "en": "mode",
+    "bua": "гурим"
+  },
+  {
+    "en": "modem",
+    "bua": "модем"
+  },
+  {
+    "en": "modifier key",
+    "bua": "хубилгагша клавиша"
+  },
+  {
+    "en": "monitor",
+    "bua": "монитор"
+  },
+  {
+    "en": "monitoring software",
+    "bua": "хинан үзэлгын программа"
+  },
+  {
+    "en": "motion path",
+    "bua": "шэлжэлгын зам"
+  },
+  {
+    "en": "motion sensor",
+    "bua": "хүдэлөө мэдэрэгшэ"
+  },
+  {
+    "en": "mouse",
+    "bua": "хулгана"
+  },
+  {
+    "en": "mouse button",
+    "bua": "хулганын тобшо"
+  },
+  {
+    "en": "mouse click",
+    "bua": "хулганаар тоншолго"
+  },
+  {
+    "en": "mouse over",
+    "bua": "хулганын заагшые залаха"
+  },
+  {
+    "en": "move",
+    "bua": "зөөхэ"
+  },
+  {
+    "en": "move handle",
+    "bua": "зөөлгын маркер"
+  },
+  {
+    "en": "Movie Maker",
+    "bua": "Киностуди"
+  },
+  {
+    "en": "moving border",
+    "bua": "хүдэлөөнтэй хүреэлэл"
+  },
+  {
+    "en": "multi-touch",
+    "bua": "дабхар мэдэрэгшэтэй арга зүй"
+  },
+  {
+    "en": "multi-touch input",
+    "bua": "хэдэн хургаараа хүрэжэ оруулалта"
+  },
+  {
+    "en": "multidimensional array",
+    "bua": "олон хэмжээнэй массив"
+  },
+  {
+    "en": "multidimensional expression",
+    "bua": "олон хэмжээнэй элирэлгэ"
+  },
+  {
+    "en": "multifunction device",
+    "bua": "олон үүргэтэй түхеэрэмжэ"
+  },
+  {
+    "en": "Multilingual User Interface",
+    "bua": "хэрэглэгшын олон хэлэтэ интерфейс"
+  },
+  {
+    "en": "multimedia",
+    "bua": "мультимедиа"
+  },
+  {
+    "en": "multiple choice question",
+    "bua": "хэдэн янзын харюутай асуудал"
+  },
+  {
+    "en": "multiple column sort mode",
+    "bua": "столбец илгалгын гурим"
+  },
+  {
+    "en": "multiple masters",
+    "bua": "хэдэн эхэ хэб"
+  },
+  {
+    "en": "multiplier",
+    "bua": "үдхэгшэ"
+  },
+  {
+    "en": "multiprocessing",
+    "bua": "олон үйлын ябаса болбосоруулга"
+  },
+  {
+    "en": "multithreading",
+    "bua": "олон үйлын ябасанууд"
+  },
+  {
+    "en": "mute",
+    "bua": "абяагүй болгохо"
+  },
+  {
+    "en": "My Computer",
+    "bua": "минии компьютер"
+  },
+  {
+    "en": "My Documents",
+    "bua": "минии документнүүд"
+  },
+  {
+    "en": "My Music",
+    "bua": "минии хүгжэм"
+  }
+]

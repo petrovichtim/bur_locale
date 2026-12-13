@@ -1,0 +1,366 @@
+[
+  {
+    "en": "L2TP",
+    "bua": "L2TP протокол"
+  },
+  {
+    "en": "label",
+    "bua": "DNS-нэрэ"
+  },
+  {
+    "en": "landscape",
+    "bua": "альбомдо тааруулжа хараалалга"
+  },
+  {
+    "en": "language",
+    "bua": "хэлэн"
+  },
+  {
+    "en": "Language ID",
+    "bua": "хэлэнэй ИД"
+  },
+  {
+    "en": "language identifier",
+    "bua": "хэлэ танигша"
+  },
+  {
+    "en": "language pack",
+    "bua": "хэлэнүүдэй пакет"
+  },
+  {
+    "en": "laptop",
+    "bua": "ноутбук"
+  },
+  {
+    "en": "Laser Pointer",
+    "bua": "лазерна заагша"
+  },
+  {
+    "en": "launch",
+    "bua": "ябуулга"
+  },
+  {
+    "en": "layer",
+    "bua": "шата"
+  },
+  {
+    "en": "Layer Two Tunneling Protocol",
+    "bua": "L2TP протокол"
+  },
+  {
+    "en": "layout",
+    "bua": "макет"
+  },
+  {
+    "en": "Layout Preview",
+    "bua": "макет уридшалан харалга"
+  },
+  {
+    "en": "layout style",
+    "bua": "македэй стиль"
+  },
+  {
+    "en": "LBA",
+    "bua": "LBA"
+  },
+  {
+    "en": "LCD",
+    "bua": "ЖК-монитор"
+  },
+  {
+    "en": "LDAP",
+    "bua": "LDAP"
+  },
+  {
+    "en": "left align",
+    "bua": "зүүн талаарынь тэгшэрүүлхэ"
+  },
+  {
+    "en": "left arrow",
+    "bua": "зүүн талын годли"
+  },
+  {
+    "en": "left-to-right",
+    "bua": "зүүн тээһээ баруун тээшээ"
+  },
+  {
+    "en": "legacy",
+    "bua": "заншалта"
+  },
+  {
+    "en": "legend",
+    "bua": "хэлсээтэ тэмдэгүүд"
+  },
+  {
+    "en": "legend keys",
+    "bua": "хэлсээтэ тэмдэгүүд"
+  },
+  {
+    "en": "length",
+    "bua": "ута богони"
+  },
+  {
+    "en": "lesson",
+    "bua": "хэшээл"
+  },
+  {
+    "en": "level",
+    "bua": "шата"
+  },
+  {
+    "en": "leveling",
+    "bua": "тэнсүүрилгэ"
+  },
+  {
+    "en": "library",
+    "bua": "библиотекэ"
+  },
+  {
+    "en": "library file",
+    "bua": "библиотекын файл"
+  },
+  {
+    "en": "license terms",
+    "bua": "лицензиин саг болзоо"
+  },
+  {
+    "en": "licensing key",
+    "bua": "лицензиин түлхюур"
+  },
+  {
+    "en": "ligature",
+    "bua": "үзэгэй холбоо"
+  },
+  {
+    "en": "light sensor",
+    "bua": "гэрэл мэдэрэгшэ"
+  },
+  {
+    "en": "light-emitting diode",
+    "bua": "светодиод"
+  },
+  {
+    "en": "lightweight task",
+    "bua": "хүнгэдхэһэн даалгабари"
+  },
+  {
+    "en": "line",
+    "bua": "шугам"
+  },
+  {
+    "en": "line break",
+    "bua": "мүр таһалагша"
+  },
+  {
+    "en": "Line Image Generator",
+    "bua": "зураглалга үүдхэгшэ"
+  },
+  {
+    "en": "line spacing",
+    "bua": "мүр хоорондын интервал"
+  },
+  {
+    "en": "line width",
+    "bua": "мүрэй  үргэн"
+  },
+  {
+    "en": "linear fraction",
+    "bua": "юрын бутархай тоо"
+  },
+  {
+    "en": "link",
+    "bua": "ссылкэ"
+  },
+  {
+    "en": "link path",
+    "bua": "ссылкын зам"
+  },
+  {
+    "en": "linked object",
+    "bua": "холбогдоһон объект"
+  },
+  {
+    "en": "linking",
+    "bua": "ссылкэ"
+  },
+  {
+    "en": "list box",
+    "bua": "жагсаалта"
+  },
+  {
+    "en": "list control",
+    "bua": "\"Жагсаалта\" хиналта"
+  },
+  {
+    "en": "list separator",
+    "bua": "жагсаалтын элементнүүдые тусгаарлагша"
+  },
+  {
+    "en": "listen",
+    "bua": "шагнан хүлеэхэ"
+  },
+  {
+    "en": "live layout",
+    "bua": "динамическа макет"
+  },
+  {
+    "en": "live session",
+    "bua": "сэхэ холболто"
+  },
+  {
+    "en": "live tile",
+    "bua": "хүдэлгөөнтэй хүрэг"
+  },
+  {
+    "en": "load balance",
+    "bua": "ашаалалтыень хубаарилха"
+  },
+  {
+    "en": "load balancing",
+    "bua": "ашаалалтын тэнсүүри"
+  },
+  {
+    "en": "lobby page",
+    "bua": "гол шухала  хуудаһан"
+  },
+  {
+    "en": "local administrators group",
+    "bua": "администраторнуудай локальна баг"
+  },
+  {
+    "en": "local computer",
+    "bua": "локальна компьютер"
+  },
+  {
+    "en": "local copy",
+    "bua": "локальна буулгабари"
+  },
+  {
+    "en": "local cube",
+    "bua": "дотоодын куб"
+  },
+  {
+    "en": "local object",
+    "bua": "локальна объект"
+  },
+  {
+    "en": "local printer",
+    "bua": "локальна принтер"
+  },
+  {
+    "en": "local user",
+    "bua": "локальна хэрэглэгшэ"
+  },
+  {
+    "en": "locale",
+    "bua": "хэлэнэй стандарт"
+  },
+  {
+    "en": "locale ID",
+    "bua": "хэлэнэй код"
+  },
+  {
+    "en": "localhost",
+    "bua": "localhost"
+  },
+  {
+    "en": "locate",
+    "bua": "олохо"
+  },
+  {
+    "en": "location",
+    "bua": "байрлал"
+  },
+  {
+    "en": "location sensor",
+    "bua": "байра мэдэрэгшэ"
+  },
+  {
+    "en": "lock",
+    "bua": "хүдэлхыень болюулха"
+  },
+  {
+    "en": "lock screen",
+    "bua": "болюулдаг экран"
+  },
+  {
+    "en": "locked",
+    "bua": "хүшэгдэһэн"
+  },
+  {
+    "en": "log",
+    "bua": "журнал"
+  },
+  {
+    "en": "log file",
+    "bua": "журналай файл"
+  },
+  {
+    "en": "log file path",
+    "bua": "журналай байра"
+  },
+  {
+    "en": "log off",
+    "bua": "гараха"
+  },
+  {
+    "en": "log on",
+    "bua": "системэ руу орохо"
+  },
+  {
+    "en": "logging",
+    "bua": "журнал эрхилэлгэ"
+  },
+  {
+    "en": "logical block addressing",
+    "bua": "LBA"
+  },
+  {
+    "en": "logical datacenter",
+    "bua": "үгэгдэлнүүдэй логическа түб"
+  },
+  {
+    "en": "logical design",
+    "bua": "логическэ схемэ"
+  },
+  {
+    "en": "logical server",
+    "bua": "логическэ сервер"
+  },
+  {
+    "en": "logo",
+    "bua": "логотип"
+  },
+  {
+    "en": "Long data type",
+    "bua": "\"Ута бүтэн\" үгэгдэлнүүдэй түхэл"
+  },
+  {
+    "en": "long file name",
+    "bua": "файлай ута нэрэ"
+  },
+  {
+    "en": "long message",
+    "bua": "ута мэдээсэл"
+  },
+  {
+    "en": "Lookup field",
+    "bua": "лаблажа хараха талмай"
+  },
+  {
+    "en": "loop",
+    "bua": "дабтаха"
+  },
+  {
+    "en": "lost data",
+    "bua": "алдагдаһан үгэгдэлүүүд"
+  },
+  {
+    "en": "low vision",
+    "bua": "муу хараа"
+  },
+  {
+    "en": "lowercase",
+    "bua": "бага үзэг"
+  }
+]

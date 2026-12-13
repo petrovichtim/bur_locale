@@ -1,0 +1,786 @@
+[
+  {
+    "en": "dash",
+    "bua": "тире"
+  },
+  {
+    "en": "data",
+    "bua": "үгэгдэл"
+  },
+  {
+    "en": "data bar",
+    "bua": "шугамта график"
+  },
+  {
+    "en": "data binding",
+    "bua": "үгэгдэлнүүдэй уялдуулга"
+  },
+  {
+    "en": "data collection logger",
+    "bua": "үгэгдэл суглуулалгын журналай программа"
+  },
+  {
+    "en": "Data Communications Equipment",
+    "bua": "үгэгдэл  дамжуулдаг тоноглол"
+  },
+  {
+    "en": "data compartment",
+    "bua": "үгэгдэлнүүдэй секци"
+  },
+  {
+    "en": "data conferencing",
+    "bua": "үгэгдэл дамжуулгатай конференци"
+  },
+  {
+    "en": "data description language",
+    "bua": "үгэгдэлнүүдые тодорхойлдог хэлэн"
+  },
+  {
+    "en": "Data Execution Prevention",
+    "bua": "DEP"
+  },
+  {
+    "en": "data field",
+    "bua": "үгэгдэлнүүдэй талмай"
+  },
+  {
+    "en": "data file",
+    "bua": "үгэгдэлнүүдэй файл"
+  },
+  {
+    "en": "data form",
+    "bua": "үгэгдэлнүүдэй  маяг"
+  },
+  {
+    "en": "data format",
+    "bua": "үгэгдэлнүүдэй формат"
+  },
+  {
+    "en": "data graphic",
+    "bua": "үгэгдэлтэй холбоотой зураг"
+  },
+  {
+    "en": "data integrity",
+    "bua": "бүрин бүтэн байдал"
+  },
+  {
+    "en": "data interchange format",
+    "bua": "DIF формат"
+  },
+  {
+    "en": "data label",
+    "bua": "баримтын сараа тэмдэг"
+  },
+  {
+    "en": "data layout",
+    "bua": "үгэгдэлнүүдэй макет"
+  },
+  {
+    "en": "data marker",
+    "bua": "үгэгдэлнүүдэй  маркер"
+  },
+  {
+    "en": "data point",
+    "bua": "үгэгдэлнүүдэй  точко"
+  },
+  {
+    "en": "data record",
+    "bua": "үгэгдэлнүүдэй бэшэлгэ"
+  },
+  {
+    "en": "data series",
+    "bua": "үгэгдэлнүүдэй сери"
+  },
+  {
+    "en": "data source",
+    "bua": "үгэгдэлнүүдэй эшэ үндэһэн"
+  },
+  {
+    "en": "data synchronization",
+    "bua": "үгэгдэлнүүдэй синхронизаци"
+  },
+  {
+    "en": "data table",
+    "bua": "үгэгдэлнүүдэй таблица"
+  },
+  {
+    "en": "data terminal ready",
+    "bua": "DTR"
+  },
+  {
+    "en": "data tier",
+    "bua": "үгэгдэлнүүдэй шата"
+  },
+  {
+    "en": "data transfer",
+    "bua": "үгэгдэлнүүдэй дамжуулга"
+  },
+  {
+    "en": "data type",
+    "bua": "үгэгдэлнүүдэй түхэл"
+  },
+  {
+    "en": "data validation",
+    "bua": "үгэгдэл шалган баталалга"
+  },
+  {
+    "en": "database",
+    "bua": "үгэгдэлнүүдэй бааза"
+  },
+  {
+    "en": "database diagram",
+    "bua": "үгэгдэлай баазын диаграмма"
+  },
+  {
+    "en": "database file",
+    "bua": "үгэгдэлнүүдэй баазын файл"
+  },
+  {
+    "en": "database manager",
+    "bua": "үгэгдэлнүүдэй баазын диспетчер"
+  },
+  {
+    "en": "database object",
+    "bua": "үгэгдэлнүүдэй баазын объект"
+  },
+  {
+    "en": "database project",
+    "bua": "үгэгдэлнүүдэй баазын проект"
+  },
+  {
+    "en": "database refactoring",
+    "bua": "үгэгдэлнүүдэй баазын рефакторинг"
+  },
+  {
+    "en": "datasheet",
+    "bua": "таблица"
+  },
+  {
+    "en": "Datasheet view",
+    "bua": "таблицын гурим"
+  },
+  {
+    "en": "Date Navigator",
+    "bua": "тобшо литэ"
+  },
+  {
+    "en": "date picker",
+    "bua": "он һара үдэр шэлэлгын хүтэлбэрилэгшэ"
+  },
+  {
+    "en": "Date/Time",
+    "bua": "саг"
+  },
+  {
+    "en": "debug",
+    "bua": "алдуу элирүүлхэ"
+  },
+  {
+    "en": "Decimal",
+    "bua": "арбатын"
+  },
+  {
+    "en": "declaration",
+    "bua": "тунхаглалта"
+  },
+  {
+    "en": "declare",
+    "bua": "тунхаглаха"
+  },
+  {
+    "en": "decloak",
+    "bua": "далдалга болигохо"
+  },
+  {
+    "en": "decrease",
+    "bua": "хаһалга"
+  },
+  {
+    "en": "decrypt",
+    "bua": "шифр тайлбарилха"
+  },
+  {
+    "en": "decryption",
+    "bua": "шифр тайлбарилга"
+  },
+  {
+    "en": "deep link",
+    "bua": "сэхэ ссылкэ"
+  },
+  {
+    "en": "default",
+    "bua": "үгэгдэһэн удха"
+  },
+  {
+    "en": "default button",
+    "bua": "үгэгдэһэн тобшо"
+  },
+  {
+    "en": "default data file",
+    "bua": "үгэгдэһэн үгэгдэлнүүдэй файл"
+  },
+  {
+    "en": "default font",
+    "bua": "үгэгдэһэн шрифт"
+  },
+  {
+    "en": "default location",
+    "bua": "үгэгдэһэн байрлал"
+  },
+  {
+    "en": "default skin",
+    "bua": "үгэгдэһэн гадар"
+  },
+  {
+    "en": "default value",
+    "bua": "үгэгдэһэн удха"
+  },
+  {
+    "en": "Define",
+    "bua": "тодорхойлолто"
+  },
+  {
+    "en": "defined name",
+    "bua": "тодорхойлһон нэрэ"
+  },
+  {
+    "en": "definitions",
+    "bua": "тодорхойлолтонууд"
+  },
+  {
+    "en": "definitions callout",
+    "bua": "тодорхойлолто дуудаха"
+  },
+  {
+    "en": "defragmentation",
+    "bua": "эмхидхэхэ"
+  },
+  {
+    "en": "delay",
+    "bua": "удааралга"
+  },
+  {
+    "en": "delegate",
+    "bua": "түлөөлэгшэ"
+  },
+  {
+    "en": "delegate control",
+    "bua": "түлөөлэгшэ хүтэлэлгэ"
+  },
+  {
+    "en": "delete",
+    "bua": "усадхаха"
+  },
+  {
+    "en": "delete query",
+    "bua": "усадхалтые эрилтэ"
+  },
+  {
+    "en": "delimiter",
+    "bua": "тусгаарлаха тэмдэг"
+  },
+  {
+    "en": "deliver",
+    "bua": "хүргэжэ  үгэхэ"
+  },
+  {
+    "en": "demo",
+    "bua": "демо"
+  },
+  {
+    "en": "demote",
+    "bua": "доошонь буулгаха"
+  },
+  {
+    "en": "dependent",
+    "bua": "дулдыданги үүр"
+  },
+  {
+    "en": "deploy",
+    "bua": "дэлгээхэ"
+  },
+  {
+    "en": "deployment",
+    "bua": "дэлгээлгэ"
+  },
+  {
+    "en": "deployment diagram",
+    "bua": "дэлгээлгын схемэ"
+  },
+  {
+    "en": "deprecated",
+    "bua": "дурадхагдаагүй"
+  },
+  {
+    "en": "depth axis",
+    "bua": "гүнзэгын гол"
+  },
+  {
+    "en": "depth of field",
+    "bua": "хурса тодо байдалай гүн"
+  },
+  {
+    "en": "design element",
+    "bua": "дизайнын элемент"
+  },
+  {
+    "en": "design surface",
+    "bua": "дизайнын хизаар"
+  },
+  {
+    "en": "design template",
+    "bua": "дизайнын хэб"
+  },
+  {
+    "en": "Design view",
+    "bua": "конструктор"
+  },
+  {
+    "en": "designer",
+    "bua": "конструктор"
+  },
+  {
+    "en": "desktop",
+    "bua": "ажалай шэрээ"
+  },
+  {
+    "en": "desktop app",
+    "bua": "классическа хабсаргалта"
+  },
+  {
+    "en": "destination",
+    "bua": "томилолто"
+  },
+  {
+    "en": "destination area",
+    "bua": "томилһон хизаар"
+  },
+  {
+    "en": "destination document",
+    "bua": "эсэслэһэн документ"
+  },
+  {
+    "en": "destination file",
+    "bua": "томилогдоһон файл"
+  },
+  {
+    "en": "detach",
+    "bua": "һалгаха"
+  },
+  {
+    "en": "detail field",
+    "bua": "тодорхой мэдээсэлэй талмай"
+  },
+  {
+    "en": "Developer Site",
+    "bua": "хүгжүүлэгшын сайт"
+  },
+  {
+    "en": "device",
+    "bua": "түхеэрэмжэ"
+  },
+  {
+    "en": "device agent",
+    "bua": "түхеэрэмжын агент"
+  },
+  {
+    "en": "device driver",
+    "bua": "түхеэрэмжын драйвер"
+  },
+  {
+    "en": "device independent bitmap",
+    "bua": "DIB файл"
+  },
+  {
+    "en": "diacritic",
+    "bua": "диакритическэ тэмдэг"
+  },
+  {
+    "en": "diagnostic event",
+    "bua": "шэнжэлмээр үйлэ ябадал"
+  },
+  {
+    "en": "diagnostic provider",
+    "bua": "шэнжэлэлгэ хангагша"
+  },
+  {
+    "en": "Diagnostics",
+    "bua": "шэнжэлэлгэ"
+  },
+  {
+    "en": "dial",
+    "bua": "телефоной номер дараха"
+  },
+  {
+    "en": "dial tone",
+    "bua": "телефоной абяан"
+  },
+  {
+    "en": "dial-out conferencing",
+    "bua": "конференцидэ телефоноор хабаадалга"
+  },
+  {
+    "en": "Dial-Up Networking",
+    "bua": "һүлжээнэй холодуулһан хандалта"
+  },
+  {
+    "en": "dialer",
+    "bua": "залгагша"
+  },
+  {
+    "en": "dialog box",
+    "bua": "харилсаха сонхо"
+  },
+  {
+    "en": "dictionary",
+    "bua": "словарь"
+  },
+  {
+    "en": "digital",
+    "bua": "тоото"
+  },
+  {
+    "en": "digital certificate",
+    "bua": "тоото сертификат"
+  },
+  {
+    "en": "Digital ID",
+    "bua": "тоото үнэмшэлгэ"
+  },
+  {
+    "en": "digital image",
+    "bua": "тоото дүрсэлэл"
+  },
+  {
+    "en": "digital photo",
+    "bua": "тоото фотографи"
+  },
+  {
+    "en": "digital signature",
+    "bua": "тоото гар табилга"
+  },
+  {
+    "en": "digital video",
+    "bua": "тоото видео"
+  },
+  {
+    "en": "digitally sign",
+    "bua": "тоото гар табилгатай"
+  },
+  {
+    "en": "digitally signed",
+    "bua": "тоото гар табилгатай"
+  },
+  {
+    "en": "dim",
+    "bua": "ялагарыень бууруулха"
+  },
+  {
+    "en": "dimension",
+    "bua": "хэмжэлгэ"
+  },
+  {
+    "en": "direct memory access",
+    "bua": "хадуусада сэхэ хандалта"
+  },
+  {
+    "en": "direct report",
+    "bua": "мэдэлдэ байһан"
+  },
+  {
+    "en": "directory",
+    "bua": "каталог"
+  },
+  {
+    "en": "disable",
+    "bua": "шадабаригүй болгохо"
+  },
+  {
+    "en": "disabled",
+    "bua": "болигогдоһон"
+  },
+  {
+    "en": "disabled control",
+    "bua": "эдэбхигүй болгоһон хиналта"
+  },
+  {
+    "en": "disc",
+    "bua": "диск"
+  },
+  {
+    "en": "discard changes",
+    "bua": "хубилалтануудые болюулха"
+  },
+  {
+    "en": "discovery",
+    "bua": "элирүүлгэ"
+  },
+  {
+    "en": "disfavored persona",
+    "bua": "хэрэггүй хэрэглэгшэ"
+  },
+  {
+    "en": "disk",
+    "bua": "диск"
+  },
+  {
+    "en": "disk partition",
+    "bua": "дискын хэһэг"
+  },
+  {
+    "en": "disk space",
+    "bua": "дискын багтаса"
+  },
+  {
+    "en": "display",
+    "bua": "дэлгэсэ"
+  },
+  {
+    "en": "display adapter",
+    "bua": "видеоадаптер"
+  },
+  {
+    "en": "display item",
+    "bua": "зураглан харуулалгын зүйл"
+  },
+  {
+    "en": "display name",
+    "bua": "харагдаха нэрэ"
+  },
+  {
+    "en": "Display Properties",
+    "bua": "экранай шэнжэнүүд"
+  },
+  {
+    "en": "distribute",
+    "bua": "хубаарилха"
+  },
+  {
+    "en": "distribution group",
+    "bua": "тараалган абагшадай баг"
+  },
+  {
+    "en": "distribution list",
+    "bua": "хүлеэн абагшадай жагсаалта"
+  },
+  {
+    "en": "DLL",
+    "bua": "DLL"
+  },
+  {
+    "en": "DMA",
+    "bua": "хадуусада сэхэ хандалта"
+  },
+  {
+    "en": "DML",
+    "bua": "DML хэлэн"
+  },
+  {
+    "en": "DNS hosting provider",
+    "bua": "DNS ажаллалгануудые хангагша"
+  },
+  {
+    "en": "dock",
+    "bua": "бэхилхэ"
+  },
+  {
+    "en": "docking station",
+    "bua": "зөөмэл компьютерые хагсаруулагша"
+  },
+  {
+    "en": "document",
+    "bua": "документ"
+  },
+  {
+    "en": "document colors",
+    "bua": "документын үнгэ"
+  },
+  {
+    "en": "Document Inspector",
+    "bua": "документ шалгагша"
+  },
+  {
+    "en": "document library",
+    "bua": "документнүүдэй библиотекэ"
+  },
+  {
+    "en": "Document Map",
+    "bua": "документнүүдэй схемэ"
+  },
+  {
+    "en": "document parsing",
+    "bua": "документын шэнжэлэлгэ"
+  },
+  {
+    "en": "document properties",
+    "bua": "документын шэнжэнүүд"
+  },
+  {
+    "en": "document set",
+    "bua": "документнүүдэй бүлэглэл"
+  },
+  {
+    "en": "document type definition",
+    "bua": "DTD"
+  },
+  {
+    "en": "document window",
+    "bua": "документын сонхо"
+  },
+  {
+    "en": "document-based content type",
+    "bua": "документнүүдэй удхын түхэл"
+  },
+  {
+    "en": "document-level customization",
+    "bua": "документ зохилдуулан тааралдуулга"
+  },
+  {
+    "en": "documentation",
+    "bua": "хүтэлбэри"
+  },
+  {
+    "en": "domain",
+    "bua": "домен"
+  },
+  {
+    "en": "domain administrator",
+    "bua": "доменэй администратор"
+  },
+  {
+    "en": "domain class",
+    "bua": "доменэй класс"
+  },
+  {
+    "en": "domain controller",
+    "bua": "домен контроллер"
+  },
+  {
+    "en": "domain relationship",
+    "bua": "доменэй холбоон"
+  },
+  {
+    "en": "domain-specific language",
+    "bua": "доменэй хэлэн"
+  },
+  {
+    "en": "dots per inch",
+    "bua": "дюймын точконууд"
+  },
+  {
+    "en": "Double data type",
+    "bua": "дубль үгэгдэлнүүдэй түхэл"
+  },
+  {
+    "en": "double-click",
+    "bua": "хоёр дахин хүрэхэ"
+  },
+  {
+    "en": "double-tap",
+    "bua": "хоёр дахин хүрэхэ"
+  },
+  {
+    "en": "download",
+    "bua": "татажа абаха"
+  },
+  {
+    "en": "draft",
+    "bua": "проект"
+  },
+  {
+    "en": "draft view",
+    "bua": "уридшалан бэшэлгын гурим"
+  },
+  {
+    "en": "drag",
+    "bua": "шэрэхэ"
+  },
+  {
+    "en": "drag-and-drop",
+    "bua": "шэрэлгэ"
+  },
+  {
+    "en": "drawing",
+    "bua": "зураг"
+  },
+  {
+    "en": "drawing canvas",
+    "bua": "зураха газар"
+  },
+  {
+    "en": "drawing object",
+    "bua": "объект-зураг"
+  },
+  {
+    "en": "drill down",
+    "bua": "тодорхойлон үзэхэ"
+  },
+  {
+    "en": "drill up",
+    "bua": "нэгэдүүлһэн мэдээсэлдэ хүрэхэ"
+  },
+  {
+    "en": "drive letter",
+    "bua": "дискын үзэг"
+  },
+  {
+    "en": "driver",
+    "bua": "драйвер"
+  },
+  {
+    "en": "drop lines",
+    "bua": "сэг зурлаа"
+  },
+  {
+    "en": "drop shadow",
+    "bua": "һүүдэр"
+  },
+  {
+    "en": "drop-down list",
+    "bua": "задардаг жагсаалта"
+  },
+  {
+    "en": "drop-down menu",
+    "bua": "задардаг меню"
+  },
+  {
+    "en": "DTD",
+    "bua": "DTD"
+  },
+  {
+    "en": "dual-tone multiple-frequency",
+    "bua": "DTFM"
+  },
+  {
+    "en": "due date",
+    "bua": "дүүргэхэ он һара үдэр"
+  },
+  {
+    "en": "dump",
+    "bua": "дамп"
+  },
+  {
+    "en": "DUN",
+    "bua": "һүлжээнэй холодуулһан хандалта"
+  },
+  {
+    "en": "duplicate removal",
+    "bua": "дабтамал дүнгүүдые һалгалга"
+  },
+  {
+    "en": "DVD",
+    "bua": "DVD"
+  },
+  {
+    "en": "DWORD",
+    "bua": "DWORD"
+  },
+  {
+    "en": "dynamic canary",
+    "bua": "динамическа хамгаалагша"
+  },
+  {
+    "en": "dynamic landing page",
+    "bua": "динамическа зорилгын хуудаһан"
+  }
+]

@@ -1,0 +1,694 @@
+[
+  {
+    "en": "pack",
+    "bua": "багсалха"
+  },
+  {
+    "en": "package",
+    "bua": "пакет"
+  },
+  {
+    "en": "padding",
+    "bua": "хүсэлдүүлжэ бэшэлгэ"
+  },
+  {
+    "en": "page",
+    "bua": "хуудаһан"
+  },
+  {
+    "en": "page break",
+    "bua": "хуудаһа таһалагша"
+  },
+  {
+    "en": "page break preview",
+    "bua": "хуудаһа хуудаһаар хараха гурим"
+  },
+  {
+    "en": "page layout",
+    "bua": "хуудаһанай макет"
+  },
+  {
+    "en": "page layout view",
+    "bua": "хэблэгдэхэ хуудаһа харалга"
+  },
+  {
+    "en": "page setup",
+    "bua": "хуудаһанай параметрнууд"
+  },
+  {
+    "en": "page size",
+    "bua": "хуудаһанай хэмжээ"
+  },
+  {
+    "en": "page theme",
+    "bua": "хуудаһанай темэ"
+  },
+  {
+    "en": "page title",
+    "bua": "хуудаһанай гаршаг"
+  },
+  {
+    "en": "pager control",
+    "bua": "хуудаһанай шэглүүлэгшын хиналта"
+  },
+  {
+    "en": "pagination",
+    "bua": "хуудаһануудта хубаалга"
+  },
+  {
+    "en": "pairing",
+    "bua": "холболго"
+  },
+  {
+    "en": "pan",
+    "bua": "байраһаа хүдэлэлгэ"
+  },
+  {
+    "en": "pane",
+    "bua": "панель"
+  },
+  {
+    "en": "Panning Hand",
+    "bua": "шэглүүлэгшэ гар"
+  },
+  {
+    "en": "paper jam",
+    "bua": "саарһанай хабшуулдалга"
+  },
+  {
+    "en": "paper size",
+    "bua": "саарһанай хэмжээ"
+  },
+  {
+    "en": "paragraph",
+    "bua": "абзац"
+  },
+  {
+    "en": "paragraph formatting",
+    "bua": "абзац хэлбэржүүлэлгэ"
+  },
+  {
+    "en": "paragraph mark",
+    "bua": "абзацай тэмдэг"
+  },
+  {
+    "en": "paragraph style",
+    "bua": "абзацай стиль"
+  },
+  {
+    "en": "parameter query",
+    "bua": "параметрнуудые эрилтэ"
+  },
+  {
+    "en": "parental controls",
+    "bua": "эхэ эсэгын хиналта"
+  },
+  {
+    "en": "parity",
+    "bua": "адли тэнсүү"
+  },
+  {
+    "en": "park",
+    "bua": "саг зуура зогсоохо"
+  },
+  {
+    "en": "parse",
+    "bua": "задалан шэнжэлхэ"
+  },
+  {
+    "en": "part control",
+    "bua": "\"Веб-таһаг\" хиналта"
+  },
+  {
+    "en": "partnership",
+    "bua": "суг ажаллалга"
+  },
+  {
+    "en": "password",
+    "bua": "нюуса үгэ"
+  },
+  {
+    "en": "paste",
+    "bua": "табиха"
+  },
+  {
+    "en": "path",
+    "bua": "зам"
+  },
+  {
+    "en": "pattern",
+    "bua": "хэб"
+  },
+  {
+    "en": "pause",
+    "bua": "зогсолто"
+  },
+  {
+    "en": "PAUSE key",
+    "bua": "зогсолтын клавиша"
+  },
+  {
+    "en": "PC",
+    "bua": "компьютер"
+  },
+  {
+    "en": "PC settings",
+    "bua": "компьютерэй параметрнууд"
+  },
+  {
+    "en": "PCT",
+    "bua": "PCT протокол"
+  },
+  {
+    "en": "peer",
+    "bua": "адли зэргын"
+  },
+  {
+    "en": "pen",
+    "bua": "гуурһан"
+  },
+  {
+    "en": "People",
+    "bua": "хүнүүд"
+  },
+  {
+    "en": "performance",
+    "bua": "бүтээсэ"
+  },
+  {
+    "en": "performance test",
+    "bua": "гүйсэдхэлгын тест"
+  },
+  {
+    "en": "permission",
+    "bua": "зүбшөөрэлгэ"
+  },
+  {
+    "en": "personal computer",
+    "bua": "персональна компьютер"
+  },
+  {
+    "en": "personal identification number",
+    "bua": "PIN-код"
+  },
+  {
+    "en": "personal settings",
+    "bua": "системые хубита тааруулга"
+  },
+  {
+    "en": "personal view",
+    "bua": "хүнэй хубита үзэлгэ"
+  },
+  {
+    "en": "personalization",
+    "bua": "хэрэглэгшые танюулга"
+  },
+  {
+    "en": "personalization provider",
+    "bua": "хубиин тааралдуулгые хангагша"
+  },
+  {
+    "en": "personalized menu",
+    "bua": "тааралдуулһан меню"
+  },
+  {
+    "en": "personally identifiable information",
+    "bua": "хүн тухай хубита мэдээсэлнүүд"
+  },
+  {
+    "en": "petite caps",
+    "bua": "бага үзэгүүд"
+  },
+  {
+    "en": "phase",
+    "bua": "үе шата"
+  },
+  {
+    "en": "phishing",
+    "bua": "хууралга"
+  },
+  {
+    "en": "Phishing Filter",
+    "bua": "хууралгын фильтр"
+  },
+  {
+    "en": "phishing website",
+    "bua": "хуурмаг веб-сайт"
+  },
+  {
+    "en": "photo album",
+    "bua": "фотоальбом"
+  },
+  {
+    "en": "photo mix",
+    "bua": "фотомикс"
+  },
+  {
+    "en": "physical address extension",
+    "bua": "физическэ хаягуудай үргэдхэл"
+  },
+  {
+    "en": "physical design",
+    "bua": "физическэ структура"
+  },
+  {
+    "en": "picture",
+    "bua": "фото-зураг"
+  },
+  {
+    "en": "picture button",
+    "bua": "графическа тобшо"
+  },
+  {
+    "en": "picture content",
+    "bua": "хүреэндэ багтаха зураг"
+  },
+  {
+    "en": "picture frame",
+    "bua": "зурагай хүреэ"
+  },
+  {
+    "en": "picture password",
+    "bua": "зураг нюуса үгэ"
+  },
+  {
+    "en": "picture placeholder",
+    "bua": "зураг оруулагша"
+  },
+  {
+    "en": "pie chart",
+    "bua": "дүхэриг диаграмма"
+  },
+  {
+    "en": "piler user",
+    "bua": "ябталдаг  хэрэглэгшэ"
+  },
+  {
+    "en": "pin",
+    "bua": "бүхэлэн торгохо"
+  },
+  {
+    "en": "PIN sign-in",
+    "bua": "ПИН-кодоор оролто"
+  },
+  {
+    "en": "pinch",
+    "bua": "агшаалга"
+  },
+  {
+    "en": "pipe",
+    "bua": "вертикальна зурлаа"
+  },
+  {
+    "en": "PivotChart category field",
+    "bua": "согсолбори диаграммын ангиин талмай"
+  },
+  {
+    "en": "PivotTable report",
+    "bua": "согсомол таблицын отчёт"
+  },
+  {
+    "en": "pixel",
+    "bua": "пиксель"
+  },
+  {
+    "en": "PL/SQL",
+    "bua": "PL/SQL"
+  },
+  {
+    "en": "placeholder",
+    "bua": "прототип"
+  },
+  {
+    "en": "plain text",
+    "bua": "юрын текст"
+  },
+  {
+    "en": "plaintext",
+    "bua": "юрын текст"
+  },
+  {
+    "en": "plan",
+    "bua": "түсэб"
+  },
+  {
+    "en": "platform",
+    "bua": "платформо"
+  },
+  {
+    "en": "play",
+    "bua": "дахин ябуулха"
+  },
+  {
+    "en": "playback",
+    "bua": "дахин ябуулга"
+  },
+  {
+    "en": "player",
+    "bua": "дуу табигша"
+  },
+  {
+    "en": "playhead",
+    "bua": "дахин ябуулхые заагша"
+  },
+  {
+    "en": "playlist",
+    "bua": "медиа  жагсаалта"
+  },
+  {
+    "en": "plot area",
+    "bua": "байгуулха хизаар"
+  },
+  {
+    "en": "plug-in",
+    "bua": "туһалха программа"
+  },
+  {
+    "en": "PNG",
+    "bua": "PNG формат"
+  },
+  {
+    "en": "point",
+    "bua": "зүйл"
+  },
+  {
+    "en": "Point-to-Point Protocol",
+    "bua": "PPP протокол"
+  },
+  {
+    "en": "Point-to-Point Protocol over Ethernet",
+    "bua": "PPPoE  протокол"
+  },
+  {
+    "en": "pointing device",
+    "bua": "заадаг түхеэрэмжэ"
+  },
+  {
+    "en": "pop-up window",
+    "bua": "элирэн гарадаг сонхо"
+  },
+  {
+    "en": "port",
+    "bua": "зөөжэ абаашаха"
+  },
+  {
+    "en": "port number",
+    "bua": "портын дугаар"
+  },
+  {
+    "en": "portable computer",
+    "bua": "портативна компьютер"
+  },
+  {
+    "en": "portrait",
+    "bua": "номой"
+  },
+  {
+    "en": "portrait orientation",
+    "bua": "номдо тааруулжа хараалалга"
+  },
+  {
+    "en": "positioning",
+    "bua": "байрлуулалта"
+  },
+  {
+    "en": "post",
+    "bua": "байрлуулха"
+  },
+  {
+    "en": "post grades",
+    "bua": "сэгнэлтэ үгэхэ"
+  },
+  {
+    "en": "postal code",
+    "bua": "почтын индекс"
+  },
+  {
+    "en": "Posterize",
+    "bua": "плакат стиль"
+  },
+  {
+    "en": "postmaster",
+    "bua": "почтын администратор"
+  },
+  {
+    "en": "power button",
+    "bua": "аһааха болигохын тобшо"
+  },
+  {
+    "en": "Power Options",
+    "bua": "зайн галаар хангамжа"
+  },
+  {
+    "en": "powered by",
+    "bua": "платформо дээрэ"
+  },
+  {
+    "en": "powered by Windows Live",
+    "bua": "Windows Live дээрэ һуурилһан"
+  },
+  {
+    "en": "PowerPoint add-in",
+    "bua": "PowerPoint-ын программа"
+  },
+  {
+    "en": "PowerPoint Previewer",
+    "bua": "PowerPoint уридшалан үзүүлэгшэ"
+  },
+  {
+    "en": "PPPoE",
+    "bua": "PPPoE протокол"
+  },
+  {
+    "en": "pre-boot",
+    "bua": "системэ ашахаһаа урид"
+  },
+  {
+    "en": "prepaid card",
+    "bua": "дебедэй карта"
+  },
+  {
+    "en": "preprocessor",
+    "bua": "препроцессор"
+  },
+  {
+    "en": "Present Online",
+    "bua": "Интернедээр харуулха"
+  },
+  {
+    "en": "presentation",
+    "bua": "презентаци"
+  },
+  {
+    "en": "presentation package",
+    "bua": "презентациин пакет"
+  },
+  {
+    "en": "presentation section",
+    "bua": "үзүүлхэ хэһэг"
+  },
+  {
+    "en": "presentation-level guide",
+    "bua": "үзүүлэмжын шата шэглүүлэгшэ"
+  },
+  {
+    "en": "Presenter View",
+    "bua": "элидхэгшын гурим"
+  },
+  {
+    "en": "press and hold",
+    "bua": "даралга ба баряад байлга"
+  },
+  {
+    "en": "preview pane",
+    "bua": "уридшалан харалгын панель"
+  },
+  {
+    "en": "primary calendar",
+    "bua": "гол шухала литэ"
+  },
+  {
+    "en": "primary key",
+    "bua": "нэн түрүүшын түлхюур"
+  },
+  {
+    "en": "print area",
+    "bua": "хэблэгдэхэ хизаар"
+  },
+  {
+    "en": "print preview",
+    "bua": "хэблэлтые уридшалан харалга"
+  },
+  {
+    "en": "PRINT SCREEN key",
+    "bua": "PRINT SCREEN"
+  },
+  {
+    "en": "print style",
+    "bua": "хэблэлтын стиль"
+  },
+  {
+    "en": "print titles",
+    "bua": "хэблэгдэхэ гаршаг"
+  },
+  {
+    "en": "printer",
+    "bua": "принтер"
+  },
+  {
+    "en": "printer driver",
+    "bua": "принтерэй драйвер"
+  },
+  {
+    "en": "Printing and Imaging Devices",
+    "bua": "хэблэл ба зураг болбосоруулгын түхеэрэмжэ"
+  },
+  {
+    "en": "Private Communication Technology",
+    "bua": "PCT протокол"
+  },
+  {
+    "en": "procedure",
+    "bua": "процедура"
+  },
+  {
+    "en": "product key",
+    "bua": "бүтээлэй түлхюур"
+  },
+  {
+    "en": "product key card",
+    "bua": "бүтээлэй түлхюуртэй карта"
+  },
+  {
+    "en": "project",
+    "bua": "проект"
+  },
+  {
+    "en": "project administrator",
+    "bua": "проектын администратор"
+  },
+  {
+    "en": "project file",
+    "bua": "проектын файл"
+  },
+  {
+    "en": "project plan",
+    "bua": "проектын түсэб"
+  },
+  {
+    "en": "project scope",
+    "bua": "проектын хизаар"
+  },
+  {
+    "en": "project type",
+    "bua": "проектын түхэл"
+  },
+  {
+    "en": "Project Web App",
+    "bua": "Project Web App"
+  },
+  {
+    "en": "promote",
+    "bua": "шатыень дээшэлүүлхэ"
+  },
+  {
+    "en": "prompt",
+    "bua": "захиралтын мүр"
+  },
+  {
+    "en": "proofing tools",
+    "bua": "зүб бэшэлгэ шалгагша"
+  },
+  {
+    "en": "property",
+    "bua": "шэнжэ"
+  },
+  {
+    "en": "property expression",
+    "bua": "шэнжын элирэл"
+  },
+  {
+    "en": "property fields",
+    "bua": "шэнжэнүүдэй талмайнууд"
+  },
+  {
+    "en": "property group",
+    "bua": "шэнжэнүүдэй баг"
+  },
+  {
+    "en": "property page",
+    "bua": "шэнжэнүүдэй хуудаһан"
+  },
+  {
+    "en": "protect",
+    "bua": "хамгаалха"
+  },
+  {
+    "en": "protection",
+    "bua": "хамгаалалта"
+  },
+  {
+    "en": "protection point",
+    "bua": "хамгаалалтын точко"
+  },
+  {
+    "en": "protocol",
+    "bua": "протокол"
+  },
+  {
+    "en": "provider",
+    "bua": "хангагша"
+  },
+  {
+    "en": "proximity",
+    "bua": "дүтын харилсаан"
+  },
+  {
+    "en": "proximity sensor",
+    "bua": "холболдоогүй мэдэрэгшэ"
+  },
+  {
+    "en": "proxy server",
+    "bua": "прокси-сервер"
+  },
+  {
+    "en": "public cloud",
+    "bua": "бүгэдын үүлэн"
+  },
+  {
+    "en": "public folder",
+    "bua": "бүгэдын папка"
+  },
+  {
+    "en": "public key",
+    "bua": "нээмэл түлхюур"
+  },
+  {
+    "en": "public-facing URL",
+    "bua": "бүгэдын URL-хаяг"
+  },
+  {
+    "en": "publish",
+    "bua": "һүлжээндэ байрлуулха"
+  },
+  {
+    "en": "Publisher",
+    "bua": "хэблэгшэ"
+  },
+  {
+    "en": "publishing",
+    "bua": "холодуулһан ресурстай холбоо хиналта"
+  },
+  {
+    "en": "pull quote",
+    "bua": "хурса цитата"
+  },
+  {
+    "en": "Purble Pairs",
+    "bua": "Purble Pairs"
+  },
+  {
+    "en": "pyramid diagram",
+    "bua": "пирамида диаграмма"
+  }
+]

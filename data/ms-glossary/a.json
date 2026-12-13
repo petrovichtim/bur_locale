@@ -1,0 +1,694 @@
+[
+  {
+    "en": "About",
+    "bua": "программа тухай"
+  },
+  {
+    "en": "absolute cell reference",
+    "bua": "үүрэй абсолютна ссылкэ"
+  },
+  {
+    "en": "absolute link",
+    "bua": "абсолютна ссылкэ"
+  },
+  {
+    "en": "absolute value",
+    "bua": "абсолютна тоо"
+  },
+  {
+    "en": "abstract",
+    "bua": "тобшо удха"
+  },
+  {
+    "en": "accelerator editor",
+    "bua": "клавишануудай тохёолдолгонуудай редактор"
+  },
+  {
+    "en": "accent color",
+    "bua": "онсолдог үнгэ"
+  },
+  {
+    "en": "accept",
+    "bua": "зүбшөөхэ"
+  },
+  {
+    "en": "acceptance criteria",
+    "bua": "тушаан абалгын болзоонууд"
+  },
+  {
+    "en": "access",
+    "bua": "хандалта"
+  },
+  {
+    "en": "access code",
+    "bua": "хандалтын код"
+  },
+  {
+    "en": "access control list",
+    "bua": "хандалтын хиналтын жагсаалта"
+  },
+  {
+    "en": "access key",
+    "bua": "хандалтын клавиша"
+  },
+  {
+    "en": "access permissions",
+    "bua": "хандаха эрхэнүүүд"
+  },
+  {
+    "en": "access point",
+    "bua": "утаһагүй хандалта"
+  },
+  {
+    "en": "access provider",
+    "bua": "Интернет ажаллалгануудые хангагша"
+  },
+  {
+    "en": "accessibility",
+    "bua": "тусхай арга боломжонууд"
+  },
+  {
+    "en": "accessory",
+    "bua": "дахуул  түхеэрэмжэ"
+  },
+  {
+    "en": "account",
+    "bua": "бүридхэлгын бэшэлгэ"
+  },
+  {
+    "en": "account balance",
+    "bua": "счёдой үлдэгдэл"
+  },
+  {
+    "en": "account manager",
+    "bua": "бүридхэмэл бэшэлгын диспетчер"
+  },
+  {
+    "en": "account picture",
+    "bua": "аватар"
+  },
+  {
+    "en": "accounting",
+    "bua": "тоо бүридхэл"
+  },
+  {
+    "en": "achievement",
+    "bua": "туйлалта"
+  },
+  {
+    "en": "acronym casing guideline",
+    "bua": "ехэ, бага үзэг хэрэглэлгын дүрим"
+  },
+  {
+    "en": "action",
+    "bua": "үйлэдэлгэ"
+  },
+  {
+    "en": "action button",
+    "bua": "үйлэдэлэй тобшо"
+  },
+  {
+    "en": "Action Items",
+    "bua": "даалтанууд"
+  },
+  {
+    "en": "actions pane",
+    "bua": "үйлэнүүдэй панель"
+  },
+  {
+    "en": "activate",
+    "bua": "эдэбхижүүлхэ"
+  },
+  {
+    "en": "activation",
+    "bua": "эдэбхижүүлгэ"
+  },
+  {
+    "en": "active",
+    "bua": "эдэбхитэй"
+  },
+  {
+    "en": "active content",
+    "bua": "эдэбхитэй дотоодо удха"
+  },
+  {
+    "en": "Active Directory Domain Services",
+    "bua": "һүлжээнэй Active Directory албанууд"
+  },
+  {
+    "en": "active document",
+    "bua": "эдэбхитэй документ"
+  },
+  {
+    "en": "active field",
+    "bua": "эдэбхитэй талмай"
+  },
+  {
+    "en": "active pattern",
+    "bua": "эдэбхитэй хэб"
+  },
+  {
+    "en": "active program",
+    "bua": "эдэбхитэй программа"
+  },
+  {
+    "en": "active sheet",
+    "bua": "эдэбхитэй хуудаһан"
+  },
+  {
+    "en": "active window",
+    "bua": "эдэбхитэй сонхо"
+  },
+  {
+    "en": "ActiveX control",
+    "bua": "Active X элемент"
+  },
+  {
+    "en": "ActiveX object",
+    "bua": "ActiveX объект"
+  },
+  {
+    "en": "activity",
+    "bua": "нэгэ зорилготой ажал"
+  },
+  {
+    "en": "Activity Reporting",
+    "bua": "үйлэнүүд тухай отчёт"
+  },
+  {
+    "en": "actual",
+    "bua": "бодото"
+  },
+  {
+    "en": "actual work",
+    "bua": "бодото ажал"
+  },
+  {
+    "en": "adapter",
+    "bua": "адаптер"
+  },
+  {
+    "en": "adaptive brightness",
+    "bua": "гэрэлтүүлхые тааруулга"
+  },
+  {
+    "en": "add",
+    "bua": "нэмэхэ"
+  },
+  {
+    "en": "add-in",
+    "bua": "дабхар программа"
+  },
+  {
+    "en": "address",
+    "bua": "хаяг"
+  },
+  {
+    "en": "address book",
+    "bua": "хаягай ном"
+  },
+  {
+    "en": "administrator",
+    "bua": "администратор"
+  },
+  {
+    "en": "ADO",
+    "bua": "ADO"
+  },
+  {
+    "en": "Adorner",
+    "bua": "гоёохо элемент"
+  },
+  {
+    "en": "Advanced Encryption Standard",
+    "bua": "AES"
+  },
+  {
+    "en": "advanced search",
+    "bua": "үргэдхэһэн бэдэрэлгэ"
+  },
+  {
+    "en": "aerial view",
+    "bua": "тэнгэриһээ харагдаха байдал"
+  },
+  {
+    "en": "AES",
+    "bua": "AES"
+  },
+  {
+    "en": "agent",
+    "bua": "агент"
+  },
+  {
+    "en": "Agile method",
+    "bua": "нугархай арга хэрэглэлгэ"
+  },
+  {
+    "en": "alarm",
+    "bua": "һэрюулэгшэ"
+  },
+  {
+    "en": "album",
+    "bua": "альбом"
+  },
+  {
+    "en": "alert",
+    "bua": "зарлал"
+  },
+  {
+    "en": "algorithm",
+    "bua": "алгоритм"
+  },
+  {
+    "en": "alias",
+    "bua": "далда нэрэ"
+  },
+  {
+    "en": "align",
+    "bua": "тэгшэрүүлхэ"
+  },
+  {
+    "en": "alignment",
+    "bua": "тэгшэрүүлгэ"
+  },
+  {
+    "en": "allocate",
+    "bua": "хубаарилха"
+  },
+  {
+    "en": "allocation",
+    "bua": "хубаарилга"
+  },
+  {
+    "en": "allocation unit",
+    "bua": "кластер"
+  },
+  {
+    "en": "Allow",
+    "bua": "зүбшөөрхэ"
+  },
+  {
+    "en": "allow list",
+    "bua": "зүбшөөрэлгэнүүдэй жагсаалта"
+  },
+  {
+    "en": "alpha",
+    "bua": "альфа-верси"
+  },
+  {
+    "en": "alternative text",
+    "bua": "ALT-текст"
+  },
+  {
+    "en": "ambient light sensor",
+    "bua": "гэрэлтэхые мэдэрэгшэ"
+  },
+  {
+    "en": "analysis",
+    "bua": "анализ"
+  },
+  {
+    "en": "analytic chart",
+    "bua": "аналитическэ диаграмма"
+  },
+  {
+    "en": "analytic grid",
+    "bua": "аналитическэ таблица"
+  },
+  {
+    "en": "animation",
+    "bua": "анимаци"
+  },
+  {
+    "en": "animation effect",
+    "bua": "анимациин эффект"
+  },
+  {
+    "en": "Animation Painter",
+    "bua": "анимаци хубилгагша"
+  },
+  {
+    "en": "animation style",
+    "bua": "анимациин стиль"
+  },
+  {
+    "en": "animation trigger",
+    "bua": "анимаци  һэлгүүлэгшэ"
+  },
+  {
+    "en": "annotation",
+    "bua": "тэмдэглэл"
+  },
+  {
+    "en": "anonymous user access",
+    "bua": "нэрэеэ нюуһан хэрэглэгшын хандалта"
+  },
+  {
+    "en": "antialiasing",
+    "bua": "мүлирүүлгэ"
+  },
+  {
+    "en": "antimalware program",
+    "bua": "хоротондо харша программа"
+  },
+  {
+    "en": "antimalware software",
+    "bua": "хоротондо харша программа хангалта"
+  },
+  {
+    "en": "antispyware",
+    "bua": "тагнуулда харша программа хангалта"
+  },
+  {
+    "en": "API",
+    "bua": "API"
+  },
+  {
+    "en": "app",
+    "bua": "программа"
+  },
+  {
+    "en": "app bar",
+    "bua": "хабсаргалтын панель"
+  },
+  {
+    "en": "app command",
+    "bua": "хабсаргалтын захиралта"
+  },
+  {
+    "en": "app container",
+    "bua": "хабсаргалтын контейнер"
+  },
+  {
+    "en": "App Monitor",
+    "bua": "хабсаргалтануудые хинан үзэлгэ"
+  },
+  {
+    "en": "app switching",
+    "bua": "хабсаргалтануудые һэлгүүлэлгэ"
+  },
+  {
+    "en": "append query",
+    "bua": "нэмэлтын эрилтэ"
+  },
+  {
+    "en": "application",
+    "bua": "хабсаргалта"
+  },
+  {
+    "en": "application definition file",
+    "bua": "хабсаргалта тодорхойлдог файл"
+  },
+  {
+    "en": "application icon",
+    "bua": "хабсаргалтын тэмдэгхэн"
+  },
+  {
+    "en": "application map",
+    "bua": "хабсаргалтануудые зэргэсүүлгын схемэ"
+  },
+  {
+    "en": "Application Note",
+    "bua": "хэрэглэлгын заалга"
+  },
+  {
+    "en": "application pane",
+    "bua": "хэрэглэгшын хабсаргалтын хизаар"
+  },
+  {
+    "en": "application pool",
+    "bua": "хабсаргалтануудай һан"
+  },
+  {
+    "en": "application prototype",
+    "bua": "хабсаргалтын прототип"
+  },
+  {
+    "en": "application setting",
+    "bua": "хабсаргалтын параметр"
+  },
+  {
+    "en": "application system",
+    "bua": "хабсаргалтануудай системэ"
+  },
+  {
+    "en": "apply",
+    "bua": "ажаллуулха"
+  },
+  {
+    "en": "archive",
+    "bua": "архив"
+  },
+  {
+    "en": "area",
+    "bua": "хизаар"
+  },
+  {
+    "en": "area chart",
+    "bua": "хизаарай диаграмма"
+  },
+  {
+    "en": "area code",
+    "bua": "хотын код"
+  },
+  {
+    "en": "argument",
+    "bua": "баримта"
+  },
+  {
+    "en": "array",
+    "bua": "массив"
+  },
+  {
+    "en": "array constant",
+    "bua": "массивай тогтомол"
+  },
+  {
+    "en": "article",
+    "bua": "статья"
+  },
+  {
+    "en": "artist",
+    "bua": "гүйсэдхэгшэ"
+  },
+  {
+    "en": "artistic effect",
+    "bua": "уран һайханай үрэ ашаг"
+  },
+  {
+    "en": "ASCII",
+    "bua": "ASCII"
+  },
+  {
+    "en": "ASP.NET",
+    "bua": "ASP.NET"
+  },
+  {
+    "en": "aspect ratio",
+    "bua": "хэмжээнэй тэнсэл"
+  },
+  {
+    "en": "assembly language",
+    "bua": "ассемблер хэлэн"
+  },
+  {
+    "en": "asset",
+    "bua": "актив"
+  },
+  {
+    "en": "assigned task",
+    "bua": "томилогдоһон даалгабари"
+  },
+  {
+    "en": "Assistant object",
+    "bua": "туһалагша объект"
+  },
+  {
+    "en": "assistant shape",
+    "bua": "туһалагша дүрсэ"
+  },
+  {
+    "en": "asterisk",
+    "bua": "* тэмдэг"
+  },
+  {
+    "en": "asynchronous",
+    "bua": "асинхронно"
+  },
+  {
+    "en": "asynchronous transfer mode",
+    "bua": "ATM"
+  },
+  {
+    "en": "ATM",
+    "bua": "ATM"
+  },
+  {
+    "en": "attach",
+    "bua": "хабсаруулха"
+  },
+  {
+    "en": "attachment",
+    "bua": "хабсаралга"
+  },
+  {
+    "en": "Attachment Previewing",
+    "bua": "хабсаргалгануудые уридшалан харалга"
+  },
+  {
+    "en": "Attachment Reminder",
+    "bua": "хабсаралга һануулга"
+  },
+  {
+    "en": "Attendee/Recipient List",
+    "bua": "хабаадагшанарай жагсаалта"
+  },
+  {
+    "en": "attention",
+    "bua": "анхарал"
+  },
+  {
+    "en": "attribute",
+    "bua": "атрибут"
+  },
+  {
+    "en": "audience",
+    "bua": "аудитори"
+  },
+  {
+    "en": "audio",
+    "bua": "аудио"
+  },
+  {
+    "en": "audio file",
+    "bua": "аудио файл"
+  },
+  {
+    "en": "audio style",
+    "bua": "аудио стиль"
+  },
+  {
+    "en": "Audio Test service",
+    "bua": "аудио шалгалтын албан"
+  },
+  {
+    "en": "Audio Video Interleaved",
+    "bua": "AVI формат"
+  },
+  {
+    "en": "audio waveform",
+    "bua": "аудио долгиной  маяг"
+  },
+  {
+    "en": "audit",
+    "bua": "аудит"
+  },
+  {
+    "en": "authentication",
+    "bua": "үнэниие шалгалта"
+  },
+  {
+    "en": "authentication method",
+    "bua": "үнэнтэ байдалые шалгалтын арга"
+  },
+  {
+    "en": "authenticity",
+    "bua": "үнэнтэ байдал"
+  },
+  {
+    "en": "author",
+    "bua": "зохёогшо"
+  },
+  {
+    "en": "Author Marks",
+    "bua": "зохёогшын гар табилга"
+  },
+  {
+    "en": "authoritative page",
+    "bua": "үнэн хуудаһан"
+  },
+  {
+    "en": "authorization",
+    "bua": "авторизаци"
+  },
+  {
+    "en": "authorization rule",
+    "bua": "үйлэдэлгын зүбшөөлэй дүрим"
+  },
+  {
+    "en": "AutoCorrect",
+    "bua": "авто-заһалга"
+  },
+  {
+    "en": "AutoFilter",
+    "bua": "автофильтр"
+  },
+  {
+    "en": "autoformat",
+    "bua": "автоформат"
+  },
+  {
+    "en": "autohost",
+    "bua": "автомадаар байрлуулха"
+  },
+  {
+    "en": "automatic",
+    "bua": "автомат"
+  },
+  {
+    "en": "Automatic Maintenance",
+    "bua": "авто-ажаллалга"
+  },
+  {
+    "en": "Automatic Replies",
+    "bua": "авто-харюунууд"
+  },
+  {
+    "en": "automatic reply",
+    "bua": "авто-харюу"
+  },
+  {
+    "en": "automatic update",
+    "bua": "авто-шэнэлэлтэ"
+  },
+  {
+    "en": "automatically save",
+    "bua": "автомадаар хадагалха"
+  },
+  {
+    "en": "Automation",
+    "bua": "автоматизаци"
+  },
+  {
+    "en": "AutoMovie",
+    "bua": "автофильм"
+  },
+  {
+    "en": "AutoPlay",
+    "bua": "авто-ябуулга"
+  },
+  {
+    "en": "AutoShape",
+    "bua": "автофигура"
+  },
+  {
+    "en": "AutoText",
+    "bua": "автотекст"
+  },
+  {
+    "en": "auxiliary display",
+    "bua": "нэмэри дэлгэсэ"
+  },
+  {
+    "en": "available",
+    "bua": "бэлэн байгаа"
+  },
+  {
+    "en": "available memory",
+    "bua": "сүлөөтэй хадууса"
+  },
+  {
+    "en": "axis",
+    "bua": "гол"
+  }
+]

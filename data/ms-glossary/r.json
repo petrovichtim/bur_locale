@@ -1,0 +1,594 @@
+[
+  {
+    "en": "radar chart",
+    "bua": "радар диаграмма"
+  },
+  {
+    "en": "radial diagram",
+    "bua": "радиальна диаграмма"
+  },
+  {
+    "en": "radial menu",
+    "bua": "радиальна меню"
+  },
+  {
+    "en": "RAM",
+    "bua": "ОЗУ"
+  },
+  {
+    "en": "range name",
+    "bua": "диапазоной нэрэ"
+  },
+  {
+    "en": "rank",
+    "bua": "зэргэ зэргээр табиха"
+  },
+  {
+    "en": "ranking model",
+    "bua": "зэргэ зэргын модель"
+  },
+  {
+    "en": "rate of change",
+    "bua": "хубилалтын хурдан"
+  },
+  {
+    "en": "rating",
+    "bua": "сэгнэлтэ"
+  },
+  {
+    "en": "RDP",
+    "bua": "RDP"
+  },
+  {
+    "en": "re-image",
+    "bua": "шэнээр байгуулха"
+  },
+  {
+    "en": "read access",
+    "bua": "уншалгын хандалта"
+  },
+  {
+    "en": "read-only",
+    "bua": "заһабаришагүй"
+  },
+  {
+    "en": "read-only attribute",
+    "bua": "ганса уншалгын атрибут"
+  },
+  {
+    "en": "readability statistics",
+    "bua": "уншагдаха байдалай статистика"
+  },
+  {
+    "en": "Reader",
+    "bua": "уншагша"
+  },
+  {
+    "en": "reading pane",
+    "bua": "уншалгын панель"
+  },
+  {
+    "en": "reading position indicator",
+    "bua": "документ соохи байрын индикатор"
+  },
+  {
+    "en": "Reading View",
+    "bua": "уншалгын гурим"
+  },
+  {
+    "en": "readme file",
+    "bua": "уншагдаха ёһотой файл"
+  },
+  {
+    "en": "rebuild",
+    "bua": "шэнэдхэн байгуулха"
+  },
+  {
+    "en": "recalculation animation",
+    "bua": "дахин тоололгын анимаци"
+  },
+  {
+    "en": "recipient",
+    "bua": "хүлеэн абагша"
+  },
+  {
+    "en": "recipient list",
+    "bua": "хүлеэн абагшадай жагсаалта"
+  },
+  {
+    "en": "recommendations",
+    "bua": "дурадхалнууд"
+  },
+  {
+    "en": "record",
+    "bua": "бэшэлгэ"
+  },
+  {
+    "en": "record set",
+    "bua": "бэшэлгэнүүдэй бүлэглэл"
+  },
+  {
+    "en": "recovery image",
+    "bua": "һэргээхэ виртуальна диск"
+  },
+  {
+    "en": "rectangle",
+    "bua": "тэбхэлжэн"
+  },
+  {
+    "en": "Recurrence",
+    "bua": "дабталга"
+  },
+  {
+    "en": "recurring",
+    "bua": "дабтагдадаг"
+  },
+  {
+    "en": "Recycle Bin",
+    "bua": "араг"
+  },
+  {
+    "en": "redo",
+    "bua": "дабтаха"
+  },
+  {
+    "en": "refactor",
+    "bua": "код бэлэн болгохо"
+  },
+  {
+    "en": "refactoring",
+    "bua": "рефакторинг"
+  },
+  {
+    "en": "reformat",
+    "bua": "шэнээр хэлбэржүүлхэ"
+  },
+  {
+    "en": "refresh",
+    "bua": "һэргээхэ"
+  },
+  {
+    "en": "register",
+    "bua": "регистр"
+  },
+  {
+    "en": "registration",
+    "bua": "бүридхэл"
+  },
+  {
+    "en": "registry",
+    "bua": "системын бүридхэл"
+  },
+  {
+    "en": "registry key",
+    "bua": "реестрын хэһэг"
+  },
+  {
+    "en": "regression",
+    "bua": "регресси"
+  },
+  {
+    "en": "regression test",
+    "bua": "регрессиин тест"
+  },
+  {
+    "en": "relationship",
+    "bua": "хамаадал"
+  },
+  {
+    "en": "relative cell reference",
+    "bua": "үүрэй харилсаата ссылкэ"
+  },
+  {
+    "en": "relative positioning",
+    "bua": "харилсаата байрлалга"
+  },
+  {
+    "en": "relative reference",
+    "bua": "харилсаата ссылкэ"
+  },
+  {
+    "en": "release",
+    "bua": "гаргалга"
+  },
+  {
+    "en": "Release to Manufacturing",
+    "bua": "түгэсхэлтэ верси"
+  },
+  {
+    "en": "reliability",
+    "bua": "найдабаритай байдал"
+  },
+  {
+    "en": "reload",
+    "bua": "дахин татажа абхуулха"
+  },
+  {
+    "en": "relocatable address",
+    "bua": "зөөлгэдэг хаяг"
+  },
+  {
+    "en": "reminder",
+    "bua": "һануулга"
+  },
+  {
+    "en": "remote",
+    "bua": "холодуулһан"
+  },
+  {
+    "en": "remote access",
+    "bua": "холодуулһан хандалта"
+  },
+  {
+    "en": "remote control software",
+    "bua": "холодуулһан хиналтын программа"
+  },
+  {
+    "en": "Remote Data Objects",
+    "bua": "RDO"
+  },
+  {
+    "en": "remote debugger",
+    "bua": "холодуулһан заһабарилагша"
+  },
+  {
+    "en": "remote procedure call",
+    "bua": "RPC"
+  },
+  {
+    "en": "remote reference",
+    "bua": "гадаадын ссылкэ"
+  },
+  {
+    "en": "remote site",
+    "bua": "холодуулһан сайт"
+  },
+  {
+    "en": "remove",
+    "bua": "һалгаха"
+  },
+  {
+    "en": "Remove Background",
+    "bua": "фон һалгаха"
+  },
+  {
+    "en": "rendering",
+    "bua": "дүрсэлэн харуулалга"
+  },
+  {
+    "en": "renewal only mode",
+    "bua": "\"гансал шэнэлэлгэ\" гурим"
+  },
+  {
+    "en": "repeating section content control",
+    "bua": "\"Дабтагдадаг хэһэг\" удхын хиналта"
+  },
+  {
+    "en": "replace",
+    "bua": "һэлгүүлхэ"
+  },
+  {
+    "en": "replica",
+    "bua": "хуулбари"
+  },
+  {
+    "en": "replication",
+    "bua": "хуулбари"
+  },
+  {
+    "en": "Reply All",
+    "bua": "бүгэдэндэ харюусаха"
+  },
+  {
+    "en": "report",
+    "bua": "отчёт"
+  },
+  {
+    "en": "report generator",
+    "bua": "отчёт  үүдхэгшэ"
+  },
+  {
+    "en": "report type",
+    "bua": "отчёдой түхэл"
+  },
+  {
+    "en": "request tree",
+    "bua": "эрилтэнүүдэй модон"
+  },
+  {
+    "en": "required field",
+    "bua": "уялгата талмай"
+  },
+  {
+    "en": "reset",
+    "bua": "абажа хаяха"
+  },
+  {
+    "en": "resize",
+    "bua": "хэмжээ хубилгаха"
+  },
+  {
+    "en": "resize handle",
+    "bua": "хэмжээнэй хубилалтын маркер"
+  },
+  {
+    "en": "resolution",
+    "bua": "нягтаралга"
+  },
+  {
+    "en": "resource",
+    "bua": "ресурс"
+  },
+  {
+    "en": "resource budget",
+    "bua": "ресурсын квото"
+  },
+  {
+    "en": "resource data",
+    "bua": "ресурсын үгэгдэл"
+  },
+  {
+    "en": "Resource Manager",
+    "bua": "ресурснуудай диспетчер"
+  },
+  {
+    "en": "resource view",
+    "bua": "ресурс үзүүлэлгэ"
+  },
+  {
+    "en": "resource-intensive task",
+    "bua": "ехэ ресурстэй даалгабари"
+  },
+  {
+    "en": "respond",
+    "bua": "харюусаха"
+  },
+  {
+    "en": "restart",
+    "bua": "дахин ябуулга"
+  },
+  {
+    "en": "restore",
+    "bua": "һэргээхэ"
+  },
+  {
+    "en": "result set",
+    "bua": "согсо үрэ дүн"
+  },
+  {
+    "en": "result source",
+    "bua": "үрэ дүнгүүдэй эшэ үндэһэн"
+  },
+  {
+    "en": "results list",
+    "bua": "дүнгүүдэй жагсаалта"
+  },
+  {
+    "en": "Resume Reading",
+    "bua": "уншалгые дахин эхилүүлхэ"
+  },
+  {
+    "en": "Retention Policy",
+    "bua": "хадагалалгын политика"
+  },
+  {
+    "en": "retinal scanner",
+    "bua": "нюдэ танигша"
+  },
+  {
+    "en": "return address",
+    "bua": "бусаха хаяг"
+  },
+  {
+    "en": "retweet",
+    "bua": "саашань жэргэхэ"
+  },
+  {
+    "en": "reverse engineering",
+    "bua": "бүтээсые задалан шэнжэлхэ арга"
+  },
+  {
+    "en": "Review tab",
+    "bua": "\"Рецензи\" хабшуулга"
+  },
+  {
+    "en": "revision number",
+    "bua": "шалгалтануудай тоо"
+  },
+  {
+    "en": "rewind",
+    "bua": "гэдэргэнь эрьюулхэ"
+  },
+  {
+    "en": "RFID sensor",
+    "bua": "RFID мэдэрэгшэ"
+  },
+  {
+    "en": "RGB",
+    "bua": "RGB"
+  },
+  {
+    "en": "Ribbon",
+    "bua": "лентэ"
+  },
+  {
+    "en": "ribbon group",
+    "bua": "лентын баг"
+  },
+  {
+    "en": "ribbon launch button",
+    "bua": "лентэ ябуулгын тобшо"
+  },
+  {
+    "en": "ribbon pane default button",
+    "bua": "лентын хизаарай тобшо"
+  },
+  {
+    "en": "ribbon tab",
+    "bua": "лентэ хабшуулга"
+  },
+  {
+    "en": "rich text field",
+    "bua": "гуримшуулагдаһан текстын талмай"
+  },
+  {
+    "en": "right-aligned",
+    "bua": "баруун талаарынь тэгшэрүүлһэн"
+  },
+  {
+    "en": "right-to-left",
+    "bua": "баруунһаа зүүн тээшээ"
+  },
+  {
+    "en": "rights",
+    "bua": "хэрэглэгшын эрхэнүүд"
+  },
+  {
+    "en": "ringback",
+    "bua": "һөөргэнь хонходолго"
+  },
+  {
+    "en": "ringtone",
+    "bua": "хонхын аянга"
+  },
+  {
+    "en": "risk",
+    "bua": "аюул"
+  },
+  {
+    "en": "risk analysis",
+    "bua": "аюулай анализ"
+  },
+  {
+    "en": "risk mitigation",
+    "bua": "аюул усадхалга"
+  },
+  {
+    "en": "roaming",
+    "bua": "роуминг"
+  },
+  {
+    "en": "roll back",
+    "bua": "хубилалтые бусааха"
+  },
+  {
+    "en": "rollback",
+    "bua": "сухарилта"
+  },
+  {
+    "en": "rollup",
+    "bua": "боодол"
+  },
+  {
+    "en": "ROM",
+    "bua": "ПЗУ"
+  },
+  {
+    "en": "root",
+    "bua": "үндэһэн"
+  },
+  {
+    "en": "root CA",
+    "bua": "үндэһэн ЦС"
+  },
+  {
+    "en": "root certificate",
+    "bua": "үндэһэн сертификат"
+  },
+  {
+    "en": "root directory",
+    "bua": "үндэһэн каталог"
+  },
+  {
+    "en": "root element",
+    "bua": "үндэһэн элемент"
+  },
+  {
+    "en": "root folder",
+    "bua": "үндэһэн папка"
+  },
+  {
+    "en": "rotate",
+    "bua": "эрьюулэхэ"
+  },
+  {
+    "en": "Rotate 180",
+    "bua": "180 градус тойруулга"
+  },
+  {
+    "en": "Rotate 270",
+    "bua": "270 градус тойруулга"
+  },
+  {
+    "en": "rotate gesture",
+    "bua": "эрьюулэхын дохёо"
+  },
+  {
+    "en": "rotation",
+    "bua": "тойруулга"
+  },
+  {
+    "en": "rotation lock",
+    "bua": "экранай эрьелтэ болюулга"
+  },
+  {
+    "en": "rotation lock button",
+    "bua": "эрьюулэхые болигохо тобшо"
+  },
+  {
+    "en": "router",
+    "bua": "роутер"
+  },
+  {
+    "en": "Rows",
+    "bua": "мүрнүүд"
+  },
+  {
+    "en": "RPC",
+    "bua": "RPC"
+  },
+  {
+    "en": "RPC transport",
+    "bua": "RPC-транспорт"
+  },
+  {
+    "en": "RSA encryption",
+    "bua": "RSA шифрлэлтэ"
+  },
+  {
+    "en": "RSS",
+    "bua": "RSS"
+  },
+  {
+    "en": "RSS feed",
+    "bua": "RSS-канал"
+  },
+  {
+    "en": "RSS Subscriptions",
+    "bua": "RSS гар табилганууд"
+  },
+  {
+    "en": "ruler",
+    "bua": "шугам"
+  },
+  {
+    "en": "ruler guide marker",
+    "bua": "шэглүүлдэг шугамай маркер"
+  },
+  {
+    "en": "run configuration",
+    "bua": "ябуулгын конфигураци"
+  },
+  {
+    "en": "Run Query",
+    "bua": "эрилтын ябуулга"
+  },
+  {
+    "en": "run settings",
+    "bua": "ажаллуулгын эхинэй параметрнууд"
+  },
+  {
+    "en": "run-time error",
+    "bua": "гүйсэдхэлгын  үеын алдуу"
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "en": "wallpaper",
+    "bua": "фон зураг"
+  },
+  {
+    "en": "warning",
+    "bua": "һэргылэлгэ"
+  },
+  {
+    "en": "warning icon",
+    "bua": "һануулгын тэмдэгхэн"
+  },
+  {
+    "en": "warning level",
+    "bua": "һэргылгын богоһо"
+  },
+  {
+    "en": "watermark",
+    "bua": "уһан тэмдэг"
+  },
+  {
+    "en": "waveform",
+    "bua": "долгиной маяг"
+  },
+  {
+    "en": "wavelength",
+    "bua": "долгиной ута"
+  },
+  {
+    "en": "web",
+    "bua": "интернет"
+  },
+  {
+    "en": "Web application",
+    "bua": "веб-программа"
+  },
+  {
+    "en": "Web browser",
+    "bua": "веб-браузер"
+  },
+  {
+    "en": "web conferencing",
+    "bua": "веб-конференцинүүд"
+  },
+  {
+    "en": "Web Folders",
+    "bua": "веб-папканууд"
+  },
+  {
+    "en": "Web method",
+    "bua": "веб-арга"
+  },
+  {
+    "en": "web page",
+    "bua": "веб-хуудаһан"
+  },
+  {
+    "en": "Web page report view",
+    "bua": "веб-отчет үзүүлэлгэ"
+  },
+  {
+    "en": "Web Part",
+    "bua": "веб-хуби"
+  },
+  {
+    "en": "Web project",
+    "bua": "веб-проект"
+  },
+  {
+    "en": "Web restrictions",
+    "bua": "веб-уулзуур хизаарлалта"
+  },
+  {
+    "en": "Web server",
+    "bua": "веб-сервер"
+  },
+  {
+    "en": "Web service",
+    "bua": "веб-албан"
+  },
+  {
+    "en": "Web Services Description Language",
+    "bua": "WSDL хэлэн"
+  },
+  {
+    "en": "webcam",
+    "bua": "веб-камера"
+  },
+  {
+    "en": "weekday",
+    "bua": "ажалай үдэр"
+  },
+  {
+    "en": "weight",
+    "bua": "шэгнүүр"
+  },
+  {
+    "en": "Welcome Center",
+    "bua": "эхин  тааралдуулгын түб"
+  },
+  {
+    "en": "WEP",
+    "bua": "WEP"
+  },
+  {
+    "en": "what-if analysis",
+    "bua": "\"хэрбээ\" анализ"
+  },
+  {
+    "en": "Wi-Fi Protected Access",
+    "bua": "WPA"
+  },
+  {
+    "en": "Wi-Fi Protected Access 2",
+    "bua": "WPA2"
+  },
+  {
+    "en": "widow",
+    "bua": "үншэн мүр"
+  },
+  {
+    "en": "window",
+    "bua": "сонхо"
+  },
+  {
+    "en": "window glass",
+    "bua": "сонхын тунгалаг"
+  },
+  {
+    "en": "Windows Basics",
+    "bua": "Windows-эй  үндэһэ һуури"
+  },
+  {
+    "en": "Windows image",
+    "bua": "Windows системын буулгабари"
+  },
+  {
+    "en": "Windows Installer",
+    "bua": "Windows табигша"
+  },
+  {
+    "en": "Windows Live Movie Maker",
+    "bua": "Windows Live Киностуди"
+  },
+  {
+    "en": "Windows Photo Gallery",
+    "bua": "Windows фотоальбом"
+  },
+  {
+    "en": "Windows Problem Reporting",
+    "bua": "Windows-эй асуудалнууд тухай отчёт"
+  },
+  {
+    "en": "Windows Sidebar",
+    "bua": "Windows-ын хажуугай панель"
+  },
+  {
+    "en": "Windows Update",
+    "bua": "Windows Update"
+  },
+  {
+    "en": "wired",
+    "bua": "утаһатай"
+  },
+  {
+    "en": "Wired Equivalent Privacy",
+    "bua": "WEP протокол"
+  },
+  {
+    "en": "wireless",
+    "bua": "утаһагүй"
+  },
+  {
+    "en": "wireless LAN",
+    "bua": "утаһагүй һүлжээ"
+  },
+  {
+    "en": "with one click",
+    "bua": "ганса тоншолгоор"
+  },
+  {
+    "en": "wizard",
+    "bua": "мастер"
+  },
+  {
+    "en": "word breaker",
+    "bua": "үгэ тусгаарлагша"
+  },
+  {
+    "en": "word extraction dictionary",
+    "bua": "тудалдаһан үгэнүүдтэй словарь"
+  },
+  {
+    "en": "word part extraction dictionary",
+    "bua": "тудалдаһан хубитай  үгэнүүдэй  словарь"
+  },
+  {
+    "en": "word processing",
+    "bua": "текст болбосоруулалта"
+  },
+  {
+    "en": "word processor",
+    "bua": "текст процессор"
+  },
+  {
+    "en": "word wrap",
+    "bua": "текст багтаалга"
+  },
+  {
+    "en": "Word XML Format",
+    "bua": "Word XML формат"
+  },
+  {
+    "en": "work item",
+    "bua": "ажалай элемент"
+  },
+  {
+    "en": "work item log",
+    "bua": "ажаллажа байһан элементнүүдэй журнал"
+  },
+  {
+    "en": "work product",
+    "bua": "ажалай үрэ дүн"
+  },
+  {
+    "en": "workbook",
+    "bua": "ном"
+  },
+  {
+    "en": "workflow",
+    "bua": "хүдэлмэриин ябаса"
+  },
+  {
+    "en": "workgroup",
+    "bua": "ажалай бүлгэм"
+  },
+  {
+    "en": "working copy",
+    "bua": "ажалта буулгабари"
+  },
+  {
+    "en": "working folder",
+    "bua": "ажалай папка"
+  },
+  {
+    "en": "workload",
+    "bua": "ажалта ашаалалта"
+  },
+  {
+    "en": "worksheet",
+    "bua": "таблица баримта"
+  },
+  {
+    "en": "workspace",
+    "bua": "ажалай хизаар"
+  },
+  {
+    "en": "worm",
+    "bua": "хорхой вирус"
+  },
+  {
+    "en": "WPA",
+    "bua": "WPA"
+  },
+  {
+    "en": "WPA2",
+    "bua": "WPA2"
+  },
+  {
+    "en": "write",
+    "bua": "бэшэжэ абаха"
+  },
+  {
+    "en": "write access",
+    "bua": "бэшэхэ хандалта"
+  },
+  {
+    "en": "write-only",
+    "bua": "ганса бэшэлгын"
+  },
+  {
+    "en": "write-protect",
+    "bua": "бэшэлгэһээ хамгаалха"
+  },
+  {
+    "en": "write-protected",
+    "bua": "бэшэлгэһээ хамгаалагдаһан"
+  },
+  {
+    "en": "WYSIWYG",
+    "bua": "WYSIWYG  гурим"
+  }
+]

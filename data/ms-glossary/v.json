@@ -1,0 +1,202 @@
+[
+  {
+    "en": "validate",
+    "bua": "шалган баталха"
+  },
+  {
+    "en": "validation",
+    "bua": "шалган баталалга"
+  },
+  {
+    "en": "validation rule",
+    "bua": "шалгалтын дүрим"
+  },
+  {
+    "en": "validation test",
+    "bua": "шалгалтын тест"
+  },
+  {
+    "en": "value",
+    "bua": "удха"
+  },
+  {
+    "en": "value mapping",
+    "bua": "удхын хубилалга"
+  },
+  {
+    "en": "variable",
+    "bua": "холборхой"
+  },
+  {
+    "en": "variance",
+    "bua": "таарамжагүй байдал"
+  },
+  {
+    "en": "VAT",
+    "bua": "НДС"
+  },
+  {
+    "en": "VBA Converter",
+    "bua": "VBA хубилгагша"
+  },
+  {
+    "en": "vCard",
+    "bua": "vCard"
+  },
+  {
+    "en": "verification",
+    "bua": "баталалга"
+  },
+  {
+    "en": "version",
+    "bua": "верси"
+  },
+  {
+    "en": "version history",
+    "bua": "версинүүдэй журнал"
+  },
+  {
+    "en": "version number",
+    "bua": "версиин дугаар"
+  },
+  {
+    "en": "vertex",
+    "bua": "үзүүр"
+  },
+  {
+    "en": "vertical axis",
+    "bua": "бодоһон гол"
+  },
+  {
+    "en": "vertical ruler",
+    "bua": "бодоһон шугам"
+  },
+  {
+    "en": "vertical scroll bar",
+    "bua": "гүйдэг бодоһон шугам"
+  },
+  {
+    "en": "vertical search",
+    "bua": "вертикальна бэдэрэлгэ"
+  },
+  {
+    "en": "video call",
+    "bua": "видео-хонходолго"
+  },
+  {
+    "en": "video clip",
+    "bua": "видеоклип"
+  },
+  {
+    "en": "Video Left",
+    "bua": "видеонь зүүн талада"
+  },
+  {
+    "en": "video quality notifications",
+    "bua": "видеогой шанар мэдүүлгэ"
+  },
+  {
+    "en": "Video Top",
+    "bua": "видеонь дээрэһээ"
+  },
+  {
+    "en": "view",
+    "bua": "үзүүлэлгэ"
+  },
+  {
+    "en": "virtual",
+    "bua": "виртуальна"
+  },
+  {
+    "en": "virtual disk",
+    "bua": "виртуальна диск"
+  },
+  {
+    "en": "virtual path",
+    "bua": "виртуальна зам"
+  },
+  {
+    "en": "virtual private network",
+    "bua": "виртуальна хубиин һүлжээ"
+  },
+  {
+    "en": "Virtual Smart Card",
+    "bua": "виртуальна смарт-карта"
+  },
+  {
+    "en": "virus",
+    "bua": "вирус"
+  },
+  {
+    "en": "virus protection",
+    "bua": "вирусһээ хамгаалалта"
+  },
+  {
+    "en": "virus signature",
+    "bua": "вирус сигнатура"
+  },
+  {
+    "en": "visibility",
+    "bua": "харагдаса"
+  },
+  {
+    "en": "Visual Basic",
+    "bua": "Visual Basic"
+  },
+  {
+    "en": "Visual Basic Editor",
+    "bua": "Visual Basic редактор"
+  },
+  {
+    "en": "Visual Studio Tools for Applications",
+    "bua": "Visual Studio зэбсэгүүд"
+  },
+  {
+    "en": "visual upgrade",
+    "bua": "виртуальна шэнэлэлтэ"
+  },
+  {
+    "en": "voice command",
+    "bua": "дуутай захиралта"
+  },
+  {
+    "en": "voice comment",
+    "bua": "дуута тайлбари"
+  },
+  {
+    "en": "voice messaging",
+    "bua": "дуута мэдээнүүдээр андалдаха системэ"
+  },
+  {
+    "en": "voice policies",
+    "bua": "дуута холболтын политика"
+  },
+  {
+    "en": "voice route",
+    "bua": "дуутай дуудалгын маршрут"
+  },
+  {
+    "en": "volume",
+    "bua": "абяанай шанга һула"
+  },
+  {
+    "en": "volume control button",
+    "bua": "абяанай шангын зэргые тааруулагша"
+  },
+  {
+    "en": "volume license",
+    "bua": "багса лицензи"
+  },
+  {
+    "en": "volume license key",
+    "bua": "багса лицензиин бүтээлэй түлхюур"
+  },
+  {
+    "en": "volume license product key",
+    "bua": "багса лицензиин бүтээлэй түлхюур"
+  },
+  {
+    "en": "vulnerability",
+    "bua": "хэбэрэг байдал"
+  }
+]
