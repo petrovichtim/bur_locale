@@ -11,7 +11,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -166,13 +166,13 @@ msgstr ""
 #, kde-format
 msgctxt "A mouse button"
 msgid "Left"
-msgstr ""
+msgstr "Зүүн"
 
 #: debug_console.cpp:100
 #, kde-format
 msgctxt "A mouse button"
 msgid "Right"
-msgstr ""
+msgstr "Баруун"
 
 #: debug_console.cpp:102
 #, kde-format
@@ -715,13 +715,13 @@ msgstr "Һэлгүүлдэг тобшо"
 #, kde-format
 msgctxt "The hardware switch got turned off"
 msgid "Off"
-msgstr ""
+msgstr "Унтарааха"
 
 #: debug_console.cpp:525
 #, kde-format
 msgctxt "The hardware switch got turned on"
 msgid "On"
-msgstr ""
+msgstr "Аһааха"
 
 #: debug_console.cpp:530
 #, kde-format
@@ -753,7 +753,7 @@ msgstr "Гаралга"
 #: debug_console.cpp:632 debug_console.cpp:649
 #, kde-format
 msgid "Position"
-msgstr "Байдал"
+msgstr "Байрлал"
 
 #: debug_console.cpp:546 debug_console.cpp:564 debug_console.cpp:584
 #, kde-format
@@ -900,13 +900,13 @@ msgstr "Һэлгүүлэн табиха хулгана соо центр"
 #, kde-format
 msgctxt "Mouse Button"
 msgid "left"
-msgstr ""
+msgstr "Зүүн"
 
 #: debug_console.cpp:983
 #, kde-format
 msgctxt "Mouse Button"
 msgid "right"
-msgstr ""
+msgstr "Баруун"
 
 #: debug_console.cpp:986
 #, kde-format
@@ -1229,7 +1229,7 @@ msgstr ""
 #: debug_console.ui:273
 #, kde-format
 msgid "Keyboard"
-msgstr "Клавиатура"
+msgstr "Тобшолуур"
 
 #. i18n: ectx: property (title), widget (QGroupBox, layoutBox)
 #: debug_console.ui:300
@@ -1272,7 +1272,7 @@ msgstr ""
 #: debug_console.ui:410 debug_console.ui:430
 #, kde-format
 msgid "Clipboard"
-msgstr "Һэлгүүлгын буфер"
+msgstr "Түр һанаан"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: debug_console.ui:476
@@ -1445,7 +1445,7 @@ msgstr ""
 #: helpers/killer/killdialog.ui:53
 #, kde-format
 msgid "&Details"
-msgstr "&Дэлгэрэнгы мэдээсэл"
+msgstr "&Дэлгэрэнгы"
 
 #: helpers/killer/killer.cpp:133
 #, kde-format
@@ -1905,7 +1905,7 @@ msgstr "статьягай гаршаг"
 #: plugins/scale/package/contents/ui/config.ui:30
 #, kde-format
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Duration)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_AnimationDuration)
@@ -1940,21 +1940,21 @@ msgstr "Дээрэ"
 #: plugins/glide/glide_config.ui:75 plugins/glide/glide_config.ui:173
 #, kde-format
 msgid "Right"
-msgstr "Баруун тээһээ"
+msgstr "Баруун"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_InRotationEdge)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OutRotationEdge)
 #: plugins/glide/glide_config.ui:80 plugins/glide/glide_config.ui:178
 #, kde-format
 msgid "Bottom"
-msgstr "Доро"
+msgstr "Дооро"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_InRotationEdge)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OutRotationEdge)
 #: plugins/glide/glide_config.ui:85 plugins/glide/glide_config.ui:183
 #, kde-format
 msgid "Left"
-msgstr "Зүүн тээһээ"
+msgstr "Зүүн"
 
 #. i18n: ectx: property (text), widget (QLabel, label_InRotationAngle)
 #. i18n: ectx: property (text), widget (QLabel, label_OutRotationAngle)
@@ -1981,7 +1981,7 @@ msgstr "Сонхо Хааха анимаци"
 #, kde-format
 msgctxt "@item:inmenu never hide cursor on inactivity"
 msgid "Never"
-msgstr "Хэзээшье"
+msgstr "Хэзээшье үгы"
 
 #: plugins/hidecursor/hidecursor_config.cpp:58
 #: plugins/hidecursor/hidecursor_config.cpp:62
@@ -1989,7 +1989,6 @@ msgstr "Хэзээшье"
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_InactivityDuration)
 #: plugins/hidecursor/hidecursor_config.ui:17
@@ -2234,7 +2233,7 @@ msgstr ""
 #, kde-format
 msgctxt "Duration of rotation"
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #: plugins/mouseclick/mouseclick.cpp:42
 #: plugins/mouseclick/mouseclick_config.cpp:43
@@ -2247,7 +2246,7 @@ msgstr "Сонхо Хааха анимаци"
 #, kde-format
 msgctxt "Left mouse button"
 msgid "Left"
-msgstr ""
+msgstr "Зүүн"
 
 #: plugins/mouseclick/mouseclick.cpp:49
 #, kde-format
@@ -2259,7 +2258,7 @@ msgstr ""
 #, kde-format
 msgctxt "Right mouse button"
 msgid "Right"
-msgstr ""
+msgstr "Баруун"
 
 #. i18n: ectx: attribute (title), widget (QWidget, basic_tab)
 #: plugins/mouseclick/mouseclick_config.ui:21
@@ -2347,7 +2346,7 @@ msgstr "Текст"
 #: plugins/mouseclick/mouseclick_config.ui:216
 #, kde-format
 msgid "Font:"
-msgstr "Шрифт:"
+msgstr "Үзэгэй хэб:"
 
 #. i18n: ectx: property (text), widget (QLabel, showtext_label)
 #: plugins/mouseclick/mouseclick_config.ui:233
@@ -2377,26 +2376,25 @@ msgctxt "Suffix"
 msgid " pixel"
 msgid_plural " pixels"
 msgstr[0] "пиксель"
-msgstr[1] "пиксель"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: plugins/mousemark/mousemark_config.ui:17
 #: plugins/thumbnailaside/thumbnailaside_config.ui:17
 #, kde-format
 msgid "Appearance"
-msgstr "Газаада түхэл"
+msgstr "Харагдаса"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/mousemark/mousemark_config.ui:23
 #, kde-format
 msgid "Wid&th:"
-msgstr ""
+msgstr "&Үргэн:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/mousemark/mousemark_config.ui:36
 #, kde-format
 msgid "&Color:"
-msgstr "&Үнгэ, зүһэн:"
+msgstr "&Үнгэ:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: plugins/mousemark/mousemark_config.ui:82
@@ -2770,10 +2768,9 @@ msgstr "пиксель"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: plugins/thumbnailaside/thumbnailaside_config.ui:68
-#, fuzzy, kde-format
-#| msgid "&Spacing:"
+#, kde-format
 msgid "&Opacity:"
-msgstr "&Дохолон мүр:"
+msgstr "&Тунгалаг:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Opacity)
 #: plugins/thumbnailaside/thumbnailaside_config.ui:87
@@ -3104,7 +3101,7 @@ msgstr ""
 #: plugins/wobblywindows/wobblywindows_config.ui:225
 #, kde-format
 msgid "Custom"
-msgstr "Ондоо"
+msgstr "Өөрын"
 
 #: plugins/zoom/zoom.cpp:88
 #, fuzzy, kde-format

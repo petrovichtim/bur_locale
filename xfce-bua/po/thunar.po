@@ -14,7 +14,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #. setup application name and prgname
 #: thunar/main.c:54 org.xfce.thunar.appdata.xml.in:9
@@ -103,10 +103,8 @@ msgid "Send to _Desktop"
 msgstr "Ажалай шэрээ"
 
 #: thunar/thunar-action-manager.c:339
-#, fuzzy
-#| msgid "Properties"
 msgid "_Properties..."
-msgstr "Шанарнууд"
+msgstr "_Шэнжэнүүд..."
 
 #: thunar/thunar-action-manager.c:339
 msgid "View the properties of the selected file"
@@ -116,7 +114,6 @@ msgstr ""
 msgid "Ma_ke Link"
 msgid_plural "Ma_ke Links"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:341
 msgid "Dup_licate"
@@ -124,7 +121,7 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:342
 msgid "_Rename..."
-msgstr ""
+msgstr "_Нэрэ һэлгэхэ..."
 
 #. prepare the menu item
 #: thunar/thunar-action-manager.c:343 thunar/thunar-application.c:3018
@@ -209,11 +206,11 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:360
 msgid "_Copy"
-msgstr "_Хуулаха"
+msgstr "_Хуулбарилха"
 
 #: thunar/thunar-action-manager.c:362
 msgid "Cu_t"
-msgstr ""
+msgstr "_Хайшалха"
 
 #: thunar/thunar-action-manager.c:365
 msgid "_Mount"
@@ -260,7 +257,6 @@ msgstr ""
 msgid "Failed to open %d file"
 msgid_plural "Failed to open %d files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1063
 msgid "Are you sure you want to open all folders?"
@@ -277,7 +273,6 @@ msgstr "Хабтаһанууд"
 msgid "This will open %d separate file manager window."
 msgid_plural "This will open %d separate file manager windows."
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1070
 #, fuzzy, c-format
@@ -285,7 +280,6 @@ msgstr[1] ""
 msgid "Open %d New Window"
 msgid_plural "Open %d New Windows"
 msgstr[0] "Шэнэ сонхо"
-msgstr[1] "Шэнэ сонхо"
 
 #. add the "Cancel" button
 #. configure the dialog properties
@@ -305,7 +299,7 @@ msgstr[1] "Шэнэ сонхо"
 #: plugins/thunar-sendto-email/main.c:216 plugins/thunar-sendto-email/main.c:236
 #: plugins/thunar-sendto-email/main.c:300
 msgid "_Cancel"
-msgstr ""
+msgstr "_Болихо"
 
 #: thunar/thunar-action-manager.c:1161 thunar/thunar-action-manager.c:2077
 #, c-format
@@ -334,53 +328,45 @@ msgstr ""
 msgid "Open the selected file"
 msgid_plural "Open the selected files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1661
 msgid "Execute the selected file"
 msgid_plural "Execute the selected files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1671
 #, c-format
 msgid "Open in %d new _Tab"
 msgid_plural "Open in %d New _Tabs"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1672
 #, c-format
 msgid "Open the selected directory in %d new tab"
 msgid_plural "Open the selected directories in %d new tabs"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1682
 #, c-format
 msgid "Open in %d new _Window"
 msgid_plural "Open in %d New _Windows"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1683
 #, c-format
 msgid "Open the selected directory in %d new window"
 msgid_plural "Open the selected directories in %d new windows"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1725
 msgid "Create a symbolic link for the selected file"
 msgid_plural "Create a symbolic link for each selected file"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1751
 msgid "Rename the selected file"
 msgid_plural "Rename the selected files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1756
 msgid "Bulk _Rename..."
@@ -390,7 +376,6 @@ msgstr ""
 msgid "Restore the selected file to its original location"
 msgid_plural "Restore the selected files to its original location"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1778
 msgid ""
@@ -400,19 +385,16 @@ msgid_plural ""
 "Restore the selected files to their original locations and open the locations "
 "in a new window/tab"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1791
 msgid "Move the selected file to the Trash"
 msgid_plural "Move the selected files to the Trash"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1805
 msgid "Permanently delete the selected file"
 msgid_plural "Permanently delete the selected files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1865
 msgid "Cut the selection"
@@ -422,7 +404,6 @@ msgstr ""
 msgid "Prepare the selected file to be moved with a Paste command"
 msgid_plural "Prepare the selected files to be moved with a Paste command"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1889
 msgid "Copy the selection"
@@ -432,7 +413,6 @@ msgstr ""
 msgid "Prepare the selected file to be copied with a Paste command"
 msgid_plural "Prepare the selected files to be copied with a Paste command"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:1922
 msgid "Paste the clipboard"
@@ -442,32 +422,27 @@ msgstr ""
 msgid "Side Pane (Add Bookmark)"
 msgid_plural "Side Pane (Add Bookmarks)"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:2189
 msgid "Add the selected folder to the shortcuts side pane"
 msgid_plural "Add the selected folders to the shortcuts side pane"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:2208
 msgid "Desktop (Create Link)"
 msgid_plural "Desktop (Create Links)"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:2209
 msgid "Create a link to the selected file on the desktop"
 msgid_plural "Create links to the selected files on the desktop"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:2230 thunar/thunar-action-manager.c:2269
 #, c-format
 msgid "Send the selected file to \"%s\""
 msgid_plural "Send the selected files to \"%s\""
 msgstr[0] ""
-msgstr[1] ""
 
 #. ask the user to enter a name for the new folder
 #: thunar/thunar-action-manager.c:2763 thunar/thunar-application.c:2270
@@ -519,7 +494,6 @@ msgstr ""
 msgid "Use \"%s\" to open the selected file"
 msgid_plural "Use \"%s\" to open the selected files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-action-manager.c:3450
 #, c-format
@@ -710,7 +684,6 @@ msgid_plural ""
 "Are you sure that you want to permanently\n"
 "delete the %u selected files?"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-application.c:2742
 #, c-format
@@ -721,7 +694,6 @@ msgid_plural ""
 "Are you sure that you want to\n"
 "move the %u selected files to trash?"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-application.c:2760 thunar/thunar-dialogs.c:621
 #: thunar/thunar-dialogs.c:1108
@@ -903,7 +875,7 @@ msgstr ""
 
 #: thunar/thunar-chooser-dialog.c:778
 msgid "_Remove"
-msgstr ""
+msgstr "_Абаха"
 
 #: thunar/thunar-chooser-dialog.c:781
 msgid ""
@@ -1161,7 +1133,7 @@ msgstr ""
 
 #: thunar/thunar-device.c:542
 msgid "_Disconnect"
-msgstr ""
+msgstr "_Һалгаха"
 
 #: thunar/thunar-device.c:544
 msgid "Stop the _Multi-Disk Drive"
@@ -1169,11 +1141,11 @@ msgstr ""
 
 #: thunar/thunar-device.c:546
 msgid "_Lock"
-msgstr ""
+msgstr "_Түгжэхэ"
 
 #: thunar/thunar-dialogs.c:105
 msgid "C_reate"
-msgstr ""
+msgstr "_Байгуулха"
 
 #: thunar/thunar-dialogs.c:142
 msgid "Enter the name:"
@@ -1193,10 +1165,8 @@ msgstr ""
 
 #. add the "Rename" button
 #: thunar/thunar-dialogs.c:257 thunar/thunar-renamer-dialog.c:415
-#, fuzzy
-#| msgid "File name"
 msgid "_Rename"
-msgstr "Файлай нэрэ"
+msgstr "_Нэрэ һэлгэхэ"
 
 #: thunar/thunar-dialogs.c:299
 msgid "Enter the new name:"
@@ -1232,7 +1202,7 @@ msgstr ""
 #: thunar/thunar-dialogs.c:655 thunar/thunar-dialogs.c:826
 #: thunar/thunar-dialogs.c:837
 msgid "_Skip"
-msgstr ""
+msgstr "_Алгасаха"
 
 #: thunar/thunar-dialogs.c:659
 msgid "S_kip All"
@@ -1240,10 +1210,8 @@ msgstr ""
 
 #: thunar/thunar-dialogs.c:663 thunar/thunar-dialogs.c:827
 #: thunar/thunar-dialogs.c:838
-#, fuzzy
-#| msgid "File name"
 msgid "Re_name"
-msgstr "Файлай нэрэ"
+msgstr "_Нэрэ һэлгэхэ"
 
 #: thunar/thunar-dialogs.c:667
 msgid "Rena_me All"
@@ -1392,7 +1360,7 @@ msgstr ""
 
 #: thunar/thunar-dialogs.c:1256
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 #: thunar/thunar-dialogs.c:1261
 #, fuzzy
@@ -1536,7 +1504,7 @@ msgstr "Файлай нэрэ"
 #: thunar/thunar-preferences-dialog.c:1321
 #: thunar/thunar-preferences-dialog.c:1409
 msgid "Never"
-msgstr "Хэзээшье"
+msgstr "Хэзээшье үгы"
 
 #: thunar/thunar-enum-types.c:762 thunar/thunar-enum-types.c:787
 msgid "Only For Remote Location"
@@ -1548,11 +1516,11 @@ msgstr ""
 #: thunar/thunar-preferences-dialog.c:1319
 #: thunar/thunar-preferences-dialog.c:1410
 msgid "Always"
-msgstr "Ходо"
+msgstr "Хододоо"
 
 #: thunar/thunar-enum-types.c:846
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Хуулбарилха"
 
 #: thunar/thunar-enum-types.c:847
 msgid "Move"
@@ -1578,7 +1546,7 @@ msgstr ""
 #: thunar/thunar-gio-extensions.c:574 thunar/thunar-shortcuts-model.c:1187
 #: thunar.desktop.in:25
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 #: thunar/thunar-enum-types.c:853
 msgid "Restore (opposite of trash)"
@@ -1904,7 +1872,6 @@ msgstr ""
 msgid "%d file"
 msgid_plural "%d files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-job-operation-history.c:323
 msgid ""
@@ -2233,7 +2200,7 @@ msgstr ""
 #. Display
 #: thunar/thunar-preferences-dialog.c:294
 msgid "Display"
-msgstr "Үзүүлгэ"
+msgstr "Дэлгэс"
 
 #: thunar/thunar-preferences-dialog.c:304
 msgid "Window Settings"
@@ -2385,7 +2352,7 @@ msgstr ""
 #. TRANSLATORS: custom date format
 #: thunar/thunar-preferences-dialog.c:568
 msgid "Custom"
-msgstr "Ондоо"
+msgstr "Өөрын"
 
 #: thunar/thunar-preferences-dialog.c:569
 msgid "Today / Custom"
@@ -2711,7 +2678,7 @@ msgstr ""
 
 #: thunar/thunar-preferences-dialog.c:1296
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 #: thunar/thunar-preferences-dialog.c:1313
 msgid "Include subfolders:"
@@ -2743,7 +2710,7 @@ msgstr ""
 
 #: thunar/thunar-preferences-dialog.c:1382
 msgid "Security"
-msgstr ""
+msgstr "Аюулгүй байдал"
 
 #: thunar/thunar-preferences-dialog.c:1399
 msgid "Execute shell scripts:"
@@ -2779,7 +2746,7 @@ msgstr ""
 #. Shortcuts
 #: thunar/thunar-preferences-dialog.c:1507
 msgid "Shortcuts"
-msgstr "Клавишануудай хурдан холболдолгонууд"
+msgstr "Түргэн тобшонууд"
 
 #: thunar/thunar-preferences-dialog.c:1522
 msgid "Window"
@@ -2882,7 +2849,7 @@ msgstr "Байрлал:"
 
 #: thunar/thunar-properties-dialog.c:531
 msgid "Volume:"
-msgstr ""
+msgstr "Шангадал:"
 
 #. Third box (created, modified, accessed, deleted)
 #: thunar/thunar-properties-dialog.c:573
@@ -2955,11 +2922,11 @@ msgstr ""
 
 #: thunar/thunar-properties-dialog.c:908
 msgid "_Apply"
-msgstr ""
+msgstr "_Хэрэглэхэ"
 
 #: thunar/thunar-properties-dialog.c:920
 msgid "_Reset"
-msgstr ""
+msgstr "_Хаяха"
 
 #: thunar/thunar-properties-dialog.c:931
 msgid "Set _Foreground"
@@ -3015,7 +2982,7 @@ msgstr ""
 #. update the properties dialog title
 #: thunar/thunar-properties-dialog.c:1659
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 #: thunar/thunar-properties-dialog.c:1686
 msgid "Link Targets:"
@@ -3035,7 +3002,7 @@ msgstr ""
 
 #: thunar/thunar-renamer-dialog.c:231
 msgid "Clear"
-msgstr "Арилгаха"
+msgstr "Сэбэрлэхэ"
 
 #: thunar/thunar-renamer-dialog.c:231
 msgid "Clear the file list below"
@@ -3043,7 +3010,7 @@ msgstr ""
 
 #: thunar/thunar-renamer-dialog.c:232 thunar/thunar-window.c:732
 msgid "_About"
-msgstr ""
+msgstr "_Тухай"
 
 #: thunar/thunar-renamer-dialog.c:232
 msgid "Display information about Thunar Bulk Rename"
@@ -3087,13 +3054,11 @@ msgstr ""
 msgid "Remove File"
 msgid_plural "Remove Files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-renamer-dialog.c:908
 msgid "Remove the selected file from the list of files to be renamed"
 msgid_plural "Remove the selected files from the list of files to be renamed"
 msgstr[0] ""
-msgstr[1] ""
 
 #. tell the user that we failed
 #: thunar/thunar-renamer-dialog.c:1004
@@ -3186,7 +3151,6 @@ msgstr ""
 msgid "Trash contains %d file"
 msgid_plural "Trash contains %d files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-shortcuts-model.c:1063
 msgid "Devices"
@@ -3277,14 +3241,12 @@ msgstr ""
 msgid "%d folder"
 msgid_plural "%d folders"
 msgstr[0] "Хабтаһан"
-msgstr[1] "Хабтаһан"
 
 #: thunar/thunar-size-label.c:485
 #, c-format
 msgid "%u item (%s, %s)"
 msgid_plural "%u items (%s, %s)"
 msgstr[0] ""
-msgstr[1] ""
 
 #. TRANSLATORS: this is shows if during the deep count size
 #. * directories were not accessible
@@ -3435,7 +3397,6 @@ msgstr ""
 msgid "%d file found"
 msgid_plural "%d files found"
 msgstr[0] ""
-msgstr[1] ""
 
 #. clear information from the statusbar
 #: thunar/thunar-standard-view.c:2815
@@ -3455,7 +3416,7 @@ msgstr ""
 #: thunar/thunar-standard-view.c:3039
 msgctxt "Select by Pattern dialog: buttons"
 msgid "_Cancel"
-msgstr ""
+msgstr "_Болихо"
 
 #: thunar/thunar-standard-view.c:3042
 msgctxt "Select by Pattern dialog: buttons"
@@ -3667,33 +3628,29 @@ msgstr ""
 msgid "%lu hour remaining (%s/sec)"
 msgid_plural "%lu hours remaining (%s/sec)"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-transfer-job.c:1879
 #, c-format
 msgid "%lu minute remaining (%s/sec)"
 msgid_plural "%lu minutes remaining (%s/sec)"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-transfer-job.c:1884
 #, c-format
 msgid "%lu second remaining (%s/sec)"
 msgid_plural "%lu seconds remaining (%s/sec)"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-tree-model.c:643 thunar/thunar-tree-view-model.c:1401
 #: thunar/thunar-tree-view-model.c:1536
 msgid "Loading..."
-msgstr ""
+msgstr "Татажа байна..."
 
 #: thunar/thunar-tree-view-model.c:1474 thunar/thunar-tree-view-model.c:1487
 #, c-format
 msgid "%u item"
 msgid_plural "%u items"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-uca-chooser.c:176
 msgid ""
@@ -3818,7 +3775,7 @@ msgstr ""
 
 #: thunar/thunar-uca-editor.ui:263
 msgid "_Icon:"
-msgstr ""
+msgstr "_Тэмдэг:"
 
 #: thunar/thunar-uca-editor.ui:283
 msgid ""
@@ -4012,7 +3969,7 @@ msgstr ""
 
 #: thunar/thunar-util.c:836
 msgid "Search:"
-msgstr "Бэдэрэлгэ:"
+msgstr "Бэдэрхэ:"
 
 #. TRANSLATORS: Using ngettext here, since some languages do require a
 #. different plural form here
@@ -4021,7 +3978,6 @@ msgstr "Бэдэрэлгэ:"
 msgid "%s (%d hidden)"
 msgid_plural "%s (%d hidden)"
 msgstr[0] ""
-msgstr[1] ""
 
 #: thunar/thunar-util.c:1370
 #, c-format
@@ -4131,11 +4087,11 @@ msgstr "_Заһалга"
 
 #: thunar/thunar-window.c:676
 msgid "_Undo"
-msgstr ""
+msgstr "_Бусааха"
 
 #: thunar/thunar-window.c:677
 msgid "Red_o"
-msgstr ""
+msgstr "_Дабтаха"
 
 #: thunar/thunar-window.c:678
 msgid "Pr_eferences..."
@@ -4195,7 +4151,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:690
 msgid "_Shortcuts"
-msgstr ""
+msgstr "_Түргэн тобшонууд"
 
 #: thunar/thunar-window.c:690
 msgid "Toggles the visibility of the shortcuts pane"
@@ -4370,7 +4326,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:721
 msgid "_Trash"
-msgstr "_Хогой саба"
+msgstr "_Араг"
 
 #: thunar/thunar-window.c:721
 msgid "Display the contents of the trash can"
@@ -4721,7 +4677,7 @@ msgstr ""
 
 #: plugins/thunar-apr/thunar-apr-desktop-page.c:444
 msgid "Security:"
-msgstr ""
+msgstr "Аюулгүй байдал:"
 
 #. same function as in thunar-permission-chooser.c
 #: plugins/thunar-apr/thunar-apr-desktop-page.c:451
@@ -4813,7 +4769,6 @@ msgstr ""
 msgid "%dx%d pixel"
 msgid_plural "%dx%d pixels"
 msgstr[0] ""
-msgstr[1] ""
 
 #: plugins/thunar-sbr/thunar-sbr-case-renamer.c:115
 msgid "Con_vert to:"
@@ -5040,7 +4995,6 @@ msgstr ""
 msgid "Send %d file as compressed archive?"
 msgid_plural "Send %d files as compressed archive?"
 msgstr[0] ""
-msgstr[1] ""
 
 #: plugins/thunar-sendto-email/main.c:238
 msgid "Send as _archive"
@@ -5081,7 +5035,6 @@ msgstr ""
 msgid "Failed to compress %d file"
 msgid_plural "Failed to compress %d files"
 msgstr[0] ""
-msgstr[1] ""
 
 #. tell the user that we failed
 #: plugins/thunar-sendto-email/main.c:675

@@ -56,7 +56,7 @@ msgstr "Хуряаха"
 
 msgctxt "Action name"
 msgid "Edit"
-msgstr "Заһабари"
+msgstr "Заһалга"
 
 msgctxt "Action name"
 msgid "Expand or contract"
@@ -91,7 +91,7 @@ msgid "Alpha"
 msgstr "Альфа-верси"
 
 msgid "Always"
-msgstr "Ходо"
+msgstr "Хододоо"
 
 msgid "Any Printer"
 msgstr "Ямаршье принтер"
@@ -166,7 +166,7 @@ msgid "Close"
 msgstr "Хааха"
 
 msgid "Color"
-msgstr "Үнгэ, зүһэн"
+msgstr "Үнгэ"
 
 msgctxt "Color channel"
 msgid "Alpha"
@@ -225,7 +225,7 @@ msgid "Computer"
 msgstr "Компьютер"
 
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Хуулбарилха"
 
 msgid "Copy URL"
 msgstr "Хуулаха URL"
@@ -249,7 +249,7 @@ msgid "Cursor Theme"
 msgstr "Курсор темэ"
 
 msgid "Custom"
-msgstr "Ондоо"
+msgstr "Өөрын"
 
 msgid "Custom %s×%s"
 msgstr "Тусгаар %s %s"
@@ -273,7 +273,7 @@ msgid "Data"
 msgstr "Үгэгдэл"
 
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 msgid "Default Application"
 msgstr "Үгэгдэһэн удха хабсаргалта"
@@ -285,7 +285,7 @@ msgid "Disabled"
 msgstr "Болигогдоһон"
 
 msgid "Display"
-msgstr "Дэлгэсэ"
+msgstr "Дэлгэс"
 
 msgid "Document"
 msgstr "Документ"
@@ -324,7 +324,7 @@ msgid "Folder Name"
 msgstr "Хабтаһан Нэрэ"
 
 msgid "Font"
-msgstr "Шрифт"
+msgstr "Үзэгэй хэб"
 
 msgid "Font Scale"
 msgstr "Шрифт масштаблаха"
@@ -356,7 +356,7 @@ msgid "ID"
 msgstr "ИД"
 
 msgid "Icon"
-msgstr "Тэмдэгхэн"
+msgstr "Тэмдэг"
 
 msgid "Icon Theme"
 msgstr "Тэмдэгхэн темэ"
@@ -413,7 +413,7 @@ msgid "Location Layer"
 msgstr "Байрлал шата"
 
 msgid "Lock"
-msgstr "Хүдэлхыень болюулха"
+msgstr "Түгжэхэ"
 
 msgid "Low"
 msgstr "Набтар"
@@ -585,7 +585,7 @@ msgid "Program"
 msgstr "Программа"
 
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 msgid "Property"
 msgstr "Шэнжэ"
@@ -609,7 +609,7 @@ msgid "Rendering Mode"
 msgstr "Дүрсэлэн харуулалга гурим"
 
 msgid "Reset"
-msgstr "Абажа хаяха"
+msgstr "Хаяха"
 
 msgid "Resize"
 msgstr "Хэмжээ хубилгаха"
@@ -680,7 +680,7 @@ msgid "Yi"
 msgstr "Болон"
 
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgid "Search Layer"
 msgstr "Бэдэрэлгэ шата"
@@ -704,7 +704,7 @@ msgid "Select Font"
 msgstr "Шэлэхэ шрифт"
 
 msgid "Select all"
-msgstr "Гаргажа үгэхэ ходо"
+msgstr "Бултаниие тэмдэглэхэ"
 
 msgid "Select an Object"
 msgstr "Шэлэхэ объект"
@@ -798,7 +798,7 @@ msgstr "Һөөргөө, гэдэргээ портред"
 
 msgctxt "Stock label"
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 msgid "Target"
 msgstr "Зорилго"
@@ -810,7 +810,7 @@ msgid "Theme"
 msgstr "Темэ"
 
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 msgid "Type"
 msgstr "Янза"
@@ -837,7 +837,7 @@ msgid "Visual"
 msgstr "Газаада түхэл"
 
 msgid "Volume"
-msgstr "Абяанай шанга һула"
+msgstr "Шангадал"
 
 msgid "Volume Down"
 msgstr "Аргаар"
@@ -846,7 +846,7 @@ msgid "Volume type"
 msgstr "Абяанай шанга һула Янза"
 
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 msgid "Website"
 msgstr "Веб-хуудаһан"
@@ -855,7 +855,7 @@ msgid "Weight"
 msgstr "Шэгнүүр"
 
 msgid "Width"
-msgstr "Үргэниинь"
+msgstr "Үргэн"
 
 msgid "Yes"
 msgstr "Тиимэ"
@@ -921,7 +921,7 @@ msgstr "\\ тэмдэг"
 
 msgctxt "keyboard label"
 msgid "Battery"
-msgstr "Аккумулятор"
+msgstr "Батарей"
 
 msgctxt "keyboard label"
 msgid "Calculator"
@@ -933,7 +933,7 @@ msgstr "Усадхаха"
 
 msgctxt "keyboard label"
 msgid "Display"
-msgstr "Дэлгэсэ"
+msgstr "Дэлгэс"
 
 msgctxt "keyboard label"
 msgid "Down"
@@ -965,7 +965,7 @@ msgstr "Гэр"
 
 msgctxt "keyboard label"
 msgid "Left"
-msgstr "Зүүн тээшэ"
+msgstr "Зүүн"
 
 msgctxt "keyboard label"
 msgid "Mail"
@@ -973,7 +973,7 @@ msgstr "Почто"
 
 msgctxt "keyboard label"
 msgid "Pause"
-msgstr "Зогсолто"
+msgstr "Зогсоохо"
 
 msgctxt "keyboard label"
 msgid "Print"
@@ -981,11 +981,11 @@ msgstr "Хэблэхэ"
 
 msgctxt "keyboard label"
 msgid "Right"
-msgstr "Баруулжаа"
+msgstr "Баруун"
 
 msgctxt "keyboard label"
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgctxt "keyboard label"
 msgid "Sleep"
@@ -997,7 +997,7 @@ msgstr "Байдаг газар"
 
 msgctxt "keyboard label"
 msgid "Suspend"
-msgstr "Хүлеэжэ байһан гурим"
+msgstr "Унтуулха"
 
 msgctxt "keyboard label"
 msgid "Tab"

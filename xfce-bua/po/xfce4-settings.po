@@ -14,7 +14,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: common/resources/accessibility-dialog.glade:66
 #: dialogs/accessibility-settings/xfce4-accessibility-settings.desktop.in:4
@@ -32,7 +32,7 @@ msgstr "Тусхай арга боломжонууд"
 #: dialogs/mime-settings/xfce-mime-window.c:184 xfce4-settings-editor/main.c:185
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:222
 msgid "_Close"
-msgstr ""
+msgstr "_Хааха"
 
 #. Add a buttonbox (Help, All Settings, Close) at bottom of the main box
 #: common/resources/accessibility-dialog.glade:100
@@ -297,7 +297,7 @@ msgstr ""
 #: common/resources/appearance-dialog.glade:112
 #: dialogs/appearance-settings/xfce4-appearance-settings.desktop.in:4
 msgid "Appearance"
-msgstr "Газаада түхэл"
+msgstr "Харагдаса"
 
 #: common/resources/appearance-dialog.glade:210
 #: common/resources/appearance-dialog.glade:339
@@ -306,7 +306,7 @@ msgstr "Газаада түхэл"
 #: common/resources/keyboard-dialog.glade:970
 #: xfce4-settings-editor/xfce-settings-editor-box.c:355
 msgid "_Add"
-msgstr ""
+msgstr "_Нэмэхэ"
 
 #: common/resources/appearance-dialog.glade:229
 msgid "What the style changes"
@@ -322,7 +322,7 @@ msgstr ""
 
 #: common/resources/appearance-dialog.glade:296
 msgid "St_yle"
-msgstr ""
+msgstr "_Загбар"
 
 #: common/resources/appearance-dialog.glade:372
 msgid "_Icons"
@@ -485,7 +485,7 @@ msgstr ""
 
 #: common/resources/appearance-dialog.glade:1001
 msgid "Setti_ngs"
-msgstr "_Тааралдуулга"
+msgstr "_Тохиргоо"
 
 #: common/resources/color-dialog.glade:46
 #: dialogs/color-settings/xfce4-color-settings.desktop.in:4
@@ -526,7 +526,7 @@ msgstr ""
 #: common/resources/keyboard-dialog.glade:666
 #: common/resources/keyboard-dialog.glade:1002
 msgid "_Remove"
-msgstr ""
+msgstr "_Абаха"
 
 #: common/resources/color-dialog.glade:394
 msgid "Delete the currently selected profile"
@@ -539,7 +539,7 @@ msgstr ""
 
 #: common/resources/color-dialog.glade:432
 msgid "Enable"
-msgstr "Ябуулжа болгохо"
+msgstr "Аһааха"
 
 #: common/resources/color-dialog.glade:436
 msgid "Enable the selected profile"
@@ -560,7 +560,7 @@ msgstr ""
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:570
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:101
 msgid "_Cancel"
-msgstr ""
+msgstr "_Болихо"
 
 #: common/resources/color-dialog.glade:543
 #: common/resources/keyboard-dialog.glade:86
@@ -595,7 +595,7 @@ msgstr ""
 
 #: common/resources/display-dialog.glade:61
 msgid "Never"
-msgstr "Хэзээшье"
+msgstr "Хэзээшье үгы"
 
 #: common/resources/display-dialog.glade:65
 msgid "When a display is connected"
@@ -607,7 +607,7 @@ msgstr ""
 
 #: common/resources/display-dialog.glade:73
 msgid "Always"
-msgstr "Ходо"
+msgstr "Хододоо"
 
 #: common/resources/display-dialog.glade:87
 msgid "Do nothing"
@@ -640,7 +640,7 @@ msgstr ""
 
 #: common/resources/display-dialog.glade:197
 msgid "Notifications"
-msgstr "Соносхолнууд"
+msgstr "Мэдээсэлнүүд"
 
 #: common/resources/display-dialog.glade:207
 #: common/resources/display-dialog.glade:222
@@ -651,7 +651,7 @@ msgstr ""
 #: common/resources/display-dialog.glade:255
 #: dialogs/display-settings/xfce4-display-settings.desktop.in:4
 msgid "Display"
-msgstr "Үзүүлгэ"
+msgstr "Дэлгэс"
 
 #: common/resources/display-dialog.glade:362
 msgid "_Mirror displays"
@@ -683,7 +683,7 @@ msgstr ""
 
 #: common/resources/display-dialog.glade:603
 msgid "A_pply"
-msgstr ""
+msgstr "_Хэрэглэхэ"
 
 #: common/resources/display-dialog.glade:631
 msgid "_Scale:"
@@ -748,7 +748,7 @@ msgstr ""
 
 #: common/resources/display-dialog.glade:1021
 msgid "Create"
-msgstr "Бүтээхэ"
+msgstr "Байгуулха"
 
 #: common/resources/display-dialog.glade:1056
 msgid "A profile of this name already exists."
@@ -807,7 +807,7 @@ msgstr ""
 
 #: common/resources/profile-changed-dialog.glade:51
 msgid "_Update"
-msgstr ""
+msgstr "_Шэнэлхэ"
 
 #: common/resources/profile-changed-dialog.glade:109
 msgid ""
@@ -908,7 +908,7 @@ msgstr ""
 #: common/resources/keyboard-dialog.glade:986
 #: xfce4-settings-editor/xfce-settings-editor-box.c:368
 msgid "_Edit"
-msgstr ""
+msgstr "_Заһалга"
 
 #: common/resources/keyboard-dialog.glade:692
 msgid "Reset to _Defaults"
@@ -945,10 +945,8 @@ msgid "Move currently selected item down by one row"
 msgstr ""
 
 #: common/resources/keyboard-dialog.glade:1096
-#, fuzzy
-#| msgid "Keyboard"
 msgid "Key_board layout"
-msgstr "Тобшолуур"
+msgstr "_Тобшолуурай хубаари"
 
 #: common/resources/keyboard-dialog.glade:1123
 msgid "_Layout"
@@ -992,7 +990,7 @@ msgstr "Хоёр, хоюулан"
 
 #: common/resources/mouse-dialog.glade:156 dialogs/display-settings/main.c:83
 msgid "Left"
-msgstr "Зүүн тээһээ"
+msgstr "Зүүн"
 
 #: common/resources/mouse-dialog.glade:160 dialogs/display-settings/main.c:84
 msgid "Inverted"
@@ -1000,7 +998,7 @@ msgstr ""
 
 #: common/resources/mouse-dialog.glade:164 dialogs/display-settings/main.c:85
 msgid "Right"
-msgstr "Баруун тээһээ"
+msgstr "Баруун"
 
 #: common/resources/mouse-dialog.glade:178
 msgid "Pen (absolute)"
@@ -1258,7 +1256,7 @@ msgstr "Хэмжээ"
 
 #: common/resources/mouse-dialog.glade:1649
 msgid "Preview"
-msgstr ""
+msgstr "Уридшалан хараха"
 
 #: common/resources/mouse-dialog.glade:1678
 msgid "_Theme"
@@ -1438,7 +1436,7 @@ msgstr ""
 #: dialogs/keyboard-settings/command-dialog.c:266
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:420
 msgid "_Open"
-msgstr ""
+msgstr "_Нээхэ"
 
 #: dialogs/appearance-settings/main.c:1760
 msgid "RGB"
@@ -1521,7 +1519,7 @@ msgstr ""
 #: dialogs/mouse-settings/main.c:414 dialogs/mouse-settings/main.c:416
 #: dialogs/mouse-settings/main.c:475
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #: dialogs/appearance-settings/main.c:1961
 #, c-format
@@ -1573,10 +1571,8 @@ msgid ""
 msgstr ""
 
 #: dialogs/appearance-settings/main.c:2361
-#, fuzzy
-#| msgid "Theme"
 msgid "T_heme:"
-msgstr "Темэ"
+msgstr "_Темэ:"
 
 #: dialogs/appearance-settings/main.c:2361
 msgid "The theme of Xfce and GTK 3 applications, as on the Style tab."
@@ -1882,7 +1878,7 @@ msgstr ""
 #: dialogs/mime-settings/xfce-mime-window.c:1289
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:129
 msgid "Cancel"
-msgstr "Болилго"
+msgstr "Болихо"
 
 #: dialogs/display-settings/main.c:1614
 msgid "Delete"
@@ -1893,7 +1889,6 @@ msgstr "Усадхаха"
 msgid "%d Xfce Panel"
 msgid_plural "%d Xfce Panels"
 msgstr[0] ""
-msgstr[1] ""
 
 #: dialogs/display-settings/main.c:2483
 msgid ""
@@ -1943,10 +1938,8 @@ msgid ""
 msgstr ""
 
 #: dialogs/display-settings/display-settings.c:457
-#, fuzzy
-#| msgid "Display"
 msgid "Display:"
-msgstr "Үзүүлгэ"
+msgstr "Дэлгэс:"
 
 #: dialogs/display-settings/display-settings.c:465
 msgid "Resolution:"
@@ -2069,7 +2062,7 @@ msgstr ""
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:1453
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 #: dialogs/keyboard-settings/xfce4-keyboard-settings.desktop.in:5
 msgid "Edit keyboard settings and application shortcuts"
@@ -2132,7 +2125,6 @@ msgid_plural ""
 "Open <i>%s</i>, other files of type \"%s\", and %d other selected MIME types "
 "with:"
 msgstr[0] ""
-msgstr[1] ""
 
 #: dialogs/mime-settings/xfce-mime-chooser.c:650
 #, c-format
@@ -2537,7 +2529,7 @@ msgstr ""
 
 #: dialogs/mime-settings/xfce-mime-window.c:452
 msgid "_Filter:"
-msgstr ""
+msgstr "_Шүүхэ:"
 
 #: dialogs/mime-settings/xfce-mime-window.c:460
 msgid "Clear filter"
@@ -2571,7 +2563,6 @@ msgstr "Хэрэглэгшэд"
 msgid "%d MIME type found"
 msgid_plural "%d MIME types found"
 msgstr[0] ""
-msgstr[1] ""
 
 #: dialogs/mime-settings/xfce-mime-window.c:977
 #, c-format
@@ -2583,7 +2574,6 @@ msgstr ""
 msgid "%d MIME type selected"
 msgid_plural "%d MIME types selected"
 msgstr[0] ""
-msgstr[1] ""
 
 #: dialogs/mime-settings/xfce-mime-window.c:1282
 msgid ""
@@ -2971,7 +2961,7 @@ msgstr ""
 #: xfce4-settings-editor/xfce-settings-editor-box.c:1066
 #: xfce4-settings-editor/xfce-settings-editor-box.c:1588
 msgid "_Reset"
-msgstr ""
+msgstr "_Хаяха"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:386
 msgid "Reset selected property"
@@ -3022,7 +3012,7 @@ msgstr ""
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:925
 msgid "reset"
-msgstr "абажа хаяха"
+msgstr "Хаяха"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:982
 #, c-format
@@ -3031,7 +3021,7 @@ msgstr ""
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:990
 msgid "Clear"
-msgstr "Арилгаха"
+msgstr "Сэбэрлэхэ"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:990
 msgid "Close"
@@ -3146,7 +3136,7 @@ msgstr "Тааралдуулга"
 
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:414
 msgid "Settings"
-msgstr "Тааралдуулга"
+msgstr "Тохиргоо"
 
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:904
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:916

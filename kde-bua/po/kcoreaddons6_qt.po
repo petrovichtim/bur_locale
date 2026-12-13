@@ -239,7 +239,7 @@ msgstr "Mozilla Public License 2.0"
 #: lib/kaboutdata.cpp:409
 msgctxt "KAboutLicense|@item license"
 msgid "Custom"
-msgstr "Хэрэглэгшын"
+msgstr "Өөрын"
 
 #: lib/kaboutdata.cpp:412
 msgctxt "KAboutLicense|@item license"

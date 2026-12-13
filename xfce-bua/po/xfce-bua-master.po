@@ -83,10 +83,10 @@ msgid "accessory"
 msgstr "дахуул  түхеэрэмжэ"
 
 msgid "Account"
-msgstr "Данса"
+msgstr "Бүридхэлгын бэшэг"
 
 msgid "account"
-msgstr "бүридхэлгын бэшэлгэ"
+msgstr "Бүридхэлгын бэшэг"
 
 msgid "account balance"
 msgstr "счёдой үлдэгдэл"
@@ -188,7 +188,7 @@ msgid "Add"
 msgstr "Нэмэхэ"
 
 msgid "add"
-msgstr "нэмэхэ"
+msgstr "Нэмэхэ"
 
 msgid "add-in"
 msgstr "дабхар программа"
@@ -290,7 +290,7 @@ msgid "analytic grid"
 msgstr "аналитическэ таблица"
 
 msgid "animation"
-msgstr "анимаци"
+msgstr "Анимаци"
 
 msgid "animation effect"
 msgstr "анимациин эффект"
@@ -380,13 +380,13 @@ msgid "application system"
 msgstr "хабсаргалтануудай системэ"
 
 msgid "Applications"
-msgstr "Программанууд"
+msgstr "Программууд"
 
 msgid "Apply"
 msgstr "Хэрэглэхэ"
 
 msgid "apply"
-msgstr "ажаллуулха"
+msgstr "Хэрэглэхэ"
 
 msgid "archive"
 msgstr "архив"
@@ -674,7 +674,7 @@ msgid "Battery"
 msgstr "Батарей"
 
 msgid "battery"
-msgstr "аккумулятор"
+msgstr "Батарей"
 
 msgid "battery charge"
 msgstr "батарейн зайн гал"
@@ -812,10 +812,10 @@ msgid "branch"
 msgstr "һалбари"
 
 msgid "Brightness"
-msgstr "Гэрэлтэлгэ"
+msgstr "Ялагар"
 
 msgid "brightness"
-msgstr "ялагарынь"
+msgstr "Ялагар"
 
 msgid "broadband"
 msgstr "үргэн зуруудтай"
@@ -962,7 +962,7 @@ msgid "calculator"
 msgstr "калькулятор"
 
 msgid "calendar"
-msgstr "литэ"
+msgstr "Литэ"
 
 msgid "calendar item peek"
 msgstr "литын зүйл хаража үзэлгэ"
@@ -998,10 +998,10 @@ msgid "canary"
 msgstr "хамгаалагша"
 
 msgid "Cancel"
-msgstr "Болилго"
+msgstr "Болихо"
 
 msgid "cancel"
-msgstr "болюулха"
+msgstr "Болихо"
 
 msgid "capability"
 msgstr "шадабари"
@@ -1226,7 +1226,7 @@ msgid "Clean Up"
 msgstr "сэбэрлэлгэ"
 
 msgid "clear"
-msgstr "арилгаха"
+msgstr "Сэбэрлэхэ"
 
 msgid "ClearType"
 msgstr "ClearType"
@@ -1256,13 +1256,13 @@ msgid "clip creation"
 msgstr "клип бүтээлгэ"
 
 msgid "clipboard"
-msgstr "һэлгүүлгын буфер"
+msgstr "Түр һанаан"
 
 msgid "Close"
 msgstr "Хааха"
 
 msgid "close"
-msgstr "хааха"
+msgstr "Хааха"
 
 msgid "closing parenthesis"
 msgstr "түхэреэн хаалта"
@@ -1520,7 +1520,7 @@ msgid "configure"
 msgstr "тааралдуулха"
 
 msgid "confirm"
-msgstr "гэршэлхэ"
+msgstr "Баталха"
 
 msgid "conflict"
 msgstr "зүрилдөөн"
@@ -1529,7 +1529,7 @@ msgid "Connect"
 msgstr "Холбохо"
 
 msgid "connect"
-msgstr "холболдуулха"
+msgstr "Холбохо"
 
 msgid "connected standby"
 msgstr "холбоотой амарха гурим"
@@ -1649,10 +1649,10 @@ msgid "Coordinated Universal Time"
 msgstr "UTC формат"
 
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Хуулбарилха"
 
 msgid "copy"
-msgstr "буулгаха"
+msgstr "Хуулбарилха"
 
 msgid "copy area"
 msgstr "буулгагдаһан хизаар"
@@ -1676,7 +1676,7 @@ msgid "CPI"
 msgstr "CPI"
 
 msgid "CPU"
-msgstr "ЦП"
+msgstr "Процессор"
 
 msgid "CPU speed"
 msgstr "түб процессорэй хурдан"
@@ -1685,10 +1685,10 @@ msgid "crash"
 msgstr "буруу һүрэхэ"
 
 msgid "Create"
-msgstr "Бүтээхэ"
+msgstr "Байгуулха"
 
 msgid "create"
-msgstr "бүтээхэ"
+msgstr "Байгуулха"
 
 msgid "Credential Manager"
 msgstr "бүридхэмэл үгэгдэлнүүдэй диспетчер"
@@ -1802,7 +1802,7 @@ msgid "Cut"
 msgstr "Хайшалха"
 
 msgid "cut"
-msgstr "отолхо"
+msgstr "Хайшалха"
 
 msgid "CV"
 msgstr "тобшо намтар"
@@ -1940,7 +1940,7 @@ msgid "Date"
 msgstr "Үдэр"
 
 msgid "Date & Time"
-msgstr "Үдэр ба саг"
+msgstr "Һара үдэр ба саг"
 
 msgid "Date Navigator"
 msgstr "тобшо литэ"
@@ -1979,7 +1979,7 @@ msgid "deep link"
 msgstr "сэхэ ссылкэ"
 
 msgid "default"
-msgstr "үгэгдэһэн удха"
+msgstr "Анханай"
 
 msgid "default button"
 msgstr "үгэгдэһэн тобшо"
@@ -2027,7 +2027,7 @@ msgid "Delete"
 msgstr "Усадхаха"
 
 msgid "delete"
-msgstr "усадхаха"
+msgstr "Усадхаха"
 
 msgid "delete query"
 msgstr "усадхалтые эрилтэ"
@@ -2207,7 +2207,7 @@ msgid "directory"
 msgstr "каталог"
 
 msgid "disable"
-msgstr "шадабаригүй болгохо"
+msgstr "Унтарааха"
 
 msgid "disabled"
 msgstr "болигогдоһон"
@@ -2222,7 +2222,7 @@ msgid "discard changes"
 msgstr "хубилалтануудые болюулха"
 
 msgid "Disconnect"
-msgstr "Холболго таһалха"
+msgstr "Һалгаха"
 
 msgid "discovery"
 msgstr "элирүүлгэ"
@@ -2243,10 +2243,10 @@ msgid "disk space"
 msgstr "дискын багтаса"
 
 msgid "Display"
-msgstr "Үзүүлгэ"
+msgstr "Дэлгэс"
 
 msgid "display"
-msgstr "дэлгэсэ"
+msgstr "Дэлгэс"
 
 msgid "display adapter"
 msgstr "видеоадаптер"
@@ -2363,7 +2363,7 @@ msgid "double-tap"
 msgstr "хоёр дахин хүрэхэ"
 
 msgid "download"
-msgstr "татажа абаха"
+msgstr "Татаха"
 
 msgid "Downloads"
 msgstr "Татаагдаһан"
@@ -2465,7 +2465,7 @@ msgid "Edit"
 msgstr "Заһалга"
 
 msgid "edit"
-msgstr "заһабарилха"
+msgstr "Заһалга"
 
 msgid "edit browse control"
 msgstr "\"Хаража үзэлгэ\" хиналта"
@@ -2537,7 +2537,7 @@ msgid "emulation"
 msgstr "эмуляци"
 
 msgid "enable"
-msgstr "ябуулжа болгохо"
+msgstr "Аһааха"
 
 msgid "encapsulated PostScript"
 msgstr "EPS"
@@ -2621,7 +2621,7 @@ msgid "Error"
 msgstr "Алдуу"
 
 msgid "error"
-msgstr "алдуу"
+msgstr "Алдуу"
 
 msgid "error code"
 msgstr "алдуугай код"
@@ -2684,7 +2684,7 @@ msgid "Exit"
 msgstr "Гараха"
 
 msgid "exit"
-msgstr "гараха"
+msgstr "Гараха"
 
 msgid "exit criteria"
 msgstr "гаралгын болзоонууд"
@@ -2909,7 +2909,7 @@ msgid "fill in the blank question"
 msgstr "\"орхигдоһоноо оруулжа табиха\" асуудал"
 
 msgid "filter"
-msgstr "фильтр"
+msgstr "Шүүхэ"
 
 msgid "filter area"
 msgstr "фильтрын хизаар"
@@ -2981,7 +2981,7 @@ msgid "Folder"
 msgstr "Хабтаһан"
 
 msgid "folder"
-msgstr "папка"
+msgstr "Хабтаһан"
 
 msgid "folder home page"
 msgstr "папкын эхин хуудаһан"
@@ -2996,10 +2996,10 @@ msgid "Folders"
 msgstr "Хабтаһанууд"
 
 msgid "Font"
-msgstr "Үсэг"
+msgstr "Үзэгэй хэб"
 
 msgid "font"
-msgstr "шрифт"
+msgstr "Үзэгэй хэб"
 
 msgid "font previewer"
 msgstr "шрифтнүүдые үзүүлэгшэ"
@@ -3440,7 +3440,7 @@ msgid "IAS"
 msgstr "IAS"
 
 msgid "icon"
-msgstr "тэмдэгхэн"
+msgstr "Тэмдэг"
 
 msgid "ID"
 msgstr "ИД"
@@ -3587,10 +3587,10 @@ msgid "insertion point"
 msgstr "табилгын газар"
 
 msgid "Install"
-msgstr "Тодхохо"
+msgstr "Һуулгаха"
 
 msgid "install"
-msgstr "хагсарха"
+msgstr "Һуулгаха"
 
 msgid "installation"
 msgstr "байгуулга"
@@ -3770,10 +3770,10 @@ msgid "Keyboard"
 msgstr "Тобшолуур"
 
 msgid "keyboard"
-msgstr "клавиатура"
+msgstr "Тобшолуур"
 
 msgid "keyboard layout"
-msgstr "клавиатурын хубаари"
+msgstr "Тобшолуурай хубаари"
 
 msgid "keyboard mapping scheme"
 msgstr "клавишануудай схемэ"
@@ -3809,7 +3809,7 @@ msgid "Language"
 msgstr "Хэлэн"
 
 msgid "language"
-msgstr "хэлэн"
+msgstr "Хэлэн"
 
 msgid "Language ID"
 msgstr "хэлэнэй ИД"
@@ -3965,7 +3965,7 @@ msgid "load balancing"
 msgstr "ашаалалтын тэнсүүри"
 
 msgid "Loading"
-msgstr "Ашаалжа байна"
+msgstr "Татажа байна"
 
 msgid "lobby page"
 msgstr "гол шухала  хуудаһан"
@@ -4010,10 +4010,10 @@ msgid "location sensor"
 msgstr "байра мэдэрэгшэ"
 
 msgid "Lock"
-msgstr "Хаалга"
+msgstr "Түгжэхэ"
 
 msgid "lock"
-msgstr "хүдэлхыень болюулха"
+msgstr "Түгжэхэ"
 
 msgid "Lock Screen"
 msgstr "Дэлгэсэ хаалга"
@@ -4040,7 +4040,7 @@ msgid "log on"
 msgstr "системэ руу орохо"
 
 msgid "Log Out"
-msgstr "Гараха"
+msgstr "Сеансһаа гараха"
 
 msgid "logging"
 msgstr "журнал эрхилэлгэ"
@@ -4064,7 +4064,7 @@ msgid "logo"
 msgstr "логотип"
 
 msgid "Logout"
-msgstr "Гараха"
+msgstr "Сеансһаа гараха"
 
 msgid "Long data type"
 msgstr "\"Ута бүтэн\" үгэгдэлнүүдэй түхэл"
@@ -4262,10 +4262,10 @@ msgid "membership user"
 msgstr "жэнхэни хэрэглэгшэ"
 
 msgid "Memory"
-msgstr "Хүгшэн"
+msgstr "Һанамжа"
 
 msgid "memory"
-msgstr "хадууса"
+msgstr "Һанамжа"
 
 msgid "memory address"
 msgstr "хадуусын хаяг"
@@ -4502,7 +4502,7 @@ msgid "Music"
 msgstr "Хүгжэм"
 
 msgid "mute"
-msgstr "абяагүй болгохо"
+msgstr "Абяа унтарааха"
 
 msgid "My Computer"
 msgstr "минии компьютер"
@@ -4550,7 +4550,7 @@ msgid "Network"
 msgstr "Һүлжээн"
 
 msgid "network"
-msgstr "һүлжээ"
+msgstr "Һүлжээн"
 
 msgid "network adapter"
 msgstr "һүлжээнэй адаптер"
@@ -4589,7 +4589,7 @@ msgid "network site"
 msgstr "һүлжээнэй сайт"
 
 msgid "New"
-msgstr "Бүтээхэ"
+msgstr "Шэнэ"
 
 msgid "New Tab"
 msgstr "Шэнэ таб"
@@ -4610,7 +4610,7 @@ msgid "Newspaper"
 msgstr "сонин"
 
 msgid "Next"
-msgstr "Саашань"
+msgstr "Удаадахи"
 
 msgid "nickname"
 msgstr "далда нэрэ"
@@ -4667,7 +4667,7 @@ msgid "notification area"
 msgstr "мэдүүлгын хизаар"
 
 msgid "Notifications"
-msgstr "Соносхолнууд"
+msgstr "Мэдээсэлнүүд"
 
 msgid "Now Playing"
 msgstr "медиа харуулжа байна"
@@ -4979,13 +4979,13 @@ msgid "Password"
 msgstr "Нюуса үгэ"
 
 msgid "password"
-msgstr "нюуса үгэ"
+msgstr "Нюуса үгэ"
 
 msgid "Paste"
 msgstr "Оруулха"
 
 msgid "paste"
-msgstr "табиха"
+msgstr "Оруулха"
 
 msgid "path"
 msgstr "зам"
@@ -4994,10 +4994,10 @@ msgid "pattern"
 msgstr "хэб"
 
 msgid "Pause"
-msgstr "Зогсоолго"
+msgstr "Зогсоохо"
 
 msgid "pause"
-msgstr "зогсолто"
+msgstr "Зогсоохо"
 
 msgid "PAUSE key"
 msgstr "зогсолтын клавиша"
@@ -5021,7 +5021,7 @@ msgid "People"
 msgstr "хүнүүд"
 
 msgid "performance"
-msgstr "бүтээсэ"
+msgstr "Үндэр бүтээсэ"
 
 msgid "performance test"
 msgstr "гүйсэдхэлгын тест"
@@ -5108,7 +5108,7 @@ msgid "piler user"
 msgstr "ябталдаг  хэрэглэгшэ"
 
 msgid "pin"
-msgstr "бүхэлэн торгохо"
+msgstr "Тогтоохо"
 
 msgid "PIN sign-in"
 msgstr "ПИН-кодоор оролто"
@@ -5147,10 +5147,10 @@ msgid "platform"
 msgstr "платформо"
 
 msgid "Play"
-msgstr "Тоглуулха"
+msgstr "Наадуулха"
 
 msgid "play"
-msgstr "дахин ябуулха"
+msgstr "Наадуулха"
 
 msgid "playback"
 msgstr "дахин ябуулга"
@@ -5285,7 +5285,7 @@ msgid "preview pane"
 msgstr "уридшалан харалгын панель"
 
 msgid "Previous"
-msgstr "Урдахи"
+msgstr "Бусаха"
 
 msgid "primary calendar"
 msgstr "гол шухала литэ"
@@ -5321,7 +5321,7 @@ msgid "Printing and Imaging Devices"
 msgstr "хэблэл ба зураг болбосоруулгын түхеэрэмжэ"
 
 msgid "Privacy"
-msgstr "Хубиин дүримүүд"
+msgstr "Нюуса байдал"
 
 msgid "Private Communication Technology"
 msgstr "PCT протокол"
@@ -5369,7 +5369,7 @@ msgid "proofing tools"
 msgstr "зүб бэшэлгэ шалгагша"
 
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 msgid "property"
 msgstr "шэнжэ"
@@ -5507,7 +5507,7 @@ msgid "radial menu"
 msgstr "радиальна меню"
 
 msgid "RAM"
-msgstr "ОЗУ"
+msgstr "Һанамжа"
 
 msgid "range name"
 msgstr "диапазоной нэрэ"
@@ -5597,10 +5597,10 @@ msgid "Recycle Bin"
 msgstr "араг"
 
 msgid "Redo"
-msgstr "Дахин хэхэ"
+msgstr "Дабтаха"
 
 msgid "redo"
-msgstr "дабтаха"
+msgstr "Дабтаха"
 
 msgid "refactor"
 msgstr "код бэлэн болгохо"
@@ -5696,10 +5696,10 @@ msgid "remote site"
 msgstr "холодуулһан сайт"
 
 msgid "Remove"
-msgstr "Арилгаха"
+msgstr "Абаха"
 
 msgid "remove"
-msgstr "һалгаха"
+msgstr "Абаха"
 
 msgid "Remove Background"
 msgstr "фон һалгаха"
@@ -5744,7 +5744,7 @@ msgid "required field"
 msgstr "уялгата талмай"
 
 msgid "reset"
-msgstr "абажа хаяха"
+msgstr "Хаяха"
 
 msgid "Resize"
 msgstr "Хэмжээ хубилгаха"
@@ -6035,7 +6035,7 @@ msgid "screen clipping"
 msgstr "экранай зураг отолон абалга"
 
 msgid "screenshot"
-msgstr "экранай  зураг"
+msgstr "Дэлгэсэй зураг"
 
 msgid "ScreenTip"
 msgstr "элирэн гарадаг заабари"
@@ -6068,10 +6068,10 @@ msgid "seal"
 msgstr "ласадаха"
 
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgid "search"
-msgstr "бэдэрэлгэ гүйсэдхэхэ"
+msgstr "Бэдэрхэ"
 
 msgid "Search button"
 msgstr "\"Бэдэрэлгэ\" тобшо"
@@ -6131,7 +6131,7 @@ msgid "section layout"
 msgstr "хэһэгэй макет"
 
 msgid "security"
-msgstr "аюулгүй байдал"
+msgstr "Аюулгүй байдал"
 
 msgid "security blanket"
 msgstr "аюулгүйе сахилга"
@@ -6155,7 +6155,7 @@ msgid "select"
 msgstr "илгаха"
 
 msgid "Select All"
-msgstr "Бүгэдые тэмдэглэхэ"
+msgstr "Бултаниие тэмдэглэхэ"
 
 msgid "Selection"
 msgstr "Тэмдэглэлгэ"
@@ -6248,7 +6248,7 @@ msgid "setting"
 msgstr "параметр"
 
 msgid "Settings"
-msgstr "Тааралдуулга"
+msgstr "Тохиргоо"
 
 msgid "Settings and Constraints Editor"
 msgstr "параметрнуудай редактор"
@@ -6317,13 +6317,13 @@ msgid "shuffle"
 msgstr "һанагдаагүй жагсаалаар"
 
 msgid "shut down"
-msgstr "унтарааха"
+msgstr "Унтарааха"
 
 msgid "Shutdown"
-msgstr "Унтараалга"
+msgstr "Унтарааха"
 
 msgid "shutdown"
-msgstr "унтаргаалта"
+msgstr "Унтарааха"
 
 msgid "sidebar"
 msgstr "хажуугай тайлбари"
@@ -6395,7 +6395,7 @@ msgid "Size"
 msgstr "Хэмжээ"
 
 msgid "size"
-msgstr "хэмжээ хубилгаха"
+msgstr "Хэмжээ"
 
 msgid "skewed fraction"
 msgstr "ташуу юрын бутархай"
@@ -6404,7 +6404,7 @@ msgid "skin"
 msgstr "гадар"
 
 msgid "skip"
-msgstr "алад гараха"
+msgstr "Алгасаха"
 
 msgid "slab"
 msgstr "хадуусын үе"
@@ -6500,7 +6500,7 @@ msgid "song"
 msgstr "дуу хүгжэм найруулга"
 
 msgid "sort"
-msgstr "илгаруулха"
+msgstr "Илгаха"
 
 msgid "sort order"
 msgstr "илгалгын гурим"
@@ -6803,7 +6803,7 @@ msgid "support"
 msgstr "дэмжэлтэ"
 
 msgid "Suspend"
-msgstr "Зогсоолго"
+msgstr "Унтуулха"
 
 msgid "SVCD"
 msgstr "SVCD"
@@ -6836,10 +6836,10 @@ msgid "syntax error"
 msgstr "синтаксическа алдуу"
 
 msgid "System"
-msgstr "Систем"
+msgstr "Системэ"
 
 msgid "system"
-msgstr "системэ"
+msgstr "Системэ"
 
 msgid "system administration"
 msgstr "системнэ захиралга"
@@ -6857,10 +6857,10 @@ msgid "system rating"
 msgstr "системын шадал сэгнэлтэ"
 
 msgid "Tab"
-msgstr "Таб"
+msgstr "Хабшуулга"
 
 msgid "tab"
-msgstr "хабшуулга"
+msgstr "Хабшуулга"
 
 msgid "TAB key"
 msgstr "TAB"
@@ -6965,7 +6965,7 @@ msgid "telephone device for the deaf"
 msgstr "текстээр харилсуулдаг телефон"
 
 msgid "template"
-msgstr "хэб"
+msgstr "Загбар"
 
 msgid "tenant administrator"
 msgstr "клиентын администратор"
@@ -7034,7 +7034,7 @@ msgid "Theme"
 msgstr "Темэ"
 
 msgid "theme"
-msgstr "темэ"
+msgstr "Темэ"
 
 msgid "theme family"
 msgstr "темын янзануудай бүлэглэл"
@@ -7202,7 +7202,7 @@ msgid "transpose"
 msgstr "байрыень һэлгүүлхэ"
 
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 msgid "tree"
 msgstr "модон"
@@ -7292,10 +7292,10 @@ msgid "underscore"
 msgstr "_ доогуурхи зурлаа"
 
 msgid "Undo"
-msgstr "Болюулха"
+msgstr "Бусааха"
 
 msgid "undo"
-msgstr "үйлэдэлгэ бусааха"
+msgstr "Бусааха"
 
 msgid "unfreeze"
 msgstr "бэхилэлтэ хуулаха"
@@ -7352,7 +7352,7 @@ msgid "Update"
 msgstr "Шэнэлхэ"
 
 msgid "update"
-msgstr "шэнэлхэ"
+msgstr "Шэнэлхэ"
 
 msgid "update group"
 msgstr "шэнэлэгдэдэг бүлгэм"
@@ -7367,7 +7367,7 @@ msgid "Updates"
 msgstr "Шэнэлэлтэнүүд"
 
 msgid "upload"
-msgstr "дамжуулха"
+msgstr "Ашаалха"
 
 msgid "uppercase"
 msgstr "ехэ үзэгөөр"
@@ -7394,7 +7394,7 @@ msgid "User"
 msgstr "Хэрэглэгшэ"
 
 msgid "user"
-msgstr "хэрэглэгшэ"
+msgstr "Хэрэглэгшэ"
 
 msgid "User Account Control"
 msgstr "бүридхэмэл бэшэлгын хиналта"
@@ -7574,7 +7574,7 @@ msgid "Volume"
 msgstr "Шангадал"
 
 msgid "volume"
-msgstr "абяанай шанга һула"
+msgstr "Шангадал"
 
 msgid "volume control button"
 msgstr "абяанай шангын зэргые тааруулагша"
@@ -7592,16 +7592,16 @@ msgid "vulnerability"
 msgstr "хэбэрэг байдал"
 
 msgid "Wallpaper"
-msgstr "Хана"
+msgstr "Дэбисхэр зураг"
 
 msgid "wallpaper"
-msgstr "фон зураг"
+msgstr "Дэбисхэр зураг"
 
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 msgid "warning"
-msgstr "һэргылэлгэ"
+msgstr "Һэргылэлгэ"
 
 msgid "warning icon"
 msgstr "һануулгын тэмдэгхэн"
@@ -7703,7 +7703,7 @@ msgid "Window"
 msgstr "Сонхо"
 
 msgid "window"
-msgstr "сонхо"
+msgstr "Сонхо"
 
 msgid "window glass"
 msgstr "сонхын тунгалаг"
@@ -7805,10 +7805,10 @@ msgid "worksheet"
 msgstr "таблица баримта"
 
 msgid "Workspace"
-msgstr "Ажалай талмай"
+msgstr "Ажалта дайда"
 
 msgid "workspace"
-msgstr "ажалай хизаар"
+msgstr "Ажалта дайда"
 
 msgid "Workspaces"
 msgstr "Ажалай талмайнууд"

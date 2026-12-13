@@ -17,16 +17,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgid "Find"
 msgstr "Бэдэрхэ"
 
 msgid "Applications"
-msgstr "Программанууд"
+msgstr "Программууд"
 
 msgid "Settings"
-msgstr "Тааралдуулга"
+msgstr "Тохиргоо"
 
 msgid "Run"
 msgstr "Ябуулха"
@@ -35,4 +35,4 @@ msgid "Close"
 msgstr "Хааха"
 
 msgid "Cancel"
-msgstr "Болилго"
+msgstr "Болихо"

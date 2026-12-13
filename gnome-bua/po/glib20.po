@@ -204,11 +204,11 @@ msgstr "май"
 
 msgctxt "abbreviated month name"
 msgid "Oct"
-msgstr "Офис дэлгэлгын түб"
+msgstr "окт"
 
 msgctxt "abbreviated month name with day"
 msgid "Oct"
-msgstr "Офис дэлгэлгын түб"
+msgstr "окт"
 
 msgid "could not listen: %s"
 msgstr "болохогүй шагнаха %s"

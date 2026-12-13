@@ -138,7 +138,7 @@ msgid "Clear Entry"
 msgstr "Арилгаха оруулалта"
 
 msgid "Clipboard"
-msgstr "Һэлгүүлгын буфер"
+msgstr "Түр һанаан"
 
 msgid "Close"
 msgstr "Хааха"
@@ -147,7 +147,7 @@ msgid "Close the window"
 msgstr "Хааха сонхо"
 
 msgid "Color"
-msgstr "Үнгэ, зүһэн"
+msgstr "Үнгэ"
 
 msgctxt "Color name"
 msgid "Black"
@@ -201,7 +201,7 @@ msgid "Context menu"
 msgstr "Тухайлһан меню"
 
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Хуулбарилха"
 
 msgid "Count"
 msgstr "Счётчик"
@@ -237,7 +237,7 @@ msgid "Data"
 msgstr "Үгэгдэл"
 
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 msgid "Default App"
 msgstr "Үгэгдэһэн удха программа"
@@ -261,7 +261,7 @@ msgid "Direction"
 msgstr "Зүглэхэ"
 
 msgid "Display"
-msgstr "Дэлгэсэ"
+msgstr "Дэлгэс"
 
 msgid "Document"
 msgstr "Документ"
@@ -314,7 +314,7 @@ msgid "File Transfer Protocol"
 msgstr "FTP протокол"
 
 msgid "Filter"
-msgstr "Фильтр"
+msgstr "Шүүхэ"
 
 msgid "Filter by"
 msgstr "Фильтр дамжан"
@@ -326,18 +326,18 @@ msgid "Folder Name"
 msgstr "Хабтаһан Нэрэ"
 
 msgid "Font"
-msgstr "Шрифт"
+msgstr "Үзэгэй хэб"
 
 msgid "Font Name"
 msgstr "Шрифт Нэрэ"
 
 msgctxt "Font feature value"
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 msgctxt "Font feature value"
 msgid "Enable"
-msgstr "Ябуулжа болгохо"
+msgstr "Аһааха"
 
 msgctxt "Font variation axis"
 msgid "Italic"
@@ -353,7 +353,7 @@ msgstr "Шэгнүүр"
 
 msgctxt "Font variation axis"
 msgid "Width"
-msgstr "Үргэниинь"
+msgstr "Үргэн"
 
 msgid "Foreground color"
 msgstr "Үнгэ"
@@ -377,7 +377,7 @@ msgstr "Хабсаргалта"
 
 msgctxt "GtkSettings source"
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 msgctxt "GtkSettings source"
 msgid "Theme"
@@ -402,7 +402,7 @@ msgid "ID"
 msgstr "ИД"
 
 msgid "Icon"
-msgstr "Тэмдэгхэн"
+msgstr "Тэмдэг"
 
 msgid "Icon Theme"
 msgstr "Тэмдэгхэн темэ"
@@ -464,7 +464,7 @@ msgid "Location"
 msgstr "Байрлал"
 
 msgid "Lock"
-msgstr "Хүдэлхыень болюулха"
+msgstr "Түгжэхэ"
 
 msgid "Logging"
 msgstr "Журнал эрхилэлгэ"
@@ -620,7 +620,7 @@ msgid "Pick a Font"
 msgstr "Шэлэхэ шрифт"
 
 msgid "Play"
-msgstr "Дахин ябуулха"
+msgstr "Наадуулха"
 
 msgid "Portrait"
 msgstr "Номой"
@@ -687,7 +687,7 @@ msgid "Program"
 msgstr "Программа"
 
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 msgid "Property"
 msgstr "Шэнжэ"
@@ -702,7 +702,7 @@ msgid "Recorder"
 msgstr "Бэшэлгэ"
 
 msgid "Redo"
-msgstr "Дахин хэхэ"
+msgstr "Дабтаха"
 
 msgid "Refresh action state"
 msgstr "Шэнэлхэ үйлэдэлгэ байдал"
@@ -720,7 +720,7 @@ msgid "Replace the file"
 msgstr "Һэлгэхэ файл"
 
 msgid "Reset"
-msgstr "Абажа хаяха"
+msgstr "Хаяха"
 
 msgid "Resource Path"
 msgstr "Ресурс зам"
@@ -759,7 +759,7 @@ msgid "Se_lection"
 msgstr "_Шэлэлгэ"
 
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgid "Search Results"
 msgstr "Бэдэрэлгын үрэ дүн"
@@ -774,10 +774,10 @@ msgid "Searching in %s"
 msgstr "Бэдэрэлгэ соо %s"
 
 msgid "Search…"
-msgstr "Бэдэрэлгэ…"
+msgstr "Бэдэрхэ…"
 
 msgid "Select All"
-msgstr "Гаргажа үгэхэ баран"
+msgstr "Бултаниие тэмдэглэхэ"
 
 msgid "Select App"
 msgstr "Шэлэхэ программа"
@@ -801,7 +801,7 @@ msgid "Set State"
 msgstr "Бүлэглэл байдал"
 
 msgid "Settings"
-msgstr "Тааралдуулга"
+msgstr "Тохиргоо"
 
 msgid "Show"
 msgstr "Харуулха"
@@ -873,7 +873,7 @@ msgid "The current color"
 msgstr "Урдадаг үнгэ, зүһэн"
 
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 msgid "Turn off verbose output"
 msgstr "Болигохо тодорхой тобшолол"
@@ -888,7 +888,7 @@ msgid "Unable to create temporary file: %s\n"
 msgstr "Болохогүй байгуулха саг зуурын файл %s\n"
 
 msgid "Undo"
-msgstr "Болюулха"
+msgstr "Бусааха"
 
 msgid "Unnamed section"
 msgstr "Нэрэгүй бүлэг"
@@ -928,7 +928,7 @@ msgstr "Эдэбхижүүлхэ үндэһэн, гол значок"
 
 msgctxt "accessibility"
 msgid "Clear"
-msgstr "Арилгаха"
+msgstr "Сэбэрлэхэ"
 
 msgctxt "accessibility"
 msgid "Click"
@@ -1140,7 +1140,7 @@ msgstr "гүйлгэхэ зурууд"
 
 msgctxt "accessibility"
 msgid "search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgctxt "accessibility"
 msgid "section"
@@ -1168,7 +1168,7 @@ msgstr "һэлгүүлдэг тобшо"
 
 msgctxt "accessibility"
 msgid "tab"
-msgstr "хабшуулга"
+msgstr "Хабшуулга"
 
 msgctxt "accessibility"
 msgid "table"
@@ -1264,7 +1264,7 @@ msgstr "\\ тэмдэг"
 
 msgctxt "keyboard label"
 msgid "Battery"
-msgstr "Аккумулятор"
+msgstr "Батарей"
 
 msgctxt "keyboard label"
 msgid "Calculator"
@@ -1276,7 +1276,7 @@ msgstr "Усадхаха"
 
 msgctxt "keyboard label"
 msgid "Display"
-msgstr "Дэлгэсэ"
+msgstr "Дэлгэс"
 
 msgctxt "keyboard label"
 msgid "Down"
@@ -1308,7 +1308,7 @@ msgstr "Гэр"
 
 msgctxt "keyboard label"
 msgid "Left"
-msgstr "Зүүн тээшэ"
+msgstr "Зүүн"
 
 msgctxt "keyboard label"
 msgid "Mail"
@@ -1316,7 +1316,7 @@ msgstr "Почто"
 
 msgctxt "keyboard label"
 msgid "Pause"
-msgstr "Зогсолто"
+msgstr "Зогсоохо"
 
 msgctxt "keyboard label"
 msgid "Print"
@@ -1324,11 +1324,11 @@ msgstr "Хэблэхэ"
 
 msgctxt "keyboard label"
 msgid "Right"
-msgstr "Баруулжаа"
+msgstr "Баруун"
 
 msgctxt "keyboard label"
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 msgctxt "keyboard label"
 msgid "Sleep"
@@ -1359,15 +1359,15 @@ msgstr "шугам нэгэдэл"
 
 msgctxt "media controls"
 msgid "Position"
-msgstr "Байдал"
+msgstr "Байрлал"
 
 msgctxt "media controls"
 msgid "Volume"
-msgstr "Абяанай шанга һула"
+msgstr "Шангадал"
 
 msgctxt "media controls tooltip"
 msgid "Play"
-msgstr "Дахин ябуулха"
+msgstr "Наадуулха"
 
 msgctxt "media controls tooltip"
 msgid "Stop"
