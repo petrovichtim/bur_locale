@@ -106,7 +106,41 @@ IT-глоссарий Microsoft сохранён как историческая
 
 ![Konsole: вкладки и вывод date](docs/screenshots/kde-konsole.png)
 
-Скриншоты **Noctalia Shell** (niri) появятся в этом же разделе, как только их снимут на оборудовании.
+### Noctalia Shell (niri)
+
+Центр управления: `Нюур`, ночной свет `Һүниин гэрэл`, «не беспокоить» `Бү һаад хэ`, баланс `Тэнсүүтэй`.
+
+![Noctalia: центр управления](docs/screenshots/noctalia-control-center.png)
+
+Лаунчер: вкладки `Һаяын`, `Бүгэдэ`, `Ангилалнууд`.
+
+![Noctalia: лаунчер](docs/screenshots/noctalia-launcher.png)
+
+Настройки `Тохиргоо`: раздел `Харагдаса`, пункты `Дэбисхэр зураг` и `Тусхай боломжонууд`.
+
+![Noctalia: настройки](docs/screenshots/noctalia-settings.png)
+
+### GNOME
+
+Nautilus (`Файлнууд`): боковая панель `Гэр`, `Ажалай шэрээ`, `Документнууд`, `Татагдаһан`, `Хүгжэм`, `Зурагууд`, `Видео`.
+
+![Nautilus: Файлнууд](docs/screenshots/gnome-nautilus.png)
+
+Меню приложения: `Шэнэ сонхо`, `Бусааха`, `Дабтаха`, `Туһаламжа`.
+
+![Nautilus: меню](docs/screenshots/gnome-nautilus-menu.png)
+
+Контекстное меню: `Нээхэ`, `Хайшалха`, `Хуулбарилха`, `Нэрэ һэлгэхэ…`.
+
+![Nautilus: контекстное меню](docs/screenshots/gnome-nautilus-context.png)
+
+GNOME Text Editor: бурятский текст с буквами `Һ`, `ү`, `ө`.
+
+![GNOME Text Editor: буквы Һ, ү, ө](docs/screenshots/gnome-editor.png)
+
+GNOME Calendar: месяцы и дни недели из локали `bua_RU` — `арбан хоёрдугаар һара`, `ДА МИ ҺА ПҮ БА БИ НИ`, кнопка `Мүнөөдэр`.
+
+![GNOME Calendar: месяцы и дни bua_RU](docs/screenshots/gnome-calendar.png)
 
 ---
 
@@ -181,7 +215,7 @@ cd bur_locale
 │   ├── upstream-contacts.md            ← куда и что писать в upstream (контакты, тексты заявок)
 │   ├── article-linux-localization.md   ← статья «Локализация Linux на бурятский»
 │   ├── ui-installation-guide.md        ← подробная инструкция по UI (со скриншотами шагов)
-│   └── screenshots/                    ← снимки Xfce и KDE Plasma на бурятском
+│   └── screenshots/                    ← снимки Xfce, KDE, Noctalia и GNOME на бурятском
 │
 ├── noctalia-bua/                  ← перевод оболочки Noctalia (niri, CachyOS): bua.json + скрипты
 │
