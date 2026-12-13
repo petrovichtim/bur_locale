@@ -2026,7 +2026,7 @@ msgstr "«%1» соо «kioworker» гүйсэдхэгдэдэг файл оло
 #: core/workerinterface.cpp:333 widgets/sslui.cpp:61 widgets/widgetsaskuseractionhandler.cpp:528
 #, kde-format
 msgid "&Details"
-msgstr "&Дэлгэрэнгы мэдээсэл"
+msgstr "&Дэлгэрэнгы"
 
 #: core/workerinterface.cpp:335 kioworkers/http/http.cpp:320 widgets/sslui.cpp:97
 #, kde-format
@@ -2257,7 +2257,7 @@ msgstr "Агуулһан папкые нээхэ"
 #: filewidgets/kdiroperator.cpp:2278 filewidgets/kfileplacesview.cpp:1272
 #, kde-format
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 #: filewidgets/kdiroperator.cpp:2287
 #, kde-format
@@ -2512,7 +2512,7 @@ msgstr "Татажа абаһан файлнууд"
 #: filewidgets/kfileplacesmodel.cpp:286
 msgctxt "KFile System Bookmarks"
 msgid "Network"
-msgstr "Һүлжээ"
+msgstr "Һүлжээн"
 
 #: filewidgets/kfileplacesmodel.cpp:291
 msgctxt "KFile System Bookmarks"
@@ -2702,7 +2702,7 @@ msgstr "Нэмэхэ…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
-msgstr "&Заһабари…"
+msgstr "&Заһалга…"
 
 #: filewidgets/kfileplacesview.cpp:1288
 #, kde-format
@@ -3142,7 +3142,7 @@ msgstr "Оруулха Папка Нэрэ"
 #: filewidgets/knewfilemenu.cpp:1586
 #, kde-format
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, NewFileDialog)
 #: filewidgets/knewfilemenu_newfiledialog.ui:20
@@ -3202,7 +3202,7 @@ msgstr "«%1» шэнэ сонходо нээхэ"
 #: filewidgets/kurlnavigator.cpp:676
 #, kde-format
 msgid "Edit"
-msgstr "Заһабари"
+msgstr "Заһалга"
 
 #: filewidgets/kurlnavigator.cpp:679
 #, kde-format
@@ -3449,7 +3449,7 @@ msgstr "Файл хубилгагдаа"
 #: kioexec/kioexecd.cpp:88 kioexec/main.cpp:251
 #, kde-format
 msgid "Upload"
-msgstr "Дамжуулха"
+msgstr "Ашаалха"
 
 #: kioexec/kioexecd.cpp:89 kioexec/main.cpp:252
 #, kde-format
@@ -3942,7 +3942,7 @@ msgstr "%2 гэжэ оролдоходо хүлеэгдээгүй алдуу (%1
 #: kioworkers/remote/remoteimpl.cpp:98
 #, kde-format
 msgid "Network"
-msgstr "Һүлжээ"
+msgstr "Һүлжээн"
 
 #: kioworkers/trash/kio_trash.cpp:117 kioworkers/trash/kio_trash.cpp:161 kioworkers/trash/kio_trash.cpp:221 kioworkers/trash/kio_trash.cpp:384 kioworkers/trash/kio_trash.cpp:416 kioworkers/trash/kio_trash.cpp:595 kioworkers/trash/kio_trash.cpp:605
 #, kde-format
@@ -4209,12 +4209,12 @@ msgstr "Хиналтын дүнгые һэлгүүлгын буфер руу б�
 #: widgets/checksumswidget.ui:145 widgets/checksumswidget.ui:192 widgets/checksumswidget.ui:239 widgets/checksumswidget.ui:286
 #, kde-format
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Хуулбарилха"
 
 #: widgets/dropjob.cpp:204
 #, kde-format
 msgid "C&ancel"
-msgstr "&Болилго"
+msgstr "&Болихо"
 
 #: widgets/dropjob.cpp:318
 #, kde-format
@@ -4309,7 +4309,7 @@ msgstr "Усадхалга"
 #: widgets/fileundomanager.cpp:339
 #, kde-format
 msgid "Und&o"
-msgstr "&Болюулха"
+msgstr "&Бусааха"
 
 #: widgets/fileundomanager.cpp:345
 #, kde-format
@@ -4359,7 +4359,7 @@ msgstr "&Бусааха: бүлэгөөр нэрэ һэлгэлгэ"
 #: widgets/fileundomanager.cpp:370
 #, kde-format
 msgid "&Redo"
-msgstr "&Дахин хэхэ"
+msgstr "&Дабтаха"
 
 #: widgets/fileundomanager.cpp:376
 #, kde-format
@@ -4480,7 +4480,7 @@ msgstr "Нэмэхэ…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr "Заһабари…"
+msgstr "Заһалга…"
 
 #: widgets/kacleditwidget.cpp:79
 #, kde-format
@@ -5268,7 +5268,7 @@ msgstr "Хабсаргалтатнай ажаллажа шадахагүй фа�
 #: widgets/kpropertiesdesktopbase.ui:255
 #, kde-format
 msgid "Remove"
-msgstr "Арилгаха"
+msgstr "Абаха"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, advancedButton)
 #: widgets/kpropertiesdesktopbase.ui:278
@@ -5414,7 +5414,7 @@ msgstr "Холбогдоһон хабсаргалта үгы"
 #, kde-format
 msgctxt "@action:button Create new file type"
 msgid "Create…"
-msgstr "Бүтээхэ…"
+msgstr "Байгуулха…"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1058
 #, kde-format
@@ -6072,7 +6072,7 @@ msgstr "&Шэнэ нэрэ дурадхаха"
 #: widgets/renamedialog.cpp:298
 #, kde-format
 msgid "&Skip"
-msgstr "&Алад гараха"
+msgstr "&Алгасаха"
 
 #: widgets/renamedialog.cpp:299
 #, kde-format
@@ -6416,7 +6416,7 @@ msgstr "Текст нэмэлгэ"
 #, kde-format
 msgctxt "@info As in filename renaming preview"
 msgid "Preview:"
-msgstr "Хэблэлтые уридшалан харалга:"
+msgstr "Уридшалан хараха:"
 
 #: widgets/renamefiledialog.cpp:844
 #, kde-kuit-format
@@ -6527,7 +6527,7 @@ msgstr "Һэлгэхэ ходо"
 #: widgets/skipdialog.cpp:67
 #, kde-format
 msgid "Skip"
-msgstr "Алад гараха"
+msgstr "Алгасаха"
 
 #: widgets/skipdialog.cpp:71
 #, kde-format
@@ -6563,7 +6563,7 @@ msgstr "Шифрлэлтэ:"
 #: widgets/sslinfo.ui:94
 #, kde-format
 msgid "Details:"
-msgstr "Тодорхой мэдээн:"
+msgstr "Дэлгэрэнгы:"
 
 #. i18n: ectx: property (text), widget (QLabel, sslVersionTag)
 #: widgets/sslinfo.ui:114
@@ -6697,7 +6697,7 @@ msgstr "SSL"
 #, kde-format
 msgctxt "Warning about executing unknown program"
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 #: widgets/widgetsuntrustedprogramhandler.cpp:126
 #, kde-format

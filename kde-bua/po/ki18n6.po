@@ -133,7 +133,7 @@ msgstr "Insert"
 #: kuitsetup.cpp:351
 msgctxt "keyboard-key-name"
 msgid "Left"
-msgstr "Зүүн талын годли"
+msgstr "Зүүн"
 
 #: kuitsetup.cpp:352
 msgctxt "keyboard-key-name"
@@ -193,7 +193,7 @@ msgstr "Return"
 #: kuitsetup.cpp:363
 msgctxt "keyboard-key-name"
 msgid "Right"
-msgstr "Стрелкэ баруулжаа"
+msgstr "Баруун"
 
 #: kuitsetup.cpp:364
 msgctxt "keyboard-key-name"

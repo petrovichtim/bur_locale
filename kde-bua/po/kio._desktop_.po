@@ -22,7 +22,7 @@ msgstr "KIO"
 #: src/new_file_templates/Directory.desktop:2
 msgctxt "Name"
 msgid "Folder..."
-msgstr "Папка..."
+msgstr "Хабтаһан..."
 
 #: src/new_file_templates/Directory.desktop:100
 msgctxt "Comment"

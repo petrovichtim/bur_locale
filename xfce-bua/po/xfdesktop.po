@@ -14,7 +14,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: common/xfdesktop-keyboard-shortcuts.c:71
 msgid "_Reload"
@@ -44,7 +44,7 @@ msgstr ""
 
 #: common/xfdesktop-keyboard-shortcuts.c:91
 msgid "Select _All"
-msgstr ""
+msgstr "_Бултаниие тэмдэглэхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:92
 msgid "U_nselect All"
@@ -75,7 +75,7 @@ msgstr ""
 #: src/xfdesktop-file-icon-manager.c:2038 src/xfdesktop-special-file-icon.c:372
 #: src/xfdesktop-volume-icon.c:746
 msgid "_Open"
-msgstr ""
+msgstr "_Нээхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:106
 msgid "Ope_n With Other Application"
@@ -97,22 +97,22 @@ msgstr "Хогой саба"
 
 #: common/xfdesktop-keyboard-shortcuts.c:110
 msgid "_Rename"
-msgstr ""
+msgstr "_Нэрэ һэлгэхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
 #: src/xfdesktop-file-icon-manager.c:2184
 msgid "Cu_t"
-msgstr ""
+msgstr "_Хайшалха"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
 #: src/xfdesktop-file-icon-manager.c:2192
 msgid "_Copy"
-msgstr ""
+msgstr "_Хуулбарилха"
 
 #: common/xfdesktop-keyboard-shortcuts.c:115
 #: src/xfdesktop-file-icon-manager.c:2171
 msgid "_Paste"
-msgstr ""
+msgstr "_Оруулха"
 
 #: common/xfdesktop-keyboard-shortcuts.c:117
 msgid "Paste _Into Folder"
@@ -131,7 +131,7 @@ msgstr ""
 #: common/xfdesktop-keyboard-shortcuts.c:122
 #: src/xfdesktop-file-icon-manager.c:2224
 msgid "_Delete"
-msgstr ""
+msgstr "_Усадхаха"
 
 #: common/xfdesktop-keyboard-shortcuts.c:125
 msgid "Show _Hidden Files"
@@ -139,7 +139,7 @@ msgstr ""
 
 #: common/xfdesktop-keyboard-shortcuts.c:126
 msgid "_Properties"
-msgstr "_Шанарнууд"
+msgstr "_Шэнжэнүүд"
 
 #: settings/main.c:95
 msgid "Settings manager socket"
@@ -268,7 +268,7 @@ msgstr "Файлын системэ"
 #: settings/xfdesktop-file-icon-settings.c:94
 #: src/xfdesktop-special-file-icon.c:273
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 #: settings/xfdesktop-file-icon-settings.c:96
 msgid "Devices"
@@ -333,7 +333,7 @@ msgstr ""
 #: src/xfdesktop-file-utils.c:1805 src/xfdesktop-volume-icon.c:385
 #: src/xfdesktop-volume-icon.c:433 src/xfdesktop-volume-icon.c:515
 msgid "_Close"
-msgstr ""
+msgstr "_Хааха"
 
 #: settings/xfdesktop-keyboard-shortcuts-settings.c:38
 #: settings/xfdesktop-settings-ui.glade:162
@@ -409,7 +409,7 @@ msgstr "Хэрэглэхэ"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:187
 msgid "St_yle:"
-msgstr ""
+msgstr "_Загбар:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:202
 msgid "Specify how the image will be resized to fit the screen."
@@ -441,11 +441,11 @@ msgstr ""
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:287
 msgid "_Folder:"
-msgstr ""
+msgstr "_Хабтаһан:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:301
 msgid "C_olor:"
-msgstr ""
+msgstr "_Үнгэ:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:370
 msgid "Change the _background "
@@ -508,7 +508,7 @@ msgstr ""
 #: settings/xfdesktop-settings-ui.glade:43
 #: settings/xfdesktop-settings-ui.glade:80
 msgid "Left"
-msgstr "Зүүн тээһээ"
+msgstr "Зүүн"
 
 #: settings/xfdesktop-settings-ui.glade:46
 #: settings/xfdesktop-settings-ui.glade:83
@@ -518,7 +518,7 @@ msgstr ""
 #: settings/xfdesktop-settings-ui.glade:49
 #: settings/xfdesktop-settings-ui.glade:86
 msgid "Right"
-msgstr "Баруун тээһээ"
+msgstr "Баруун"
 
 #: settings/xfdesktop-settings-ui.glade:63
 #: settings/xfdesktop-settings-ui.glade:100
@@ -839,7 +839,7 @@ msgstr ""
 
 #: src/menu.c:82
 msgid "_Applications"
-msgstr ""
+msgstr "_Программууд"
 
 #: src/windowlist.c:78
 msgid "Window List"
@@ -1030,7 +1030,7 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:2235
 msgid "_Rename..."
-msgstr ""
+msgstr "_Нэрэ һэлгэхэ..."
 
 #: src/xfdesktop-file-icon-manager.c:2286
 msgid "_Open in New Window"
@@ -1054,10 +1054,8 @@ msgid "Desktop _Settings..."
 msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
-#, fuzzy
-#| msgid "Properties"
 msgid "_Properties..."
-msgstr "Шанарнууд"
+msgstr "_Шэнжэнүүд..."
 
 #: src/xfdesktop-file-icon-manager.c:3387
 #, c-format
@@ -1087,7 +1085,7 @@ msgstr ""
 #: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
-msgstr ""
+msgstr "_Болихо"
 
 #: src/xfdesktop-file-icon-manager.c:3959
 #, c-format
@@ -1227,7 +1225,7 @@ msgstr ""
 
 #: src/xfdesktop-file-utils.c:1150
 msgid "C_reate"
-msgstr ""
+msgstr "_Байгуулха"
 
 #: src/xfdesktop-file-utils.c:1208
 #, c-format
@@ -1376,7 +1374,6 @@ msgstr ""
 msgid "Trash contains %d item"
 msgid_plural "Trash contains %d items"
 msgstr[0] ""
-msgstr[1] ""
 
 #: src/xfdesktop-special-file-icon.c:323
 #, c-format

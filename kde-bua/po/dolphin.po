@@ -11,7 +11,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -164,7 +164,6 @@ msgctxt ""
 msgid "Restore to Former Location"
 msgid_plural "Restore to Former Locations"
 msgstr[0] "Шэлэхэ Гэр байрлал"
-msgstr[1] "Шэлэхэ Гэр байрлал"
 
 #: dolphincontextmenu.cpp:250 dolphinmainwindow.cpp:1829
 #, kde-format
@@ -301,7 +300,6 @@ msgstr ""
 msgid "Are you sure you want to open 1 terminal window?"
 msgid_plural "Are you sure you want to open %1 terminal windows?"
 msgstr[0] ""
-msgstr[1] ""
 
 #: dolphinmainwindow.cpp:1437
 #, fuzzy, kde-format
@@ -311,7 +309,6 @@ msgctxt "@action:button"
 msgid "Open %1 Terminal"
 msgid_plural "Open %1 Terminals"
 msgstr[0] "Нээхэ %1"
-msgstr[1] "Нээхэ %1"
 
 #: dolphinmainwindow.cpp:1534
 #, kde-format
@@ -445,7 +442,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action"
 msgid "Copy…"
-msgstr "Хуулаха…"
+msgstr "Хуулбарилха…"
 
 #: dolphinmainwindow.cpp:1902
 #, kde-kuit-format
@@ -539,7 +536,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:inmenu Tools"
 msgid "Filter…"
-msgstr "Фильтр…"
+msgstr "Шүүхэ…"
 
 #: dolphinmainwindow.cpp:1952
 #, fuzzy, kde-format
@@ -569,12 +566,12 @@ msgstr ""
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Filter"
-msgstr "Фильтр"
+msgstr "Шүүхэ"
 
 #: dolphinmainwindow.cpp:1975 search/bar.cpp:218
 #, kde-format
 msgid "Search…"
-msgstr "Бэдэрэлгэ…"
+msgstr "Бэдэрхэ…"
 
 #: dolphinmainwindow.cpp:1976
 #, kde-format
@@ -601,7 +598,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрхэ"
 
 #. i18n: This action toggles a selection mode.
 #: dolphinmainwindow.cpp:2003
@@ -1569,7 +1566,6 @@ msgctxt "@action:inmenu"
 msgid "Location Bar"
 msgid_plural "Location Bars"
 msgstr[0] "Байрлал"
-msgstr[1] "Байрлал"
 
 #: dolphinpackageinstaller.cpp:46
 #, kde-format
@@ -1621,7 +1617,7 @@ msgstr "Абаха баран илгаһан хэһэг"
 #, kde-format
 msgctxt "@action:inmenu Go"
 msgid "App&lications"
-msgstr ""
+msgstr "&Программууд"
 
 #: dolphinpart.cpp:191
 #, fuzzy, kde-format
@@ -1635,7 +1631,7 @@ msgstr "Нэмэхэ һүлжээ Хабтаһан"
 #, kde-format
 msgctxt "@action:inmenu Go"
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 #: dolphinpart.cpp:195
 #, kde-format
@@ -1683,7 +1679,7 @@ msgstr ""
 #: dolphinpart.rc:5
 #, kde-format
 msgid "&Edit"
-msgstr "&Заһабари"
+msgstr "&Заһалга"
 
 #. i18n: ectx: Menu (selection)
 #: dolphinpart.rc:15
@@ -1993,7 +1989,7 @@ msgstr "Папка һэлгэхэдэ фильтр үлээхэ"
 #: filterbar/filterbar.cpp:44
 #, kde-format
 msgid "Filter…"
-msgstr "Фильтр…"
+msgstr "Шүүхэ…"
 
 #: filterbar/filterbar.cpp:52
 #, fuzzy, kde-format
@@ -2098,7 +2094,7 @@ msgstr "Сэнхир"
 #, kde-format
 msgctxt "@label: as in default folder icon"
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #: itemactions/setfoldericonitemaction.cpp:208
 #, kde-format
@@ -2252,7 +2248,6 @@ msgid "%1 selected item in a grid layout in selection mode in location %2"
 msgid_plural ""
 "%1 selected items in a grid layout in selection mode in location %2"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/accessibility/kitemlistviewaccessible.cpp:296
 #, kde-format
@@ -2260,7 +2255,6 @@ msgctxt "@info accessibility, 2 is path"
 msgid "%1 selected item in a grid layout in location %2"
 msgid_plural "%1 selected items in a grid layout in location %2"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/accessibility/kitemlistviewaccessible.cpp:307
 #, fuzzy, kde-format
@@ -2286,7 +2280,6 @@ msgctxt "@info accessibility, 2 is path"
 msgid "%1 selected item in selection mode in location %2"
 msgid_plural "%1 selected items in selection mode in location %2"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/accessibility/kitemlistviewaccessible.cpp:319
 #, fuzzy, kde-format
@@ -2298,7 +2291,6 @@ msgctxt "@info accessibility, 2 is path"
 msgid "%1 selected item in location %2"
 msgid_plural "%1 selected items in location %2"
 msgstr[0] "соо %1 %2"
-msgstr[1] "соо %1 %2"
 
 #: kitemviews/accessibility/kitemlistviewaccessible.cpp:521
 #, fuzzy, kde-format
@@ -2359,7 +2351,6 @@ msgctxt "Textual representation of selected files. %1 is the number of files."
 msgid "One Selected File"
 msgid_plural "%1 Selected Files"
 msgstr[0] "Гэдэргэнь эрьелдүулхэ илгаһан хэһэг"
-msgstr[1] "Гэдэргэнь эрьелдүулхэ илгаһан хэһэг"
 
 #: kitemviews/kfileitemlisttostring.cpp:78
 #, fuzzy, kde-format
@@ -2370,7 +2361,6 @@ msgctxt ""
 msgid "One Selected Folder"
 msgid_plural "%1 Selected Folders"
 msgstr[0] "Илгаһан хэһэг гурим"
-msgstr[1] "Илгаһан хэһэг гурим"
 
 #: kitemviews/kfileitemlisttostring.cpp:81
 #, kde-format
@@ -2380,7 +2370,6 @@ msgctxt ""
 msgid "One Selected Item"
 msgid_plural "%1 Selected Items"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/kfileitemlisttostring.cpp:92
 #, kde-format
@@ -2388,7 +2377,6 @@ msgctxt "Textual representation of files. %1 is the number of files."
 msgid "One File"
 msgid_plural "%1 Files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/kfileitemlisttostring.cpp:94
 #, fuzzy, kde-format
@@ -2398,7 +2386,6 @@ msgctxt "Textual representation of folders. %1 is the number of folders."
 msgid "One Folder"
 msgid_plural "%1 Folders"
 msgstr[0] "Бүтээхэ Хабтаһан…"
-msgstr[1] "Бүтээхэ Хабтаһан…"
 
 #: kitemviews/kfileitemlisttostring.cpp:96
 #, kde-format
@@ -2407,7 +2394,6 @@ msgctxt ""
 msgid "One Item"
 msgid_plural "%1 Items"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/kfileitemlistwidget.cpp:74
 #, kde-format
@@ -2415,7 +2401,6 @@ msgctxt "@item:intable"
 msgid "%1 item"
 msgid_plural "%1 items"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/kfileitemlistwidget.cpp:100
 #, kde-format
@@ -2806,7 +2791,7 @@ msgstr ""
 #: kitemviews/kfileitemmodel.cpp:3292 kitemviews/kfileitemmodel.cpp:3310
 msgctxt "@label"
 msgid "Height"
-msgstr "Үндэрынь"
+msgstr "Үндэр"
 
 #: kitemviews/kfileitemmodel.cpp:3293
 msgctxt "@label"
@@ -2816,7 +2801,7 @@ msgstr "Тааруулжа хараалалга"
 #: kitemviews/kfileitemmodel.cpp:3294 kitemviews/kfileitemmodel.cpp:3313
 msgctxt "@label"
 msgid "Width"
-msgstr "Үргэниинь"
+msgstr "Үргэн"
 
 #: kitemviews/kfileitemmodel.cpp:3295
 msgctxt "@label"
@@ -2986,7 +2971,6 @@ msgctxt "@accessible rating"
 msgid "%1 and a half stars"
 msgid_plural "%1 and a half stars"
 msgstr[0] ""
-msgstr[1] ""
 
 #: kitemviews/kstandarditemlistwidget.cpp:123
 #, kde-format
@@ -2994,7 +2978,6 @@ msgctxt "@accessible rating"
 msgid "%1 star"
 msgid_plural "%1 stars"
 msgstr[0] ""
-msgstr[1] ""
 
 #: main.cpp:102
 #, kde-kuit-format
@@ -3230,7 +3213,7 @@ msgstr "Хайшалха"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
-msgstr "Хуулаха"
+msgstr "Хуулбарилха"
 
 #: panels/folders/treeviewcontextmenu.cpp:68
 #, kde-format
@@ -3272,7 +3255,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 #. i18n: ectx: label, entry (previewsShown), group (InformationPanel)
 #: panels/information/dolphin_informationpanelsettings.kcfg:10
@@ -3299,12 +3282,10 @@ msgid "Date display format"
 msgstr "Үдэр дэлгэсэ формат"
 
 #: panels/information/informationpanel.cpp:155
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Refresh view"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Preview"
-msgstr "Шэнэлхэ Үзүүлгэ"
+msgstr "Уридшалан хараха"
 
 #: panels/information/informationpanel.cpp:160
 #, kde-format
@@ -3342,17 +3323,16 @@ msgctxt "@label"
 msgid "%1 item selected"
 msgid_plural "%1 items selected"
 msgstr[0] ""
-msgstr[1] ""
 
 #: panels/information/mediawidget.cpp:269
 #, kde-format
 msgid "play"
-msgstr "дахин ябуулха"
+msgstr "Наадуулха"
 
 #: panels/information/mediawidget.cpp:275
 #, kde-format
 msgid "pause"
-msgstr "зогсолто"
+msgstr "Зогсоохо"
 
 #. i18n: ectx: label, entry (IconSize), group (PlacesPanel)
 #: panels/places/dolphin_placespanelsettings.kcfg:11
@@ -3382,7 +3362,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button for changing search options"
 msgid "Filter"
-msgstr "Фильтр"
+msgstr "Шүүхэ"
 
 #: search/bar.cpp:90
 #, kde-format
@@ -3886,7 +3866,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr "Болилго"
+msgstr "Болихо"
 
 #: selectionmode/bottombarcontentscontainer.cpp:302
 #, kde-format
@@ -3995,7 +3975,6 @@ msgctxt "@action"
 msgid "Copy %2 to the Clipboard"
 msgid_plural "Copy %2 to the Clipboard"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: A more elaborate and clearly worded version of the Copy Location action
 #. %2 is a textual representation of the currently selected files or folders.
@@ -4011,7 +3990,6 @@ msgctxt "@action"
 msgid "Copy the Location of %2 to the Clipboard"
 msgid_plural "Copy the Location of %2 to the Clipboard"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: A more elaborate and clearly worded version of the Cut action
 #. %2 is a textual representation of the currently selected files or folders.
@@ -4027,7 +4005,6 @@ msgctxt "@action"
 msgid "Cut %2 to the Clipboard"
 msgid_plural "Cut %2 to the Clipboard"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: A more elaborate and clearly worded version of the Delete action
 #. %2 is a textual representation of the currently selected files or folders.
@@ -4043,7 +4020,6 @@ msgctxt "@action"
 msgid "Permanently Delete %2"
 msgid_plural "Permanently Delete %2"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: A more elaborate and clearly worded version of the Duplicate action
 #. %2 is a textual representation of the currently selected files or folders.
@@ -4059,7 +4035,6 @@ msgctxt "@action"
 msgid "Duplicate %2"
 msgid_plural "Duplicate %2"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: A more elaborate and clearly worded version of the Trash action
 #. %2 is a textual representation of the currently selected files or folders.
@@ -4075,7 +4050,6 @@ msgctxt "@action"
 msgid "Move %2 to the Trash"
 msgid_plural "Move %2 to the Trash"
 msgstr[0] ""
-msgstr[1] ""
 
 #. i18n: A more elaborate and clearly worded version of the Rename action
 #. %2 is a textual representation of the currently selected files or folders.
@@ -4093,7 +4067,6 @@ msgctxt "@action"
 msgid "Rename %2"
 msgid_plural "Rename %2"
 msgstr[0] "Нэрэ һэлгэхэ"
-msgstr[1] "Нэрэ һэлгэхэ"
 
 #: selectionmode/topbar.cpp:30
 #, kde-format
@@ -4142,7 +4115,7 @@ msgstr "Тухайлһан меню"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search…"
-msgstr "Бэдэрэлгэ…"
+msgstr "Бэдэрхэ…"
 
 #: settings/contextmenu/contextmenusettingspage.cpp:69
 #, kde-format
@@ -4154,7 +4127,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Shortcuts…"
-msgstr ""
+msgstr "Түргэн тобшонууд…"
 
 #: settings/contextmenu/contextmenusettingspage.cpp:235
 #, kde-format
@@ -4900,7 +4873,7 @@ msgstr "Тухайлһан меню"
 #, kde-format
 msgctxt "@title:group"
 msgid "Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 #: settings/dolphinsettingsdialog.cpp:90
 #, kde-format
@@ -4917,7 +4890,7 @@ msgstr ""
 #: settings/dolphinsettingsdialog.cpp:169
 #, kde-format
 msgid "Warning"
-msgstr "Анхааралга"
+msgstr "Һэргылэлгэ"
 
 #: settings/interface/confirmationssettingspage.cpp:56
 #, kde-format
@@ -5457,7 +5430,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:tab"
 msgid "Details"
-msgstr "Хүсэнэг"
+msgstr "Дэлгэрэнгы"
 
 #: settings/viewmodes/contentdisplaytab.cpp:39
 #, kde-format
@@ -5508,7 +5481,6 @@ msgstr "Харуулха Үгы Хэмжээ"
 msgid " level deep"
 msgid_plural " levels deep"
 msgstr[0] ""
-msgstr[1] ""
 
 #: settings/viewmodes/contentdisplaytab.cpp:73
 #, kde-format
@@ -5994,7 +5966,6 @@ msgctxt "@info:tooltip"
 msgid "Size: 1 pixel"
 msgid_plural "Size: %1 pixels"
 msgstr[0] ""
-msgstr[1] ""
 
 #: settings/viewpropertiesdialog.cpp:56
 #, kde-format
@@ -6019,7 +5990,7 @@ msgstr ""
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Details"
-msgstr "Хүсэнэг"
+msgstr "Дэлгэрэнгы"
 
 #: settings/viewpropertiesdialog.cpp:71
 #, kde-format
@@ -6321,7 +6292,7 @@ msgstr ""
 #, kde-format
 msgctxt "name of kuserfeedback data source provided by dolphin"
 msgid "Settings"
-msgstr "Тааралдуулга"
+msgstr "Тохиргоо"
 
 #: userfeedback/settingsdatasource.cpp:29
 #, kde-format
@@ -6332,7 +6303,7 @@ msgstr ""
 #: views/dolphincolumnpane.cpp:72 views/dolphinview.cpp:3023
 #, kde-format
 msgid "Loading…"
-msgstr "Нээлтэ…"
+msgstr "Татажа байна…"
 
 #: views/dolphincolumnpane.cpp:285 views/dolphinview.cpp:3115
 #, kde-format
@@ -6347,7 +6318,7 @@ msgstr ""
 #: views/dolphinremoteencoding.cpp:90
 #, kde-format
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #: views/dolphinremoteencoding.cpp:99
 #, kde-format
@@ -6360,7 +6331,6 @@ msgctxt "@info:status"
 msgid "1 folder selected"
 msgid_plural "%1 folders selected"
 msgstr[0] ""
-msgstr[1] ""
 
 #: views/dolphinview.cpp:792
 #, kde-format
@@ -6368,7 +6338,6 @@ msgctxt "@info:status"
 msgid "1 file selected"
 msgid_plural "%1 files selected"
 msgstr[0] ""
-msgstr[1] ""
 
 #: views/dolphinview.cpp:794
 #, kde-format
@@ -6376,7 +6345,6 @@ msgctxt "@info:status"
 msgid "1 folder"
 msgid_plural "%1 folders"
 msgstr[0] ""
-msgstr[1] ""
 
 #: views/dolphinview.cpp:795
 #, kde-format
@@ -6384,7 +6352,6 @@ msgctxt "@info:status"
 msgid "1 file"
 msgid_plural "%1 files"
 msgstr[0] ""
-msgstr[1] ""
 
 #: views/dolphinview.cpp:799
 #, kde-format
@@ -6415,7 +6382,6 @@ msgstr "Хуулаха %1"
 msgid "Are you sure you want to open 1 item?"
 msgid_plural "Are you sure you want to open %1 items?"
 msgstr[0] ""
-msgstr[1] ""
 
 #: views/dolphinview.cpp:1307
 #, fuzzy, kde-format
@@ -6425,7 +6391,6 @@ msgctxt "@action:button"
 msgid "Open %1 Item"
 msgid_plural "Open %1 Items"
 msgstr[0] "Нээхэ %1"
-msgstr[1] "Нээхэ %1"
 
 #: views/dolphinview.cpp:1448
 #, kde-format
@@ -6674,7 +6639,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:inmenu File"
 msgid "Properties"
-msgstr "Шанарнууд"
+msgstr "Шэнжэнүүд"
 
 #: views/dolphinviewactionhandler.cpp:161
 #, kde-kuit-format
@@ -6993,7 +6958,7 @@ msgstr "Хүсэнэг"
 #, kde-format
 msgctxt "@action:inmenu View Mode"
 msgid "Details"
-msgstr "Хүсэнэг"
+msgstr "Дэлгэрэнгы"
 
 #: views/dolphinviewactionhandler.cpp:831
 #, kde-format
@@ -7104,7 +7069,6 @@ msgctxt ""
 msgid "Actions for One Selected Item"
 msgid_plural "Actions for %1 Selected Items"
 msgstr[0] ""
-msgstr[1] ""
 
 #: views/versioncontrol/versioncontrolobserver.cpp:247
 #, kde-format

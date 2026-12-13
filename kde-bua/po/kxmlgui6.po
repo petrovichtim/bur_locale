@@ -418,7 +418,7 @@ msgstr "Зэбсэгүүдэй панельнуудые анхан байдал�
 #: kedittoolbar.cpp:686
 #, kde-format
 msgid "Reset"
-msgstr "Абажа хаяха"
+msgstr "Хаяха"
 
 #: kedittoolbar.cpp:1007
 #, kde-format
@@ -440,7 +440,7 @@ msgstr "&Бэлэн байгаа үйлэдэлгэнүүд:"
 #: kedittoolbar.cpp:1044 kedittoolbar.cpp:1069
 #, kde-format
 msgid "Filter"
-msgstr "Фильтр"
+msgstr "Шүүхэ"
 
 #: kedittoolbar.cpp:1047
 #, kde-format
@@ -531,7 +531,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear"
-msgstr "Арилгаха"
+msgstr "Сэбэрлэхэ"
 
 #: kkeysequencewidget.cpp:170
 #, kde-format
@@ -671,13 +671,13 @@ msgstr "Тааралдуулха файлтай холбогшо…"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Default:"
-msgstr "Үгэгдэһэн удха:"
+msgstr "Анханай:"
 
 #: kshortcuteditwidget.cpp:65
 #, kde-format
 msgctxt "@option:radio"
 msgid "Custom:"
-msgstr "Ондоо:"
+msgstr "Өөрын:"
 
 #: kshortcutschemeseditor.cpp:32
 #, kde-format
@@ -889,7 +889,7 @@ msgstr "Үйлэдэлгэ Нэрэ"
 #: kshortcutseditor.cpp:569
 #, kde-format
 msgid "Shortcuts"
-msgstr "Клавишануудай хурдан холболдолгонууд"
+msgstr "Түргэн тобшонууд"
 
 #: kshortcutseditor.cpp:573
 #, kde-format
@@ -955,7 +955,7 @@ msgstr "Нөөсэ хэлэн:"
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr "Арилгаха"
+msgstr "Абаха"
 
 #: kswitchlanguagedialog_p.cpp:384
 #, kde-format
@@ -997,19 +997,19 @@ msgstr "Дээрэ"
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Left"
-msgstr "Зүүн тээһээ"
+msgstr "Зүүн"
 
 #: ktoolbar.cpp:329
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Right"
-msgstr "Баруун тээһээ"
+msgstr "Баруун"
 
 #: ktoolbar.cpp:332
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Bottom"
-msgstr "Доро"
+msgstr "Дооро"
 
 #: ktoolbar.cpp:343
 #, kde-format
@@ -1049,7 +1049,7 @@ msgstr "Тэмдэгхэн Хэмжээ"
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
-msgstr "Үгэгдэһэн удха"
+msgstr "Анханай"
 
 #: ktoolbar.cpp:387 ktoolbar.cpp:411
 #, kde-format
@@ -1102,12 +1102,12 @@ msgstr "%1<br/><small><font color=\"%2\">Үшөө харахын тула <b>Shi
 #: kundoactions.cpp:30
 #, kde-format
 msgid "Redo"
-msgstr "Дахин хэхэ"
+msgstr "Дабтаха"
 
 #: kundoactions.cpp:49
 #, kde-format
 msgid "Undo"
-msgstr "Болюулха"
+msgstr "Бусааха"
 
 #: kxmlguibuilder.cpp:173 kxmlguibuilder.cpp:352
 #, kde-format
@@ -1145,7 +1145,7 @@ msgstr "&Наадан"
 #: ui_standards.rc:61
 #, kde-format
 msgid "&Edit"
-msgstr "&Заһабари"
+msgstr "&Заһалга"
 
 #. i18n: ectx: Menu (move)
 #: ui_standards.rc:84
@@ -1182,7 +1182,7 @@ msgstr "&Зэбсэгүүд"
 #: ui_standards.rc:153
 #, kde-format
 msgid "&Settings"
-msgstr "&Тааралдуулга"
+msgstr "&Тохиргоо"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: ui_standards.rc:195
