@@ -287,7 +287,7 @@ msgstr ""
 #: settings-dialogs/xfwm4-dialog.glade:1088
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:397
 msgid "_Focus"
-msgstr ""
+msgstr "_Фокус"
 
 #: settings-dialogs/xfwm4-dialog.glade:1129
 msgid "To screen _borders"
@@ -747,7 +747,7 @@ msgstr "_Хэмжээ хубилгаха"
 #. ----------------------------------------------
 #: src/menu.c:55
 msgid "Always on _Top"
-msgstr "_Үргэлжэ дээрэ"
+msgstr "_Сонходуудай дээрэ"
 
 #: src/menu.c:56
 msgid "_Same as Other Windows"

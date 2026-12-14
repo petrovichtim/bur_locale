@@ -196,7 +196,7 @@ msgstr "Урагшаа"
 #, kde-format
 msgctxt "A mouse button"
 msgid "Task"
-msgstr "Даалгабари"
+msgstr "Ажал"
 
 #: debug_console.cpp:110
 #, fuzzy, kde-format

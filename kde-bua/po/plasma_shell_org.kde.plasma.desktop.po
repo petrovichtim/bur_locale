@@ -528,7 +528,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group Degree of floatingness of panel and applets"
 msgid "Floating"
-msgstr "Тамаралга"
+msgstr "Сүлөөтэй сонхо"
 
 #: contents/configuration/PanelConfiguration.qml:537
 #, kde-format
@@ -947,7 +947,7 @@ msgstr "&Амарха гурим"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Hibernate"
-msgstr "&Гибернацида орохо"
+msgstr "&Гибернаци"
 
 #: contents/lockscreen/LockScreenUi.qml:429
 #, kde-format
@@ -1110,7 +1110,7 @@ msgstr "&Амарха гурим"
 #: contents/logout/LogoutControls.qml:215
 #, kde-format
 msgid "&Hibernate"
-msgstr "&Гибернацида орохо"
+msgstr "&Гибернаци"
 
 #: contents/logout/LogoutControls.qml:216
 #, fuzzy, kde-format

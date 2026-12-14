@@ -1214,7 +1214,7 @@
 | `settings.schema.power.session-grid.description` | Display session panel actions in a grid layout | Отображать кнопки панели сессии в виде сетки | Сеансай самбарай үйлэдэлнүүдые тороор харуулха |
 | `settings.schema.power.session-grid.label` | Grid Layout | В виде таблицы | Торой байрлуулга |
 | `settings.schema.power.session-grid-columns.description` | Number of columns for the grid layout | Количество колонок в таблице | Торой баганануудай тоо |
-| `settings.schema.power.session-grid-columns.label` | Columns | Колонки | Баганан |
+| `settings.schema.power.session-grid-columns.label` | Columns | Колонки | Багана |
 | `settings.schema.power.session-show-shortcuts.description` | Show or hide the shortcut hints | Показывать подсказки горячих клавиш | Түргэн тобшонуудай заабари харуулха али нюуха |
 | `settings.schema.power.session-show-shortcuts.label` | Show Shortcuts | Горячие клавиши | Түргэн тобшонуудые харуулха |
 
@@ -1453,7 +1453,7 @@
 | `settings.schema.shell.osd-kinds-dnd.description` | Show an OSD popup when Do Not Disturb is toggled | Показывать OSD при переключении режима "Не беспокоить" | «Бү һаад хэ» аһааха/унтараахада OSD сонхо харуулха |
 | `settings.schema.shell.osd-kinds-dnd.label` | Do Not Disturb | Не беспокоить | Бү һаад хэ |
 | `settings.schema.shell.osd-kinds-keyboard-backlight.description` | Show an OSD popup when the keyboard backlight level changes | Показывать окно OSD при изменении уровня подсветки клавиатуры | Тобшолуурай гэрэлтүүлгын хэмжээ хубилхада OSD сонхо харуулха |
-| `settings.schema.shell.osd-kinds-keyboard-backlight.label` | Keyboard Backlight | Подсветка клавиатуры | Тобшолуурай гэрэлтүүлгэ |
+| `settings.schema.shell.osd-kinds-keyboard-backlight.label` | Keyboard Backlight | Подсветка клавиатуры | Товшуурай гэрэлтүүлгэ |
 | `settings.schema.shell.osd-kinds-keyboard-layout.description` | Show an OSD popup when the input keyboard layout changes | Показывать OSD при изменении раскладки клавиатуры | Оруулгын тобшолуурай хубаари хубилхада OSD сонхо харуулха |
 | `settings.schema.shell.osd-kinds-lock-keys.description` | Show OSD popups for Caps Lock, Num Lock, and Scroll Lock changes | Показывать OSD при изменении Caps Lock, Num Lock и Scroll Lock | Caps Lock, Num Lock ба Scroll Lock хубилхада OSD сонхонуудые харуулха |
 | `settings.schema.shell.osd-kinds-lock-keys.label` | Lock Keys | Lock-клавиши | Түгжэлгын тобшонууд |
@@ -2363,7 +2363,7 @@
 
 | Ключ | en | ru | bua |
 |---|---|---|---|
-| `settings.widgets.types.active-window` | Active Window | Активное окно | Идэбхитэй сонхо |
+| `settings.widgets.types.active-window` | Active Window | Активное окно | Эдэбхитэй сонхо |
 | `settings.widgets.types.custom-button` | Custom Button | Пользовательская кнопка | Өөрын тобшо |
 | `settings.widgets.types.lock-keys` | Lock Keys | Lock-клавиши | Түгжэлгын тобшонууд |
 | `settings.widgets.types.privacy` | Privacy Indicator | Индикатор конфиденциальности | Нюуса байдалай заагша |

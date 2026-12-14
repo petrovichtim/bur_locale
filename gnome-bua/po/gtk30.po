@@ -216,7 +216,7 @@ msgid "Color: %s"
 msgstr "Үнгэ, зүһэн %s"
 
 msgid "Column:"
-msgstr "Столбец:"
+msgstr "Багана:"
 
 msgid "Command Line"
 msgstr "Захиралтын мүр"
@@ -957,7 +957,7 @@ msgstr "Урагшаа"
 
 msgctxt "keyboard label"
 msgid "Hibernate"
-msgstr "Гибернацида орохо"
+msgstr "Гибернаци"
 
 msgctxt "keyboard label"
 msgid "Home"

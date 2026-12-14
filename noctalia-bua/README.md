@@ -46,5 +46,5 @@ python3 build.py
 ```
 
 ## Терминология
-Короткие подписи сверены с [`GLOSSARY.md`](../GLOSSARY.md) (одобрены носителем 13 декабря 2026): Тохиргоо (Settings), Болихо (Cancel), Хадагалха (Save), Хааха (Close), Бэдэрхэ (Search), Һүлжээн (Network), Батарей (Battery), Нюуса үгэ (Password), Түгжэхэ (Lock), Унтарааха (Shut down), Дахин эхилүүлхэ (Reboot), Унтуулха (Suspend), Сеансһаа гараха (Log out), Мэдээсэлнүүд (Notifications), Дэбисхэр зураг (Wallpaper), Ажалта дайда (Workspace), Литэ (Calendar), Уларилай шэнжэ (Weather).
+Короткие подписи сверены с [`GLOSSARY.md`](../GLOSSARY.md) (блоки 1–14 одобрены носителем 13 декабря 2026, блоки 15–19 — 14 декабря 2026): Тохиргоо (Settings), Болихо (Cancel), Хадагалха (Save), Хааха (Close), Бэдэрхэ (Search), Һүлжээн (Network), Батарей (Battery), Нюуса үгэ (Password), Түгжэхэ (Lock), Унтарааха (Shut down), Дахин эхилүүлхэ (Reboot), Унтуулха (Suspend), Сеансһаа гараха (Log out), Мэдээсэлнүүд (Notifications), Дэбисхэр зураг (Wallpaper), Ажалта дайда (Workspace), Литэ (Calendar), Уларилай шэнжэ (Weather).
 Остальной текст каталога по-прежнему черновик: перед отправкой в upstream его должен вычитать носитель языка.

@@ -1289,7 +1289,7 @@ msgstr ""
 #: common/xfce-randr.c:573
 #: dialogs/display-settings/display-settings-wayland.c:360
 msgid "Laptop"
-msgstr ""
+msgstr "Ноутбук"
 
 #: dialogs/accessibility-settings/main.c:46
 #: dialogs/appearance-settings/main.c:95 dialogs/color-settings/main.c:40
@@ -1962,7 +1962,7 @@ msgstr "Файлтай холбогшо:"
 
 #: dialogs/keyboard-settings/command-dialog.c:172
 msgid "Comm_and:"
-msgstr ""
+msgstr "_Захиралта:"
 
 #: dialogs/keyboard-settings/command-dialog.c:197
 msgid "Use _startup notification"
@@ -2020,7 +2020,7 @@ msgstr ""
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:489
 msgid "Command"
-msgstr "Команда"
+msgstr "Захиралта"
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:497
 msgid "Shortcut"

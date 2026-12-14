@@ -1006,7 +1006,7 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Execute"
-msgstr ""
+msgstr "_Гүйсэдхэхэ"
 
 #: src/xfdesktop-file-icon-manager.c:2064
 msgid "Edit _Launcher"

@@ -5728,7 +5728,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder for terminal command"
 msgid "Command…"
-msgstr "Команда…"
+msgstr "Захиралта…"
 
 #: settings/viewmodes/generalviewsettingspage.cpp:177
 #, kde-format

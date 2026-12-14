@@ -272,7 +272,7 @@ msgid "alternative text"
 msgstr "ALT-текст"
 
 msgid "Always on Top"
-msgstr "Үргэлжэ дээрэ"
+msgstr "Сонходуудай дээрэ"
 
 msgid "Always on Visible Workspace"
 msgstr "Бүгэдэ талмайнуудта"
@@ -2201,7 +2201,7 @@ msgid "direct report"
 msgstr "мэдэлдэ байһан"
 
 msgid "Directory"
-msgstr "Хабтаһан"
+msgstr "Каталог"
 
 msgid "directory"
 msgstr "каталог"
@@ -3320,7 +3320,7 @@ msgid "help topic"
 msgstr "туһаламжын хэһэг"
 
 msgid "Hibernate"
-msgstr "Унтахые"
+msgstr "Гибернаци"
 
 msgid "hibernate"
 msgstr "гибернацида орохо"
@@ -3494,7 +3494,7 @@ msgid "inactive window"
 msgstr "эдэбхигүй сонхо"
 
 msgid "Inbox"
-msgstr "ерэһэн бэшэгүүд"
+msgstr "Ерэһэн бэшэгүүд"
 
 msgid "incompatible"
 msgstr "суг байжа таарахагүй"
@@ -5231,7 +5231,7 @@ msgid "power button"
 msgstr "аһааха болигохын тобшо"
 
 msgid "Power Options"
-msgstr "зайн галаар хангамжа"
+msgstr "Зайн галаар хангамжа"
 
 msgid "powered by"
 msgstr "платформо дээрэ"
@@ -5330,7 +5330,7 @@ msgid "procedure"
 msgstr "процедура"
 
 msgid "Process"
-msgstr "Процесс"
+msgstr "Ябаса"
 
 msgid "product key"
 msgstr "бүтээлэй түлхюур"
@@ -5726,7 +5726,7 @@ msgid "replication"
 msgstr "хуулбари"
 
 msgid "Reply All"
-msgstr "бүгэдэндэ харюусаха"
+msgstr "Бүгэдэндэ харюусаха"
 
 msgid "report"
 msgstr "отчёт"
@@ -6320,7 +6320,7 @@ msgid "shut down"
 msgstr "Унтарааха"
 
 msgid "Shutdown"
-msgstr "Унтарааха"
+msgstr "Унтаргаалта"
 
 msgid "shutdown"
 msgstr "Унтарааха"
