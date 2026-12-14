@@ -2,9 +2,9 @@
 
 Эта инструкция для тех, кто только начинает знакомиться с Linux. Мы пройдём весь путь по шагам и с картинками: сначала рабочий стол на английском или русском, а в конце тот же рабочий стол на бурятском («Буряад»).
 
-Все скриншоты сняты на живых сессиях Xfce 4.20, KDE Plasma 6 и GNOME 48 (Debian 13).
+Все скриншоты сняты на живых сессиях Xfce 4.20, KDE Plasma 6 и GNOME 48 (Debian 13), а также Noctalia Shell 5.6 на niri (CachyOS).
 
-**Содержание:** [Подготовка](#подготовка) · [Xfce](#xfce) · [KDE Plasma](#kde-plasma) · [GNOME](#gnome) · [Noctalia Shell](#noctalia-shell) · [Как вернуть прежний язык](#как-вернуть-прежний-язык) · [Если что-то не получилось](#если-что-то-не-получилось)
+**Содержание:** [Подготовка](#подготовка) · [Xfce](#xfce) · [KDE Plasma](#kde-plasma) · [GNOME](#gnome) · [Noctalia Shell](#noctalia-shell) · [Бурятская раскладка](#бурятская-раскладка-клавиатуры) · [Как вернуть прежний язык](#как-вернуть-прежний-язык) · [Если что-то не получилось](#если-что-то-не-получилось)
 
 ---
 
@@ -137,7 +137,98 @@ cat ~/.config/plasma-localerc
 
 ## Noctalia Shell
 
-Скриншоты переключения языка для Noctalia Shell (niri) скоро появятся. Пока смотрите раздел [Noctalia Shell (niri / CachyOS)](../README.md#noctalia-shell-niri--cachyos) в README: язык включается командой `./noctalia-lang.sh bua`.
+Noctalia — оболочка (панель, центр управления, лаунчер) для композитора niri в CachyOS. Снято на ноутбуке с Noctalia 5.6.0 и niri 26.04. В отличие от Xfce, KDE и GNOME, **выходить из сеанса не нужно**: Noctalia меняет язык сразу.
+
+> Сначала установите перевод: `cd noctalia-bua && bash install-noctalia-bua.sh` (см. [README](../README.md#noctalia-shell-niri--cachyos)).
+
+**Шаг 1.** Откройте центр управления клавишами **Super + S** (Super — клавиша с логотипом Windows). Справа вверху нажмите шестерёнку ⚙, это «Настройки». Можно сразу открыть настройки клавишами **Super + Shift + S**.
+
+![Noctalia: центр управления на русском, шестерёнка справа вверху](screenshots/switch-noctalia-1.png)
+
+**Шаг 2.** В окне «Настройки» слева выберите **«Внешний вид»**. Откройте вкладку **«Интерфейс»**, найдите строку **«Язык»** и раскройте список.
+
+![Noctalia: Настройки → Внешний вид](screenshots/switch-noctalia-2.png)
+
+![Noctalia: раскрытый список «Язык», выбран «Буряад»](screenshots/switch-noctalia-lang.png)
+
+**Шаг 3.** Выберите в списке **«Буряад»**. Окно настроек сразу переходит на бурятский: «Тохиргоо», «Харагдаса», «Дэбисхэр зураг», «Түгжэлгын дэлгэсэ»…
+
+![Noctalia: окно настроек после выбора «Буряад»](screenshots/switch-noctalia-3.png)
+
+**Шаг 4.** Готово. Центр управления тоже на бурятском: «Нюур», «Юуншье табигданагүй», «Бү һаад хэ», «Тэжээлгэ». Строки, которых пока нет в переводе, показываются по-русски.
+
+![Noctalia: центр управления на бурятском](screenshots/switch-noctalia-4.png)
+
+**То же самое из терминала.** Если «Буряад» нет в списке (в обычной сборке Noctalia список языков зашит в программу), язык включается командой. Перевод при этом работает:
+
+```bash
+noctalia msg config-set shell.lang '"bua"'   # бурятский
+noctalia msg config-set shell.lang '"ru"'    # русский
+noctalia msg config-set shell.lang '""'      # «Авто», как в системе
+```
+
+Или скриптом из репозитория: `./noctalia-lang.sh bua`.
+
+---
+
+## Бурятская раскладка клавиатуры
+
+В бурятском алфавите все русские буквы и ещё три: **ө**, **ү** и **һ**. Раскладка «Буряад» — это обычная русская ЙЦУКЕН, в которой эти буквы набираются с правым **Alt** (на клавиатуре он подписан **AltGr** или просто **Alt**):
+
+| Клавиши | Буква | С Shift |
+|---|---|---|
+| правый Alt + **о** | ө | Ө |
+| правый Alt + **у** | ү | Ү |
+| правый Alt + **х** | һ | Һ |
+
+Раскладка отправлена в `xkeyboard-config` как `ru(bua)` ([MR !940](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/940)). Когда её примут, она появится в списке раскладок любого рабочего стола. Пока можно поставить её вручную, ниже пример для niri и Noctalia.
+
+### niri (Noctalia, CachyOS)
+
+**Шаг 1.** Скопируйте файл раскладки из репозитория и соберите из него раскладку для niri. niri не ищет раскладки в домашней папке, поэтому ему нужен уже собранный файл:
+
+```bash
+mkdir -p ~/.config/xkb/symbols
+cp xkb/symbols/bua ~/.config/xkb/symbols/bua
+xkbcli compile-keymap --layout us,ru,bua --options grp:alt_shift_toggle > ~/.config/niri/bua.xkb
+```
+
+**Шаг 2.** Откройте конфиг niri (`~/.config/niri/config.kdl`; в CachyOS блок `input` лежит в `~/.config/niri/cfg/input.kdl`). Сначала сделайте копию файла (`cp input.kdl input.kdl.bak`). В блоке `xkb` добавьте строку `file`:
+
+```kdl
+input {
+    keyboard {
+        xkb {
+            layout "us,ru,bua"
+            options "grp:alt_shift_toggle"
+            file "~/.config/niri/bua.xkb"   // собранная раскладка: английская, русская, бурятская
+        }
+    }
+}
+```
+
+niri сам перечитывает конфиг после сохранения. Если строка `file` задана, строки `layout` и `options` niri не читает, они остаются как подсказка. Захотите поменять набор раскладок — пересоберите `bua.xkb` командой из шага 1.
+
+**Шаг 3.** Проверьте:
+
+```bash
+niri msg keyboard-layouts
+#    0 English (US)
+#    1 Russian
+#  * 2 Buryat
+```
+
+**Шаг 4.** Переключайте раскладки клавишами **Alt + Shift**: EN → RU → BUA → EN. Noctalia показывает текущую раскладку во всплывающей подсказке. Чтобы вместо «--» там было «BUA», задайте подпись один раз:
+
+```bash
+noctalia msg config-set 'shell.keyboard_layout.custom_labels.Buryat' '"BUA"'
+```
+
+![Noctalia: подсказка после переключения на бурятскую раскладку](screenshots/switch-noctalia-kbd.png)
+
+Проверить буквы можно в любом текстовом поле: включите BUA и нажмите правый Alt + о, у, х. Должно получиться «өүһ».
+
+Когда `ru(bua)` появится в системном `xkeyboard-config`, строку `file` можно удалить и написать `layout "us,ru,ru"` и `variant ",,bua"`.
 
 ---
 
@@ -146,6 +237,7 @@ cat ~/.config/plasma-localerc
 - **Xfce:** откройте терминал и удалите строку командой `sed -i '/bua_RU/d' ~/.xprofile`, затем выйдите и войдите снова.
 - **KDE Plasma:** в терминале выполните `kwriteconfig6 --file plasma-localerc --group Translations --key LANGUAGE --delete` и `kwriteconfig6 --file plasma-localerc --group Formats --key LANG --delete` (или выберите язык в «Регион и язык»), затем выйдите и войдите снова.
 - **GNOME:** «Тааралдуулга» → «Система» → «Region & Language» → «Хэлэн» (Язык) → выберите «Русский» или «English» → выйдите и войдите снова.
+- **Noctalia:** «Тохиргоо» → «Харагдаса» → «Интерфейс» → «Язык» → «Русский» или «Авто». Или в терминале: `noctalia msg config-set shell.lang '"ru"'`. Выходить из сеанса не нужно.
 
 Ничего не ломается: переводы остаются установленными, просто не используются.
 
