@@ -24,6 +24,9 @@ TR = {}
 TR.update(load_tsv(D/'work/ns_0.tsv', b['nonsettings']))
 TR.update(load_tsv(D/'work/ns_1.tsv', b['nonsettings']))
 TR.update(load_tsv(D/'work/s1.tsv', s1))
+s2 = json.load(open(D/'work/batch_s2.json', encoding='utf-8'))
+for p in sorted(D.glob('work/s2_*.tsv')):
+    TR.update(load_tsv(p, s2))
 FIX = [("Товчлол", "Түргэн тобшо"), ("товчлол", "түргэн тобшо"), ("товч", "тобш"), ("Товч", "Тобш"), ("Харах…", "Хараха…")]
 def fix(s):
     for a, c in FIX: s = s.replace(a, c)
