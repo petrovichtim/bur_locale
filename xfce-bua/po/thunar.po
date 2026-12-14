@@ -30,7 +30,7 @@ msgstr "_Нээхэ"
 
 #: thunar/thunar-action-manager.c:326 thunar/thunar-dialogs.c:1349
 msgid "_Execute"
-msgstr ""
+msgstr "_Гүйсэдхэхэ"
 
 #: thunar/thunar-action-manager.c:327
 msgid "Edit _Launcher"
@@ -3743,7 +3743,7 @@ msgstr ""
 
 #: thunar/thunar-uca-editor.ui:136
 msgid "_Command:"
-msgstr ""
+msgstr "_Захиралта:"
 
 #: thunar/thunar-uca-editor.ui:157
 msgid ""
@@ -4189,7 +4189,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:697
 msgid "_Terminal"
-msgstr ""
+msgstr "_Терминал"
 
 #: thunar/thunar-window.c:697
 msgid "Toggle the visibility of the terminal emulator"
@@ -4617,7 +4617,7 @@ msgstr ""
 
 #: plugins/thunar-apr/thunar-apr-desktop-page.c:281
 msgid "Command:"
-msgstr "Команда:"
+msgstr "Захиралта:"
 
 #: plugins/thunar-apr/thunar-apr-desktop-page.c:288
 msgid "The program to execute, possibly with arguments."

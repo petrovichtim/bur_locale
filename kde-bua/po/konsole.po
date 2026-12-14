@@ -1441,7 +1441,7 @@ msgstr "Анханай"
 #: plugins/QuickCommands/qcwidget.ui:143
 #, kde-format
 msgid "Command"
-msgstr "Команда"
+msgstr "Захиралта"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: plugins/QuickCommands/qcwidget.ui:193
@@ -1456,7 +1456,7 @@ msgstr "Анхааралга:"
 #: plugins/QuickCommands/qcwidget.ui:236
 #, kde-format
 msgid "Run"
-msgstr "Табиха"
+msgstr "Ябуулха"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnSave)
 #: plugins/QuickCommands/qcwidget.ui:256
@@ -1530,7 +1530,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Run"
-msgstr "Табиха"
+msgstr "Ябуулха"
 
 #: plugins/QuickCommands/quickcommandswidget.cpp:242
 #, kde-format
@@ -1815,7 +1815,7 @@ msgstr ""
 #: plugins/SSHManager/sshwidget.ui:116
 #, kde-format
 msgid "Port"
-msgstr "Зөөжэ абаашаха"
+msgstr "Порт"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, port)
 #: plugins/SSHManager/sshwidget.ui:123
@@ -4453,7 +4453,7 @@ msgstr ""
 #: widgets/EditProfileAppearancePage.ui:799
 #, kde-format
 msgid "Border"
-msgstr "Объектын хүрелэл"
+msgstr "Хүреэ"
 
 #. i18n: ectx: property (text), widget (QLabel, borderLabel)
 #: widgets/EditProfileAppearancePage.ui:814
@@ -4994,7 +4994,7 @@ msgstr "Тааралдуулга"
 #: widgets/EditProfileGeneralPage.ui:85
 #, kde-format
 msgid "Command:"
-msgstr "Команда:"
+msgstr "Захиралта:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, commandEdit)
 #: widgets/EditProfileGeneralPage.ui:98

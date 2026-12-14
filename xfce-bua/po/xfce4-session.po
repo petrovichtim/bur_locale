@@ -259,7 +259,7 @@ msgstr "Найруулан бэшэлгэ:"
 
 #: settings/xfae-dialog.c:116 settings/xfae-model.c:698
 msgid "Command:"
-msgstr "Команда:"
+msgstr "Захиралта:"
 
 #: settings/xfae-dialog.c:129
 msgid "Trigger:"
@@ -576,7 +576,7 @@ msgstr "_Унтуулха"
 
 #: xfce4-session/xfsm-logout-dialog.c:321
 msgid "_Hibernate"
-msgstr "_Унтахые"
+msgstr "_Гибернаци"
 
 #: xfce4-session/xfsm-logout-dialog.c:343
 msgid "H_ybrid Sleep"

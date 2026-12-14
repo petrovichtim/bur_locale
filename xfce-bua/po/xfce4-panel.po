@@ -551,7 +551,7 @@ msgstr ""
 
 #: common/resources/clock-dialog.glade:274
 msgid "Co_mmand:"
-msgstr ""
+msgstr "_Захиралта:"
 
 #: common/resources/clock-dialog.glade:286
 msgid "_Show week numbers"
@@ -578,7 +578,7 @@ msgstr ""
 #: common/resources/clock-dialog.glade:384
 #: common/resources/clock-dialog.glade:632
 msgid "_Layout:"
-msgstr ""
+msgstr "_Макет:"
 
 #: common/resources/clock-dialog.glade:448
 msgid "Sho_w AM/PM"
@@ -1296,7 +1296,7 @@ msgstr ""
 
 #: panel/main.c:448
 msgid "Execute"
-msgstr ""
+msgstr "Гүйсэдхэхэ"
 
 #: panel/panel-application.c:214
 msgid "Failed to launch the migration application"
@@ -1444,7 +1444,7 @@ msgstr ""
 
 #: panel/panel-plugin-external.c:427
 msgid "_Execute"
-msgstr ""
+msgstr "_Гүйсэдхэхэ"
 
 #: panel/panel-preferences-dialog.c:337
 msgctxt "plugin context menu"
@@ -1597,11 +1597,11 @@ msgstr ""
 
 #: plugins/actions/actions.c:192
 msgid "Hibernate"
-msgstr "Унтахые"
+msgstr "Гибернаци"
 
 #: plugins/actions/actions.c:193
 msgid "_Hibernate"
-msgstr ""
+msgstr "_Гибернаци"
 
 #: plugins/actions/actions.c:194
 msgid "Do you want to suspend to disk?"

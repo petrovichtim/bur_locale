@@ -204,7 +204,7 @@
           "low": "Доодо",
           "sunrise": "Наран гарга",
           "sunset": "Наран һуулга",
-          "temperature": "Дулаан",
+          "temperature": "Температурэ",
           "uv": "УФ индекс",
           "wind": "Һалхин"
         }
@@ -356,7 +356,7 @@
     "home": {
       "avatar-error-title": "Аватар шэнэлэгдээгүй",
       "media": {
-        "idle": "Хүдэлгөөнгүй",
+        "idle": "Хүдэлсэгүй байдал",
         "no-active-player": "Эдэбхитэй тоглуулагша үгы",
         "nothing-playing": "Юуншье табигданагүй",
         "paused": "Зогсоогдоһон",
@@ -512,7 +512,7 @@
         "scheduled-night": "Ажаллажа байна"
       },
       "notification": "Бү һаад хэ",
-      "power-profile": "Тэжээлгэ",
+      "power-profile": "Зайн гал",
       "screen-time": "Дэлгэсын саг",
       "session": "Сеанс",
       "system": "Системэ",
@@ -549,7 +549,7 @@
       "monitor": "Монитор",
       "network": "Һүлжээн",
       "notifications": "Мэдээсэлнүүд",
-      "power": "Тэжээлгэ",
+      "power": "Зайн гал",
       "screen-time": "Дэлгэсын саг",
       "system": "Системэ",
       "weather": "Уларилай шэнжэ"
@@ -647,7 +647,7 @@
         "color-1": "Үнгэ 1",
         "color-2": "Үнгэ 2",
         "color2": "Үнгэ 2",
-        "command": "Команда",
+        "command": "Захиралта",
         "custom-color": "Өөрын",
         "description": "Тайлбари",
         "device": "Түхеэрэмжэ",
@@ -674,7 +674,7 @@
         "interface": "Интерфейс",
         "label": "Шошго",
         "label-min-width": "Шошгын доодо үргэн",
-        "layout": "Байрлал",
+        "layout": "Макет",
         "mirrored": "Толитой",
         "network-speed-compact": "Һүлжээнэй хурдые ехэ бага харуулха",
         "network-speed-decimal-places": "Һүлжээнэй хурдын аравтын орон",
@@ -747,7 +747,7 @@
         "widget-section": "Виджет"
       },
       "state": {
-        "grid": "Тор"
+        "grid": "Сеткэ"
       },
       "title": "Ажалай шэрээнэй виджетнүүд",
       "title-lockscreen": "Түгжэлгын дэлгэсын виджетнүүд",
@@ -796,7 +796,7 @@
   "launcher": {
     "browser": {
       "actions": {
-        "power": "Тэжээлгэ",
+        "power": "Зайн гал",
         "settings": "Тохиргоо"
       },
       "navigation": {
@@ -1475,13 +1475,13 @@
         "history": "Харалгын түүхэ",
         "home": "Нюур",
         "hot-corners": "Халуун булангууд",
-        "idle": "Хүдэлгөөнгүй",
+        "idle": "Хүдэлсэгүй байдал",
         "interface": "Интерфейс",
         "keybinds": "Түргэн тобшонууд",
         "keyboard-layout": "Тобшолуурай хубаари",
         "kinds": "Янзанууд",
         "launcher": "Эхилүүлэгшэ",
-        "layout": "Байрлал",
+        "layout": "Макет",
         "lifecycle": "Ажалай мүшэлгэ",
         "location": "Байдаг газар",
         "lock-screen": "Түгжэлгын дэлгэсэ",
@@ -1496,10 +1496,10 @@
         "night-light": "Һүниин гэрэл",
         "notifications": "Мэдээсэлнүүд",
         "osd": "OSD",
-        "overview": "Тойм",
+        "overview": "Тоймо",
         "pinned-apps": "Бэхилэгдэһэн программанууд",
         "polkit": "Polkit",
-        "power": "Тэжээлгэ",
+        "power": "Зайн гал",
         "privacy": "Нюуса байдал",
         "profile": "Нюур хуудаһан",
         "providers": "Үгэгшэд",
@@ -1543,7 +1543,7 @@
         "panels": "Самбарнууд",
         "plugins": "Плагинууд",
         "popups": "Гарадаг сонхонууд",
-        "power": "Тэжээлгэ",
+        "power": "Зайн гал",
         "screenshot": "Дэлгэсэй зураг",
         "security": "Хубиин нюуса ба аюулгүй байдал",
         "services": "Албанууд",
@@ -1727,7 +1727,7 @@
         },
         "panel-placement": {
           "attached": "Залгаатай",
-          "floating": "Хобоорхо"
+          "floating": "Сүлөөтэй сонхо"
         },
         "panel-transparency": {
           "glass": "Шэл",
@@ -1752,7 +1752,7 @@
         "window-switcher-style": {
           "carousel": "Карусель",
           "compact": "Ехэ бага",
-          "grid": "Тор",
+          "grid": "Сеткэ",
           "icons": "Зүгөөр тэмдэгэй дүрсэнүүд"
         }
       },
@@ -2269,7 +2269,7 @@
         },
         "hot-corners-bottom-left-command": {
           "description": "Доодо зүүн буланда хүрэхэдэ гүйсэдхэгдэхэ shell команда",
-          "label": "Команда"
+          "label": "Захиралта"
         },
         "hot-corners-bottom-right": {
           "description": "Курсор доодо баруун буланда хүрэхэдэ үйлэдэл",
@@ -2277,7 +2277,7 @@
         },
         "hot-corners-bottom-right-command": {
           "description": "Доодо баруун буланда хүрэхэдэ гүйсэдхэгдэхэ shell команда",
-          "label": "Команда"
+          "label": "Захиралта"
         },
         "hot-corners-delay-ms": {
           "description": "Үйлэдэл гүйсэдхэгдэхэһээ урид курсор буланда хэды удаан байха ёһотой (0 — тэрэ дороо)",
@@ -2293,7 +2293,7 @@
         },
         "hot-corners-top-left-command": {
           "description": "Дээдэ зүүн буланда хүрэхэдэ гүйсэдхэгдэхэ shell команда",
-          "label": "Команда"
+          "label": "Захиралта"
         },
         "hot-corners-top-right": {
           "description": "Курсор дээдэ баруун буланда хүрэхэдэ үйлэдэл",
@@ -2301,7 +2301,7 @@
         },
         "hot-corners-top-right-command": {
           "description": "Дээдэ баруун буланда хүрэхэдэ гүйсэдхэгдэхэ shell команда",
-          "label": "Команда"
+          "label": "Захиралта"
         },
         "screen-corners-enabled": {
           "description": "Дэлгэсэй булангуудые хара бүрхэбшөөр бүмбэгэр болгохо",
@@ -2920,7 +2920,7 @@
         },
         "launcher-layout": {
           "description": "«Бүтэн» — харагдалгын хабшуулганууд ба таны профиль, түргэн тобшонуудтай хэрэгсэлэй самбар нэмэнэ; «Хүнгэн» — бэдэрхэ талбари, дуратай һаа категоринуудай тобшонууд ба үрэ дүнгүүдые харуулна",
-          "label": "Байрлал"
+          "label": "Макет"
         },
         "launcher-pinned-apps": {
           "description": "«Тогтоогдоһон» харагдалгада гараар тогтооһон дараалалаар харуулагдаха desktop бэшэлгын ID",
@@ -3094,7 +3094,7 @@
         },
         "session-grid-columns": {
           "description": "Торой баганануудай тоо",
-          "label": "Баганан"
+          "label": "Багана"
         },
         "session-show-shortcuts": {
           "description": "Түргэн тобшонуудай заабари харуулха али нюуха",
@@ -3585,7 +3585,7 @@
         },
         "osd-kinds-keyboard-backlight": {
           "description": "Тобшолуурай гэрэлтүүлгын хэмжээ хубилхада OSD сонхо харуулха",
-          "label": "Тобшолуурай гэрэлтүүлгэ"
+          "label": "Товшуурай гэрэлтүүлгэ"
         },
         "osd-kinds-keyboard-layout": {
           "description": "Оруулгын тобшолуурай хубаари хубилхада OSD сонхо харуулха",
@@ -4521,7 +4521,7 @@
         "network-tx": "Һүлжээн TX",
         "output-volume": "Гаргалтын шангадал",
         "ram": "Һанамжа",
-        "temp": "Дулаан"
+        "temp": "Температурэ"
       },
       "map-placeholders": {
         "effects-profile-name": "Профилиин нэрэ",
@@ -5286,7 +5286,7 @@
         }
       },
       "types": {
-        "active-window": "Идэбхитэй сонхо",
+        "active-window": "Эдэбхитэй сонхо",
         "audio-visualizer": "Абяанай визуализатор",
         "battery": "Батарей",
         "bluetooth": "Bluetooth",

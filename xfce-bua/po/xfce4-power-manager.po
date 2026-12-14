@@ -20,13 +20,13 @@ msgid "Battery"
 msgstr "Батарей"
 
 msgid "Power"
-msgstr "Хүсэн"
+msgstr "Зайн гал"
 
 msgid "Brightness"
 msgstr "Ялагар"
 
 msgid "Shutdown"
-msgstr "Унтарааха"
+msgstr "Унтаргаалта"
 
 msgid "Restart"
 msgstr "Дахин асаалга"
@@ -35,7 +35,7 @@ msgid "Suspend"
 msgstr "Унтуулха"
 
 msgid "Hibernate"
-msgstr "Унтахые"
+msgstr "Гибернаци"
 
 msgid "Settings"
 msgstr "Тохиргоо"
