@@ -170,10 +170,8 @@ msgid "Please report bugs to <%s>."
 msgstr ""
 
 #: settings/main.c:129
-#, fuzzy
-#| msgid "Settings"
 msgid "Desktop Settings"
-msgstr "Тааралдуулга"
+msgstr "Ажалай шэрээ тааралдуулга"
 
 #: settings/main.c:131
 msgid "Unable to contact settings server"
@@ -205,10 +203,9 @@ msgstr ""
 #. Single monitor and per workspace wallpaper
 #: settings/xfdesktop-background-settings.c:729
 #: settings/xfdesktop-background-settings.c:760
-#, fuzzy, c-format
-#| msgid "Wallpaper"
+#, c-format
 msgid "Wallpaper for %s"
-msgstr "Хана"
+msgstr "Дэбисхэр зураг %s"
 
 #: settings/xfdesktop-background-settings.c:734
 msgid "Move this dialog to the display you want to edit the settings for."
@@ -348,10 +345,8 @@ msgid "Window Icons"
 msgstr ""
 
 #: settings/xfdesktop-keyboard-shortcuts-settings.c:67
-#, fuzzy
-#| msgid "Files"
 msgid "File Icons"
-msgstr "Файлнууд"
+msgstr "Файлын тэмдэг"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:19
 msgid "Solid color"
@@ -650,10 +645,8 @@ msgid "<b>Window List Menu</b>"
 msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:728
-#, fuzzy
-#| msgid "Menu"
 msgid "_Menus"
-msgstr "Меню"
+msgstr "_Меню"
 
 #: settings/xfdesktop-settings-ui.glade:753
 msgid "Icon _type:"
@@ -724,10 +717,8 @@ msgid "Behavior"
 msgstr "Аяг зан"
 
 #: settings/xfdesktop-settings-ui.glade:1150
-#, fuzzy
-#| msgid "Desktop"
 msgid "Desktop _Icons"
-msgstr "Ажалай шэрээ"
+msgstr "_Ажалай шэрээнэй тэмдэг"
 
 #: settings/xfdesktop-settings-ui.glade:1204
 msgid ""
@@ -1041,10 +1032,8 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:2308
 #: src/xfdesktop-window-icon-manager.c:319
-#, fuzzy
-#| msgid "Background"
 msgid "_Next Background"
-msgstr "Дэбисхэр"
+msgstr "_Удаадахи дэбисхэр"
 
 #: src/xfdesktop-file-icon-manager.c:2318
 #: src/xfdesktop-window-icon-manager.c:332

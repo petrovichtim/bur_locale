@@ -528,17 +528,13 @@ msgstr ""
 
 #. setup the window properties
 #: mousepad/mousepad-prefs-dialog.c:642 org.xfce.mousepad.desktop.in:18
-#, fuzzy
-#| msgid "Preferences"
 msgid "Mousepad Preferences"
 msgstr "Тааралдуулганууд"
 
 #. set a custom tab label
 #: mousepad/mousepad-print.c:120
-#, fuzzy
-#| msgid "Settings"
 msgid "Document Settings"
-msgstr "Тааралдуулга"
+msgstr "Документын параметрнүүд"
 
 #: mousepad/mousepad-print.c:568
 msgid "Appearance"
@@ -611,16 +607,12 @@ msgid "_Close"
 msgstr "_Хааха"
 
 #: mousepad/mousepad-replace-dialog.c:289
-#, fuzzy
-#| msgid "Search"
 msgid "_Search for:"
-msgstr "Бэдэрэлгэ"
+msgstr "_Бэдэрхэ:"
 
 #: mousepad/mousepad-replace-dialog.c:323
-#, fuzzy
-#| msgid "Replace"
 msgid "Replace _with:"
-msgstr "Һэлгэхэ"
+msgstr "_Һэлгэхэ:"
 
 #: mousepad/mousepad-replace-dialog.c:345
 msgid "Search _direction:"
@@ -661,10 +653,8 @@ msgid "Regular e_xpression"
 msgstr ""
 
 #: mousepad/mousepad-replace-dialog.c:403
-#, fuzzy
-#| msgid "Replace"
 msgid "Replace _all in:"
-msgstr "Һэлгэхэ"
+msgstr "_Бүхыниие һэлгэхэ:"
 
 #: mousepad/mousepad-replace-dialog.c:408
 msgid "Selection"
@@ -914,10 +904,8 @@ msgid "_Search"
 msgstr "_Бэдэрхэ"
 
 #: mousepad/resources/gtk/menus.ui:140
-#, fuzzy
-#| msgid "Search"
 msgid "Search menu"
-msgstr "Бэдэрэлгэ"
+msgstr "\"Бэдэрхэ\" Меню"
 
 #: mousepad/resources/gtk/menus.ui:147
 msgid "Find _Next"
@@ -956,10 +944,8 @@ msgid "_View"
 msgstr "_Үзүүлгэ"
 
 #: mousepad/resources/gtk/menus.ui:184
-#, fuzzy
-#| msgid "View"
 msgid "View menu"
-msgstr "Үзүүлгэ"
+msgstr "\"Үзүүлгэ\" меню"
 
 #: mousepad/resources/gtk/menus.ui:187
 msgid "Select F_ont..."
@@ -1157,10 +1143,8 @@ msgid "_Help"
 msgstr "_Туһаламжа"
 
 #: mousepad/resources/gtk/menus.ui:368
-#, fuzzy
-#| msgid "Help"
 msgid "Help menu"
-msgstr "Туһаламжа"
+msgstr "\"Туһаламжа\" меню"
 
 #: mousepad/resources/gtk/menus.ui:370
 msgid "_Contents"
@@ -1822,10 +1806,8 @@ msgid "Menubar"
 msgstr ""
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:259
-#, fuzzy
-#| msgid "Preferences"
 msgid "Preferences Dialog"
-msgstr "Тааралдуулганууд"
+msgstr "Тааруулгын сонхо"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:260
 msgid "Miscellaneous"

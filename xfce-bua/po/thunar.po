@@ -267,11 +267,10 @@ msgid_plural "This will open %d separate file manager windows."
 msgstr[0] ""
 
 #: thunar/thunar-action-manager.c:1070
-#, fuzzy, c-format
-#| msgid "New Window"
+#, c-format
 msgid "Open %d New Window"
 msgid_plural "Open %d New Windows"
-msgstr[0] "Шэнэ сонхо"
+msgstr[0] "%d Шэнэ сонхо соо нээхэ"
 
 #. add the "Cancel" button
 #. configure the dialog properties
@@ -527,10 +526,8 @@ msgstr ""
 
 #. Dont have a better idea for indendation formatting the 'Arguments:' section
 #: thunar/thunar-application.c:361
-#, fuzzy
-#| msgid "Documents"
 msgid "Arguments:\n"
-msgstr "Документнүүд\n"
+msgstr "Аргументнууд:\n"
 
 #: thunar/thunar-application.c:362
 msgid "URL"
@@ -3203,11 +3200,10 @@ msgid "unreadable"
 msgstr ""
 
 #: thunar/thunar-size-label.c:483 thunar/thunar-util.c:1379
-#, fuzzy, c-format
-#| msgid "Folder"
+#, c-format
 msgid "%d folder"
 msgid_plural "%d folders"
-msgstr[0] "Хабтаһан"
+msgstr[0] "%d Папка"
 
 #: thunar/thunar-size-label.c:485
 #, c-format
@@ -3345,10 +3341,9 @@ msgid "Search for '%1$s' in %2$s"
 msgstr ""
 
 #: thunar/thunar-standard-view.c:1425
-#, fuzzy, c-format
-#| msgid "Search"
+#, c-format
 msgid "Search in %s"
-msgstr "Бэдэрэлгэ"
+msgstr "%s соо бэдэрхэ"
 
 #: thunar/thunar-standard-view.c:2064
 msgid "Loading folder content..."
@@ -3800,10 +3795,8 @@ msgid "Basic"
 msgstr ""
 
 #: thunar/thunar-uca-editor.ui:644
-#, fuzzy
-#| msgid "File name"
 msgid "_File Pattern:"
-msgstr "Файлай нэрэ"
+msgstr "_Файлын хэб:"
 
 #: thunar/thunar-uca-editor.ui:661
 msgid ""
