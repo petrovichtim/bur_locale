@@ -29,7 +29,7 @@ msgid "64-bit"
 msgstr "64-bit"
 
 msgid "About"
-msgstr "Тухай"
+msgstr "программын тухай"
 
 msgid "absolute cell reference"
 msgstr "үүрэй абсолютна ссылкэ"
@@ -275,7 +275,7 @@ msgid "Always on Top"
 msgstr "Сонходуудай дээрэ"
 
 msgid "Always on Visible Workspace"
-msgstr "Бүгэдэ талмайнуудта"
+msgstr "бүхы ажалай талмайнуудта"
 
 msgid "ambient light sensor"
 msgstr "гэрэлтэхые мэдэрэгшэ"
@@ -347,7 +347,7 @@ msgid "append query"
 msgstr "нэмэлтын эрилтэ"
 
 msgid "Application"
-msgstr "Программа"
+msgstr "Приложене"
 
 msgid "application"
 msgstr "хабсаргалта"
@@ -380,7 +380,7 @@ msgid "application system"
 msgstr "хабсаргалтануудай системэ"
 
 msgid "Applications"
-msgstr "Программууд"
+msgstr "Приложенинууд"
 
 msgid "Apply"
 msgstr "Хэрэглэхэ"
@@ -1301,7 +1301,7 @@ msgid "collection item"
 msgstr "суглуулбариин элемент"
 
 msgid "Color"
-msgstr "Үнгэ"
+msgstr "Зүһэн"
 
 msgid "color box"
 msgstr "үнгын хайрсаг"
@@ -1937,7 +1937,7 @@ msgid "Datasheet view"
 msgstr "таблицын гурим"
 
 msgid "Date"
-msgstr "Үдэр"
+msgstr "һара үдэр"
 
 msgid "Date & Time"
 msgstr "Һара үдэр ба саг"
@@ -2111,7 +2111,7 @@ msgid "Developer Site"
 msgstr "хүгжүүлэгшын сайт"
 
 msgid "Device"
-msgstr "Түхеэрэмжэ"
+msgstr "Устройствэ"
 
 msgid "device"
 msgstr "түхеэрэмжэ"
@@ -2126,7 +2126,7 @@ msgid "device independent bitmap"
 msgstr "DIB файл"
 
 msgid "Devices"
-msgstr "Түхеэрэмжэнүүд"
+msgstr "Устройствэнууд"
 
 msgid "diacritic"
 msgstr "диакритическэ тэмдэг"
@@ -2210,7 +2210,7 @@ msgid "disable"
 msgstr "Унтарааха"
 
 msgid "disabled"
-msgstr "болигогдоһон"
+msgstr "унтаагдаһан"
 
 msgid "disabled control"
 msgstr "эдэбхигүй болгоһон хиналта"
@@ -2243,7 +2243,7 @@ msgid "disk space"
 msgstr "дискын багтаса"
 
 msgid "Display"
-msgstr "Дэлгэс"
+msgstr "Дэлгэсэ"
 
 msgid "display"
 msgstr "Дэлгэс"
@@ -2474,7 +2474,7 @@ msgid "edit control"
 msgstr "\"Оролтын талмай\" хиналта"
 
 msgid "Edit menu"
-msgstr "\"Заһабари\" меню"
+msgstr "Заһабаринэ меню"
 
 msgid "edit mode"
 msgstr "заһабариин гурим"
@@ -2978,10 +2978,10 @@ msgid "flyout anchor"
 msgstr "элирэн гарадаг менюгэй тобшо"
 
 msgid "Folder"
-msgstr "Хабтаһан"
+msgstr "Папка"
 
 msgid "folder"
-msgstr "Хабтаһан"
+msgstr "Папка"
 
 msgid "folder home page"
 msgstr "папкын эхин хуудаһан"
@@ -2993,7 +2993,7 @@ msgid "Folder Pane"
 msgstr "папкануудай панель"
 
 msgid "Folders"
-msgstr "Хабтаһанууд"
+msgstr "Папканууд"
 
 msgid "Font"
 msgstr "Үзэгэй хэб"
@@ -3014,7 +3014,7 @@ msgid "font substitution"
 msgstr "шрифт орондонь табилга"
 
 msgid "Fonts"
-msgstr "Үсэгүүд"
+msgstr "Үзэгэй хэбүүд"
 
 msgid "footer"
 msgstr "хуудаһанай доодо заха"
@@ -3443,7 +3443,7 @@ msgid "icon"
 msgstr "Тэмдэг"
 
 msgid "ID"
-msgstr "ИД"
+msgstr "идентификатор"
 
 msgid "identifier"
 msgstr "танигша"
@@ -4217,7 +4217,7 @@ msgid "max points"
 msgstr "тон үндэр балл"
 
 msgid "Maximize"
-msgstr "Томо болгохо"
+msgstr "Сонхо томо болгохо"
 
 msgid "maximize"
 msgstr "сонхые томо болгохо"
@@ -4379,7 +4379,7 @@ msgid "Mini Translator"
 msgstr "мини-оршуулагша"
 
 msgid "Minimize"
-msgstr "Эбхэхэ"
+msgstr "Сонхо эбхэхэ"
 
 msgid "minimize"
 msgstr "эбхэхэ"
@@ -4451,7 +4451,7 @@ msgid "move handle"
 msgstr "зөөлгын маркер"
 
 msgid "Move to Trash"
-msgstr "Хогой саба руу шэлжүүлхэ"
+msgstr "Араг руу зөөхэ"
 
 msgid "Movie Maker"
 msgstr "Киностуди"
@@ -4808,7 +4808,7 @@ msgid "option button"
 msgstr "һэлгүүлдэг тобшо"
 
 msgid "Options"
-msgstr "Шэлэлтэнүүд"
+msgstr "Параметрнууд"
 
 msgid "ordinary character"
 msgstr "юрын һүлдэ тэмдэг"
@@ -5225,7 +5225,7 @@ msgid "postmaster"
 msgstr "почтын администратор"
 
 msgid "Power"
-msgstr "Хүсэн"
+msgstr "Зайн гал"
 
 msgid "power button"
 msgstr "аһааха болигохын тобшо"
@@ -5252,7 +5252,7 @@ msgid "pre-boot"
 msgstr "системэ ашахаһаа урид"
 
 msgid "Preferences"
-msgstr "Тааралдуулганууд"
+msgstr "Тааралдуулга"
 
 msgid "prepaid card"
 msgstr "дебедэй карта"
@@ -6248,7 +6248,7 @@ msgid "setting"
 msgstr "параметр"
 
 msgid "Settings"
-msgstr "Тохиргоо"
+msgstr "Тааралдуулга"
 
 msgid "Settings and Constraints Editor"
 msgstr "параметрнуудай редактор"
@@ -6305,7 +6305,7 @@ msgid "SHIFT key"
 msgstr "SHIFT"
 
 msgid "shortcut"
-msgstr "файлтай холбогшо"
+msgstr "Файлын ярлык"
 
 msgid "Show Desktop"
 msgstr "Ажалай шэрээ харуулха"
@@ -6629,7 +6629,7 @@ msgid "standby"
 msgstr "хүлеэжэ байһан"
 
 msgid "Start"
-msgstr "Эхилхэ"
+msgstr "Захалха"
 
 msgid "start date"
 msgstr "эхилхэ он һара үдэр"
@@ -6803,7 +6803,7 @@ msgid "support"
 msgstr "дэмжэлтэ"
 
 msgid "Suspend"
-msgstr "Унтуулха"
+msgstr "Хүлээлгын горим"
 
 msgid "SVCD"
 msgstr "SVCD"
@@ -7805,7 +7805,7 @@ msgid "worksheet"
 msgstr "таблица баримта"
 
 msgid "Workspace"
-msgstr "Ажалта дайда"
+msgstr "Ажалай талмай"
 
 msgid "workspace"
 msgstr "Ажалта дайда"

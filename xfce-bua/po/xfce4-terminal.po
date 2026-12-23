@@ -56,7 +56,7 @@ msgid "Find"
 msgstr "Олохо"
 
 msgid "Settings"
-msgstr "Тохиргоо"
+msgstr "Тааралдуулга"
 
 msgid "Preferences"
-msgstr "Тааралдуулганууд"
+msgstr "Тааралдуулга"

@@ -264,7 +264,7 @@ msgstr ""
 
 #: common/resources/appearance-dialog.glade:50
 msgid "Medium"
-msgstr "Дамжуулгын хэрэгсэл"
+msgstr "дунда"
 
 #: common/resources/appearance-dialog.glade:53
 msgid "Full"
@@ -387,7 +387,7 @@ msgstr ""
 
 #: common/resources/appearance-dialog.glade:615
 msgid "Rendering"
-msgstr "Дүрсэлэн харуулалга"
+msgstr "зуралга"
 
 #: common/resources/appearance-dialog.glade:647
 msgid "Custom _DPI setting:"
@@ -485,7 +485,7 @@ msgstr ""
 
 #: common/resources/appearance-dialog.glade:1001
 msgid "Setti_ngs"
-msgstr "_Тохиргоо"
+msgstr "_Тааралдуулга"
 
 #: common/resources/color-dialog.glade:46
 #: dialogs/color-settings/xfce4-color-settings.desktop.in:4
@@ -651,7 +651,7 @@ msgstr ""
 #: common/resources/display-dialog.glade:255
 #: dialogs/display-settings/xfce4-display-settings.desktop.in:4
 msgid "Display"
-msgstr "Дэлгэс"
+msgstr "Дэлгэсэ"
 
 #: common/resources/display-dialog.glade:362
 msgid "_Mirror displays"
@@ -896,7 +896,7 @@ msgstr ""
 
 #: common/resources/keyboard-dialog.glade:575
 msgid "Beha_vior"
-msgstr ""
+msgstr "_Аяг зан"
 
 #: common/resources/keyboard-dialog.glade:593
 msgid "Define shortcuts for la_unching applications:"
@@ -948,7 +948,7 @@ msgstr "_Тобшолуурай хубаари"
 
 #: common/resources/keyboard-dialog.glade:1123
 msgid "_Layout"
-msgstr ""
+msgstr "_Макет"
 
 #: common/resources/mouse-dialog.glade:67
 msgid "Use bottom areas as left, middle or right buttons"
@@ -960,7 +960,7 @@ msgstr ""
 
 #: common/resources/mouse-dialog.glade:92
 msgid "Disabled"
-msgstr "Болигогдоһон"
+msgstr "унтаагдаһан"
 
 #: common/resources/mouse-dialog.glade:96
 msgid "Edge scrolling"
@@ -984,7 +984,7 @@ msgstr "Вертикальна"
 
 #: common/resources/mouse-dialog.glade:138
 msgid "Both"
-msgstr "Хоёр, хоюулан"
+msgstr "хоюулан"
 
 #: common/resources/mouse-dialog.glade:156 dialogs/display-settings/main.c:83
 msgid "Left"
@@ -1031,7 +1031,7 @@ msgstr "Хүрэлсэхэ хабтагай"
 
 #: common/resources/mouse-dialog.glade:283
 msgid "De_vice:"
-msgstr "_Түхеэрэмжэ:"
+msgstr "_Устройствэ:"
 
 #: common/resources/mouse-dialog.glade:360
 msgid "Le_ft-handed"
@@ -1144,7 +1144,7 @@ msgstr ""
 
 #: common/resources/mouse-dialog.glade:883
 msgid "Scrolling"
-msgstr "Журнал"
+msgstr "гүйлгэхэ"
 
 #: common/resources/mouse-dialog.glade:906
 msgid "T_ouchpad"
@@ -1186,7 +1186,7 @@ msgstr ""
 
 #: common/resources/mouse-dialog.glade:1263
 msgid "_Devices"
-msgstr ""
+msgstr "_Устройствэнууд"
 
 #: common/resources/mouse-dialog.glade:1300
 msgid "Th_reshold:"
@@ -1203,7 +1203,7 @@ msgstr ""
 
 #: common/resources/mouse-dialog.glade:1369
 msgid "Ti_me:"
-msgstr ""
+msgstr "_Саг:"
 
 #: common/resources/mouse-dialog.glade:1383
 msgid ""
@@ -1240,7 +1240,7 @@ msgstr "Оруулха"
 
 #: common/resources/mouse-dialog.glade:1510
 msgid "_Behavior"
-msgstr ""
+msgstr "_Аяг зан"
 
 #: common/resources/mouse-dialog.glade:1575
 msgid "Cursor si_ze:"
@@ -1252,7 +1252,7 @@ msgstr "Хэмжээ"
 
 #: common/resources/mouse-dialog.glade:1649
 msgid "Preview"
-msgstr "Уридшалан хараха"
+msgstr "Харалга"
 
 #: common/resources/mouse-dialog.glade:1678
 msgid "_Theme"
@@ -1480,7 +1480,7 @@ msgstr ""
 #. TRANSLATORS: keep this lowercase, it is part of a list
 #: dialogs/appearance-settings/main.c:1925
 msgid "command"
-msgstr "команда"
+msgstr "Строчнэ команда"
 
 #: dialogs/appearance-settings/main.c:1949
 #, fuzzy, c-format
@@ -1515,7 +1515,7 @@ msgstr ""
 #: dialogs/mouse-settings/main.c:414 dialogs/mouse-settings/main.c:416
 #: dialogs/mouse-settings/main.c:475
 msgid "Default"
-msgstr "Анханай"
+msgstr "Үгэгдэһэн зандаа"
 
 #: dialogs/appearance-settings/main.c:1961
 #, c-format
@@ -1557,7 +1557,7 @@ msgstr ""
 
 #: dialogs/appearance-settings/main.c:2351
 msgid "_Time:"
-msgstr ""
+msgstr "_Саг:"
 
 #: dialogs/appearance-settings/main.c:2351
 msgid ""
@@ -1775,7 +1775,7 @@ msgstr ""
 #. * profile has been auto-generated for this hardware
 #: dialogs/color-settings/main.c:188
 msgid "Default: "
-msgstr ""
+msgstr "Үгэгдэһэн зандаа:"
 
 #. TRANSLATORS: this is a profile prefix to signify the
 #. * profile his a standard space like AdobeRGB
@@ -1800,7 +1800,7 @@ msgstr ""
 
 #: dialogs/color-settings/main.c:516
 msgid "Device"
-msgstr "Түхеэрэмжэ"
+msgstr "Устройствэ"
 
 #: dialogs/color-settings/main.c:860 dialogs/color-settings/main.c:861
 #: dialogs/color-settings/main.c:862
@@ -1935,7 +1935,7 @@ msgstr ""
 
 #: dialogs/display-settings/display-settings.c:457
 msgid "Display:"
-msgstr "Дэлгэс:"
+msgstr "Дэлгэсэ:"
 
 #: dialogs/display-settings/display-settings.c:465
 msgid "Resolution:"
@@ -1958,7 +1958,7 @@ msgstr ""
 #. We are editing an existing shortcut
 #: dialogs/keyboard-settings/command-dialog.c:147
 msgid "Shortcut:"
-msgstr "Файлтай холбогшо:"
+msgstr "тобшолуурнуудай холбоон:"
 
 #: dialogs/keyboard-settings/command-dialog.c:172
 msgid "Comm_and:"
@@ -2024,7 +2024,7 @@ msgstr "Захиралта"
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:497
 msgid "Shortcut"
-msgstr "Файлтай холбогшо"
+msgstr "тобшолуурнуудай холбоон"
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:594
 msgid "Layout"
@@ -2070,7 +2070,7 @@ msgstr ""
 
 #: dialogs/mime-settings/xfce-mime-chooser.c:120
 msgid "Select Application"
-msgstr "Шэлэхэ хабсаргалта"
+msgstr "шэлэгдэхэ үгэгдэһэн программэ"
 
 #: dialogs/mime-settings/xfce-mime-chooser.c:128
 #: dialogs/mime-settings/xfce-mime-chooser.c:372
@@ -2464,7 +2464,7 @@ msgstr ""
 #: dialogs/mime-settings/xfce-mime-window.c:279
 #: dialogs/mime-settings/xfce4-file-manager.desktop.in:14
 msgid "File Manager"
-msgstr ""
+msgstr "Файлай менеджер"
 
 #: dialogs/mime-settings/xfce-mime-window.c:287
 msgid "The default File Manager will be used to browse the contents of folders."
@@ -2521,7 +2521,7 @@ msgstr ""
 #. Mimes
 #: dialogs/mime-settings/xfce-mime-window.c:442
 msgid "_Others"
-msgstr ""
+msgstr "_Ондоо"
 
 #: dialogs/mime-settings/xfce-mime-window.c:452
 msgid "_Filter:"
@@ -2545,7 +2545,7 @@ msgstr "Байдал"
 
 #: dialogs/mime-settings/xfce-mime-window.c:587
 msgid "Default Application"
-msgstr "Үгэгдэһэн удха хабсаргалта"
+msgstr "Үгэгдэһэн приложене"
 
 #: dialogs/mime-settings/xfce-mime-window.c:763
 #: dialogs/mime-settings/xfce-mime-window.c:932
@@ -3030,7 +3030,7 @@ msgstr ""
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:1072
 msgid "_Monitor"
-msgstr ""
+msgstr "_Монитор"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:1082
 msgid "Refresh"
@@ -3071,7 +3071,7 @@ msgstr "Хадагалха"
 
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:144
 msgid "_Property:"
-msgstr ""
+msgstr "_Шэнжэ:"
 
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:158
 msgid "_Type:"
@@ -3084,7 +3084,7 @@ msgstr "_Түхэл:"
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:197
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:208
 msgid "_Value:"
-msgstr ""
+msgstr "_Удха:"
 
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:363
 msgid "Property names must start with a '/' character"
@@ -3132,7 +3132,7 @@ msgstr "Тааралдуулга"
 
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:414
 msgid "Settings"
-msgstr "Тохиргоо"
+msgstr "Тааралдуулга"
 
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:904
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:916

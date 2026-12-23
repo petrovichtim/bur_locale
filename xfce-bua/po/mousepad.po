@@ -508,7 +508,7 @@ msgstr ""
 #. button labels
 #: mousepad/mousepad-encoding.h:23
 msgid "Default"
-msgstr "Анханай"
+msgstr "Үгэгдэһэн зандаа"
 
 #: mousepad/mousepad-encoding.h:24
 msgid "System"
@@ -577,7 +577,7 @@ msgstr ""
 
 #: mousepad/mousepad-print.c:645
 msgid "Fonts"
-msgstr "Үсэгүүд"
+msgstr "Үзэгэй хэбүүд"
 
 #: mousepad/mousepad-print.c:661
 msgid "Header:"
@@ -636,7 +636,7 @@ msgstr ""
 
 #: mousepad/mousepad-replace-dialog.c:354
 msgid "Up"
-msgstr "Дээшэ, өөдэ"
+msgstr "Дээшэ"
 
 #: mousepad/mousepad-replace-dialog.c:355
 msgid "Down"
@@ -792,7 +792,7 @@ msgstr ""
 #: mousepad/mousepad-window.c:4066
 #, c-format
 msgid "Open '%s'"
-msgstr "Нээхэ %s"
+msgstr "Нэртэй файл нээхэ %s"
 
 #: mousepad/mousepad-window.c:4097
 msgid "No items found"
@@ -838,7 +838,7 @@ msgstr "\"Файл\" меню"
 
 #: mousepad/resources/gtk/menus.ui:27
 msgid "New _Window"
-msgstr ""
+msgstr "_Шэнэ сонхо"
 
 #: mousepad/resources/gtk/menus.ui:28
 msgid "Create a new document in a new window"
@@ -888,7 +888,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:97
 msgid "_Close Window"
-msgstr ""
+msgstr "_Сонхо хааха"
 
 #: mousepad/resources/gtk/menus.ui:98
 msgid "Close this window"
@@ -908,13 +908,12 @@ msgstr "_Заһалга"
 
 #: mousepad/resources/gtk/menus.ui:112
 msgid "Edit menu"
-msgstr "\"Заһабари\" меню"
+msgstr "Заһабаринэ меню"
 
 #: mousepad/resources/gtk/menus.ui:130
-#, fuzzy
 #| msgid "Preferences"
 msgid "Preferences..."
-msgstr "Тааралдуулганууд"
+msgstr "Тааралдуулга..."
 
 #: mousepad/resources/gtk/menus.ui:131
 msgid "Show the preferences dialog"
@@ -1032,7 +1031,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:240
 msgid "_Document"
-msgstr ""
+msgstr "_Документ"
 
 #: mousepad/resources/gtk/menus.ui:241
 msgid "Document menu"
@@ -1095,10 +1094,9 @@ msgid "Insert spaces when the tab button is pressed"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:300
-#, fuzzy
 #| msgid "File"
 msgid "_Filetype"
-msgstr "Файл"
+msgstr "_файлын янза"
 
 #: mousepad/resources/gtk/menus.ui:301
 msgid "Language to use for syntax highlighting"
@@ -1158,7 +1156,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:356
 msgid "_Next Tab"
-msgstr ""
+msgstr "_Удаадахи таб"
 
 #: mousepad/resources/gtk/menus.ui:357
 msgid "Select the next tab"
@@ -1184,7 +1182,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:376
 msgid "_About"
-msgstr "_Тухай"
+msgstr "_программын тухай"
 
 #: mousepad/resources/gtk/menus.ui:377
 msgid "About this application"
@@ -1229,10 +1227,9 @@ msgid "Move the current document to a new window"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:90
-#, fuzzy
 #| msgid "Close"
 msgid "Close _Tab"
-msgstr "Хааха"
+msgstr "_Таб хааха"
 
 #: mousepad/resources/gtk/menus-common.ui:91
 msgid "Close the current document"
@@ -1308,7 +1305,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:186
 msgid "_Fullscreen"
-msgstr "_Бүтэн дэлгэс"
+msgstr "_Бүхы дэлгэс"
 
 #: mousepad/resources/gtk/menus-common.ui:235
 msgid "Paste _Special"
@@ -1570,7 +1567,7 @@ msgstr ""
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:184
 msgid "Dialog"
-msgstr "Диалог"
+msgstr "хөөрэлдөөн"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:199
 msgid "Icons Only"
@@ -1833,7 +1830,7 @@ msgstr ""
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:49
 msgid "Application"
-msgstr "Программа"
+msgstr "Приложене"
 
 #. pack frames
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:258
@@ -1857,7 +1854,7 @@ msgstr ""
 #. add the shortcuts menu entry
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:640
 msgid "Shortcuts..."
-msgstr "Түргэн тобшонууд..."
+msgstr "тобшолуурнуудай холбоон..."
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:644
 msgid "Show the shortcuts dialog"

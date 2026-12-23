@@ -60,11 +60,11 @@ msgstr ""
 
 #: common/xfdesktop-keyboard-shortcuts.c:98
 msgid "_Close Window"
-msgstr ""
+msgstr "_Сонхо хааха"
 
 #: common/xfdesktop-keyboard-shortcuts.c:103
 msgid "Create _Folder"
-msgstr ""
+msgstr "_Бүтээхэ Шэнэ Папка"
 
 #: common/xfdesktop-keyboard-shortcuts.c:104
 #: src/xfdesktop-file-icon-manager.c:1980
@@ -93,7 +93,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Trash"
 msgid "Open _Trash"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 #: common/xfdesktop-keyboard-shortcuts.c:110
 msgid "_Rename"
@@ -121,7 +121,7 @@ msgstr ""
 #: common/xfdesktop-keyboard-shortcuts.c:118
 #: src/xfdesktop-file-icon-manager.c:2215
 msgid "Mo_ve to Trash"
-msgstr ""
+msgstr "_Араг руу зөөхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:121
 #: src/xfdesktop-special-file-icon.c:388
@@ -272,7 +272,7 @@ msgstr "Араг"
 
 #: settings/xfdesktop-file-icon-settings.c:96
 msgid "Devices"
-msgstr "Түхеэрэмжэнүүд"
+msgstr "Устройствэнууд"
 
 #: settings/xfdesktop-file-icon-settings.c:98
 msgid "Network Shares"
@@ -441,11 +441,11 @@ msgstr ""
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:287
 msgid "_Folder:"
-msgstr "_Хабтаһан:"
+msgstr "_Папка:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:301
 msgid "C_olor:"
-msgstr "_Үнгэ:"
+msgstr "_Зүһэн:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:370
 msgid "Change the _background "
@@ -533,7 +533,7 @@ msgstr "Alt"
 #: settings/xfdesktop-settings-ui.glade:69
 #: settings/xfdesktop-settings-ui.glade:106
 msgid "Control"
-msgstr "Хиналта"
+msgstr "Ctrl тобшо"
 
 #: settings/xfdesktop-settings-ui.glade:120
 msgid "Minimized application icons"
@@ -589,7 +589,7 @@ msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:304
 msgid "_Button:"
-msgstr ""
+msgstr "_Тобшо:"
 
 #: settings/xfdesktop-settings-ui.glade:338
 msgid "Mo_difier:"
@@ -613,7 +613,7 @@ msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:494
 msgid "B_utton:"
-msgstr ""
+msgstr "_Тобшо:"
 
 #: settings/xfdesktop-settings-ui.glade:528
 msgid "Modi_fier:"
@@ -663,7 +663,7 @@ msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:813
 msgid "Icon _size:"
-msgstr ""
+msgstr "_Тэмдэгхэн Хэмжээ:"
 
 #: settings/xfdesktop-settings-ui.glade:829
 msgid "48"
@@ -827,7 +827,7 @@ msgstr ""
 
 #: settings/xfdesktop-settings-ui.glade:1548
 msgid "_Keyboard Shortcuts"
-msgstr "_Клавишануудай холболдолгонууд"
+msgstr "_тобшолуурнуудай холбоон"
 
 #: settings/xfdesktop-settings.desktop.in:5
 msgid "Set desktop background and menu and icon behavior"
@@ -839,7 +839,7 @@ msgstr ""
 
 #: src/menu.c:82
 msgid "_Applications"
-msgstr "_Программууд"
+msgstr "_Приложенинууд"
 
 #: src/windowlist.c:78
 msgid "Window List"
@@ -916,7 +916,7 @@ msgstr ""
 #: src/xfdesktop-application.c:1278 src/xfdesktop-application.c:1285
 #: src/xfdesktop-application.c:1292
 msgid "disabled"
-msgstr "болигогдоһон"
+msgstr "унтаагдаһан"
 
 #: src/xfdesktop-application.c:1281
 #, c-format
@@ -990,7 +990,7 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:1972
 msgid "Create _Folder..."
-msgstr ""
+msgstr "_Бүтээхэ Шэнэ Папка..."
 
 #: src/xfdesktop-file-icon-manager.c:2011
 msgid "No templates installed"
@@ -1006,7 +1006,7 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Execute"
-msgstr "_Гүйсэдхэхэ"
+msgstr "_Бүтээхэ"
 
 #: src/xfdesktop-file-icon-manager.c:2064
 msgid "Edit _Launcher"
@@ -1014,7 +1014,7 @@ msgstr ""
 
 #: src/xfdesktop-file-icon-manager.c:2112
 msgid "Ope_n With"
-msgstr ""
+msgstr "_Хабсаргалтаар нээхэ"
 
 #: src/xfdesktop-file-icon-manager.c:2140 src/xfdesktop-file-icon-manager.c:2157
 msgid "Ope_n With Other Application..."
@@ -1180,7 +1180,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Trash"
 msgid "Trash Error"
-msgstr "Хогой саба"
+msgstr "Араг"
 
 #: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"

@@ -241,7 +241,7 @@ msgstr ""
 
 #: common/resources/panel-preferences-dialog.glade:719
 msgid "D_isplay"
-msgstr "_Дэлгэс"
+msgstr "_Дэлгэсэ"
 
 #: common/resources/panel-preferences-dialog.glade:760
 msgid "Dark mode"
@@ -258,7 +258,7 @@ msgstr "_Загбар:"
 
 #: common/resources/panel-preferences-dialog.glade:847
 msgid "C_olor:"
-msgstr "_Үнгэ:"
+msgstr "_Зүһэн:"
 
 #: common/resources/panel-preferences-dialog.glade:862
 msgid "Pick a Panel Color"
@@ -467,7 +467,7 @@ msgstr "Меню"
 
 #: common/resources/clock-dialog.glade:13
 msgid "Decimal"
-msgstr "арбатын"
+msgstr "Десятичнэ саг"
 
 #: common/resources/clock-dialog.glade:16
 msgid "Sexagesimal"
@@ -635,7 +635,7 @@ msgstr ""
 
 #: common/resources/clock-dialog.glade:712
 msgid "Date"
-msgstr "Үдэр"
+msgstr "һара үдэр"
 
 #: common/resources/clock-dialog.glade:757
 msgid "Time"
@@ -724,7 +724,7 @@ msgstr ""
 
 #: common/resources/launcher-dialog.glade:30
 msgid "Default"
-msgstr "Анханай"
+msgstr "Үгэгдэһэн зандаа"
 
 #: common/resources/launcher-dialog.glade:33
 msgid "North"
@@ -989,11 +989,11 @@ msgstr ""
 
 #: common/resources/tasklist-dialog.glade:26
 msgid "Close Window"
-msgstr "Хааха Сонхо"
+msgstr "Сонхо хааха"
 
 #: common/resources/tasklist-dialog.glade:29
 msgid "Minimize Window"
-msgstr "Эбхэхэ Сонхо"
+msgstr "Сонхо эбхэхэ"
 
 #: common/resources/tasklist-dialog.glade:32
 msgid "New Instance"
@@ -1009,7 +1009,7 @@ msgstr ""
 
 #: common/resources/tasklist-dialog.glade:49
 msgid "Window title"
-msgstr "Сонхын гаршагай панель"
+msgstr "Сонхын гаршаг панель дээрэ"
 
 #: common/resources/tasklist-dialog.glade:52
 msgid "Group title and window title"
@@ -1144,7 +1144,7 @@ msgstr "_Шэнжэнүүд"
 #. about item
 #: libxfce4panel/xfce-panel-plugin.c:1257 panel/panel-window.c:3997
 msgid "_About"
-msgstr "_Тухай"
+msgstr "_программын тухай"
 
 #. move item
 #: libxfce4panel/xfce-panel-plugin.c:1268
@@ -1182,7 +1182,7 @@ msgstr "_Сеансһаа гараха"
 #. about item
 #: libxfce4panel/xfce-panel-plugin.c:1365
 msgid "About"
-msgstr "Тухай"
+msgstr "программын тухай"
 
 #: panel/main.c:67
 msgid "Show the 'Panel Preferences' dialog"
@@ -1296,7 +1296,7 @@ msgstr ""
 
 #: panel/main.c:448
 msgid "Execute"
-msgstr "Гүйсэдхэхэ"
+msgstr "Бүтээхэ"
 
 #: panel/panel-application.c:214
 msgid "Failed to launch the migration application"
@@ -1444,12 +1444,12 @@ msgstr ""
 
 #: panel/panel-plugin-external.c:427
 msgid "_Execute"
-msgstr "_Гүйсэдхэхэ"
+msgstr "_Бүтээхэ"
 
 #: panel/panel-preferences-dialog.c:337
 msgctxt "plugin context menu"
 msgid "_About"
-msgstr "_Тухай"
+msgstr "_программын тухай"
 
 #: panel/panel-preferences-dialog.c:341
 msgid "Show about information of the currently selected item"
@@ -1461,7 +1461,7 @@ msgstr ""
 
 #: panel/panel-preferences-dialog.c:574
 msgid "Primary"
-msgstr "Үндэһэн, гол"
+msgstr "гол"
 
 #: panel/panel-preferences-dialog.c:1059
 msgid "The panel and plugin configurations will be permanently removed"
@@ -1585,7 +1585,7 @@ msgstr "Хэрэглэгшэ һэлгэхэ"
 
 #: plugins/actions/actions.c:179
 msgid "_Switch User"
-msgstr ""
+msgstr "_Хэрэглэгшэ һэлгэхэ"
 
 #: plugins/actions/actions.c:185
 msgid "Lock Screen"
@@ -1593,7 +1593,7 @@ msgstr "Дэлгэсэ хаалга"
 
 #: plugins/actions/actions.c:186
 msgid "Loc_k Screen"
-msgstr ""
+msgstr "_Дэлгэсэ хаалга"
 
 #: plugins/actions/actions.c:192
 msgid "Hibernate"
@@ -1631,11 +1631,11 @@ msgstr ""
 
 #: plugins/actions/actions.c:208
 msgid "Suspend"
-msgstr "Унтуулха"
+msgstr "Хүлээлгын горим"
 
 #: plugins/actions/actions.c:209
 msgid "Sus_pend"
-msgstr "_Унтуулха"
+msgstr "_Хүлээлгын горим"
 
 #: plugins/actions/actions.c:210
 msgid "Do you want to suspend to RAM?"
@@ -1652,7 +1652,7 @@ msgstr "Дахин асаалга"
 
 #: plugins/actions/actions.c:217
 msgid "_Restart"
-msgstr ""
+msgstr "_Дахин асаалга"
 
 #: plugins/actions/actions.c:218
 msgid "Are you sure you want to restart?"
@@ -1696,7 +1696,7 @@ msgstr ""
 #. I18N: default tooltip of the application menu
 #: plugins/applicationsmenu/applicationsmenu.c:32
 msgid "Applications"
-msgstr "Программууд"
+msgstr "Приложенинууд"
 
 #: plugins/applicationsmenu/applicationsmenu.c:587
 #: plugins/directorymenu/directorymenu.c:488
@@ -1723,7 +1723,7 @@ msgstr ""
 #: plugins/directorymenu/xfce4-popup-directorymenu.sh:27
 #: plugins/windowmenu/xfce4-popup-windowmenu.sh:27
 msgid "Usage:"
-msgstr "Ашаглалга:"
+msgstr "ажалуулха:"
 
 #: plugins/applicationsmenu/xfce4-popup-applicationsmenu.sh:28
 #: plugins/directorymenu/xfce4-popup-directorymenu.sh:28
@@ -2152,7 +2152,7 @@ msgstr ""
 
 #: plugins/directorymenu/directorymenu.c:1147
 msgid "Create Folder..."
-msgstr ""
+msgstr "Бүтээхэ Шэнэ Папка..."
 
 #: plugins/directorymenu/directorymenu.c:1161
 msgid "Create Text Document..."

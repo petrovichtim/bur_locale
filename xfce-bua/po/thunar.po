@@ -30,7 +30,7 @@ msgstr "_Нээхэ"
 
 #: thunar/thunar-action-manager.c:326 thunar/thunar-dialogs.c:1349
 msgid "_Execute"
-msgstr "_Гүйсэдхэхэ"
+msgstr "_Бүтээхэ"
 
 #: thunar/thunar-action-manager.c:327
 msgid "Edit _Launcher"
@@ -45,10 +45,9 @@ msgid "Open in new _Tab"
 msgstr ""
 
 #: thunar/thunar-action-manager.c:329
-#, fuzzy
 #| msgid "New Window"
 msgid "Open in new _Window"
-msgstr "Шэнэ сонхо"
+msgstr "_Шэнэ сонхо соо нээхэ"
 
 #: thunar/thunar-action-manager.c:330
 msgid "Open Item _Location"
@@ -85,10 +84,9 @@ msgid "_Send To"
 msgstr ""
 
 #: thunar/thunar-action-manager.c:337
-#, fuzzy
 #| msgid "Bookmarks"
 msgid "_Add Bookmark"
-msgstr "Тэмдэгнүүд"
+msgstr "_Тэмдэглэлгэ нэмэхэ"
 
 #: thunar/thunar-action-manager.c:337
 msgid ""
@@ -143,7 +141,7 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:345
 msgid "Create _Folder..."
-msgstr ""
+msgstr "_Бүтээхэ Шэнэ Папка..."
 
 #: thunar/thunar-action-manager.c:345
 msgid "Create an empty folder within the current folder"
@@ -169,7 +167,7 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:350
 msgid "Mo_ve to Trash"
-msgstr "_Хогой саба руу шэлжүүлхэ"
+msgstr "_Араг руу зөөхэ"
 
 #: thunar/thunar-action-manager.c:353 thunar/thunar-application.c:2763
 #: thunar/thunar-uca-editor.c:882
@@ -195,10 +193,9 @@ msgid ""
 msgstr ""
 
 #: thunar/thunar-action-manager.c:359
-#, fuzzy
 #| msgid "Paste"
 msgid "_Paste Link"
-msgstr "Оруулха"
+msgstr "_Ссылкэ оруулха"
 
 #: thunar/thunar-action-manager.c:359
 msgid "Create link to files previously selected by a Cut or Copy command"
@@ -263,10 +260,9 @@ msgid "Are you sure you want to open all folders?"
 msgstr ""
 
 #: thunar/thunar-action-manager.c:1064
-#, fuzzy
 #| msgid "Folders"
 msgid "Open folders"
-msgstr "Хабтаһанууд"
+msgstr "Папка нээхэ"
 
 #: thunar/thunar-action-manager.c:1066
 #, c-format
@@ -511,7 +507,7 @@ msgstr ""
 
 #: thunar/thunar-action-manager.c:3495
 msgid "Ope_n With"
-msgstr ""
+msgstr "_Хабсаргалтаар нээхэ"
 
 #: thunar/thunar-application.c:92
 msgid "Open the bulk rename dialog"
@@ -615,10 +611,9 @@ msgid "Rename _File"
 msgstr ""
 
 #: thunar/thunar-application.c:2275
-#, fuzzy
 #| msgid "File"
 msgid "New File"
-msgstr "Файл"
+msgstr "Шэнэ Файл"
 
 #: thunar/thunar-application.c:2276
 msgid "Create New File"
@@ -952,7 +947,7 @@ msgstr ""
 
 #: thunar/thunar-chooser-model.c:300
 msgid "Default Application"
-msgstr "Үгэгдэһэн удха хабсаргалта"
+msgstr "Үгэгдэһэн приложене"
 
 #: thunar/thunar-chooser-model.c:311
 msgid "Recommended Applications"
@@ -1290,7 +1285,7 @@ msgstr "Хэмжээ:"
 #: thunar/thunar-dialogs.c:961 thunar/thunar-dialogs.c:1011
 #: thunar/thunar-properties-dialog.c:590
 msgid "Modified:"
-msgstr "Хубилгагдаһан:"
+msgstr "ондоо болгогдоһон:"
 
 #. TRANSLATORS: Second part of replace dialog sentence
 #: thunar/thunar-dialogs.c:973
@@ -1432,17 +1427,16 @@ msgstr ""
 
 #: thunar/thunar-enum-types.c:148 plugins/thunar-sbr/thunar-sbr-enum-types.c:134
 msgid "Date Accessed"
-msgstr ""
+msgstr "Һүүлшын нэбтэрэлгэ"
 
 #: thunar/thunar-enum-types.c:149 plugins/thunar-sbr/thunar-sbr-enum-types.c:135
 msgid "Date Modified"
 msgstr ""
 
 #: thunar/thunar-enum-types.c:150
-#, fuzzy
 #| msgid "Delete"
 msgid "Date Deleted"
-msgstr "Усадхаха"
+msgstr "Усадхагдаһан һара үдэр"
 
 #: thunar/thunar-enum-types.c:151
 msgid "Recency"
@@ -1491,7 +1485,6 @@ msgid "File"
 msgstr "Файл"
 
 #: thunar/thunar-enum-types.c:162
-#, fuzzy
 #| msgid "File name"
 msgid "File Name"
 msgstr "Файлай нэрэ"
@@ -1534,7 +1527,7 @@ msgstr ""
 
 #: thunar/thunar-enum-types.c:850
 msgid "Create Folder"
-msgstr "Бүтээхэ Хабтаһан"
+msgstr "Бүтээхэ Шэнэ Папка"
 
 #: thunar/thunar-enum-types.c:851
 msgid "Delete (opposite of create)"
@@ -1586,7 +1579,7 @@ msgstr ""
 #: thunar/thunar-enum-types.c:1044 thunar/thunar-preferences-dialog.c:1022
 #: thunar/thunar-preferences-dialog.c:1062
 msgid "Disabled"
-msgstr "Болигогдоһон"
+msgstr "унтаагдаһан"
 
 #: thunar/thunar-enum-types.c:1045
 msgid "File Manager → Terminal"
@@ -2041,10 +2034,9 @@ msgid "The icon size for the path entry"
 msgstr ""
 
 #: thunar/thunar-path-entry.c:1494
-#, fuzzy
 #| msgid "Search"
 msgid "Stop Search"
-msgstr "Бэдэрэлгэ"
+msgstr "Бэдэрэлгэ зогсоохо"
 
 #. add a tooltip
 #: thunar/thunar-path-entry.c:1497
@@ -2055,7 +2047,7 @@ msgstr ""
 
 #: thunar/thunar-permissions-chooser.c:230
 msgid "Owner:"
-msgstr ""
+msgstr "Эзэн:"
 
 #: thunar/thunar-permissions-chooser.c:249
 msgid "_Access:"
@@ -2063,7 +2055,7 @@ msgstr ""
 
 #: thunar/thunar-permissions-chooser.c:277
 msgid "Gro_up:"
-msgstr ""
+msgstr "_Баг:"
 
 #: thunar/thunar-permissions-chooser.c:299
 msgid "Acc_ess:"
@@ -2071,7 +2063,7 @@ msgstr ""
 
 #: thunar/thunar-permissions-chooser.c:327
 msgid "Others"
-msgstr "Бусад"
+msgstr "Ондоо"
 
 #: thunar/thunar-permissions-chooser.c:335
 msgid "Acce_ss:"
@@ -2198,7 +2190,7 @@ msgstr ""
 #. Display
 #: thunar/thunar-preferences-dialog.c:294
 msgid "Display"
-msgstr "Дэлгэс"
+msgstr "Дэлгэсэ"
 
 #: thunar/thunar-preferences-dialog.c:304
 msgid "Window Settings"
@@ -2231,17 +2223,15 @@ msgid "View _new folders using:"
 msgstr ""
 
 #: thunar/thunar-preferences-dialog.c:368 thunar/thunar-preferences-dialog.c:510
-#, fuzzy
 #| msgid "View"
 msgid "Icon View"
-msgstr "Үзүүлгэ"
+msgstr "Тэмдэг харалга"
 
 #: thunar/thunar-preferences-dialog.c:369
 #: thunar/thunar-preferences-dialog.c:1524
-#, fuzzy
 #| msgid "View"
 msgid "List View"
-msgstr "Үзүүлгэ"
+msgstr "Жагсаалтаар харалга"
 
 #: thunar/thunar-preferences-dialog.c:370
 msgid "Compact View"
@@ -2340,12 +2330,12 @@ msgstr ""
 
 #: thunar/thunar-preferences-dialog.c:542
 msgid "Date"
-msgstr "Үдэр"
+msgstr "һара үдэр"
 
 #: thunar/thunar-preferences-dialog.c:555
 #: plugins/thunar-sbr/thunar-sbr-date-renamer.c:219
 msgid "_Format:"
-msgstr ""
+msgstr "_Формат:"
 
 #. TRANSLATORS: custom date format
 #: thunar/thunar-preferences-dialog.c:568
@@ -2534,7 +2524,7 @@ msgstr ""
 
 #: thunar/thunar-preferences-dialog.c:1028
 msgid "Medium"
-msgstr "Дамжуулгын хэрэгсэл"
+msgstr "дунда хойшолуулга"
 
 #: thunar/thunar-preferences-dialog.c:1033
 msgid "Long"
@@ -2744,7 +2734,7 @@ msgstr ""
 #. Shortcuts
 #: thunar/thunar-preferences-dialog.c:1507
 msgid "Shortcuts"
-msgstr "Түргэн тобшонууд"
+msgstr "тобшолуурнуудай холбоон"
 
 #: thunar/thunar-preferences-dialog.c:1522
 msgid "Window"
@@ -2813,7 +2803,7 @@ msgstr "Юрэнхы"
 
 #: thunar/thunar-properties-dialog.c:380 thunar/thunar-uca-editor.ui:46
 msgid "_Name:"
-msgstr ""
+msgstr "_Нэрэ:"
 
 #: thunar/thunar-properties-dialog.c:420
 msgid "Names:"
@@ -2826,7 +2816,7 @@ msgstr ""
 
 #: thunar/thunar-properties-dialog.c:457
 msgid "_Open With:"
-msgstr ""
+msgstr "_Хабсаргалтаар нээхэ:"
 
 #: thunar/thunar-properties-dialog.c:474
 msgid "Link Target:"
@@ -2847,7 +2837,7 @@ msgstr "Байдаг газар:"
 
 #: thunar/thunar-properties-dialog.c:531
 msgid "Volume:"
-msgstr "Шангадал:"
+msgstr "дискын том:"
 
 #. Third box (created, modified, accessed, deleted)
 #: thunar/thunar-properties-dialog.c:573
@@ -2856,13 +2846,12 @@ msgstr "Бии болоһон:"
 
 #: thunar/thunar-properties-dialog.c:607
 msgid "Accessed:"
-msgstr "Һүүлшын хандалта:"
+msgstr "Һүүлшын нэбтэрэлгэ:"
 
 #: thunar/thunar-properties-dialog.c:624
-#, fuzzy
 #| msgid "Delete"
 msgid "Deleted:"
-msgstr "Усадхаха"
+msgstr "Усадхагдаһан:"
 
 #: thunar/thunar-properties-dialog.c:670
 msgid "Size on Disk:"
@@ -2871,7 +2860,7 @@ msgstr ""
 #. Fifth box (content, capacity, free space)
 #: thunar/thunar-properties-dialog.c:697
 msgid "Content:"
-msgstr "Дотоодо удха:"
+msgstr "Доторхи:"
 
 #: thunar/thunar-properties-dialog.c:725
 #, fuzzy
@@ -2891,7 +2880,7 @@ msgstr ""
 
 #: thunar/thunar-properties-dialog.c:771
 msgid "Usage:"
-msgstr "Ашаглалга:"
+msgstr "ажалуулха:"
 
 #: thunar/thunar-properties-dialog.c:788
 msgid ""
@@ -2971,7 +2960,7 @@ msgstr "Шанарнууд"
 #: thunar/thunar-size-label.c:475 thunar/thunar-tree-view-model.c:1472
 #: thunar/thunar-tree-view-model.c:1485
 msgid "unknown"
-msgstr "мэдэгдээгүй, танигдаагүй"
+msgstr "мэдэгдээгүй"
 
 #: thunar/thunar-properties-dialog.c:1583
 msgid "usable"
@@ -3008,7 +2997,7 @@ msgstr ""
 
 #: thunar/thunar-renamer-dialog.c:232 thunar/thunar-window.c:732
 msgid "_About"
-msgstr "_Тухай"
+msgstr "_программын тухай"
 
 #: thunar/thunar-renamer-dialog.c:232
 msgid "Display information about Thunar Bulk Rename"
@@ -3028,10 +3017,9 @@ msgid "Rename items listed above, keep this window open."
 msgstr ""
 
 #: thunar/thunar-renamer-dialog.c:494
-#, fuzzy
 #| msgid "New Tab"
 msgid "New Name"
-msgstr "Шэнэ таб"
+msgstr "Шэнэ нэрэ"
 
 #: thunar/thunar-renamer-dialog.c:559
 msgid "Click here to view the documentation for the selected rename operation."
@@ -3069,16 +3057,14 @@ msgid "Select files to rename"
 msgstr ""
 
 #: thunar/thunar-renamer-dialog.c:1121
-#, fuzzy
 #| msgid "Files"
 msgid "Audio Files"
-msgstr "Файлнууд"
+msgstr "Аудиофайлнууд"
 
 #: thunar/thunar-renamer-dialog.c:1126
-#, fuzzy
 #| msgid "Files"
 msgid "Image Files"
-msgstr "Файлнууд"
+msgstr "Зурагуудай файлнууд"
 
 #: thunar/thunar-renamer-dialog.c:1131
 #, fuzzy
@@ -3152,7 +3138,7 @@ msgstr[0] ""
 
 #: thunar/thunar-shortcuts-model.c:1063
 msgid "Devices"
-msgstr "Түхеэрэмжэнүүд"
+msgstr "Устройствэнууд"
 
 #: thunar/thunar-shortcuts-model.c:1106
 msgid "Network"
@@ -3353,10 +3339,9 @@ msgid "Sort items in descending order"
 msgstr ""
 
 #: thunar/thunar-standard-view.c:513
-#, fuzzy
 #| msgid "Folders"
 msgid "_Folders First"
-msgstr "Хабтаһанууд"
+msgstr "_Түрүүн папканууд"
 
 #: thunar/thunar-standard-view.c:513
 msgid "Sort folders before files"
@@ -3504,10 +3489,9 @@ msgid "Show size in bytes"
 msgstr ""
 
 #: thunar/thunar-statusbar.c:92
-#, fuzzy
 #| msgid "File"
 msgid "Filetype"
-msgstr "Файл"
+msgstr "файлын янза"
 
 #: thunar/thunar-statusbar.c:92
 msgid "Show filetype"
@@ -3723,7 +3707,7 @@ msgstr ""
 
 #: thunar/thunar-uca-editor.ui:76
 msgid "_Description:"
-msgstr ""
+msgstr "_Найруулан бэшэлгэ:"
 
 #: thunar/thunar-uca-editor.ui:93
 msgid ""
@@ -3869,11 +3853,11 @@ msgstr ""
 
 #: thunar/thunar-uca-editor.ui:741
 msgid "_Audio Files"
-msgstr ""
+msgstr "_Аудиофайлнууд"
 
 #: thunar/thunar-uca-editor.ui:755
 msgid "_Image Files"
-msgstr ""
+msgstr "_Зурагуудай файлнууд"
 
 #: thunar/thunar-uca-editor.ui:770
 #, fuzzy
@@ -4008,7 +3992,7 @@ msgstr ""
 
 #: thunar/thunar-util.c:1477
 msgid "shortcut"
-msgstr "файлтай холбогшо"
+msgstr "Файлын ярлык"
 
 #: thunar/thunar-util.c:1479
 msgid "mountable"
@@ -4052,20 +4036,18 @@ msgid "Open current folder in a new window"
 msgstr ""
 
 #: thunar/thunar-window.c:671
-#, fuzzy
 #| msgid "Close"
 msgid "Close Ta_b"
-msgstr "Хааха"
+msgstr "_Таб хааха"
 
 #: thunar/thunar-window.c:671
 msgid "Close this folder"
 msgstr ""
 
 #: thunar/thunar-window.c:672
-#, fuzzy
 #| msgid "New Window"
 msgid "_Close Window"
-msgstr "Шэнэ сонхо"
+msgstr "_Сонхо хааха"
 
 #: thunar/thunar-window.c:672
 msgid "Close this window"
@@ -4093,7 +4075,7 @@ msgstr "_Дабтаха"
 
 #: thunar/thunar-window.c:678
 msgid "Pr_eferences..."
-msgstr ""
+msgstr "_Тааралдуулга..."
 
 #: thunar/thunar-window.c:678
 msgid "Edit Thunar's Preferences"
@@ -4149,7 +4131,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:690
 msgid "_Shortcuts"
-msgstr "_Түргэн тобшонууд"
+msgstr "_тобшолуурнуудай холбоон"
 
 #: thunar/thunar-window.c:690
 msgid "Toggles the visibility of the shortcuts pane"
@@ -4259,7 +4241,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:711
 msgid "_Icon View"
-msgstr ""
+msgstr "_Тэмдэг харалга"
 
 #: thunar/thunar-window.c:711
 msgid "Display folder content in an icon view"
@@ -4267,7 +4249,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:712
 msgid "_List View"
-msgstr ""
+msgstr "_Жагсаалтаар харалга"
 
 #: thunar/thunar-window.c:712
 msgid "Display folder content in a detailed list view"
@@ -4275,7 +4257,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:713
 msgid "_Compact View"
-msgstr ""
+msgstr "_Нягта үзүүлэлгэ"
 
 #: thunar/thunar-window.c:713
 msgid "Display folder content in a compact list view"
@@ -4287,7 +4269,7 @@ msgstr "_шэглэн ошолго"
 
 #: thunar/thunar-window.c:716
 msgid "F_ile System"
-msgstr ""
+msgstr "_Файлын системэ"
 
 #: thunar/thunar-window.c:717
 msgid "_Home"
@@ -4307,7 +4289,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:719
 msgid "_Computer"
-msgstr ""
+msgstr "_Компьютер"
 
 #: thunar/thunar-window.c:719
 msgid ""
@@ -4399,10 +4381,9 @@ msgid "Switch to Previous Tab"
 msgstr ""
 
 #: thunar/thunar-window.c:741
-#, fuzzy
 #| msgid "New Tab"
 msgid "_Next Tab"
-msgstr "Шэнэ таб"
+msgstr "_Удаадахи таб"
 
 #: thunar/thunar-window.c:741
 msgid "Switch to Next Tab"
@@ -4435,7 +4416,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:1168
 msgid "Size: "
-msgstr ""
+msgstr "Хэмжээ:"
 
 #. TRANSLATORS: `Catfish' is a software package, please don't translate it.
 #: thunar/thunar-window.c:1273
@@ -4447,10 +4428,9 @@ msgid "Restore Selected Items"
 msgstr ""
 
 #: thunar/thunar-window.c:3101
-#, fuzzy
 #| msgid "Close"
 msgid "Close tab"
-msgstr "Хааха"
+msgstr "Таб хааха"
 
 #: thunar/thunar-window.c:3629
 #, c-format
@@ -4569,7 +4549,7 @@ msgstr ""
 
 #: thunarx/thunarx-property-page.c:111
 msgid "Label"
-msgstr "DNS-нэрэ"
+msgstr "Тэмдэг"
 
 #: thunarx/thunarx-property-page.c:112
 msgid "Text of the page's label"
@@ -4755,7 +4735,7 @@ msgstr ""
 
 #: plugins/thunar-apr/thunar-apr-image-page.c:117
 msgid "Image"
-msgstr "Тоото зураг"
+msgstr "зураг"
 
 #: plugins/thunar-apr/thunar-apr-image-page.c:132
 msgid "Image Type:"
@@ -4879,7 +4859,7 @@ msgstr ""
 #: plugins/thunar-sbr/thunar-sbr-insert-renamer.c:178
 #: plugins/thunar-sbr/thunar-sbr-number-renamer.c:261
 msgid "_Text:"
-msgstr ""
+msgstr "_Текст:"
 
 #: plugins/thunar-sbr/thunar-sbr-insert-renamer.c:387
 msgid "Insert / Overwrite"
@@ -4914,10 +4894,9 @@ msgid "Remove Characters"
 msgstr ""
 
 #: plugins/thunar-sbr/thunar-sbr-replace-renamer.c:212
-#, fuzzy
 #| msgid "Search"
 msgid "_Search For:"
-msgstr "Бэдэрэлгэ"
+msgstr "_Бэдэрхэ:"
 
 #. reset to default tooltip
 #: plugins/thunar-sbr/thunar-sbr-replace-renamer.c:220
@@ -5076,10 +5055,9 @@ msgid "Browse the filesystem with the file manager"
 msgstr ""
 
 #: thunar.desktop.in:5
-#, fuzzy
 #| msgid "File name"
 msgid "File Manager"
-msgstr "Файлай нэрэ"
+msgstr "Файлай менеджер"
 
 #: thunar.desktop.in:6
 msgid ""

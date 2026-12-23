@@ -23,10 +23,10 @@ msgid "Find"
 msgstr "Олохо"
 
 msgid "Applications"
-msgstr "Программууд"
+msgstr "Приложенинууд"
 
 msgid "Settings"
-msgstr "Тохиргоо"
+msgstr "Тааралдуулга"
 
 msgid "Run"
 msgstr "Ябуулха"

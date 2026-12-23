@@ -160,7 +160,7 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-dialog.glade:309
 msgid "Title"
-msgstr "Нэрэ"
+msgstr "Сонхын нэр"
 
 #: settings-dialogs/xfwm4-dialog.glade:314
 msgid "The window title cannot be removed"
@@ -184,11 +184,11 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-dialog.glade:426
 msgid "Minimize"
-msgstr "Эбхэхэ"
+msgstr "Сонхо эбхэхэ"
 
 #: settings-dialogs/xfwm4-dialog.glade:447
 msgid "Maximize"
-msgstr "Томо болгохо"
+msgstr "Сонхо томо болгохо"
 
 #: settings-dialogs/xfwm4-dialog.glade:468
 msgid "Close"
@@ -370,20 +370,18 @@ msgid "Hide window"
 msgstr ""
 
 #: settings-dialogs/xfwm4-settings.c:216
-#, fuzzy
 #| msgid "Maximize"
 msgid "Maximize window"
-msgstr "Ехэдхүүлхэ"
+msgstr "Сонхо томо болгохо"
 
 #: settings-dialogs/xfwm4-settings.c:217
 msgid "Fill window"
 msgstr ""
 
 #: settings-dialogs/xfwm4-settings.c:218
-#, fuzzy
 #| msgid "Always on Top"
 msgid "Always on top"
-msgstr "Үргэлжэ дээрэ"
+msgstr "Сонходуудай дээрэ"
 
 #: settings-dialogs/xfwm4-settings.c:219
 msgid "Nothing"
@@ -395,7 +393,7 @@ msgstr "Зүүн"
 
 #: settings-dialogs/xfwm4-settings.c:225
 msgid "Center"
-msgstr "Дундуурынь тэгшэрүүлхэ"
+msgstr "Тэг дундань"
 
 #: settings-dialogs/xfwm4-settings.c:226
 msgid "Right"
@@ -411,7 +409,7 @@ msgstr "Үйлэдэлгэ"
 
 #: settings-dialogs/xfwm4-settings.c:499
 msgid "Shortcut"
-msgstr "Файлтай холбогшо"
+msgstr "тобшолуурнуудай холбоон"
 
 #: settings-dialogs/xfwm4-settings.c:894
 #, c-format
@@ -716,7 +714,7 @@ msgstr ""
 
 #: src/menu.c:47
 msgid "Ma_ximize"
-msgstr "_Томо болгохо"
+msgstr "_Сонхо томо болгохо"
 
 #: src/menu.c:48
 #, fuzzy
@@ -726,7 +724,7 @@ msgstr "Ехэдхүүлхэ"
 
 #: src/menu.c:49
 msgid "Mi_nimize"
-msgstr "_Эбхэхэ"
+msgstr "_Сонхо эбхэхэ"
 
 #: src/menu.c:50
 msgid "Minimize _Other Windows"
@@ -770,7 +768,7 @@ msgstr ""
 
 #: src/menu.c:61
 msgid "_Fullscreen"
-msgstr "_Бүтэн дэлгэс"
+msgstr "_Бүхы дэлгэс"
 
 #: src/menu.c:62
 msgid "Leave _Fullscreen"
@@ -783,7 +781,7 @@ msgstr ""
 #. ----------------------------------------------
 #: src/menu.c:65
 msgid "Always on _Visible Workspace"
-msgstr "_Бүгэдэ талмайнуудта"
+msgstr "_бүхы ажалай талмайнуудта"
 
 #: src/menu.c:66
 msgid "Move to Another _Workspace"

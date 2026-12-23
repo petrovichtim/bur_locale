@@ -32,13 +32,13 @@ msgid "Restart"
 msgstr "Дахин асаалга"
 
 msgid "Suspend"
-msgstr "Унтуулха"
+msgstr "Хүлээлгын горим"
 
 msgid "Hibernate"
 msgstr "Гибернаци"
 
 msgid "Settings"
-msgstr "Тохиргоо"
+msgstr "Тааралдуулга"
 
 msgid "Lock Screen"
 msgstr "Дэлгэсэ хаалга"

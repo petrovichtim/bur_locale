@@ -70,7 +70,7 @@ msgstr ""
 
 #: libxfce4session-client/xfce-session-client.c:1066
 msgid "ID"
-msgstr "ИД"
+msgstr "идентификатор"
 
 #: libxfce4session-client/xfce-session-client.c:1067
 msgid "Disable session management"
@@ -90,7 +90,7 @@ msgstr ""
 
 #: libxfsm/xfsm-util.c:388
 msgid "Last accessed"
-msgstr ""
+msgstr "Һүүлшын нэбтэрэлгэ"
 
 #: settings/main.c:102
 msgid "Settings manager socket"
@@ -434,7 +434,7 @@ msgstr ""
 #. "Start" button
 #: xfce4-session/xfsm-chooser.c:218
 msgid "Start"
-msgstr "Эхилхэ"
+msgstr "Захалха"
 
 #: xfce4-session/xfsm-chooser.c:219
 msgid "Start an existing session."
@@ -572,7 +572,7 @@ msgstr "_Унтарааха"
 
 #: xfce4-session/xfsm-logout-dialog.c:299
 msgid "Sus_pend"
-msgstr "_Унтуулха"
+msgstr "_Хүлээлгын горим"
 
 #: xfce4-session/xfsm-logout-dialog.c:321
 msgid "_Hibernate"
