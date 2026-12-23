@@ -485,7 +485,7 @@ msgid "Measure map"
 msgstr "Хэмжээ зэргэсүүлхэ"
 
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 msgid "Menu bar"
 msgstr "Менюгэй мүр"

@@ -431,7 +431,7 @@ msgid "Medium"
 msgstr "Дамжуулгын хэрэгсэл"
 
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 msgid "Minimize"
 msgstr "Эбхэхэ"

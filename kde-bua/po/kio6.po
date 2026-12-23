@@ -2089,7 +2089,7 @@ msgstr "Заагдаһан папка үгы гү, али уншагдахаар
 #: filewidgets/kdiroperator.cpp:2045
 #, kde-format
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 #: filewidgets/kdiroperator.cpp:2050
 #, kde-format

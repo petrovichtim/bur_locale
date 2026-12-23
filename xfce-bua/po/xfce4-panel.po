@@ -687,7 +687,7 @@ msgstr ""
 
 #: common/resources/directorymenu-dialog.glade:257
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 #: common/resources/directorymenu-dialog.glade:288
 msgid "Sort _by:"

@@ -172,7 +172,7 @@ msgstr ""
 
 #: settings-dialogs/xfwm4-dialog.glade:363
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 #: settings-dialogs/xfwm4-dialog.glade:384
 msgid "Stick"

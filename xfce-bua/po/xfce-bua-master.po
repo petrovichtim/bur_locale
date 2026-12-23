@@ -4274,7 +4274,7 @@ msgid "Memory Usage"
 msgstr "хадуусые ашаглалта"
 
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 msgid "menu"
 msgstr "меню"

@@ -4382,7 +4382,7 @@ msgstr ""
 
 #: thunar/thunar-window.c:748
 msgid "Menu"
-msgstr "Сэс"
+msgstr "Меню"
 
 #: thunar/thunar-window.c:748
 msgid "Show the menu"
