@@ -69,7 +69,7 @@ msgstr "_Бүтээхэ Шэнэ Папка"
 #: common/xfdesktop-keyboard-shortcuts.c:104
 #: src/xfdesktop-file-icon-manager.c:1980
 msgid "Create _Document"
-msgstr ""
+msgstr "_Байгуулха Документ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:105
 #: src/xfdesktop-file-icon-manager.c:2038 src/xfdesktop-special-file-icon.c:372
@@ -90,10 +90,8 @@ msgid "Open _Home"
 msgstr ""
 
 #: common/xfdesktop-keyboard-shortcuts.c:109
-#, fuzzy
-#| msgid "Trash"
 msgid "Open _Trash"
-msgstr "Араг"
+msgstr "_Араг нээхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:110
 msgid "_Rename"

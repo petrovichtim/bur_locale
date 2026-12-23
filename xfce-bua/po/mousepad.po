@@ -163,10 +163,8 @@ msgstr ""
 
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:392 mousepad/mousepad-dialogs.c:532
-#, fuzzy
-#| msgid "Save as"
 msgid "Save Changes"
-msgstr "Гэжэ хадагалха"
+msgstr "Хубилалтануудые хадагалха"
 
 #: mousepad/mousepad-dialogs.c:402
 msgid "_Don't Save"
@@ -265,7 +263,7 @@ msgstr ""
 
 #: mousepad/mousepad-dialogs.c:1126
 msgid "Text Files"
-msgstr ""
+msgstr "Текстовэ файлнууд"
 
 #: mousepad/mousepad-dialogs.c:1132
 msgid "All Files"
@@ -274,7 +272,7 @@ msgstr "Бүхы файлнууд"
 #. create the dialog
 #: mousepad/mousepad-dialogs.c:1151
 msgid "Save As"
-msgstr "Хадагалха абаашаха"
+msgstr "Иигэжэ хадагалха"
 
 #. create new file chooser dialog
 #: mousepad/mousepad-dialogs.c:1226
@@ -318,10 +316,8 @@ msgid "_Save"
 msgstr "_Хадагалха"
 
 #: mousepad/mousepad-dialogs.h:36
-#, fuzzy
-#| msgid "Save as"
 msgid "Save _As"
-msgstr "Гэжэ хадагалха"
+msgstr "_Иигэжэ хадагалха"
 
 #: mousepad/mousepad-dialogs.h:37
 msgid "Re_vert"
@@ -592,10 +588,8 @@ msgid "Line numbers:"
 msgstr ""
 
 #: mousepad/mousepad-replace-dialog.c:169
-#, fuzzy
-#| msgid "Replace"
 msgid "_Replace All"
-msgstr "Һэлгэхэ"
+msgstr "_Бүхыниие һэлгэхэ"
 
 #: mousepad/mousepad-replace-dialog.c:169 mousepad/mousepad-replace-dialog.c:267
 msgid "_Replace"
@@ -603,10 +597,8 @@ msgstr "_Һэлгэхэ"
 
 #. set dialog properties
 #: mousepad/mousepad-replace-dialog.c:256
-#, fuzzy
-#| msgid "Replace"
 msgid "Find and Replace"
-msgstr "Һэлгэхэ"
+msgstr "Оложо һэлгэхэ"
 
 #. dialog buttons
 #: mousepad/mousepad-replace-dialog.c:262
@@ -869,10 +861,8 @@ msgid "Clear the recently used files history"
 msgstr ""
 
 #: mousepad/resources/gtk/menus.ui:68
-#, fuzzy
-#| msgid "Save as"
 msgid "Save A_ll"
-msgstr "Гэжэ хадагалха"
+msgstr "_Бүхыниие хадагалха"
 
 #: mousepad/resources/gtk/menus.ui:69
 msgid "Save all document in this window"
@@ -1209,10 +1199,8 @@ msgid "Save the current document"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:63
-#, fuzzy
-#| msgid "Save as"
 msgid "Save _As..."
-msgstr "Гэжэ хадагалха"
+msgstr "_Иигэжэ хадагалха..."
 
 #: mousepad/resources/gtk/menus-common.ui:64
 msgid "Save current document as another file"
@@ -1289,7 +1277,7 @@ msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:166
 msgid "Find and Rep_lace..."
-msgstr ""
+msgstr "_Оложо һэлгэхэ..."
 
 #: mousepad/resources/gtk/menus-common.ui:167
 msgid "Search for and replace text"
@@ -1340,10 +1328,8 @@ msgid "Delete the current selection"
 msgstr ""
 
 #: mousepad/resources/gtk/menus-common.ui:255
-#, fuzzy
-#| msgid "Delete"
 msgid "Delete _Line"
-msgstr "Усадхаха"
+msgstr "_Мүр усадхаха"
 
 #: mousepad/resources/gtk/menus-common.ui:256
 msgid "Delete the current line"
@@ -1667,10 +1653,8 @@ msgstr ""
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:732
 #: plugins/gspell-plugin/mousepad-plugin-gspell.c:50
-#, fuzzy
-#| msgid "Edit"
 msgid "Editor"
-msgstr "Заһалга"
+msgstr "Заһабарилагша"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:763
 msgid "Client-side decorations (restart required)"

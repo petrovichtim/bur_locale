@@ -95,10 +95,8 @@ msgid ""
 msgstr ""
 
 #: thunar/thunar-action-manager.c:338
-#, fuzzy
-#| msgid "Desktop"
 msgid "Send to _Desktop"
-msgstr "Ажалай шэрээ"
+msgstr "_Ажалай шэрээ дээрэ эльгээхэ"
 
 #: thunar/thunar-action-manager.c:339
 msgid "_Properties..."
@@ -148,10 +146,8 @@ msgid "Create an empty folder within the current folder"
 msgstr ""
 
 #: thunar/thunar-action-manager.c:346
-#, fuzzy
-#| msgid "Documents"
 msgid "Create _Document"
-msgstr "Документнүүд"
+msgstr "_Байгуулха Документ"
 
 #: thunar/thunar-action-manager.c:346
 msgid "Create a new document from a template"
@@ -589,10 +585,9 @@ msgid "Failed to rename \"%s\" (%s)"
 msgstr ""
 
 #: thunar/thunar-application.c:2149 thunar/thunar-properties-dialog.c:1148
-#, fuzzy, c-format
-#| msgid "File name"
+#, c-format
 msgid "Failed to rename \"%s\""
-msgstr "Файлай нэрэ"
+msgstr "\"%s\" нэрэ һэлгэгдэхэгүй"
 
 #: thunar/thunar-application.c:2195
 msgid "Rename Launcher Options"
@@ -1356,10 +1351,8 @@ msgid "Warning"
 msgstr "Һэргылэлгэ"
 
 #: thunar/thunar-dialogs.c:1261
-#, fuzzy
-#| msgid "Close"
 msgid "Close Pane"
-msgstr "Хааха"
+msgstr "Сонхо соо самбар хааха"
 
 #: thunar/thunar-dialogs.c:1264 thunar/thunar-permissions-chooser.c:600
 msgid "Do _not ask me again"
@@ -2613,10 +2606,8 @@ msgid "Advanced"
 msgstr "Нэмэри"
 
 #: thunar/thunar-preferences-dialog.c:1178
-#, fuzzy
-#| msgid "File name"
 msgid "File Transfer"
-msgstr "Файлай нэрэ"
+msgstr "Файл эльгээлгэ"
 
 #: thunar/thunar-preferences-dialog.c:1195
 msgid "Transfer files in parallel:"
@@ -2863,10 +2854,8 @@ msgid "Content:"
 msgstr "Доторхи:"
 
 #: thunar/thunar-properties-dialog.c:725
-#, fuzzy
-#| msgid "Files"
 msgid "Filesystem:"
-msgstr "Файлнууд"
+msgstr "Файлын системэ:"
 
 #: thunar/thunar-properties-dialog.c:747
 msgid "Capacity:"
@@ -2945,16 +2934,14 @@ msgid "Failed to change icon of \"%s\""
 msgstr ""
 
 #: thunar/thunar-properties-dialog.c:1378
-#, fuzzy, c-format
-#| msgid "Properties"
+#, c-format
 msgid "%s (%s) - Properties"
-msgstr "Шанарнууд"
+msgstr "%s (%s) — Шэнжэнүүд"
 
 #: thunar/thunar-properties-dialog.c:1380
-#, fuzzy, c-format
-#| msgid "Properties"
+#, c-format
 msgid "%s - Properties"
-msgstr "Шанарнууд"
+msgstr "%s — Шэнжэнүүд"
 
 #: thunar/thunar-properties-dialog.c:1423 thunar/thunar-size-label.c:390
 #: thunar/thunar-size-label.c:475 thunar/thunar-tree-view-model.c:1472
@@ -3067,18 +3054,14 @@ msgid "Image Files"
 msgstr "Зурагуудай файлнууд"
 
 #: thunar/thunar-renamer-dialog.c:1131
-#, fuzzy
-#| msgid "Videos"
 msgid "Video Files"
-msgstr "Видео"
+msgstr "Видеофайлнууд"
 
 #. just popup the about dialog
 #: thunar/thunar-renamer-dialog.c:1267 thunar-bulk-rename.desktop.in:3
 #: thunar-bulk-rename.desktop.in:5
-#, fuzzy
-#| msgid "File name"
 msgid "Bulk Rename"
-msgstr "Файлай нэрэ"
+msgstr "Олноор нэрэ һэлгэлгэ"
 
 #: thunar/thunar-renamer-dialog.c:1267
 msgid ""
@@ -3860,16 +3843,12 @@ msgid "_Image Files"
 msgstr "_Зурагуудай файлнууд"
 
 #: thunar/thunar-uca-editor.ui:770
-#, fuzzy
-#| msgid "Files"
 msgid "_Text Files"
-msgstr "Файлнууд"
+msgstr "_Текстовэ файлнууд"
 
 #: thunar/thunar-uca-editor.ui:784
-#, fuzzy
-#| msgid "Videos"
 msgid "_Video Files"
-msgstr "Видео"
+msgstr "_Видеофайлнууд"
 
 #: thunar/thunar-uca-editor.ui:798
 msgid "_Other Files"
@@ -4572,10 +4551,8 @@ msgid "Don't unload the plugin from memory"
 msgstr ""
 
 #: thunarx/thunarx-renamer.c:155
-#, fuzzy
-#| msgid "Help"
 msgid "Help URL"
-msgstr "Туһаламжа"
+msgstr "Туһаламжын хаяг"
 
 #: thunarx/thunarx-renamer.c:156
 msgid "The URL to the documentation of the renamer"

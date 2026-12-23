@@ -403,10 +403,8 @@ msgid "DPI"
 msgstr ""
 
 #: common/resources/appearance-dialog.glade:714
-#, fuzzy
-#| msgid "Font"
 msgid "_Fonts"
-msgstr "Үсэг"
+msgstr "_Үзэгэй хэбүүд"
 
 #: common/resources/appearance-dialog.glade:757
 msgid "Show images on _buttons"
