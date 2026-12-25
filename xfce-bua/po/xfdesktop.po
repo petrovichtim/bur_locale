@@ -29,10 +29,8 @@ msgid "Activate _Secondary Menu"
 msgstr ""
 
 #: common/xfdesktop-keyboard-shortcuts.c:78
-#, fuzzy
-#| msgid "Background"
 msgid "Cycle Next Background"
-msgstr "Дэбисхэр"
+msgstr "Дэбисхэр Һэлгэхэ"
 
 #: common/xfdesktop-keyboard-shortcuts.c:84
 msgid "_Activate Icon"
@@ -1164,10 +1162,8 @@ msgid "The selected files could not be deleted"
 msgstr ""
 
 #: src/xfdesktop-file-utils.c:935 src/xfdesktop-file-utils.c:983
-#, fuzzy
-#| msgid "Trash"
 msgid "Trash Error"
-msgstr "Араг"
+msgstr "Арагай алдуу"
 
 #: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"
@@ -1237,10 +1233,8 @@ msgid "Create New Folder"
 msgstr "Бүтээхэ Шэнэ Папка"
 
 #: src/xfdesktop-file-utils.c:1400
-#, fuzzy
-#| msgid "Properties"
 msgid "File Properties Error"
-msgstr "Шанарнууд"
+msgstr "Файлын шэнжэнүүдай алдуу"
 
 #: src/xfdesktop-file-utils.c:1401
 msgid "The file properties dialog could not be opened"

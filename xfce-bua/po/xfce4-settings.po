@@ -630,7 +630,7 @@ msgstr ""
 #: common/resources/display-dialog.glade:171
 #: dialogs/display-settings/main.c:1673
 msgid "Xfce Panel"
-msgstr ""
+msgstr "Самбар Xfce"
 
 #: common/resources/display-dialog.glade:184
 msgid "Desktop icons"

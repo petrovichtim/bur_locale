@@ -46,10 +46,8 @@ msgid ""
 msgstr ""
 
 #: xfce4-panel.desktop.in:12
-#, fuzzy
-#| msgid "Panel"
 msgid "Xfce Panel"
-msgstr "Хабтагай"
+msgstr "Самбар Xfce"
 
 #: xfce4-panel.desktop.in:13
 msgid ""
@@ -94,10 +92,8 @@ msgid "Background image"
 msgstr ""
 
 #: common/resources/panel-preferences-dialog.glade:136
-#, fuzzy
-#| msgid "Preferences"
 msgid "Panel Preferences"
-msgstr "Тааралдуулганууд"
+msgstr "Самбрай тааралдуулганууд"
 
 #: common/resources/panel-preferences-dialog.glade:153
 #: common/resources/actions-dialog.glade:82
@@ -383,17 +379,13 @@ msgid ""
 msgstr ""
 
 #: common/resources/actions-dialog.glade:354
-#, fuzzy
-#| msgid "Applications"
 msgid "_Actions"
-msgstr "Программанууд"
+msgstr "_Хэхэ"
 
 #: common/resources/applicationsmenu-dialog.glade:23
 #: plugins/applicationsmenu/applicationsmenu.desktop.in.in:4
-#, fuzzy
-#| msgid "Applications"
 msgid "Applications Menu"
-msgstr "Программанууд"
+msgstr "Приложенинуудай меню"
 
 #: common/resources/applicationsmenu-dialog.glade:101
 #: common/resources/directorymenu-dialog.glade:136
@@ -460,10 +452,8 @@ msgid "Select A Menu File"
 msgstr ""
 
 #: common/resources/applicationsmenu-dialog.glade:371
-#, fuzzy
-#| msgid "Menu"
 msgid "Menu File"
-msgstr "Меню"
+msgstr "Файлын меню"
 
 #: common/resources/clock-dialog.glade:13
 msgid "Decimal"
@@ -538,10 +528,8 @@ msgid "Configuration tool:"
 msgstr ""
 
 #: common/resources/clock-dialog.glade:227
-#, fuzzy
-#| msgid "Settings"
 msgid "Time Settings"
-msgstr "Тааралдуулга"
+msgstr "Сагын тааралдуулга"
 
 #: common/resources/clock-dialog.glade:263
 msgid ""
