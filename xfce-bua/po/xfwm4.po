@@ -68,10 +68,8 @@ msgid "Workspace %d"
 msgstr "Ажалай талмай %d"
 
 #: settings-dialogs/workspace-settings.c:304
-#, fuzzy
-#| msgid "Workspace"
 msgid "Workspace Name"
-msgstr "Ажалай талмай"
+msgstr "Ажалай талмайн нэрэ"
 
 #: settings-dialogs/workspace-settings.c:419
 #: settings-dialogs/xfwm4-settings.c:236
@@ -80,10 +78,8 @@ msgstr ""
 
 #: settings-dialogs/xfce-wm-settings.desktop.in:4
 #: settings-dialogs/xfwm4-dialog.glade:61
-#, fuzzy
-#| msgid "Window"
 msgid "Window Manager"
-msgstr "Сонхо"
+msgstr "Сонхонуудые менеджер"
 
 #: settings-dialogs/xfce-wm-settings.desktop.in:5
 msgid "Configure window behavior and shortcuts"
@@ -716,10 +712,8 @@ msgid "Ma_ximize"
 msgstr "_Сонхо томо болгохо"
 
 #: src/menu.c:48
-#, fuzzy
-#| msgid "Maximize"
 msgid "Unma_ximize"
-msgstr "Ехэдхүүлхэ"
+msgstr "_Хэмжээень һэргээхэ"
 
 #: src/menu.c:49
 msgid "Mi_nimize"
@@ -756,10 +750,8 @@ msgstr ""
 
 #. ----------------------------------------------
 #: src/menu.c:59
-#, fuzzy
-#| msgid "Window"
 msgid "Roll Window Up"
-msgstr "Сонхо"
+msgstr "Гаршаг болгон эбхэхэ"
 
 #: src/menu.c:60
 msgid "Roll Window Down"

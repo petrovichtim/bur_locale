@@ -905,10 +905,8 @@ msgid "<b>Use system defaults</b>"
 msgstr ""
 
 #: common/resources/keyboard-dialog.glade:817
-#, fuzzy
-#| msgid "Keyboard"
 msgid "_Keyboard model"
-msgstr "Тобшолуур"
+msgstr "_Тобшолуурын модель"
 
 #: common/resources/keyboard-dialog.glade:861
 msgid "Change la_yout option"
@@ -1008,10 +1006,8 @@ msgstr ""
 
 #: common/resources/mouse-dialog.glade:208 dialogs/mouse-settings/main.c:1852
 #: dialogs/mouse-settings/xfce4-mouse-settings.desktop.in:4
-#, fuzzy
-#| msgid "Touchpad"
 msgid "Mouse and Touchpad"
-msgstr "Хүрэлсэхэ хабтагай"
+msgstr "Хулгана ба сенсорно самбар"
 
 #: common/resources/mouse-dialog.glade:283
 msgid "De_vice:"
@@ -1261,10 +1257,8 @@ msgid "Television"
 msgstr ""
 
 #: common/display-name.c:2705
-#, fuzzy
-#| msgid "Display"
 msgid "Digital display"
-msgstr "Үзүүлгэ"
+msgstr "Цифровэ дэлгэс"
 
 #: common/xfce-randr.c:282 dialogs/display-settings/display-settings-x11.c:708
 msgid "Unable to query the version of the RandR extension being used"
@@ -1467,10 +1461,9 @@ msgid "command"
 msgstr "Строчнэ команда"
 
 #: dialogs/appearance-settings/main.c:1949
-#, fuzzy, c-format
-#| msgid "Theme"
+#, c-format
 msgid "Theme: %s"
-msgstr "Темэ"
+msgstr "Темэ: %s"
 
 #: dialogs/appearance-settings/main.c:1951
 msgid "Window manager theme: matching"
@@ -1657,10 +1650,8 @@ msgstr ""
 
 #. TRANSLATORS: This refers to the TFT display on a laptop
 #: dialogs/color-settings/color-device.c:92
-#, fuzzy
-#| msgid "Screen"
 msgid "Laptop Screen"
-msgstr "Дэлгэсэ"
+msgstr "Ноутбугай дэлгэс"
 
 #. TRANSLATORS: This refers to the embedded webcam on a laptop
 #: dialogs/color-settings/color-device.c:101
@@ -1885,20 +1876,16 @@ msgstr ""
 #. * used as an adjective, not as a verb.  For example, the Spanish
 #. * translation could be "Pantallas en Espejo", *not* "Espejar Pantallas".
 #: dialogs/display-settings/main.c:2832
-#, fuzzy
-#| msgid "Screen"
 msgid "Mirror Screens"
-msgstr "Дэлгэсэ"
+msgstr "Толин дэлгэсүүд"
 
 #: dialogs/display-settings/main.c:2882
 msgid "(Disabled)"
 msgstr ""
 
 #: dialogs/display-settings/main.c:3418
-#, fuzzy
-#| msgid "Settings"
 msgid "ATI Settings"
-msgstr "Тааралдуулга"
+msgstr "ATI Тааралдуулга"
 
 #: dialogs/display-settings/main.c:3423
 msgid "Unable to start the Xfce Display Settings"
@@ -2533,10 +2520,8 @@ msgstr "Үгэгдэһэн приложене"
 
 #: dialogs/mime-settings/xfce-mime-window.c:763
 #: dialogs/mime-settings/xfce-mime-window.c:932
-#, fuzzy
-#| msgid "Users"
 msgid "User Set"
-msgstr "Хэрэглэгшэд"
+msgstr "Хэрэглэгшын табиһан"
 
 #: dialogs/mime-settings/xfce-mime-window.c:855
 #, c-format
@@ -2904,10 +2889,8 @@ msgstr ""
 
 #: xfce4-settings-editor/main.c:182
 #: xfce4-settings-editor/xfce4-settings-editor.desktop.in:3
-#, fuzzy
-#| msgid "Settings"
 msgid "Settings Editor"
-msgstr "Тааралдуулга"
+msgstr "Тааруулгын заһабарилагша"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:268
 msgid "Channel"
@@ -3109,10 +3092,8 @@ msgid "Settings dialog to show"
 msgstr ""
 
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:215
-#, fuzzy
-#| msgid "Settings"
 msgid "All _Settings"
-msgstr "Тааралдуулга"
+msgstr "_Бүхы Тааралдуулганууд"
 
 #: xfce4-settings-manager/xfce-settings-manager-dialog.c:414
 msgid "Settings"
@@ -3125,10 +3106,8 @@ msgid "Unable to start \"%s\""
 msgstr ""
 
 #: xfce4-settings-manager/xfce4-settings-manager.desktop.in:3
-#, fuzzy
-#| msgid "Settings"
 msgid "Settings Manager"
-msgstr "Тааралдуулга"
+msgstr "Тааруулгын менеджер"
 
 #: xfce4-settings-manager/xfce4-settings-manager.desktop.in:4
 msgid "Graphical Settings Manager for Xfce"
