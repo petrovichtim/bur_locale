@@ -3213,7 +3213,7 @@ msgstr ""
 #: xfsettingsd/workspaces.c:313 xfsettingsd/workspaces.c:370
 #, c-format
 msgid "Workspace %d"
-msgstr ""
+msgstr "Ажалай талмай %d"
 
 #: xfsettingsd/xfsettingsd.desktop.in:4
 msgid "Xfce Settings Daemon"

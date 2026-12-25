@@ -638,10 +638,8 @@ msgid "Name"
 msgstr "Нэрэ"
 
 #: common/resources/directorymenu-dialog.glade:26
-#, fuzzy
-#| msgid "Notifications"
 msgid "Modification Date"
-msgstr "Соносхолнууд"
+msgstr "Хубилагдаһан һара үдэр"
 
 #: common/resources/directorymenu-dialog.glade:32
 #: plugins/directorymenu/directorymenu.c:326
@@ -795,16 +793,12 @@ msgid "Miniature View"
 msgstr ""
 
 #: common/resources/pager-dialog.glade:48 plugins/pager/pager.desktop.in.in:4
-#, fuzzy
-#| msgid "Workspaces"
 msgid "Workspace Switcher"
-msgstr "Ажалай талмайнууд"
+msgstr "Ажалай талмайнуудые һэлгэгшэ"
 
 #: common/resources/pager-dialog.glade:64 plugins/pager/pager.c:772
-#, fuzzy
-#| msgid "Workspaces"
 msgid "Workspace _Settings..."
-msgstr "Ажалай талмайнууд"
+msgstr "_Ажалай талмайнуудые тааралдуулга..."
 
 #: common/resources/pager-dialog.glade:131
 msgid "Number of _rows:"
@@ -819,10 +813,8 @@ msgid "Switch workspaces using the mouse wheel"
 msgstr ""
 
 #: common/resources/pager-dialog.glade:224
-#, fuzzy
-#| msgid "Workspaces"
 msgid "Wrap around workspaces"
-msgstr "Ажалай талмайнууд"
+msgstr "Тойрогоор шэлжэхэ"
 
 #: common/resources/pager-dialog.glade:241
 msgid "<b>Appearance</b>"
@@ -865,10 +857,8 @@ msgid "_Show on mouse hover"
 msgstr ""
 
 #: common/resources/showdesktop-dialog.glade:107
-#, fuzzy
-#| msgid "Show Desktop"
 msgid "Show _tooltip"
-msgstr "Ажалай шэрээ харуулха"
+msgstr "_Туһаламжа харуулха"
 
 #: common/resources/showdesktop-dialog.glade:128
 #: common/resources/sn-dialog.glade:300
@@ -1025,10 +1015,8 @@ msgid "Show _handle"
 msgstr ""
 
 #: common/resources/tasklist-dialog.glade:200
-#, fuzzy
-#| msgid "Show Desktop"
 msgid "Show _tooltips"
-msgstr "Ажалай шэрээ харуулха"
+msgstr "_Туһаламжануудые харуулха"
 
 #: common/resources/tasklist-dialog.glade:223
 msgid "Sorting _order:"
@@ -1157,10 +1145,8 @@ msgstr ""
 
 #. customize panel
 #: libxfce4panel/xfce-panel-plugin.c:1321 panel/panel-window.c:3945
-#, fuzzy
-#| msgid "Preferences"
 msgid "Panel Pr_eferences..."
-msgstr "Тааралдуулганууд"
+msgstr "_Самбрай тааралдуулга..."
 
 #. logout item
 #: libxfce4panel/xfce-panel-plugin.c:1338 panel/panel-window.c:3972
@@ -1389,10 +1375,9 @@ msgid "Please choose a panel for the new plugin:"
 msgstr ""
 
 #: panel/panel-dialogs.c:187 panel/panel-preferences-dialog.c:1007
-#, fuzzy, c-format
-#| msgid "Panel"
+#, c-format
 msgid "Panel %d"
-msgstr "Хабтагай"
+msgstr "Самбар %d"
 
 #: panel/panel-dialogs.c:226
 msgid ""
@@ -1521,10 +1506,8 @@ msgid "Expert"
 msgstr ""
 
 #: panel/panel-window.c:3959
-#, fuzzy
-#| msgid "Panel"
 msgid "_Lock Panel"
-msgstr "Хабтагай"
+msgstr "_Самбар бэхилхэ"
 
 #: migrate/main.c:91
 msgid "Failed to load the default configuration"
@@ -1748,10 +1731,8 @@ msgid "Week %V"
 msgstr ""
 
 #: plugins/clock/clock.c:326
-#, fuzzy
-#| msgid "Settings"
 msgid "Time _settings"
-msgstr "Тааралдуулга"
+msgstr "_Сагын тааралдуулга"
 
 #: plugins/clock/clock.c:509
 msgid "Failed to execute clock command"
@@ -2198,10 +2179,9 @@ msgid "Unable to open the workspace settings"
 msgstr ""
 
 #: plugins/pager/pager-buttons.c:645 plugins/windowmenu/windowmenu.c:1011
-#, fuzzy, c-format
-#| msgid "Workspaces"
+#, c-format
 msgid "Workspace %d"
-msgstr "Ажалай талмайнууд"
+msgstr "Ажалай талмай %d"
 
 #: plugins/pager/pager.desktop.in.in:5
 msgid "Switch between virtual desktops"

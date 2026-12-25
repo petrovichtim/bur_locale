@@ -63,10 +63,9 @@ msgstr ""
 
 #: settings-dialogs/workspace-settings.c:91
 #: settings-dialogs/workspace-settings.c:106
-#, fuzzy, c-format
-#| msgid "Workspace"
+#, c-format
 msgid "Workspace %d"
-msgstr "Ажалай талмай"
+msgstr "Ажалай талмай %d"
 
 #: settings-dialogs/workspace-settings.c:304
 #, fuzzy
