@@ -2267,10 +2267,8 @@ msgid "_Unmaximize All"
 msgstr ""
 
 #: plugins/tasklist/tasklist-widget.c:4040
-#, fuzzy
-#| msgid "Close"
 msgid "_Close All"
-msgstr "Хааха"
+msgstr "_Бүхыниие хааха"
 
 #: plugins/tasklist/tasklist-widget.c:5049
 msgid "all monitors"
@@ -2301,22 +2299,18 @@ msgid "Urgent Windows"
 msgstr ""
 
 #: plugins/windowmenu/windowmenu.c:1472
-#, fuzzy
-#| msgid "Workspaces"
 msgid "Add Workspace"
-msgstr "Ажалай талмайнууд"
+msgstr "Ажалай талмай нэмэхэ"
 
 #: plugins/windowmenu/windowmenu.c:1494
-#, fuzzy, c-format
-#| msgid "Workspaces"
+#, c-format
 msgid "Remove Workspace \"%s\""
-msgstr "Ажалай талмайнууд"
+msgstr "\"%s\" ажалай талмай усадхаха"
 
 #: plugins/windowmenu/windowmenu.c:1496
-#, fuzzy, c-format
-#| msgid "Workspaces"
+#, c-format
 msgid "Remove Workspace %d"
-msgstr "Ажалай талмайнууд"
+msgstr "Ажалай талмай %d усадхаха"
 
 #: plugins/windowmenu/windowmenu.desktop.in.in:5
 msgid "Switch between open windows using a menu"

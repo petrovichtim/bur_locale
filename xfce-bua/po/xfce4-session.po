@@ -236,10 +236,8 @@ msgid "Program"
 msgstr "Программа"
 
 #: settings/session-editor.c:857
-#, fuzzy
-#| msgid "Restart"
 msgid "Restart Style"
-msgstr "Дахин асаалга"
+msgstr "Дахин асаалгын янза"
 
 #: settings/xfae-dialog.c:70 xfce4-session/xfsm-manager.c:732
 msgid "_OK"
@@ -290,38 +288,28 @@ msgid "on logout"
 msgstr ""
 
 #: settings/xfae-model.c:140
-#, fuzzy
-#| msgid "Shutdown"
 msgid "on shutdown"
-msgstr "Унтараалга"
+msgstr "Унтраахада"
 
 #: settings/xfae-model.c:141
-#, fuzzy
-#| msgid "Restart"
 msgid "on restart"
-msgstr "Дахин асаалга"
+msgstr "Дахин асаалгалхада"
 
 #: settings/xfae-model.c:142
-#, fuzzy
-#| msgid "Suspend"
 msgid "on suspend"
-msgstr "Зогсоолго"
+msgstr "Хүлээлгын горимда"
 
 #: settings/xfae-model.c:143
-#, fuzzy
-#| msgid "Hibernate"
 msgid "on hibernate"
-msgstr "Унтахые"
+msgstr "Гибернацида"
 
 #: settings/xfae-model.c:144
 msgid "on hybrid sleep"
 msgstr ""
 
 #: settings/xfae-model.c:145
-#, fuzzy
-#| msgid "Switch User"
 msgid "on switch user"
-msgstr "Хэрэглэгшэ һэлгэхэ"
+msgstr "Хэрэглэгшэ һэлгэхэдэ"
 
 #: settings/xfae-model.c:480 settings/xfae-model.c:1190
 #: settings/xfae-model.c:1247
@@ -498,10 +486,8 @@ msgid "_Quit"
 msgstr "_Гараха"
 
 #: xfce4-session/xfsm-manager.c:1350
-#, fuzzy
-#| msgid "Shutdown"
 msgid "Shutdown Failed"
-msgstr "Унтараалга"
+msgstr "Унтраажа шадаугэй"
 
 #: xfce4-session/xfsm-manager.c:1353
 msgid "Failed to suspend session"
@@ -545,10 +531,9 @@ msgid "Session manager must be in idle state when requesting a user switch"
 msgstr ""
 
 #: xfce4-session/xfsm-logout-dialog.c:190
-#, fuzzy, c-format
-#| msgid "Log Out"
+#, c-format
 msgid "Log out %s"
-msgstr "Гараха"
+msgstr "Гараха %s"
 
 #: xfce4-session/xfsm-logout-dialog.c:236
 msgid "_Log Out"
@@ -731,10 +716,8 @@ msgid "Lock screen be_fore sleep"
 msgstr ""
 
 #: settings/xfce4-session-settings.ui:289
-#, fuzzy
-#| msgid "Shutdown"
 msgid "<b>Shutdown</b>"
-msgstr "Унтараалга"
+msgstr "<b>Унтараалга</b>"
 
 #: settings/xfce4-session-settings.ui:306
 msgid "_General"

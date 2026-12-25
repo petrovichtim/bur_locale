@@ -499,10 +499,8 @@ msgid "Model:"
 msgstr "Модель:"
 
 #: common/resources/color-dialog.glade:233
-#, fuzzy
-#| msgid "Color"
 msgid "Colorspace:"
-msgstr "Үнгэ"
+msgstr "Үнгын орон зай:"
 
 #: common/resources/color-dialog.glade:256
 msgid "Vendor:"
@@ -656,10 +654,8 @@ msgid "_Mirror displays"
 msgstr ""
 
 #: common/resources/display-dialog.glade:461
-#, fuzzy
-#| msgid "Display"
 msgid "Primary Display:"
-msgstr "Үзүүлгэ"
+msgstr "Гол дэлгэс:"
 
 #: common/resources/display-dialog.glade:487
 msgid "R_esolution:"
@@ -767,24 +763,18 @@ msgid "Extend down"
 msgstr ""
 
 #: common/resources/minimal-display-dialog.glade:37
-#, fuzzy
-#| msgid "Display"
 msgid "Displays"
-msgstr "Үзүүлгэ"
+msgstr "Дэлгэсэнууд"
 
 #: common/resources/minimal-display-dialog.glade:92
 #: common/resources/minimal-display-dialog.glade:93
-#, fuzzy
-#| msgid "Display"
 msgid "Only Display 1"
-msgstr "Үзүүлгэ"
+msgstr "Ганса дэлгэс 1"
 
 #: common/resources/minimal-display-dialog.glade:145
 #: common/resources/minimal-display-dialog.glade:146
-#, fuzzy
-#| msgid "Display"
 msgid "Mirror Displays"
-msgstr "Үзүүлгэ"
+msgstr "Толин дэлгэсүүд"
 
 #: common/resources/minimal-display-dialog.glade:201
 msgid "Extend to the right"
@@ -792,10 +782,8 @@ msgstr ""
 
 #: common/resources/minimal-display-dialog.glade:262
 #: common/resources/minimal-display-dialog.glade:263
-#, fuzzy
-#| msgid "Display"
 msgid "Only Display 2"
-msgstr "Үзүүлгэ"
+msgstr "Ганса дэлгэс 2"
 
 #: common/resources/profile-changed-dialog.glade:12
 msgid "Update Display Profile"
@@ -863,10 +851,8 @@ msgid "The rate at which keystrokes are generated while a key is pressed"
 msgstr ""
 
 #: common/resources/keyboard-dialog.glade:405
-#, fuzzy
-#| msgid "Settings"
 msgid "Typing Settings"
-msgstr "Тааралдуулга"
+msgstr "Бэшэлгын тааралдуулга"
 
 #: common/resources/keyboard-dialog.glade:438
 msgid "Show _blinking"
