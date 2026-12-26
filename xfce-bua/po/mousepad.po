@@ -343,50 +343,50 @@ msgstr "Ондоо:"
 
 #: mousepad/mousepad-encoding-dialog.c:193
 msgid "Checking encodings..."
-msgstr ""
+msgstr "Кодлолгонуудые шалгалга..."
 
 #: mousepad/mousepad-encoding-dialog.c:297
 #, c-format
 msgid "%s (%s, failed)"
-msgstr ""
+msgstr "%s (%s, бүтэбэгүй)"
 
 #: mousepad/mousepad-encoding-dialog.c:299
 #: mousepad/mousepad-encoding-dialog.c:353
 #, c-format
 msgid "%s (%s, partial)"
-msgstr ""
+msgstr "%s (%s, хубилан)"
 
 #: mousepad/mousepad-encoding-dialog.c:427
 msgid "Other (partial):"
-msgstr ""
+msgstr "Ондоо (хубилан):"
 
 #: mousepad/mousepad-encoding-dialog.c:438
 msgid "Other valid encodings were found, please choose below."
-msgstr ""
+msgstr "Ондоо таараха кодировконууд олдобо, доро шэлэгты."
 
 #: mousepad/mousepad-encoding-dialog.c:440
 msgid "Other partially valid encodings were found, please choose below."
-msgstr ""
+msgstr "Ондоо хубилан таараха кодировконууд олдобо, доро шэлэгты."
 
 #: mousepad/mousepad-encoding-dialog.c:476
 msgid "No other valid encoding was found."
-msgstr ""
+msgstr "Ондоо таараха кодировка олдобогүй."
 
 #. dialog title
 #: mousepad/mousepad-encoding-dialog.c:683
 #, c-format
 msgid "The document is %s valid."
-msgstr ""
+msgstr "Документ %s кодировкотой зүб байна."
 
 #: mousepad/mousepad-encoding-dialog.c:684
 #, c-format
 msgid "The document is not %s valid."
-msgstr ""
+msgstr "Документ %s кодировкотой буруу байна."
 
 #. west european
 #: mousepad/mousepad-encoding.c:38
 msgid "Celtic"
-msgstr ""
+msgstr "Кельтын"
 
 #: mousepad/mousepad-encoding.c:39 mousepad/mousepad-encoding.c:40
 msgid "Greek"
@@ -394,45 +394,45 @@ msgstr "Греческэ"
 
 #: mousepad/mousepad-encoding.c:41
 msgid "Nordic"
-msgstr ""
+msgstr "Хойтын"
 
 #: mousepad/mousepad-encoding.c:42
 msgid "South European"
-msgstr ""
+msgstr "Урда Европын"
 
 #: mousepad/mousepad-encoding.c:43 mousepad/mousepad-encoding.c:44
 #: mousepad/mousepad-encoding.c:45 mousepad/mousepad-encoding.c:46
 msgid "Western"
-msgstr ""
+msgstr "Баруун"
 
 #. east european
 #: mousepad/mousepad-encoding.c:49 mousepad/mousepad-encoding.c:50
 #: mousepad/mousepad-encoding.c:51
 msgid "Baltic"
-msgstr ""
+msgstr "Балтиин"
 
 #: mousepad/mousepad-encoding.c:52 mousepad/mousepad-encoding.c:53
 #: mousepad/mousepad-encoding.c:54
 msgid "Central European"
-msgstr ""
+msgstr "Түб Европын"
 
 #: mousepad/mousepad-encoding.c:55 mousepad/mousepad-encoding.c:56
 #: mousepad/mousepad-encoding.c:57 mousepad/mousepad-encoding.c:58
 #: mousepad/mousepad-encoding.c:59
 msgid "Cyrillic"
-msgstr ""
+msgstr "Кириллицэ"
 
 #: mousepad/mousepad-encoding.c:60
 msgid "Cyrillic/Russian"
-msgstr ""
+msgstr "Кириллицэ/ород"
 
 #: mousepad/mousepad-encoding.c:61
 msgid "Cyrillic/Ukrainian"
-msgstr ""
+msgstr "Кириллицэ/украин"
 
 #: mousepad/mousepad-encoding.c:62
 msgid "Romanian"
-msgstr ""
+msgstr "Румын"
 
 #. middle eastern
 #: mousepad/mousepad-encoding.c:65 mousepad/mousepad-encoding.c:66
@@ -447,7 +447,7 @@ msgstr "Иврит"
 
 #: mousepad/mousepad-encoding.c:71
 msgid "Hebrew Visual"
-msgstr ""
+msgstr "Иврит харагдаха"
 
 #. asian
 #: mousepad/mousepad-encoding.c:74
