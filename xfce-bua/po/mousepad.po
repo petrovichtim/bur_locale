@@ -216,50 +216,50 @@ msgstr "Файлые бусаабал, хадагалагдаагүй бүхы �
 msgid ""
 "The file seems to be encoded in %s, but you have chosen %s encoding. Do you "
 "confirm this choice?"
-msgstr ""
+msgstr "Файл %s кодировкотой шэнги, харин %s кодировка шэлэгдэнхэй. Энэ шэлэлтые баталаха гү?"
 
 #: mousepad/mousepad-dialogs.c:586
 msgid "If not, the guessed encoding will be used."
-msgstr ""
+msgstr "Үгы һаа, таагдаһан кодировка хэрэглэгдэхэ."
 
 #: mousepad/mousepad-dialogs.c:641
 msgid ""
 "It seems that the previous session did not end normally. Do you want to "
 "restore the available data?"
-msgstr ""
+msgstr "Үнгэрһэн һуулга буруугаар дүүрэһэн шэнги. Хадагалагдаһан мэдээнүүдые һэргээхэ гү?"
 
 #: mousepad/mousepad-dialogs.c:660
 msgid "If not, all this data will be lost."
-msgstr ""
+msgstr "Үгы һаа, эдэ бүхы мэдээсэлнүүд хосорхо."
 
 #: mousepad/mousepad-dialogs.c:863
 msgid "Please select a file"
-msgstr ""
+msgstr "Файл шэлэгты"
 
 #: mousepad/mousepad-dialogs.c:906
 msgid "Failed to prepare the temporary file for encoding tests"
-msgstr ""
+msgstr "Кодировка шалгаха түр зуурын файл бэлдэхэ аргагүй байба"
 
 #: mousepad/mousepad-dialogs.c:969 mousepad/mousepad-dialogs.c:1042
 msgid "Open encoding dialog"
-msgstr ""
+msgstr "Кодировкын сонхо нээхэ"
 
 #: mousepad/mousepad-dialogs.c:971
 msgid "Go back to shorten list"
-msgstr ""
+msgstr "Богино жагсаалтада бусаха"
 
 #. combo box label
 #: mousepad/mousepad-dialogs.c:1035
 msgid "_Encoding:"
-msgstr ""
+msgstr "_Кодировка:"
 
 #: mousepad/mousepad-dialogs.c:1070
 msgid "Current"
-msgstr ""
+msgstr "Мүнөөнэй"
 
 #: mousepad/mousepad-dialogs.c:1088
 msgid "Show all encodings"
-msgstr ""
+msgstr "Бүхы кодировконуудые харуулха"
 
 #: mousepad/mousepad-dialogs.c:1126
 msgid "Text Files"
@@ -287,20 +287,20 @@ msgstr "_Нээхэ"
 #. create new font chooser dialog
 #: mousepad/mousepad-dialogs.c:1288
 msgid "Choose Mousepad Font"
-msgstr ""
+msgstr "Mousepad-эй шрифт шэлэхэ"
 
 #. error dialog messages
 #: mousepad/mousepad-dialogs.h:28
 msgid "Failed to open the document"
-msgstr ""
+msgstr "Дансые нээхэ аргагүй байб"
 
 #: mousepad/mousepad-dialogs.h:29
 msgid "Failed to save the document"
-msgstr ""
+msgstr "Документые хадагалха аргагүй байба"
 
 #: mousepad/mousepad-dialogs.h:30
 msgid "Unsupported character set"
-msgstr ""
+msgstr "Дэмжэгдэдэггүй үзэг тэмдэгүүдэй бүридэл"
 
 #. button labels
 #: mousepad/mousepad-dialogs.h:33
@@ -321,25 +321,25 @@ msgstr "_Иигэжэ хадагалха"
 
 #: mousepad/mousepad-dialogs.h:37
 msgid "Re_vert"
-msgstr ""
+msgstr "_Һэргээхэ"
 
 #: mousepad/mousepad-dialogs.h:38 mousepad/resources/gtk/menus-common.ui:72
 msgid "Re_load"
-msgstr ""
+msgstr "_Дахин уншаха"
 
 #. pack button, add signal and tooltip
 #: mousepad/mousepad-document.c:605
 msgid "Close this tab"
-msgstr ""
+msgstr "Энэ хабсаргалтые хааха"
 
 #. create an unique untitled document name
 #: mousepad/mousepad-document.c:635
 msgid "Untitled"
-msgstr ""
+msgstr "Нэрэгүй"
 
 #: mousepad/mousepad-encoding-dialog.c:168
 msgid "Other:"
-msgstr ""
+msgstr "Ондоо:"
 
 #: mousepad/mousepad-encoding-dialog.c:193
 msgid "Checking encodings..."
