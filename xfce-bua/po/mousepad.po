@@ -629,28 +629,28 @@ msgstr "Доошоо"
 #. wrap around
 #: mousepad/mousepad-replace-dialog.c:364
 msgid "_Wrap around"
-msgstr ""
+msgstr "_Эхинһээнь бэдэрхэ"
 
 #. case sensitive
 #. check button for case sensitive, including the proxy menu item
 #: mousepad/mousepad-replace-dialog.c:371 mousepad/mousepad-search-bar.c:286
 #: mousepad/mousepad-search-bar.c:294
 msgid "Match _case"
-msgstr ""
+msgstr "_Регистр хараада абаха"
 
 #. match whole word
 #. check button for matching whole words, including the proxy menu item
 #: mousepad/mousepad-replace-dialog.c:380 mousepad/mousepad-search-bar.c:300
 #: mousepad/mousepad-search-bar.c:308
 msgid "_Match whole word"
-msgstr ""
+msgstr "_Ганса бүхэли үгэ"
 
 #. enable regex search
 #. check button for enabling regex, including the proxy menu item
 #: mousepad/mousepad-replace-dialog.c:389 mousepad/mousepad-search-bar.c:314
 #: mousepad/mousepad-search-bar.c:322
 msgid "Regular e_xpression"
-msgstr ""
+msgstr "_Тогтомол элирхэйлэлгэ"
 
 #: mousepad/mousepad-replace-dialog.c:403
 msgid "Replace _all in:"
@@ -666,84 +666,84 @@ msgstr "Документ"
 
 #: mousepad/mousepad-replace-dialog.c:410
 msgid "All Documents"
-msgstr ""
+msgstr "Бүхы документууд"
 
 #: mousepad/mousepad-replace-dialog.c:615 mousepad/mousepad-search-bar.c:470
 #, c-format
 msgid "%d of %d match"
 msgid_plural "%d of %d matches"
-msgstr[0] ""
+msgstr[0] "%d-дэхинь %d тааралсаанһаа"
 
 #: mousepad/mousepad-replace-dialog.c:618 mousepad/mousepad-search-bar.c:473
 #, c-format
 msgid "%d match"
 msgid_plural "%d matches"
-msgstr[0] ""
+msgstr[0] "%d тааралсаан"
 
 #: mousepad/mousepad-statusbar.c:121
 msgid "Choose a filetype"
-msgstr ""
+msgstr "Файлын түхэл шэлэгты"
 
 #. language/filetype
 #: mousepad/mousepad-statusbar.c:127 mousepad/mousepad-statusbar.c:275
 msgid "Filetype: None"
-msgstr ""
+msgstr "Файлын түхэл: үгы"
 
 #: mousepad/mousepad-statusbar.c:160
 msgid "Toggle the overwrite mode"
-msgstr ""
+msgstr "Һэлгэхэ горимые һэлгүүлхэ"
 
 #. overwrite label
 #: mousepad/mousepad-statusbar.c:166
 msgid "OVR"
-msgstr ""
+msgstr "Һэлгэ"
 
 #: mousepad/mousepad-statusbar.c:241
 #, c-format
 msgid "Line: %d Column: %d Selection: %d"
-msgstr ""
+msgstr "Мүр: %d Багана: %d Илгалта: %d"
 
 #: mousepad/mousepad-statusbar.c:244
 #, c-format
 msgid "Line: %d Column: %d"
-msgstr ""
+msgstr "Мүр: %d Багана: %d"
 
 #: mousepad/mousepad-statusbar.c:278
 #, c-format
 msgid "Filetype: %s"
-msgstr ""
+msgstr "Файлын түхэл: %s"
 
 #. add the label with the root warning
 #: mousepad/mousepad-window.c:1162
 msgid "Warning: you are using the root account. You may harm your system."
-msgstr ""
+msgstr "Анхарагты: та root бүридхэлэй бэшэлгээр хүдэлжэ байнат. Системэ гэмтээхэ аргатайт."
 
 #: mousepad/mousepad-window.c:2492
 msgid "Read Only"
-msgstr ""
+msgstr "Ганса уншахаар"
 
 #: mousepad/mousepad-window.c:2496
 msgid "Viewer Mode"
-msgstr ""
+msgstr "Хараха горим"
 
 #: mousepad/mousepad-window.c:3555
 #, c-format
 msgid "Use '%s' as template"
-msgstr ""
+msgstr "'%s' гэжэ загбар болгон хэрэглэхэ"
 
 #: mousepad/mousepad-window.c:3581
 #, c-format
 msgid ""
 "No template files found in\n"
 "'%s'"
-msgstr ""
+msgstr "'%s' соо загбарай файлнууд олдобогүй"
 
 #: mousepad/mousepad-window.c:3646
 #, c-format
 msgid ""
 "Missing Templates directory\n"
 "'%s'"
-msgstr ""
+msgstr "'%s' гэһэн хэбэй папка үгы"
 
 #. create suitable text label for the "Other" menu
 #: mousepad/mousepad-window.c:3698
