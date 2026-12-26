@@ -292,7 +292,7 @@ msgstr "Mousepad-эй шрифт шэлэхэ"
 #. error dialog messages
 #: mousepad/mousepad-dialogs.h:28
 msgid "Failed to open the document"
-msgstr "Дансые нээхэ аргагүй байб"
+msgstr "Документые нээхэ аргагүй байба"
 
 #: mousepad/mousepad-dialogs.h:29
 msgid "Failed to save the document"
