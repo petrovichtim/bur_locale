@@ -343,7 +343,7 @@ msgstr "Ондоо:"
 
 #: mousepad/mousepad-encoding-dialog.c:193
 msgid "Checking encodings..."
-msgstr "Кодлолгонуудые шалгалга..."
+msgstr "Кодировконуудые шалгажа байна..."
 
 #: mousepad/mousepad-encoding-dialog.c:297
 #, c-format
