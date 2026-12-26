@@ -460,17 +460,17 @@ msgstr "Грузинска"
 
 #: mousepad/mousepad-encoding.c:76
 msgid "Thai"
-msgstr ""
+msgstr "Тай"
 
 #: mousepad/mousepad-encoding.c:77 mousepad/mousepad-encoding.c:78
 #: mousepad/mousepad-encoding.c:79
 msgid "Turkish"
-msgstr ""
+msgstr "Түрэгэй"
 
 #: mousepad/mousepad-encoding.c:80 mousepad/mousepad-encoding.c:81
 #: mousepad/mousepad-encoding.c:82
 msgid "Vietnamese"
-msgstr ""
+msgstr "Вьетнамай"
 
 #. unicode
 #: mousepad/mousepad-encoding.c:85 mousepad/mousepad-encoding.c:86
@@ -484,22 +484,22 @@ msgstr "юникод"
 #: mousepad/mousepad-encoding.c:95 mousepad/mousepad-encoding.c:96
 #: mousepad/mousepad-encoding.c:97 mousepad/mousepad-encoding.c:98
 msgid "Chinese Simplified"
-msgstr ""
+msgstr "Хитад хүнгэлэгдэһэн"
 
 #: mousepad/mousepad-encoding.c:99 mousepad/mousepad-encoding.c:100
 #: mousepad/mousepad-encoding.c:101
 msgid "Chinese Traditional"
-msgstr ""
+msgstr "Хитад заншалта"
 
 #: mousepad/mousepad-encoding.c:102 mousepad/mousepad-encoding.c:103
 #: mousepad/mousepad-encoding.c:104
 msgid "Japanese"
-msgstr ""
+msgstr "Япон"
 
 #: mousepad/mousepad-encoding.c:105 mousepad/mousepad-encoding.c:106
 #: mousepad/mousepad-encoding.c:107 mousepad/mousepad-encoding.c:108
 msgid "Korean"
-msgstr ""
+msgstr "Корей"
 
 #. button labels
 #: mousepad/mousepad-encoding.h:23
@@ -516,15 +516,15 @@ msgstr "Харалгын түүхэ"
 
 #: mousepad/mousepad-file.c:1013
 msgid "Invalid byte sequence in conversion input"
-msgstr ""
+msgstr "Хубилгаха орохо мэдээсэл соо байтнуудай зүбшөөрэгдөөгүй дараалал байна"
 
 #: mousepad/mousepad-history.c:353
 msgid "Failed to clear the recent history"
-msgstr ""
+msgstr "Һаяын түүхэ сэбэрлэхэ аргагүй байба"
 
 #: mousepad/mousepad-history.c:1351
 msgid "No clipboard data"
-msgstr ""
+msgstr "Хуулалгын буферэй мэдээсэл үгы"
 
 #. setup the window properties
 #: mousepad/mousepad-prefs-dialog.c:642 org.xfce.mousepad.desktop.in:18
@@ -542,30 +542,30 @@ msgstr "Харагдаса"
 
 #: mousepad/mousepad-print.c:582
 msgid "Print page _headers"
-msgstr ""
+msgstr "_Хуудаһануудай гаршагуудые хэблэхэ"
 
 #: mousepad/mousepad-print.c:589
 msgid "Print _line numbers"
-msgstr ""
+msgstr "_Мүрэй дугаар хэблэхэ"
 
 #: mousepad/mousepad-print.c:606
 msgid "Numbering interval:"
-msgstr ""
+msgstr "Дугаарлалгын забһар:"
 
 #: mousepad/mousepad-print.c:615
 msgid ""
 "The interval at which to print line numbers. For example a value of 1 will "
 "print a line number on each line, a value of 2 will print a line number on "
 "every other line, and so on."
-msgstr ""
+msgstr "Мүрнүүдэй дугаарнуудые хэблэхэ забһар. Жэшээнь, 1 гэһэн удха мүр бүхэндэ дугаар хэблэхэ, 2 гэһэн удха — нэгэ мүр алгасаад, гэхэ мэтэ."
 
 #: mousepad/mousepad-print.c:626
 msgid "Enable text _wrapping"
-msgstr ""
+msgstr "_Текстые мүр шэлжүүлхые оруулха"
 
 #: mousepad/mousepad-print.c:633
 msgid "Enable _syntax highlighting"
-msgstr ""
+msgstr "_Синтаксисай гэрэлтүүлгые асааха"
 
 #: mousepad/mousepad-print.c:645
 msgid "Fonts"
@@ -573,15 +573,15 @@ msgstr "Үзэгэй хэбүүд"
 
 #: mousepad/mousepad-print.c:661
 msgid "Header:"
-msgstr ""
+msgstr "Гаршаг:"
 
 #: mousepad/mousepad-print.c:675
 msgid "Body:"
-msgstr ""
+msgstr "Гол текст:"
 
 #: mousepad/mousepad-print.c:689
 msgid "Line numbers:"
-msgstr ""
+msgstr "Мүрэй дугаар:"
 
 #: mousepad/mousepad-replace-dialog.c:169
 msgid "_Replace All"
@@ -616,7 +616,7 @@ msgstr "_Һэлгэхэ:"
 
 #: mousepad/mousepad-replace-dialog.c:345
 msgid "Search _direction:"
-msgstr ""
+msgstr "_Бэдэрхэ шэглэл:"
 
 #: mousepad/mousepad-replace-dialog.c:354
 msgid "Up"
