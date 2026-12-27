@@ -1470,11 +1470,11 @@ msgstr "Хэзээшье үгы"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:43
 msgid "First key press"
-msgstr ""
+msgstr "Түрүүшын тобшо даралга"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:47
 msgid "Second key press"
-msgstr ""
+msgstr "Хоёрдохи тобшо даралга"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:51
 msgid "Always"
@@ -1486,15 +1486,15 @@ msgstr "Хэзээшье үгы"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:93
 msgid "after a crash"
-msgstr ""
+msgstr "Алдуугай һүүлдэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:97
 msgid "unsaved documents"
-msgstr ""
+msgstr "Хадагалагдаагүй документнүүд"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:101
 msgid "saved documents"
-msgstr ""
+msgstr "Хадагалагдаһан документнүүд"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:105
 msgid "always"
@@ -1503,17 +1503,17 @@ msgstr "Хододоо"
 #. Preceded by: "Open files in:"
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:141
 msgid "new tabs"
-msgstr ""
+msgstr "Шэнэ табууд"
 
 #. Preceded by: "Open files in:"
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:145
 msgid "new windows"
-msgstr ""
+msgstr "Шэнэ сонхонууд"
 
 #. Preceded by: "Open files in:"
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:149
 msgid "new tabs in a new window"
-msgstr ""
+msgstr "Шэнэ табууд шэнэ сонхо соо"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:164
 msgid "Menu"
@@ -1521,11 +1521,11 @@ msgstr "Меню"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:168
 msgid "Small Toolbar"
-msgstr ""
+msgstr "Хэрэгсэлнүүдэй бага самбар"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:172
 msgid "Large Toolbar"
-msgstr ""
+msgstr "Хэрэгсэлнүүдэй томо самбар"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:176
 msgid "Button"
@@ -1533,7 +1533,7 @@ msgstr "Тобшо"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:180
 msgid "Drag & Drop"
-msgstr ""
+msgstr "Зөөжэ табилга"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:184
 msgid "Dialog"
@@ -1549,39 +1549,39 @@ msgstr "Гансал текст"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:207
 msgid "Text Below Icons"
-msgstr ""
+msgstr "Тэмдэгүүдэй дорохи текст"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:211
 msgid "Text Beside Icons"
-msgstr ""
+msgstr "Тэмдэгүүдэй хажуудахи текст"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:258
 msgid "Display whitespace"
-msgstr ""
+msgstr "Хооһон зайн тэмдэгүүдые харуулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:272
 msgid "Display line endings"
-msgstr ""
+msgstr "Мүрнүүдэй эсэсые харуулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:290
 msgid "Long line margin at column:"
-msgstr ""
+msgstr "Ута мүрэй заха энэ баганада:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:341
 msgid "Highlight current line"
-msgstr ""
+msgstr "Мүнөөнэй мүрые тодруулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:355
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Хос хаалтануудые тодруулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:369
 msgid "Wrap long lines"
-msgstr ""
+msgstr "Ута мүрнүүдые шэнэ мүртэ оруулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:386
 msgid "<b>Display</b>"
-msgstr ""
+msgstr "<b>Харуулалга</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:414
 msgid "Use system monospace font"
