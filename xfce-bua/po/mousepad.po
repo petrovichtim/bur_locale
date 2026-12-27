@@ -1382,15 +1382,15 @@ msgstr "_Мүрнүүдэй эсэсэй хооһон зайнуудые ари�
 
 #: mousepad/resources/gtk/menus-common.ui:302
 msgid "Remove all the trailing spaces from the selected line(s) or document"
-msgstr ""
+msgstr "Шэлэгдэһэн мүрнүүдэй гү, али дансын эсэсэй бүхы хооһон зайнуудые арилгаха"
 
 #: mousepad/resources/gtk/menus-common.ui:308
 msgid "_Transpose"
-msgstr ""
+msgstr "_Һууринуудыень һэлгэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:309
 msgid "Reverse the order of something"
-msgstr ""
+msgstr "Гуримыень урбуу болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:315
 msgid "_Move"
@@ -1398,71 +1398,71 @@ msgstr "_Нүүлгэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:316
 msgid "Move content in different ways"
-msgstr ""
+msgstr "Доторхииень элдэб аргаар зөөхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:318
 msgid "One Line _Up"
-msgstr ""
+msgstr "_Мүрөөр дээшэ"
 
 #: mousepad/resources/gtk/menus-common.ui:319
 msgid "Move lines one line up"
-msgstr ""
+msgstr "Мүрнүүдые нэгэ мүр дээшэ болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:323
 msgid "One Line _Down"
-msgstr ""
+msgstr "_Нэгэ мүр доошо"
 
 #: mousepad/resources/gtk/menus-common.ui:324
 msgid "Move lines one line down"
-msgstr ""
+msgstr "Мүрнүүдые нэгэ мүр доошо болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:328
 msgid "One Word _Left"
-msgstr ""
+msgstr "_Нэгэ үгэ зүүн тээшэ"
 
 #: mousepad/resources/gtk/menus-common.ui:329
 msgid "Move words one word left"
-msgstr ""
+msgstr "Үгэнүүдые нэгэ үгэ зүүн тээшэ болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:333
 msgid "One Word _Right"
-msgstr ""
+msgstr "_Нэгэ үгэ баруун тээшэ"
 
 #: mousepad/resources/gtk/menus-common.ui:334
 msgid "Move words one word right"
-msgstr ""
+msgstr "Үгэнүүдые нэгэ үгэ баруун тээшэ болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:339
 msgid "Dup_licate Line / Selection"
-msgstr ""
+msgstr "_Мүрые гү, али илгагдаһаниие дабхасалуулха"
 
 #: mousepad/resources/gtk/menus-common.ui:340
 msgid "Duplicate the current line or selection"
-msgstr ""
+msgstr "Мүнөөнэй мүрые гү, али илгагдаһаниие дабхасалуулха"
 
 #: mousepad/resources/gtk/menus-common.ui:344
 msgid "_Increase Indent"
-msgstr ""
+msgstr "_Зай ехэдхэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:345
 msgid "Increase the indentation of the selection or current line"
-msgstr ""
+msgstr "Илгагдаһанай гү, али мүнөөнэй мүрэй зай ехэдхэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:350
 msgid "_Decrease Indent"
-msgstr ""
+msgstr "_Зай багадхаха"
 
 #: mousepad/resources/gtk/menus-common.ui:351
 msgid "Decrease the indentation of the selection or current line"
-msgstr ""
+msgstr "Илгагдаһанай гү, али мүнөөнэй мүрэй зай багадхаха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:13
 msgid "Insert Tabs"
-msgstr ""
+msgstr "Табуляцинуудые оруулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:16
 msgid "Insert Spaces"
-msgstr ""
+msgstr "Хооһон зайнуудые оруулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:39
 msgid "Never"
