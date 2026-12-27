@@ -1297,19 +1297,19 @@ msgstr "Буферэй түүхэһээ оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:243
 msgid "Paste as _Column"
-msgstr ""
+msgstr "_Багана болгон оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:244
 msgid "Paste the clipboard text into a column"
-msgstr ""
+msgstr "Буферэй текст багана руу оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:249
 msgid "_Delete Selection"
-msgstr ""
+msgstr "_Шэлэгдэһэниие усадхаха"
 
 #: mousepad/resources/gtk/menus-common.ui:250
 msgid "Delete the current selection"
-msgstr ""
+msgstr "Мүнөөнэй шэлэлгые усадхаха"
 
 #: mousepad/resources/gtk/menus-common.ui:255
 msgid "Delete _Line"
@@ -1317,68 +1317,68 @@ msgstr "_Мүр усадхаха"
 
 #: mousepad/resources/gtk/menus-common.ui:256
 msgid "Delete the current line"
-msgstr ""
+msgstr "Мүнөөнэй мүрые усадхаха"
 
 #: mousepad/resources/gtk/menus-common.ui:263
 msgid "Conve_rt"
-msgstr ""
+msgstr "_Ондоо болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:264
 msgid "Convert text in different ways"
-msgstr ""
+msgstr "Текстые элдэб аргаар хубилгаха"
 
 #: mousepad/resources/gtk/menus-common.ui:267
 msgid "To _Lowercase"
-msgstr ""
+msgstr "_Строчно руу"
 
 #: mousepad/resources/gtk/menus-common.ui:268
 msgid "Change the case of the selection to lowercase"
-msgstr ""
+msgstr "Илгагдаһаниие строчно үзэгүүд болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:272
 msgid "To _Uppercase"
-msgstr ""
+msgstr "_Прописной руу"
 
 #: mousepad/resources/gtk/menus-common.ui:273
 msgid "Change the case of the selection to uppercase"
-msgstr ""
+msgstr "Илгагдаһаниие томо үзэгүүд болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:277
 msgid "To _Title Case"
-msgstr ""
+msgstr "_Үгэ бүхэниие томо үзэгһөө"
 
 #: mousepad/resources/gtk/menus-common.ui:278
 msgid "Change the case of the selection to title case"
-msgstr ""
+msgstr "Илгагдаһаниие гаршагай янзаар болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:282
 msgid "To _Opposite Case"
-msgstr ""
+msgstr "_Һөөргэ регистр"
 
 #: mousepad/resources/gtk/menus-common.ui:283
 msgid "Change the case of the selection opposite case"
-msgstr ""
+msgstr "Илгагдаһанай регистрые урбуу болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:289
 msgid "_Tabs to Spaces"
-msgstr ""
+msgstr "_Табуляци хооһон зай руу"
 
 #: mousepad/resources/gtk/menus-common.ui:290
 msgid "Convert all tabs to spaces in the selection or document"
-msgstr ""
+msgstr "Илгагдаһан соо гү, али документ соо бүхы табуляцинуудые хооһон зайнуудаар һэлгэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:294
 msgid "_Leading Spaces to Tabs"
-msgstr ""
+msgstr "_Эхинэй хооһон зайнуудые табуляци руу"
 
 #: mousepad/resources/gtk/menus-common.ui:295
 msgid ""
 "Convert all the leading spaces to tabs in the selected line(s) or document"
-msgstr ""
+msgstr "Шэлэгдэһэн мүрнүүд гү, али документ соо эхинэй хооһон зайнуудые табуляцинуудаар һэлгэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:301
 msgid "St_rip Trailing Spaces"
-msgstr ""
+msgstr "_Мүрнүүдэй эсэсэй хооһон зайнуудые арилгаха"
 
 #: mousepad/resources/gtk/menus-common.ui:302
 msgid "Remove all the trailing spaces from the selected line(s) or document"
