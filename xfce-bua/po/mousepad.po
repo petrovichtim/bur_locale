@@ -1067,7 +1067,7 @@ msgstr "_Хооһон зайнуудые оруулха"
 
 #: mousepad/resources/gtk/menus.ui:292
 msgid "Insert spaces when the tab button is pressed"
-msgstr ""
+msgstr "Tab дарахада хооһон зайнуудые оруулха"
 
 #: mousepad/resources/gtk/menus.ui:300
 #| msgid "File"
@@ -1076,59 +1076,59 @@ msgstr "_файлын янза"
 
 #: mousepad/resources/gtk/menus.ui:301
 msgid "Language to use for syntax highlighting"
-msgstr ""
+msgstr "Тодоруулгын хэлэн"
 
 #: mousepad/resources/gtk/menus.ui:304
 msgid "Plain Text"
-msgstr ""
+msgstr "Юрын текст"
 
 #: mousepad/resources/gtk/menus.ui:305
 msgid "No filetype"
-msgstr ""
+msgstr "Файлын түхэлгүй"
 
 #: mousepad/resources/gtk/menus.ui:314
 msgid "Line E_nding"
-msgstr ""
+msgstr "_Мүрэй эсэс"
 
 #: mousepad/resources/gtk/menus.ui:315
 msgid "Character(s) to use as end of line"
-msgstr ""
+msgstr "Мүрэй эсэсэй тэмдэг гү, али тэмдэгүүд"
 
 #: mousepad/resources/gtk/menus.ui:318
 msgid "Set the line ending of the document to Unix (LF)"
-msgstr ""
+msgstr "Unix (LF) соохи мэтэ мүрэй эсэс"
 
 #: mousepad/resources/gtk/menus.ui:324
 msgid "Set the line ending of the document to Mac (CR)"
-msgstr ""
+msgstr "Mac (CR) соохи мэтэ мүрэй эсэс"
 
 #: mousepad/resources/gtk/menus.ui:330
 msgid "Set the line ending of the document to DOS / Windows (CR LF)"
-msgstr ""
+msgstr "DOS / Windows (CR LF) соохи мэтэ мүрэй эсэс"
 
 #: mousepad/resources/gtk/menus.ui:338
 msgid "Write Unicode _BOM"
-msgstr ""
+msgstr "_Unicode BOM-ые бэшэхэ"
 
 #: mousepad/resources/gtk/menus.ui:339
 msgid "Store the byte-order mark in the file"
-msgstr ""
+msgstr "Файл соо байтын дараалалай тэмдэг хадагалха"
 
 #: mousepad/resources/gtk/menus.ui:343
 msgid "_Viewer Mode"
-msgstr ""
+msgstr "_Хараха горим"
 
 #: mousepad/resources/gtk/menus.ui:344
 msgid "Disallow modifications via keyboard / mouse"
-msgstr ""
+msgstr "Тобшолуур ба хулганаар хубилалта хэхые хорихо"
 
 #: mousepad/resources/gtk/menus.ui:350
 msgid "_Previous Tab"
-msgstr ""
+msgstr "_Урдахи таб"
 
 #: mousepad/resources/gtk/menus.ui:351
 msgid "Select the previous tab"
-msgstr ""
+msgstr "Урдахи таб шэлэхэ"
 
 #: mousepad/resources/gtk/menus.ui:356
 msgid "_Next Tab"
@@ -1136,7 +1136,7 @@ msgstr "_Удаадахи таб"
 
 #: mousepad/resources/gtk/menus.ui:357
 msgid "Select the next tab"
-msgstr ""
+msgstr "Удаадахи таб шэлэхэ"
 
 #: mousepad/resources/gtk/menus.ui:367
 msgid "_Help"
@@ -1148,11 +1148,11 @@ msgstr "\"Туһаламжа\" меню"
 
 #: mousepad/resources/gtk/menus.ui:370
 msgid "_Contents"
-msgstr ""
+msgstr "_Удха"
 
 #: mousepad/resources/gtk/menus.ui:371
 msgid "Display the Mousepad user manual"
-msgstr ""
+msgstr "Mousepad-ай хүтэлбэри харуулха"
 
 #: mousepad/resources/gtk/menus.ui:376
 msgid "_About"
@@ -1160,7 +1160,7 @@ msgstr "_программын тухай"
 
 #: mousepad/resources/gtk/menus.ui:377
 msgid "About this application"
-msgstr ""
+msgstr "Энэ программа тухай"
 
 #: mousepad/resources/gtk/menus-common.ui:36
 msgid "_New"
@@ -1168,7 +1168,7 @@ msgstr "_Шэнэ"
 
 #: mousepad/resources/gtk/menus-common.ui:37
 msgid "Create a new document"
-msgstr ""
+msgstr "Шэнэ документ байгуулха"
 
 #: mousepad/resources/gtk/menus-common.ui:45
 msgid "_Open..."
