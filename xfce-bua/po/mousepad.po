@@ -749,27 +749,27 @@ msgstr "'%s' гэһэн хэбэй папка үгы"
 #: mousepad/mousepad-window.c:3698
 #, c-format
 msgid "Ot_her (%d)..."
-msgstr ""
+msgstr "_Ондоо (%d)..."
 
 #: mousepad/mousepad-window.c:3708
 msgid "Ot_her..."
-msgstr ""
+msgstr "_Ондоо..."
 
 #: mousepad/mousepad-window.c:3807
 msgid "Revert to the saved version of the file"
-msgstr ""
+msgstr "Файлын хадагалагдаһан хубилбари бусааха"
 
 #: mousepad/mousepad-window.c:3813 mousepad/resources/gtk/menus-common.ui:73
 msgid "Reload file from disk"
-msgstr ""
+msgstr "Дахин уншаха"
 
 #: mousepad/mousepad-window.c:3819
 msgid "Leave fullscreen mode"
-msgstr ""
+msgstr "Дүүрэн дэлгэсэй горимһоо гараха"
 
 #: mousepad/mousepad-window.c:3824 mousepad/resources/gtk/menus-common.ui:187
 msgid "Make the window fullscreen"
-msgstr ""
+msgstr "Сонхо дүүрэн дэлгэсээр дэлгэхэ"
 
 #: mousepad/mousepad-window.c:4066
 #, c-format
@@ -778,37 +778,37 @@ msgstr "Нэртэй файл нээхэ %s"
 
 #: mousepad/mousepad-window.c:4097
 msgid "No items found"
-msgstr ""
+msgstr "Юуншье олдоогүй"
 
 #: mousepad/mousepad-window.c:4097
 msgid "History disabled"
-msgstr ""
+msgstr "Түүхэ унтараатай"
 
 #. set error message
 #: mousepad/mousepad-window.c:4466
 #, c-format
 msgid "Templates should be %s valid"
-msgstr ""
+msgstr "Загбарнүүд %s кодировкотой зүб байха ёһотой"
 
 #. set error message
 #: mousepad/mousepad-window.c:4472
 msgid "Reading the template failed"
-msgstr ""
+msgstr "Загбар уншаха аргагүй байба"
 
 #. set error message
 #: mousepad/mousepad-window.c:4477
 msgid "Loading the template failed"
-msgstr ""
+msgstr "Загбар ашаалха аргагүй байба"
 
 #. show the error
 #: mousepad/mousepad-window.c:4924
 msgid "Failed to reload the document"
-msgstr ""
+msgstr "Документ дахин уншаха аргагүй байба"
 
 #. show the error
 #: mousepad/mousepad-window.c:4959
 msgid "Failed to print the document"
-msgstr ""
+msgstr "Документ хэблэхэ аргагүй байба"
 
 #: mousepad/resources/gtk/menus.ui:19
 msgid "_File"
@@ -824,31 +824,31 @@ msgstr "_Шэнэ сонхо"
 
 #: mousepad/resources/gtk/menus.ui:28
 msgid "Create a new document in a new window"
-msgstr ""
+msgstr "Шэнэ сонхо соо шэнэ документ байгуулха"
 
 #: mousepad/resources/gtk/menus.ui:32
 msgid "New From Te_mplate"
-msgstr ""
+msgstr "_Загбарһаа байгуулха"
 
 #: mousepad/resources/gtk/menus.ui:33
 msgid "Create a new document from a template"
-msgstr ""
+msgstr "Загбарһаа шэнэ документ байгуулха"
 
 #: mousepad/resources/gtk/menus.ui:43
 msgid "Op_en Recent"
-msgstr ""
+msgstr "_Һаяынхинуудые нээхэ"
 
 #: mousepad/resources/gtk/menus.ui:44
 msgid "Open a recently used file"
-msgstr ""
+msgstr "Һаяын файлнуудые нээхэ"
 
 #: mousepad/resources/gtk/menus.ui:50
 msgid "Clear _History"
-msgstr ""
+msgstr "_Түүхэ сэбэрлэхэ"
 
 #: mousepad/resources/gtk/menus.ui:51
 msgid "Clear the recently used files history"
-msgstr ""
+msgstr "Һая хэрэглэгдэһэн файлнуудай түүхые сэбэрлэхэ"
 
 #: mousepad/resources/gtk/menus.ui:68
 msgid "Save A_ll"
