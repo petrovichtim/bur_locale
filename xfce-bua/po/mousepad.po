@@ -983,27 +983,27 @@ msgstr "Мүрнүүдэй дугаарнуудые харуулха"
 
 #: mousepad/resources/gtk/menus.ui:216 mousepad/resources/gtk/menus.ui:445
 msgid "_Menubar"
-msgstr ""
+msgstr "_Менюгэй мүр"
 
 #: mousepad/resources/gtk/menus.ui:217 mousepad/resources/gtk/menus.ui:446
 msgid "Change the visibility of the main menubar"
-msgstr ""
+msgstr "Менюгэй гол мүрэй харагдахые һэлгэхэ"
 
 #: mousepad/resources/gtk/menus.ui:221
 msgid "_Toolbar"
-msgstr ""
+msgstr "_Зэмсэгүүдэй самбар"
 
 #: mousepad/resources/gtk/menus.ui:222
 msgid "Change the visibility of the toolbar"
-msgstr ""
+msgstr "Зэмсэгүүдэй самбарай харагдахые һэлгэхэ"
 
 #: mousepad/resources/gtk/menus.ui:226
 msgid "St_atusbar"
-msgstr ""
+msgstr "_Түлэб байдалай мүр"
 
 #: mousepad/resources/gtk/menus.ui:227
 msgid "Change the visibility of the statusbar"
-msgstr ""
+msgstr "Байдалай мүрэй харагдахые һэлгэхэ"
 
 #: mousepad/resources/gtk/menus.ui:240
 msgid "_Document"
@@ -1011,59 +1011,59 @@ msgstr "_Документ"
 
 #: mousepad/resources/gtk/menus.ui:241
 msgid "Document menu"
-msgstr ""
+msgstr "Документын меню"
 
 #: mousepad/resources/gtk/menus.ui:245
 msgid "_Word Wrap"
-msgstr ""
+msgstr "_Мүрнүүдые шэлжүүлхэ"
 
 #: mousepad/resources/gtk/menus.ui:246
 msgid "Toggle breaking lines in between words"
-msgstr ""
+msgstr "Үгэнүүдэй хоорондо мүр таһалхые һэлгэхэ"
 
 #: mousepad/resources/gtk/menus.ui:250
 msgid "_Auto Indent"
-msgstr ""
+msgstr "_Авто-зай"
 
 #: mousepad/resources/gtk/menus.ui:251
 msgid "Auto indent a new line"
-msgstr ""
+msgstr "Шэнэ мүртэ автоматаар зай абаха"
 
 #: mousepad/resources/gtk/menus.ui:255
 msgid "Tab _Size"
-msgstr ""
+msgstr "_Табуляциин хэмжээн"
 
 #: mousepad/resources/gtk/menus.ui:256
 msgid "The number of space characters for a tabulation"
-msgstr ""
+msgstr "Нэгэ табуляци соохи хооһон зайнуудай тоо"
 
 #: mousepad/resources/gtk/menus.ui:260
 msgid "Two spaces"
-msgstr ""
+msgstr "Хоёр хооһон зай"
 
 #: mousepad/resources/gtk/menus.ui:266
 msgid "Three spaces"
-msgstr ""
+msgstr "Гурбан хооһон зай"
 
 #: mousepad/resources/gtk/menus.ui:272
 msgid "Four spaces"
-msgstr ""
+msgstr "Дүрбэн хооһон зай"
 
 #: mousepad/resources/gtk/menus.ui:278
 msgid "Eight spaces"
-msgstr ""
+msgstr "Найман хооһон зай"
 
 #: mousepad/resources/gtk/menus.ui:283
 msgid "Other..."
-msgstr ""
+msgstr "Ондоо..."
 
 #: mousepad/resources/gtk/menus.ui:284
 msgid "Set custom tab size"
-msgstr ""
+msgstr "Табуляцида өөрын хэмжээ табиха"
 
 #: mousepad/resources/gtk/menus.ui:291
 msgid "Insert _Spaces"
-msgstr ""
+msgstr "_Хооһон зайнуудые оруулха"
 
 #: mousepad/resources/gtk/menus.ui:292
 msgid "Insert spaces when the tab button is pressed"
