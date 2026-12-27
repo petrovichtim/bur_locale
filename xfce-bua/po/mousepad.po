@@ -856,7 +856,7 @@ msgstr "_Бүхыниие хадагалха"
 
 #: mousepad/resources/gtk/menus.ui:69
 msgid "Save all document in this window"
-msgstr ""
+msgstr "Энэ сонхо соохи бүхы документуудые хадагалха"
 
 #: mousepad/resources/gtk/menus.ui:79
 msgid "_Print..."
@@ -864,7 +864,7 @@ msgstr "_Хэблэхэ..."
 
 #: mousepad/resources/gtk/menus.ui:80
 msgid "Print the current document"
-msgstr ""
+msgstr "Мүнөөнэй документ хэблэхэ"
 
 #: mousepad/resources/gtk/menus.ui:97
 msgid "_Close Window"
@@ -872,7 +872,7 @@ msgstr "_Сонхо хааха"
 
 #: mousepad/resources/gtk/menus.ui:98
 msgid "Close this window"
-msgstr ""
+msgstr "Энэ сонхо хааха"
 
 #: mousepad/resources/gtk/menus.ui:102
 msgid "_Quit"
@@ -880,7 +880,7 @@ msgstr "_Гараха"
 
 #: mousepad/resources/gtk/menus.ui:103
 msgid "Quit Mousepad"
-msgstr ""
+msgstr "Mousepad-һаа гараха"
 
 #: mousepad/resources/gtk/menus.ui:111
 msgid "_Edit"
@@ -897,7 +897,7 @@ msgstr "Тааралдуулга..."
 
 #: mousepad/resources/gtk/menus.ui:131
 msgid "Show the preferences dialog"
-msgstr ""
+msgstr "Тааруулгын сонхо харуулха"
 
 #: mousepad/resources/gtk/menus.ui:139
 msgid "_Search"
@@ -909,35 +909,35 @@ msgstr "\"Бэдэрхэ\" Меню"
 
 #: mousepad/resources/gtk/menus.ui:147
 msgid "Find _Next"
-msgstr ""
+msgstr "_Удаадахиие бэдэрхэ"
 
 #: mousepad/resources/gtk/menus.ui:148
 msgid "Search forwards for the same text"
-msgstr ""
+msgstr "Тэрэл текст урагшаа бэдэрхэ"
 
 #: mousepad/resources/gtk/menus.ui:152
 msgid "Find _Previous"
-msgstr ""
+msgstr "_Үнгэрһэниие бэдэрхэ"
 
 #: mousepad/resources/gtk/menus.ui:153
 msgid "Search backwards for the same text"
-msgstr ""
+msgstr "Тэрэл текстые һөөргөө бэдэрхэ"
 
 #: mousepad/resources/gtk/menus.ui:163
 msgid "_Incremental Search"
-msgstr ""
+msgstr "_Инкрементнэ бэдэрэлгэ"
 
 #: mousepad/resources/gtk/menus.ui:164
 msgid "Automatically select the search result and scroll the view"
-msgstr ""
+msgstr "Бэдэрэлгын дүнгые автоматаар илгаад, харагдаса гүйлгэхэ"
 
 #: mousepad/resources/gtk/menus.ui:168
 msgid "Highlight _All"
-msgstr ""
+msgstr "_Бүхынииень тодоруулха"
 
 #: mousepad/resources/gtk/menus.ui:169
 msgid "Highlight the search matches"
-msgstr ""
+msgstr "Бэдэрэлгын тааралсаануудые тодоруулха"
 
 #: mousepad/resources/gtk/menus.ui:183
 msgid "_View"
@@ -949,19 +949,19 @@ msgstr "\"Үзүүлгэ\" меню"
 
 #: mousepad/resources/gtk/menus.ui:187
 msgid "Select F_ont..."
-msgstr ""
+msgstr "_Үзэгэй маяг шэлэхэ..."
 
 #: mousepad/resources/gtk/menus.ui:188
 msgid "Change the editor font"
-msgstr ""
+msgstr "Заһабарилагшын үзэгэй маяг хубилгаха"
 
 #: mousepad/resources/gtk/menus.ui:195
 msgid "_Color Scheme"
-msgstr ""
+msgstr "_Үнгын схемэ"
 
 #: mousepad/resources/gtk/menus.ui:196
 msgid "Color scheme to use for the text view"
-msgstr ""
+msgstr "Текстын талмайн үнгын схемэ"
 
 #: mousepad/resources/gtk/menus.ui:199
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:120
@@ -970,16 +970,16 @@ msgstr "Үгы"
 
 #: mousepad/resources/gtk/menus.ui:200
 msgid "No style scheme"
-msgstr ""
+msgstr "Шэмэглэлэй схемэгүй"
 
 #: mousepad/resources/gtk/menus.ui:209
 msgid "Line N_umbers"
-msgstr ""
+msgstr "_Мүрэй дугаар"
 
 #: mousepad/resources/gtk/menus.ui:210
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:244
 msgid "Show line numbers"
-msgstr ""
+msgstr "Мүрнүүдэй дугаарнуудые харуулха"
 
 #: mousepad/resources/gtk/menus.ui:216 mousepad/resources/gtk/menus.ui:445
 msgid "_Menubar"
