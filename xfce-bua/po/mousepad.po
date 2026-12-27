@@ -1176,11 +1176,11 @@ msgstr "_Нээхэ..."
 
 #: mousepad/resources/gtk/menus-common.ui:46
 msgid "Open a file"
-msgstr ""
+msgstr "Файл нээхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:55
 msgid "Save the current document"
-msgstr ""
+msgstr "Мүнөөнэй документые хадагалха"
 
 #: mousepad/resources/gtk/menus-common.ui:63
 msgid "Save _As..."
@@ -1188,15 +1188,15 @@ msgstr "_Иигэжэ хадагалха..."
 
 #: mousepad/resources/gtk/menus-common.ui:64
 msgid "Save current document as another file"
-msgstr ""
+msgstr "Мүнөөнэй документ ондоо файл болгон хадагалха"
 
 #: mousepad/resources/gtk/menus-common.ui:82
 msgid "_Detach Tab"
-msgstr ""
+msgstr "_Табые тусхай болгохо"
 
 #: mousepad/resources/gtk/menus-common.ui:83
 msgid "Move the current document to a new window"
-msgstr ""
+msgstr "Мүнөөнэй документ шэнэ сонхо руу зөөхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:90
 #| msgid "Close"
@@ -1205,7 +1205,7 @@ msgstr "_Таб хааха"
 
 #: mousepad/resources/gtk/menus-common.ui:91
 msgid "Close the current document"
-msgstr ""
+msgstr "Мүнөөнэй документ хааха"
 
 #: mousepad/resources/gtk/menus-common.ui:101
 msgid "_Undo"
@@ -1213,7 +1213,7 @@ msgstr "_Бусааха"
 
 #: mousepad/resources/gtk/menus-common.ui:102
 msgid "Undo the last action"
-msgstr ""
+msgstr "Һүүлшын үйлые болихо"
 
 #: mousepad/resources/gtk/menus-common.ui:110
 msgid "_Redo"
@@ -1221,7 +1221,7 @@ msgstr "_Дабтаха"
 
 #: mousepad/resources/gtk/menus-common.ui:111
 msgid "Redo the last undone action"
-msgstr ""
+msgstr "Болюулагдаһан үйлэ дабтаха"
 
 #: mousepad/resources/gtk/menus-common.ui:119
 msgid "Cu_t"
@@ -1229,7 +1229,7 @@ msgstr "_Хайшалха"
 
 #: mousepad/resources/gtk/menus-common.ui:120
 msgid "Cut the selection"
-msgstr ""
+msgstr "Шэлэгдэһэниие хайшалха"
 
 #: mousepad/resources/gtk/menus-common.ui:128
 msgid "_Copy"
@@ -1237,7 +1237,7 @@ msgstr "_Хуулбарилха"
 
 #: mousepad/resources/gtk/menus-common.ui:129
 msgid "Copy the selection"
-msgstr ""
+msgstr "Шэлэгдэһэниие Хуулбарилха"
 
 #: mousepad/resources/gtk/menus-common.ui:137
 msgid "_Paste"
@@ -1245,7 +1245,7 @@ msgstr "_Оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:138
 msgid "Paste the clipboard"
-msgstr ""
+msgstr "Буферһээ оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:146
 msgid "Select _All"
@@ -1253,11 +1253,11 @@ msgstr "_Бултаниие тэмдэглэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:147
 msgid "Select the text in the entire document"
-msgstr ""
+msgstr "Документын бүхы текст илгаха"
 
 #: mousepad/resources/gtk/menus-common.ui:158
 msgid "Search for text"
-msgstr ""
+msgstr "Текст бэдэрхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:166
 msgid "Find and Rep_lace..."
@@ -1265,15 +1265,15 @@ msgstr "_Оложо һэлгэхэ..."
 
 #: mousepad/resources/gtk/menus-common.ui:167
 msgid "Search for and replace text"
-msgstr ""
+msgstr "Текст оложо һэлгэхэ"
 
 #: mousepad/resources/gtk/menus-common.ui:175
 msgid "_Go to..."
-msgstr ""
+msgstr "_Ошохо..."
 
 #: mousepad/resources/gtk/menus-common.ui:176
 msgid "Go to a specific location in the document"
-msgstr ""
+msgstr "Документ соохи заагдаһан газарта ошохо"
 
 #: mousepad/resources/gtk/menus-common.ui:186
 msgid "_Fullscreen"
@@ -1281,19 +1281,19 @@ msgstr "_Бүхы дэлгэс"
 
 #: mousepad/resources/gtk/menus-common.ui:235
 msgid "Paste _Special"
-msgstr ""
+msgstr "_Тусхай оруулга"
 
 #: mousepad/resources/gtk/menus-common.ui:236
 msgid "Paste the clipboard in a special way"
-msgstr ""
+msgstr "Буферэй доторхиие тусхай аргаар оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:238
 msgid "Paste from _History"
-msgstr ""
+msgstr "_Түүхэһээ буулгажа оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:239
 msgid "Paste from the clipboard history"
-msgstr ""
+msgstr "Буферэй түүхэһээ оруулха"
 
 #: mousepad/resources/gtk/menus-common.ui:243
 msgid "Paste as _Column"
