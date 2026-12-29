@@ -20,55 +20,55 @@ msgstr ""
 msgid ""
 "Encoding to be used to open files (leave empty to open files in the encoding "
 "dialog)"
-msgstr ""
+msgstr "Файлуудые нээхэдэ хэрэглэгдэхэ кодировка (кодировка шэлэхэ диалог нээхын тула хооһон орхигты)"
 
 #: mousepad/mousepad-application.c:159
 msgid "ENCODING"
-msgstr ""
+msgstr "ENCODING"
 
 #: mousepad/mousepad-application.c:163
 msgid "Display a list of possible encodings to open files"
-msgstr ""
+msgstr "Файлуудые нээхэ аргатай кодировкануудай сэсые харуулха"
 
 #: mousepad/mousepad-application.c:167
 msgid ""
 "Line number the cursor to position to (LINE > 0 from top, LINE < 0 from "
 "bottom)"
-msgstr ""
+msgstr "Курсор табиха мүрэй дугаар (LINE > 0 дээрэһээ, LINE < 0 доороһоо)"
 
 #: mousepad/mousepad-application.c:168
 msgid "LINE"
-msgstr ""
+msgstr "LINE"
 
 #: mousepad/mousepad-application.c:172
 msgid ""
 "Column number the cursor to position to (COLUMN >= 0 from start, COLUMN < 0 "
 "from end)"
-msgstr ""
+msgstr "Курсор табиха баганын дугаар (COLUMN >= 0 эхинһээ, COLUMN < 0 эсэсһээ)"
 
 #: mousepad/mousepad-application.c:173
 msgid "COLUMN"
-msgstr ""
+msgstr "COLUMN"
 
 #: mousepad/mousepad-application.c:177
 msgid "Open the preferences dialog"
-msgstr ""
+msgstr "Тааруулгануудай сонхые нээхэ"
 
 #: mousepad/mousepad-application.c:181
 msgid "Do not register with the D-BUS session message bus"
-msgstr ""
+msgstr "D-BUS сеансын мэдээсэлэй шина дээрэ бүридхэгдэхэгүй"
 
 #: mousepad/mousepad-application.c:185
 msgid "Quit a running Mousepad primary instance"
-msgstr ""
+msgstr "Мүнөө хүдэлжэ байһан Mousepad-ай гол хубилбариие зогсоохо"
 
 #: mousepad/mousepad-application.c:189
 msgid "Print version information and exit"
-msgstr ""
+msgstr "Хубилбари тухай мэдээ харуулаад гараха"
 
 #: mousepad/mousepad-application.c:193
 msgid "[FILES...]"
-msgstr ""
+msgstr "[FILES...]"
 
 #. this option is added separately using g_strdup_printf() for the
 #. description, to be sure
@@ -78,11 +78,11 @@ msgstr ""
 #: mousepad/mousepad-application.c:407
 #, c-format
 msgid "File opening mode: \"%s\", \"%s\" or \"%s\" (open tabs in a new window)"
-msgstr ""
+msgstr "Файлуудые нээхэ горим: \"%s\", \"%s\" гү, али \"%s\" (таб шэнэ сонхо соо нээхэ)"
 
 #: mousepad/mousepad-application.c:410
 msgid "MODE"
-msgstr ""
+msgstr "MODE"
 
 #: mousepad/mousepad-application.c:468
 msgid "The Mousepad developers. All rights reserved."
