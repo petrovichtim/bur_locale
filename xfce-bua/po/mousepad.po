@@ -109,7 +109,7 @@ msgstr "Vladimir Timofeev <burdic.lite@gmail.com>"
 #. display an error message to the user
 #: mousepad/mousepad-dialogs.c:123
 msgid "Failed to open the documentation browser"
-msgstr ""
+msgstr "Документациин браузер нээгдэбэгүй"
 
 #. build dialog
 #: mousepad/mousepad-dialogs.c:139
@@ -1768,33 +1768,33 @@ msgstr "Файл"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1463
 msgid "Plugins"
-msgstr ""
+msgstr "Модульнууд"
 
 #: plugins/gspell-plugin/mousepad-plugin-gspell.c:46
 msgid "Spell Checking"
-msgstr ""
+msgstr "Зүб бэшэлгэ шалгалта"
 
 #: plugins/gspell-plugin/mousepad-plugin-gspell.c:47
 msgid ""
 "The default language for new documents is set here. It can then be changed per"
 " document via the context menu, where there are also spelling correction "
 "suggestions for underlined words."
-msgstr ""
+msgstr "Шэнэ дансануудта анханһаа хэрэглэгдэхэ хэлэн эндэ табигдана. Һүүлдэнь тэрэниие тусхай дансада контекстнэ сэсээр һэлгэжэ болохо, тэндэ мүн доогуурнь зурагдаһан үгэнүүдые заһаха хубилбаринуудшье бии."
 
 #. combo box label
 #: plugins/gspell-plugin/gspell-plugin.c:164
 msgid "Default language:"
-msgstr ""
+msgstr "үгэгдэһэн зандаа хэлэн:"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:46
 msgid "Shortcuts Editor"
-msgstr ""
+msgstr "Тобшолуурнуудай холбооной заһабарилагша"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:47
 msgid ""
 "The shortcuts editor is available here as a popover or as a dialog below the "
 "preferences in the menu bar."
-msgstr ""
+msgstr "Тобшолуурнуудай холбооной заһабарилагшые эндэһээ гаража ерэдэг сонхоор али сэсэй мүрэй тааруулгануудай зүйл доро диалог сонхоор нээжэ болоно."
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:49
 msgid "Application"
@@ -1803,7 +1803,7 @@ msgstr "Приложене"
 #. pack frames
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:258
 msgid "Menubar"
-msgstr ""
+msgstr "Менюгэй мүр"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:259
 msgid "Preferences Dialog"
@@ -1811,11 +1811,11 @@ msgstr "Тааруулгын сонхо"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:260
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Бусад"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:591
 msgid "Mousepad Shortcuts"
-msgstr ""
+msgstr "Тобшолуурнуудай холбоон Mousepad"
 
 #. add the shortcuts menu entry
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:640
@@ -1824,42 +1824,42 @@ msgstr "тобшолуурнуудай холбоон..."
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:644
 msgid "Show the shortcuts dialog"
-msgstr ""
+msgstr "Тобшолуурнуудай холбооной сонхые харуулха"
 
 #: org.xfce.mousepad.desktop.in:4 org.xfce.mousepad.appdata.xml.in:7
 msgid "Mousepad"
-msgstr ""
+msgstr "Mousepad"
 
 #: org.xfce.mousepad.desktop.in:5
 msgid "Simple Text Editor"
-msgstr ""
+msgstr "Энгын текст заһагша"
 
 #: org.xfce.mousepad.desktop.in:6
 msgid "Text Editor"
-msgstr ""
+msgstr "Текстэй заһабарилагша"
 
 #: org.xfce.mousepad.desktop.in:15
 msgid "Edit;Text;Simple;XFCE;Lightweight;Fast;"
-msgstr ""
+msgstr "Edit;Text;Simple;XFCE;Lightweight;Fast;"
 
 #: org.xfce.mousepad-settings.desktop.in:4
 msgid "Text Editor Settings"
-msgstr ""
+msgstr "Текстэй заһабарилагшын тааруулганууд"
 
 #: org.xfce.mousepad-settings.desktop.in:5
 msgid "Configure the Mousepad text editor"
-msgstr ""
+msgstr "Mousepad текстэй заһабарилагшые тааруулха"
 
 #: org.xfce.mousepad-settings.desktop.in:11
 msgid "Text;Editor;Mousepad;Preferences;Settings;Configure;"
-msgstr ""
+msgstr "Text;Editor;Mousepad;Preferences;Settings;Configure;"
 
 #: org.xfce.mousepad.appdata.xml.in:11
 msgid ""
 "Mousepad aims to be an easy-to-use and fast editor. Our target is an editor "
 "for quickly editing text files, not a development environment or an editor "
 "with a huge bunch of plugins."
-msgstr ""
+msgstr "Mousepad энгын ба түргэн заһабарилагша болгон зохёогдоһон. Гол зорилгонь — бэшэгэй файлуудые түргэн заһаха, харин хүгжүүлэлгын оршон гү, али олон тоото модультай заһабарилагша бэшэ."
 
 #: org.xfce.mousepad.appdata.xml.in:15
 msgid ""
@@ -1867,7 +1867,7 @@ msgid ""
 " that if GTK adds something new in a major release that is useful for the "
 "editor, we will likely bump the GTK dependency and integrate this new feature "
 "in Mousepad."
-msgstr ""
+msgstr "Нүгөө талаһаа, бидэ GTK-гай шэнэ арга боломжонуудые хэрэглэхэ гэжэ оролдонобди. Хэрбээ GTK-гай томо гаралгада заһабарилагшада ашагтай юумэн бии болобол, бидэ ехэнхидээ GTK-да табигдаха эрилтые дээшэлүүлжэ, энэ арга боломжые Mousepad соо нэмэдэгбди."
 
 #: org.xfce.mousepad.appdata.xml.in:36
 msgid "The Mousepad developers"
