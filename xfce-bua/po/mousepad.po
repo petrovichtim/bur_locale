@@ -1585,15 +1585,15 @@ msgstr "<b>Харуулалга</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:414
 msgid "Use system monospace font"
-msgstr ""
+msgstr "Системын адли үргэнтэй үзэгүүдэй хэб хэрэглэхэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:442
 msgid "<b>Font</b>"
-msgstr ""
+msgstr "<b>Үзэгэй маяг</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:489
 msgid "<b>Color Scheme</b>"
-msgstr ""
+msgstr "<b>Үнгын схемэ</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:505
 msgid "View"
@@ -1601,39 +1601,39 @@ msgstr "Үзүүлгэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:537
 msgid "Tab width:"
-msgstr ""
+msgstr "Табуляциин үргэн:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:548
 msgid "Tab mode:"
-msgstr ""
+msgstr "Табуляциин горим:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:590
 msgid "Enable automatic indentation"
-msgstr ""
+msgstr "Автомат зай абалгые асааха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:607
 msgid "<b>Indentation</b>"
-msgstr ""
+msgstr "<b>Зай</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:634
 msgid "Tab: Indent selection (Shift+Tab: Unindent)"
-msgstr ""
+msgstr "Tab: шэлэгдэһэн хэһэгэй доголые ехэ болгохо (Shift+Tab: бага болгохо)"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:637
 msgid "Indent/unindent the currently selected text or the current line"
-msgstr ""
+msgstr "Шэлэгдэһэн текстэй али мүнөө мүрэй доголые ехэ, бага болгохо"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:656
 msgid "Backspace: Delete indent spaces as tabs"
-msgstr ""
+msgstr "Backspace: доголой зайнуудые табуляци мэтээр усадхаха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:671
 msgid "Home/End: Detect leading/trailing whitespace:"
-msgstr ""
+msgstr "Home/End: мүрэй эхин ба эсэсэй зайнуудые тоодо абаха:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:713
 msgid "<b>Smart Keys</b>"
-msgstr ""
+msgstr "<b>Ухаансаг тобшолуурнууд</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:732
 #: plugins/gspell-plugin/mousepad-plugin-gspell.c:50
@@ -1642,35 +1642,35 @@ msgstr "Заһабарилагша"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:763
 msgid "Client-side decorations (restart required)"
-msgstr ""
+msgstr "Программын өөрынхэнь сонхын заһалга (дахин эхилүүлхэ шухала)"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:777
 msgid "Show full filename in title bar"
-msgstr ""
+msgstr "Сонхын гаршаг соо файлын бүтэн нэрые харуулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:791
 msgid "Show application name in title bar"
-msgstr ""
+msgstr "Сонхын гаршаг соо программын нэрые харуулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:805
 msgid "Remember window size"
-msgstr ""
+msgstr "Сонхын хэмжээе һанажа абаха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:819
 msgid "Remember window position"
-msgstr ""
+msgstr "Сонхын байрые һанажа абаха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:833
 msgid "Remember window state"
-msgstr ""
+msgstr "Сонхын байдалые һанажа абаха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:850
 msgid "<b>General</b>"
-msgstr ""
+msgstr "<b>Юрэнхы</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:878
 msgid "Show toolbar"
-msgstr ""
+msgstr "Хэрэгсэлнүүдэй самбар харуулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:894
 msgid "Style:"
