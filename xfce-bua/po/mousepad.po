@@ -28,7 +28,7 @@ msgstr "ENCODING"
 
 #: mousepad/mousepad-application.c:163
 msgid "Display a list of possible encodings to open files"
-msgstr "Файлуудые нээхэ аргатай кодировкануудай сэсые харуулха"
+msgstr "Файлуудые нээхэ аргатай кодировкануудай бүридхэлые харуулха"
 
 #: mousepad/mousepad-application.c:167
 msgid ""
