@@ -1678,31 +1678,31 @@ msgstr "Загбар:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:906
 msgid "Icon Size:"
-msgstr ""
+msgstr "Тэмдэгүүдэй хэмжээн:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:955
 msgid "<b>Toolbar</b>"
-msgstr ""
+msgstr "<b>Хэрэгсэлнүүдэй самбар</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:982
 msgid "Always show tabs even with one file"
-msgstr ""
+msgstr "Файл гансашье һаа, табнуудые хододоо харуулха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:996
 msgid "Expand tabs to fill available space"
-msgstr ""
+msgstr "Табнуудые бүхы үргэндэнь һунааха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1010
 msgid "Cycled notebook tab switching"
-msgstr ""
+msgstr "Табнуудые тойруулан һэлгэхэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1030
 msgid "Open files in:"
-msgstr ""
+msgstr "Файлуудые эндэ нээхэ:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1074
 msgid "<b>Notebook Tabs</b>"
-msgstr ""
+msgstr "<b>Табнууд</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1093
 msgid "Window"
@@ -1710,57 +1710,57 @@ msgstr "Сонхо"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1124
 msgid "Ensure new line at file end"
-msgstr ""
+msgstr "Файлын эсэстэ шэнэ мүр нэмэхэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1138
 msgid "Make a copy with '~' suffix"
-msgstr ""
+msgstr "«~» һүүлтэй хуулбари хэхэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1155
 msgid "<b>File Saving</b>"
-msgstr ""
+msgstr "<b>Файл хадагалга</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1188
 msgid "Session restore:"
-msgstr ""
+msgstr "Сеансые һэргээлгэ:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1200
 msgid ""
 "When \"unsaved documents\" or \"always\" is selected, Mousepad won't ask for "
 "saving modified documents when quitting"
-msgstr ""
+msgstr "«Хадагалагдаагүй документнууд» гү, али «хододоо» гэжэ шэлэбэл, Mousepad хаахадаа заһагдаһан документнуудые хадагалха тухай асуухагүй"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1233
 msgid "Recent file menu length:"
-msgstr ""
+msgstr "Һүүлшын файлуудай менюгэй ута:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1245
 msgid "'0' disables and wipes recent history"
-msgstr ""
+msgstr "«0» һүүлшын түүхые болюулжа, сэбэрлэхэ"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1260
 msgid "Search history size:"
-msgstr ""
+msgstr "Бэдэрэлгын түүхын хэмжээн:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1295
 msgid "<b>History</b>"
-msgstr ""
+msgstr "<b>Түүхэ</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1341
 msgid "File monitoring"
-msgstr ""
+msgstr "Файлые адаглалга"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1351
 msgid "Automatic reloading"
-msgstr ""
+msgstr "Автоматическаар дахин уншаха"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1378
 msgid "Default encoding:"
-msgstr ""
+msgstr "Кодировка үгэгдэһэн зандаа:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1417
 msgid "<b>Miscellaneous</b>"
-msgstr ""
+msgstr "<b>Бусад</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1436
 msgid "File"
