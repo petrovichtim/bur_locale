@@ -86,21 +86,21 @@ msgstr ""
 
 #: mousepad/mousepad-application.c:468
 msgid "The Mousepad developers. All rights reserved."
-msgstr ""
+msgstr "Mousepad зохёогшод. Бүхы эрхэнүүд хамгаалагданхай."
 
 #: mousepad/mousepad-application.c:469
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr ""
+msgstr "Алдуунууд тухай <%s> хаягаар мэдүүлэгты."
 
 #: mousepad/mousepad-application.c:1577
 #, c-format
 msgid "%s | Authors: %s | Filename: %s"
-msgstr ""
+msgstr "%s | Зохёогшод: %s | Файлын нэрэ: %s"
 
 #: mousepad/mousepad-dialogs.c:69 org.xfce.mousepad.appdata.xml.in:8
 msgid "Mousepad is a simple text editor for the Xfce desktop environment"
-msgstr ""
+msgstr "Mousepad — Xfce оршондо зорюулагдаһан энгын бэшэгэй заһабарилагша"
 
 #: mousepad/mousepad-dialogs.c:76
 msgid "translator-credits"
@@ -1871,7 +1871,7 @@ msgstr "Нүгөө талаһаа, бидэ GTK-гай шэнэ арга бол�
 
 #: org.xfce.mousepad.appdata.xml.in:36
 msgid "The Mousepad developers"
-msgstr ""
+msgstr "Mousepad зохёогшод"
 
 #. SECURITY:
 #. - A normal active user can run mousepad without elevated rights. They
@@ -1879,11 +1879,11 @@ msgstr ""
 #. to. This isn't a good idea, but is common on single user systems.
 #: org.xfce.mousepad.policy.in.in:24
 msgid "Run Mousepad as root"
-msgstr ""
+msgstr "Mousepad-ые root нэрэһээ ябуулха"
 
 #: org.xfce.mousepad.policy.in.in:25
 msgid "Authentication is required to run Mousepad as root."
-msgstr ""
+msgstr "Mousepad-ые root нэрэһээ эхилүүлхэдэ эрхэ баталгаажуулга хэрэгтэй."
 
 #~ msgid "Edit"
 #~ msgstr "Заһалга"
