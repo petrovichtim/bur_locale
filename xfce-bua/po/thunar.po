@@ -179,16 +179,20 @@ msgstr "_Оруулха"
 #: thunar/thunar-action-manager.c:356
 msgid "Move or copy files previously selected by a Cut or Copy command"
 msgstr ""
+"Урид «Хайшалха» гү, али «Хуулбарилха» гэһэн командаар шэлэгдэһэн файлнуудые "
+"зөөхэ гү, али хуулха"
 
 #: thunar/thunar-action-manager.c:358
 msgid "_Paste Into Folder"
-msgstr ""
+msgstr "_Папка руу оруулха"
 
 #: thunar/thunar-action-manager.c:358
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into the "
 "selected folder"
 msgstr ""
+"Урид «Хайшалха» гү, али «Хуулбарилха» гэһэн командаар шэлэгдэһэн файлнуудые "
+"һунгагдаһан папка руу зөөхэ гү, али хуулха"
 
 #: thunar/thunar-action-manager.c:359
 #| msgid "Paste"
@@ -198,6 +202,8 @@ msgstr "_Ссылкэ оруулха"
 #: thunar/thunar-action-manager.c:359
 msgid "Create link to files previously selected by a Cut or Copy command"
 msgstr ""
+"Урид «Хайшалха» гү, али «Хуулха» гэһэн командаар шэлэгдэһэн файлнуудта "
+"холбооһо байгуулха"
 
 #: thunar/thunar-action-manager.c:360
 msgid "_Copy"
@@ -209,19 +215,19 @@ msgstr "_Хайшалха"
 
 #: thunar/thunar-action-manager.c:365
 msgid "_Mount"
-msgstr ""
+msgstr "_Холбохо"
 
 #: thunar/thunar-action-manager.c:365
 msgid "Mount the selected device"
-msgstr ""
+msgstr "Шэлэгдэһэн устройствые залгаха"
 
 #: thunar/thunar-action-manager.c:366
 msgid "_Unmount"
-msgstr ""
+msgstr "_Һалгаха"
 
 #: thunar/thunar-action-manager.c:366
 msgid "Unmount the selected device"
-msgstr ""
+msgstr "Шэлэгдэһэн устройствые һалгаха"
 
 #: thunar/thunar-action-manager.c:367 thunar/thunar-device.c:549
 msgid "_Eject"
@@ -229,33 +235,33 @@ msgstr "_Һалгаха"
 
 #: thunar/thunar-action-manager.c:367
 msgid "Eject the selected device"
-msgstr ""
+msgstr "Шэлэгдэһэн устройствые гаргаха"
 
 #: thunar/thunar-action-manager.c:861 thunar/thunar-dnd.c:266
 #, c-format
 msgid "Failed to execute file \"%s\" (%s)"
-msgstr ""
+msgstr "\"%s\" (%s) файлые бүтээхэ шадабагүй"
 
 #: thunar/thunar-action-manager.c:863 thunar/thunar-dnd.c:268
 #, c-format
 msgid "Failed to execute file \"%s\""
-msgstr ""
+msgstr "\"%s\" файлые бүтээхэ шадабагүй"
 
 #: thunar/thunar-action-manager.c:1005
 #, c-format
 msgid "Failed to open file \"%s\""
-msgstr ""
+msgstr "\"%s\" файлые нээжэ шадабагүй"
 
 #. we can just tell that n files failed to open
 #: thunar/thunar-action-manager.c:1011
 #, c-format
 msgid "Failed to open %d file"
 msgid_plural "Failed to open %d files"
-msgstr[0] ""
+msgstr[0] "%d файлые нээжэ шадабагүй"
 
 #: thunar/thunar-action-manager.c:1063
 msgid "Are you sure you want to open all folders?"
-msgstr ""
+msgstr "Бүхы папкануудые нээхэ гү?"
 
 #: thunar/thunar-action-manager.c:1064
 #| msgid "Folders"
@@ -266,7 +272,7 @@ msgstr "Папка нээхэ"
 #, c-format
 msgid "This will open %d separate file manager window."
 msgid_plural "This will open %d separate file manager windows."
-msgstr[0] ""
+msgstr[0] "Файлын менеджер %d тусхай сонхо нээгдэхэ"
 
 #: thunar/thunar-action-manager.c:1070
 #, c-format
@@ -297,7 +303,7 @@ msgstr "_Болихо"
 #: thunar/thunar-action-manager.c:1161 thunar/thunar-action-manager.c:2077
 #, c-format
 msgid "Failed to mount \"%s\""
-msgstr ""
+msgstr "\"%s\" холбожо шадабагүй"
 
 #. tell the user that we were unable to launch the file specified
 #: thunar/thunar-action-manager.c:1212 thunar/thunar-application.c:1919
@@ -305,22 +311,22 @@ msgstr ""
 #: thunar/thunar-location-entry.c:404
 #, c-format
 msgid "Failed to open \"%s\""
-msgstr ""
+msgstr "\"%s\" нээжэ шадабагүй"
 
 #: thunar/thunar-action-manager.c:1545
 msgid "File does not exist anymore"
-msgstr ""
+msgstr "Файл саашадаа үгы болоо"
 
 #: thunar/thunar-action-manager.c:1546
 #, c-format
 msgid "Failed to open location for \"%s\""
-msgstr ""
+msgstr "\"%s\" байрлалые нээжэ шадабагүй"
 
 #. aka "activate"
 #: thunar/thunar-action-manager.c:1656
 msgid "Open the selected file"
 msgid_plural "Open the selected files"
-msgstr[0] ""
+msgstr[0] "Шэлэгдэһэн файлые нээхэ"
 
 #: thunar/thunar-action-manager.c:1661
 msgid "Execute the selected file"
