@@ -19,7 +19,7 @@ msgstr ""
 #. setup application name and prgname
 #: thunar/main.c:54 org.xfce.thunar.appdata.xml.in:9
 msgid "Thunar"
-msgstr ""
+msgstr "Thunar"
 
 #. change the accept button label text
 #: thunar/thunar-action-manager.c:325 thunar/thunar-chooser-dialog.c:903
@@ -34,15 +34,15 @@ msgstr "_Бүтээхэ"
 
 #: thunar/thunar-action-manager.c:327
 msgid "Edit _Launcher"
-msgstr ""
+msgstr "_Ярлыгые хубилгаха"
 
 #: thunar/thunar-action-manager.c:327
 msgid "Edit the selected launcher"
-msgstr ""
+msgstr "Шэлэгдэһэн ярлыгые хубилгаха"
 
 #: thunar/thunar-action-manager.c:328
 msgid "Open in new _Tab"
-msgstr ""
+msgstr "_Шэнэ таб соо нээхэ"
 
 #: thunar/thunar-action-manager.c:329
 #| msgid "New Window"
@@ -51,29 +51,29 @@ msgstr "_Шэнэ сонхо соо нээхэ"
 
 #: thunar/thunar-action-manager.c:330
 msgid "Open Item _Location"
-msgstr ""
+msgstr "_Элементын байрлалые нээхэ"
 
 #: thunar/thunar-action-manager.c:330
 msgid "Navigate to the folder in which the selected file is located"
-msgstr ""
+msgstr "Шэлэгдэһэн файл байрлаһан папка руу орохо"
 
 #: thunar/thunar-action-manager.c:331
 msgid "Ope_n With Other Application..."
-msgstr ""
+msgstr "_Ондоо программын туһаламжаар нээхэ..."
 
 #: thunar/thunar-action-manager.c:331 thunar/thunar-action-manager.c:3496
 msgid "Choose another application with which to open the selected file"
-msgstr ""
+msgstr "Шэлэгдэһэн файлые нээхын тула ондоо программа шэлэхэ"
 
 #: thunar/thunar-action-manager.c:332
 msgid "Set Defa_ult Application..."
-msgstr ""
+msgstr "_Үгэгдэһэн приложене болгохо..."
 
 #: thunar/thunar-action-manager.c:332
 msgid ""
 "Choose an application which should be used by default to open the selected "
 "file"
-msgstr ""
+msgstr "Шэлэгдэһэн файлые үгэгдэһэн ёһоор нээхэ приложени шэлэхэ"
 
 #. For backward compatibility the old accel paths are re-used. Currently not
 #. possible to automatically migrate to new accel paths.
@@ -81,7 +81,7 @@ msgstr ""
 #. fix that
 #: thunar/thunar-action-manager.c:336
 msgid "_Send To"
-msgstr ""
+msgstr "_Эльгээхэ"
 
 #: thunar/thunar-action-manager.c:337
 #| msgid "Bookmarks"
@@ -93,6 +93,8 @@ msgid ""
 "Create bookmarks for all selected folders. If nothing is selected, the current"
 " folder is bookmarked."
 msgstr ""
+"Шэлэгдэһэн бүхы папкануудта тэмдэглэлгэнүүдые байгуулха. Хэрбээ юумэн "
+"шэлэгдээгүй һаа, мүнөө папка тэмдэглэлгэнүүдтэ ороно."
 
 #: thunar/thunar-action-manager.c:338
 msgid "Send to _Desktop"
@@ -104,12 +106,12 @@ msgstr "_Шэнжэнүүд..."
 
 #: thunar/thunar-action-manager.c:339
 msgid "View the properties of the selected file"
-msgstr ""
+msgstr "Шэлэгдэһэн файлын шэнжэ хараха"
 
 #: thunar/thunar-action-manager.c:340 thunar/thunar-action-manager.c:1724
 msgid "Ma_ke Link"
 msgid_plural "Ma_ke Links"
-msgstr[0] ""
+msgstr[0] "_Ссылкэ хэхэ"
 
 #: thunar/thunar-action-manager.c:341
 msgid "Dup_licate"
@@ -127,15 +129,15 @@ msgstr "_Араг сэбэрлэхэ"
 
 #: thunar/thunar-action-manager.c:343
 msgid "Delete all files and folders in the Trash"
-msgstr ""
+msgstr "Арагһаа бүхы файлнуудые ба папкануудые усадхаха"
 
 #: thunar/thunar-action-manager.c:344
 msgid "_Remove from Recent"
-msgstr ""
+msgstr "_Һаяынхиһаа арилгаха"
 
 #: thunar/thunar-action-manager.c:344
 msgid "Remove the selected files from Recent"
-msgstr ""
+msgstr "Шэлэгдэһэн файлнуудые һүүлшын жагсаалтаһаа арилгаха"
 
 #: thunar/thunar-action-manager.c:345
 msgid "Create _Folder..."
@@ -143,7 +145,7 @@ msgstr "_Бүтээхэ Шэнэ Папка..."
 
 #: thunar/thunar-action-manager.c:345
 msgid "Create an empty folder within the current folder"
-msgstr ""
+msgstr "Мүнөө папка соо хооһон папка байгуулха"
 
 #: thunar/thunar-action-manager.c:346
 msgid "Create _Document"
@@ -151,7 +153,7 @@ msgstr "_Байгуулха Документ"
 
 #: thunar/thunar-action-manager.c:346
 msgid "Create a new document from a template"
-msgstr ""
+msgstr "Загбарһаа шэнэ документ байгуулха"
 
 #: thunar/thunar-action-manager.c:348
 msgid "_Restore"
@@ -159,7 +161,7 @@ msgstr "_Һэргээхэ"
 
 #: thunar/thunar-action-manager.c:349
 msgid "Restore and S_how"
-msgstr ""
+msgstr "_Һэргээгээд харуулха"
 
 #: thunar/thunar-action-manager.c:350
 msgid "Mo_ve to Trash"
